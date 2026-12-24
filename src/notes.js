@@ -1,0 +1,200 @@
+// Modular Deep Notes Handbook engine (Polity 216-page PDF + every future subject PDF).
+let noteCheckState = {};
+let noteFilterText = '';
+let noteExpandAll = false;
+
+function deepNotePack(slug) {
+  return (typeof deepNotes === 'object' && deepNotes) ? deepNotes[slug] : null;
+}
+
+function deepNoteForSubject(subjectIdx) {
+  if (typeof deepNotes !== 'object' || !deepNotes) return null;
+  return Object.values(deepNotes).find(p => p.subjectIndex === subjectIdx) || null;
+}
+
+function notePromoCard(pack) {
+  if (!pack) return '';
+  const doneCount = pack.chapters.filter(ch => st.noteRead?.[pack.id + ':' + ch.id]).length;
+  return '<button class="notes-banner wide" type="button" data-do="go:notes/' + esc(pack.id) + '">' +
+    '<span class="badge">' + I('layers', 22) + '</span>' +
+    '<span class="grow" style="text-align:left">' +
+      '<span class="eyebrow">' + I('shield', 14) + esc(pack.badge || 'Master Notes') + '</span>' +
+      '<h3>' + esc(pack.title) + '</h3>' +
+      '<p>' + esc(pack.chapters.length + ' lectures · Complete PDF text, exam traps & MCQs') +
+        (doneCount ? ' · ' + doneCount + '/' + pack.chapters.length + ' read' : '') + '</p>' +
+    '</span>' + I('right', 18) + '</button>';
+}
+
+function notesView(slug) {
+  const pack = deepNotePack(slug) || deepNotePack('polity');
+  if (!pack) return before('Subjects', 'go:subjects') + title('Master Notes', 'No handbook packs loaded yet.');
+  const doneCount = pack.chapters.filter(ch => st.noteRead?.[pack.id + ':' + ch.id]).length;
+  const totalPages = pack.chapters.reduce((n, ch) => n + (ch.fullPages?.length || 0), 0);
+  const pdfNotice = pack.pdfIntegrated
+    ? '<div class="tip space"><div class="eyebrow">' + I('tick', 15) + esc(pack.badge || 'PDF Integrated') + ' · Updated Dec 2026</div><p class="fine" style="color:var(--ink);margin-top:4px">' + esc(pack.note || 'All chapters from the source PDF are built in for offline reading.') + '</p></div>'
+    : '<div class="notice warm space"><div class="eyebrow" style="color:var(--gold)">' + I('alert', 14) + 'Ready for PDF</div><p class="fine" style="margin-top:4px">' + esc(pack.note || '') + '</p></div>';
+  return before(subjects[pack.subjectIndex] || 'Subjects', 'go:subject/' + pack.subjectIndex) +
+    '<div class="between wrap gap"><div><div class="eyebrow">' + I('layers', 14) + 'Offline Master Handbook</div><h1 style="margin-top:6px">' + esc(pack.title) + '</h1></div>' +
+    '<span class="pill cyan tnum">' + doneCount + ' / ' + pack.chapters.length + ' read</span></div>' +
+    '<p class="muted space" style="line-height:1.55">' + esc(pack.subtitle) + '</p>' +
+    bar(doneCount, pack.chapters.length) +
+    pdfNotice +
+    '<div class="row wrap space">' +
+      '<span class="pill">' + pack.chapters.length + ' lectures</span>' +
+      (totalPages ? '<span class="pill cyan">' + totalPages + ' cleaned PDF pages</span>' : '') +
+      '<span class="pill warm">0% internet needed</span>' +
+    '</div>' +
+    '<div class="stack section">' +
+    pack.chapters.map((ch, idx) => {
+      const read = !!st.noteRead?.[pack.id + ':' + ch.id];
+      return '<button class="action ' + (read ? '' : idx === 0 ? 'current' : '') + '" type="button" data-do="go:note/' + esc(pack.id) + '/' + esc(ch.id) + '">' +
+        '<span class="badge ' + (read ? 'done' : '') + '">' + (read ? I('tick', 17) : esc(ch.num || pad(idx + 1))) + '</span>' +
+        '<span class="grow"><b>' + esc(ch.title) + '</b><small>' + esc(ch.pdfRange ? ch.pdfRange + ' · ' : '') +
+          esc(ch.tag || 'Chapter') +
+          (ch.tables?.length ? ' · ' + ch.tables.length + ' table' + (ch.tables.length > 1 ? 's' : '') : '') +
+          (ch.checks?.length ? ' · ' + ch.checks.length + ' MCQ' + (ch.checks.length > 1 ? 's' : '') : '') +
+          (read ? ' · Read' : '') + '</small></span>' + I('right', 17) + '</button>';
+    }).join('') +
+    '</div>' +
+    '<div class="box stack space"><h3>Lock it into memory</h3><p class="fine muted">Jump straight into ' + esc(subjects[pack.subjectIndex]) + ' drills (including new active-recall lessons built from this PDF) or swipe flashcards.</p>' +
+    '<div class="row wrap">' + btn('Practice ' + esc(subjects[pack.subjectIndex]), 'drill:' + pack.subjectIndex, 'practice', 'primary') + btn('Flashcards', 'startcards:sub:' + pack.subjectIndex, 'rev', 'secondary') + '</div></div>';
+}
+
+function renderNoteTable(tbl) {
+  const cap = tbl.caption ? '<caption>' + esc(tbl.caption) + '</caption>' : '';
+  return '<div class="table-hint">Swipe table ↔</div><div class="table-wrap" role="region" tabindex="0" aria-label="' + esc(tbl.caption || 'Comparison table') + '">' +
+    '<table class="note-table">' + cap +
+    '<thead><tr>' + tbl.headers.map(h => '<th>' + esc(h) + '</th>').join('') + '</tr></thead>' +
+    '<tbody>' + tbl.rows.map(r => '<tr>' + r.map(cell => '<td>' + esc(cell) + '</td>').join('') + '</tr>').join('') + '</tbody>' +
+    '</table></div>';
+}
+
+function formatPdfLine(line, q) {
+  const isBullet = /^[•▸◦◆\-–*]\s*/.test(line);
+  const clean = isBullet ? line.replace(/^[•▸◦◆\-–*]\s*/, '') : line;
+  const isHead = !isBullet && clean.length < 78 && (
+    /^Article[\s-]*\d+/i.test(clean) ||
+    /^Part\s+[IVX]+/i.test(clean) ||
+    /^Schedule\s+\d+/i.test(clean) ||
+    /^[A-Z0-9\s\-&(),\/:]{4,64}$/.test(clean) ||
+    clean.endsWith(':')
+  );
+  const html = q ? highlight(clean, q) : esc(clean);
+  if (isHead) return '<h4 class="pdf-head">' + html + '</h4>';
+  if (isBullet) return '<li class="pdf-li">' + html + '</li>';
+  return '<p class="pdf-p">' + html + '</p>';
+}
+
+function renderPdfPages(ch) {
+  const pages = ch.fullPages || [];
+  if (!pages.length) return '';
+  const q = noteFilterText.trim();
+  const ql = q.toLowerCase();
+  const filtered = ql
+    ? pages.map(pg => ({ p: pg.p, lines: pg.lines.filter(l => l.toLowerCase().includes(ql)) })).filter(pg => pg.lines.length)
+    : pages;
+  const body = filtered.length
+    ? filtered.map((pg, idx) => {
+        const isOpen = noteExpandAll || !!ql || idx === 0;
+        let inList = false;
+        const inner = [];
+        for (const l of pg.lines) {
+          const isB = /^[•▸◦◆\-–*]\s*/.test(l);
+          if (isB && !inList) { inner.push('<ul class="pdf-ul">'); inList = true; }
+          if (!isB && inList) { inner.push('</ul>'); inList = false; }
+          inner.push(formatPdfLine(l, q));
+        }
+        if (inList) inner.push('</ul>');
+        return '<details class="pdf-page-card" ' + (isOpen ? 'open' : '') + '>' +
+          '<summary><span>PDF Page ' + pg.p + ' <small>· ' + pg.lines.length + ' lines</small></span>' + I('right', 15) + '</summary>' +
+          '<div class="pdf-body">' + inner.join('') + '</div></details>';
+      }).join('')
+    : '<div class="box"><p class="muted fine">No lines match “' + esc(q) + '” in this lecture.</p></div>';
+  return '<section class="section" id="pdfPagesSection">' +
+    '<div class="between wrap gap"><h3 class="subhead" style="margin:0">Complete PDF Notes (' + pages.length + ' pages)</h3>' +
+    btn(noteExpandAll ? 'Collapse all' : 'Expand all', 'toggleexpandpdf', '', 'link') + '</div>' +
+    '<p class="muted fine" style="margin:4px 0 10px">Watermark-free text from your PDF with verified Dec 2026 updates inline.</p>' +
+    '<div class="searchbar" style="margin-bottom:12px">' + I('search', 18) +
+      '<input id="pdfFilter" type="search" maxlength="60" placeholder="Filter lines inside this lecture…" value="' + esc(noteFilterText) + '" aria-label="Filter lines in lecture">' +
+      (q ? icon('close', 'clearpdffilter', 'Clear filter') : '') + '</div>' +
+    '<div class="stack" id="pdfPagesList">' + body + '</div></section>';
+}
+
+function updatePdfFilter() {
+  const ch = deepNotePack(slugArg)?.chapters.find(c => c.id === chapterSlug);
+  const el = $('pdfPagesList');
+  if (!ch || !el) return;
+  const q = noteFilterText.trim(), ql = q.toLowerCase();
+  const pages = ch.fullPages || [];
+  const filtered = ql
+    ? pages.map(pg => ({ p: pg.p, lines: pg.lines.filter(l => l.toLowerCase().includes(ql)) })).filter(pg => pg.lines.length)
+    : pages;
+  el.innerHTML = filtered.length
+    ? filtered.map((pg, idx) => {
+        const isOpen = noteExpandAll || !!ql || idx === 0;
+        let inList = false; const inner = [];
+        for (const l of pg.lines) {
+          const isB = /^[•▸◦◆\-–*]\s*/.test(l);
+          if (isB && !inList) { inner.push('<ul class="pdf-ul">'); inList = true; }
+          if (!isB && inList) { inner.push('</ul>'); inList = false; }
+          inner.push(formatPdfLine(l, q));
+        }
+        if (inList) inner.push('</ul>');
+        return '<details class="pdf-page-card" ' + (isOpen ? 'open' : '') + '>' +
+          '<summary><span>PDF Page ' + pg.p + ' <small>· ' + pg.lines.length + ' lines</small></span>' + I('right', 15) + '</summary>' +
+          '<div class="pdf-body">' + inner.join('') + '</div></details>';
+      }).join('')
+    : '<div class="box"><p class="muted fine">No lines match “' + esc(q) + '” in this lecture.</p></div>';
+}
+
+function noteChapterView(slug, chId) {
+  const pack = deepNotePack(slug);
+  if (!pack) return notesView('polity');
+  const idx = pack.chapters.findIndex(c => c.id === chId);
+  if (idx < 0) return notesView(slug);
+  const ch = pack.chapters[idx];
+  const readKey = pack.id + ':' + ch.id;
+  const isRead = !!st.noteRead?.[readKey];
+  const prev = pack.chapters[idx - 1], next = pack.chapters[idx + 1];
+
+  const tablesHtml = (ch.tables || []).map(renderNoteTable).join('');
+
+  const checksHtml = (ch.checks || []).length ? (
+    '<section class="section"><h3 class="subhead">Quick self-check</h3><div class="stack">' +
+    ch.checks.map((ck, ci) => {
+      const ckKey = readKey + ':' + ci;
+      const picked = noteCheckState[ckKey];
+      const revealed = picked !== undefined;
+      return '<div class="inline-check"><h4>' + esc((ci + 1) + '. ' + ck.q) + '</h4>' +
+        '<div class="opts">' + ck.opts.map((optText, oi) => {
+          const cls = revealed ? (oi === ck.ans ? 'yes' : oi === picked ? 'no' : '') : '';
+          return '<button type="button" class="opt ' + cls + '" ' + (revealed ? 'disabled' : 'data-do="notecheck:' + esc(ckKey) + ':' + oi + '"') + '>' +
+            '<span>' + String.fromCharCode(65 + oi) + '</span><span class="grow">' + esc(optText) + '</span>' +
+            (revealed && oi === ck.ans ? I('tick', 17) : revealed && oi === picked ? I('close', 17) : '') + '</button>';
+        }).join('') + '</div>' +
+        (revealed ? '<div class="feedback ' + (picked === ck.ans ? '' : 'err') + '"><strong>' + (picked === ck.ans ? 'Correct' : 'Watch this detail') + '</strong><p>' + esc(ck.why) + '</p></div>' : '') +
+        '</div>';
+    }).join('') + '</div></section>'
+  ) : '';
+
+  return '<article class="lesson">' +
+    '<div class="between">' + before(pack.title, 'go:notes/' + esc(pack.id)) + btn('Aa', 'size', '', 'link') + '</div>' +
+    '<div class="row wrap" style="margin-top:4px"><span class="eyebrow">' + I('layers', 14) + 'Lecture ' + esc(ch.num || pad(idx + 1)) + '</span>' +
+      (ch.pdfRange ? '<span class="pill cyan">' + esc(ch.pdfRange) + '</span>' : '') +
+      (ch.tag ? '<span class="pill">' + esc(ch.tag) + '</span>' : '') + '</div>' +
+    '<h1>' + esc(ch.title) + '</h1>' +
+    '<div class="tip"><div class="eyebrow">' + I('bulb', 16) + 'Core idea</div><p class="lead">' + esc(ch.summary) + '</p></div>' +
+    (ch.mnemonic ? '<div class="memo"><span class="eyebrow">' + I('bolt', 15) + 'Memory cue</span><p>' + esc(ch.mnemonic) + '</p></div>' : '') +
+    (ch.traps?.length ? '<div class="trap"><span class="eyebrow">' + I('alert', 15) + 'SSC CGL 2027 exam traps & updates</span><ul>' + ch.traps.map(t => '<li>' + esc(t) + '</li>').join('') + '</ul></div>' : '') +
+    (tablesHtml ? '<div class="section">' + tablesHtml + '</div>' : '') +
+    checksHtml +
+    renderPdfPages(ch) +
+    '<div class="box stack section">' +
+      btn(isRead ? 'Lecture marked as read' : 'Mark lecture as read', 'togglenote:' + esc(readKey), 'tick', isRead ? 'secondary wide' : 'primary wide') +
+      '<div class="between wrap gap">' +
+        (prev ? btn('Previous', 'go:note/' + esc(pack.id) + '/' + esc(prev.id), '', 'secondary') : '<span></span>') +
+        (next ? btn('Next lecture', 'go:note/' + esc(pack.id) + '/' + esc(next.id), 'arrow', 'secondary') : btn('Back to handbook', 'go:notes/' + esc(pack.id), 'arrow', 'secondary')) +
+      '</div>' +
+    '</div>' +
+  '</article>';
+}

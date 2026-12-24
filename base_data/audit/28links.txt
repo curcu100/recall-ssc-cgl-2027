@@ -1,0 +1,91 @@
+vr1|Vayudoot operations · PIB|https://www.pib.gov.in/newsite/erelcontent.aspx?lang=2&reg=3&relid=69345
+vr2|CBDT chair · PIB|https://www.pib.gov.in/PressReleasePage.aspx?PRID=2147767&lang=2&reg=3
+vr3|Kerala · Poshaka Balyam|https://shsrc.kerala.gov.in/images/pdf/annual%20report/Annual%20Report%2024-25%20low%20file.pdf#page=21
+vr4|Rajasthan budget · Camel policy|https://finance.rajasthan.gov.in/docs/budget/statebudget/2022-2023/Budget2022-23English.pdf#page=67
+vr5|IGNOU · Golgi faces|https://www.egyankosh.ac.in/bitstream/123456789/102070/3/Unit-1.pdf#page=16
+vr6|PIB · 67th film awards|https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1706663&lang=2&reg=48
+vr7|ISSF · Suhl 2022|https://www.issf-sports.org/competitions/3030/results
+vr8|NBT · Lahore escape|https://www.nbtindia.gov.in/writereaddata/freebooks/pdf/Hanged%20for%20Petriotism.pdf#page=13
+vrhs|Culture Ministry · HSRA|https://www.culture.gov.in/files/inline-documents/Martyrs_Vol_1_Part_II_06_03_2019_2.pdf#page=52
+vr9|India Code · Antarctic Act|https://www.indiacode.nic.in/bitstream/123456789/19581/1/aA2022-13.pdf#page=11
+vr10|NCERT · Agriculture|https://www.ncert.nic.in/textbook/pdf/jess104.pdf#page=5
+vr11|Mint · Personalised health index|https://www.livemint.com/news/india/personalised-health-services-in-india-have-significant-cost-barriers-report-11611822981224.html?openSearch=true
+vr12|India Code · President’s pension|https://www.indiacode.nic.in/bitstream/123456789/2107/5/a1951-30.pdf#page=2
+vr13|IGNOU · Industrial ceilings|https://www.egyankosh.ac.in/bitstream/123456789/19404/1/Unit-18.pdf#page=2
+vrb14|History textbook · Bombay Deccan|https://blogmedia.testbook.com/blog/wp-content/uploads/2022/04/history-themes-indian-history-3-chapter-1-63e0b4fc.pdf#page=21
+vr15|Indian Express · Punjab DGP rank|https://indianexpress.com/article/cities/chandigarh/a-first-for-punjab-two-woman-ips-officers-promoted-as-dgp-8400254/
+vr16|West Bengal · Outdoor classes|https://wb.gov.in/upload/MCLNEWS-220131141645791.pdf#page=1
+vr17|PIB · Chief of Defence Staff|https://www.pib.gov.in/PressReleasePage.aspx?PRID=1863755&lang=2&reg=48
+vr18|PTI · Girls’ safety campaign|https://navbharattimes.indiatimes.com/state/chhattisgarh/raipur/humar-betihamar-maan-campaign-will-start-for-the-safety-of-daughters/articleshow/94401894.cms
+vr19|Times of India · Assembly sitting|https://timesofindia.indiatimes.com/city/lucknow/in-a-first-up-assembly-allots-entire-day-to-women-mlas/articleshow/94381042.cms
+vr20|University of Florida · Flowers|https://gardeningsolutions.ifas.ufl.edu/plants/ornamentals/parts-of-a-flower/
+vr21|PIB · Swadeshi and cloth|https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=124579
+vr22|Kerala Tourism · Vishu|https://www.keralatourism.org/vishu/
+vr23|World Bank · Per capita GDP|https://databank.worldbank.org/metadataglossary/statistical-capacity-indicators/series/5.51.01.10.gdp
+vr29|NATA · Exercise cramps|https://pmc.ncbi.nlm.nih.gov/articles/PMC8775277/
+vr291|Research review · Soreness|https://pmc.ncbi.nlm.nih.gov/articles/PMC13854694/
+vr30|Booker Prizes · 1975|https://thebookerprizes.com/the-booker-library/books/heat-and-dust
+vr31|NCERT · Education in 1835|https://www.ncert.nic.in/textbook/pdf/hees104.pdf#page=20
+vr32|PIB · Durga Bhabhi|https://static.pib.gov.in/WriteReadData/userfiles/Unsung%20Heroes%20of%20Freedom%20Movement_p1.pdf#page=56
+vr34|Central Water Commission · Cauvery|https://cwc.gov.in/sites/default/files/status-trace-toxic-metals-indian-rivers-2019-2.pdf#page=48
+vr35|AIFF · Bengal’s winning run|https://www.the-aiff.com/article/final-round-of-the-68th-santosh-trophy-kicks-off
+vr36|High Commission · Colombo posting|https://www.hcicolombo.gov.in/page.php?id=high-commissioner
+vr37|PIB · Vigilance Commissioner|https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=2013467&lang=2&reg=48
+vr38|Oriental Cup · Match results|https://orientalcup.in/results/
+vr41|Kerala finance department · MEDISEP|https://www.finance.kerala.gov.in/includeWeb/fileViewer.jsp?dId=d6wd6wa9zg3tg3t#page=8
+vr43|Health Ministry · 2030 target|https://www.mohfw-dohfw.gov.in/static/uploads/2025/11/c5f047a4a54184b2faed0071d3bd98af.pdf#page=19
+vr44|Royal Institution · Faraday|https://www.rigb.org/index.php/explore-science/explore/collection/michael-faradays-sample-benzene
+vr45|PIB · Bharatmala|https://static.pib.gov.in/WriteReadData/specificdocs/documents/2021/dec/doc2021121331.pdf#page=2
+vr46|FIDE · Barua|https://www.fide.com/javokhir-sindarov-crowned-2025-fide-world-cup-champion/
+vr47|NCBI · Supporting cells|https://www.ncbi.nlm.nih.gov/books/NBK28217/
+vr48|FDA · Nutrition label values|https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels?apid=37930398&rvid=53bf11102c60035374476a84f6a52bdaada05ad855475c9a438ce18e95f04b96
+vr481|Heart Association · Dietary cholesterol|https://www.heart.org/en/news/2023/08/25/heres-the-latest-on-dietary-cholesterol-and-how-it-fits-in-with-a-healthy-diet
+vr49|MoRTH · Road statistics|https://morth.gov.in/sites/default/files/Basic%20Road%20Statistics%20of%20India-2019-20.pdf#page=16
+vr50|Times of India · UP deputies|https://timesofindia.indiatimes.com/india/yogis-swearing-in-ceremony-all-you-need-to-know/articleshow/90438662.cms
+vr51|Tamil Nadu · National days|https://cms.tn.gov.in/cms_migrated/document/docfiles/public_e_pn_2026_27.pdf#page=14
+vr52|PIB · RSBY dates|https://www.pib.gov.in/newsite/printrelease.aspx?lang=2&reg=48&relid=133015
+vr53|KIIT · Tribal sports|https://news.kiit.ac.in/kiitnews/first-janjatiya-khel-mahotsav-concludes-at-kiit-odisha-emerged-in-overall-champions/
+vr54|PRS · Defence services|https://prsindia.org/billtrack/the-essential-defence-services-bill-2021
+vr55|Indian Express · PM adviser|https://indianexpress.com/article/india/amit-khares-tenure-as-adviser-to-pm-extended-8956131/
+vr56|Padma Awards · Violin|https://padmaawards.gov.in/Document/pdf/CitationsForTickets%5C2021%5C202120.pdf#page=1
+vr57|IGNCA · Mathura sculpture|https://ignca.gov.in/Asi_data/2708.pdf#page=25
+vr58|NSNIS · Patiala|https://nsnis.org/about-nsnis-patiala/
+vr59|Census India · Registration levels|https://censusindia.gov.in/nada/index.php/catalog/47067/download/51313/CRS_Report_2023.pdf#page=78
+vr60|Padma Awards · Dhak|https://www.padmaawards.gov.in/Document/pdf/CitationsForTickets/2025/202557.pdf#page=1
+vr62|EPA · Particle sizes|https://www.epa.gov/pm-pollution/particulate-matter-pm-basics
+vr63|ISRO · IN-SPACe|https://www.isro.gov.in/IN-SPACe.html
+vr64|ASI · Qutb complex|https://asi.gov.in/pages/WorldHeritageQutbMinar
+vr66|Sports Authority of Assam · Kho-Kho|https://saa.assam.gov.in/sites/default/files/swf_utility_folder/departments/sports_medhassu_in_oid_5/do_u_want_2_know/e-technical-hand-book-2020.pdf#page=100
+vr67|Bihar Tourism · Deo Sun Temple|https://tourism.bihar.gov.in/en/destinations/aurangabad/deo-sun-temple
+vr68|Patna High Court · Consent law|https://patnahighcourt.gov.in/bja/PDF/UPLOADED/BJA/48.PDF#page=76
+vr69|External Affairs Ministry · 2019|https://www.mea.gov.in/Uploads/PublicationDocs/32489_AR_Spread_2020_new.pdf#page=7
+vr70|IWAI · Role of the authority|https://iwai.nic.in/
+vrb12|Home Ministry · President’s pay|https://www.mha.gov.in/sites/default/files/2023-03/President_23042018%5B1%5D%5B1%5D.pdf#page=1
+vrb35|RSSSF · Santosh Trophy seasons|https://www.rsssf.org/tablesi/indiasantoshhist.html
+vrb36|High Commission · Sri Lanka in 2026|https://www.hcicolombo.gov.in/section/press-releases/22nd-model-village-in-galle-built-with-indian-grant-support-handed-over-to-beneficiaries/
+vrb57|ASI · Kanishka|https://bharatshri.asi.gov.in/gallery?lang=en
+vrb65|NITI Aayog · Indian Ocean|https://www.niti.gov.in/sites/default/files/2026-02/Gondwana-Economic-Integration-of-Indian-Ocean-Region.pdf#page=6
+vrb71|Temple architecture · Mounts|https://www.clearias.com/temple-architecture-sculpture/
+vrbook|Booker Prizes · 1976|https://thebookerprizes.com/the-booker-library/books/saville
+vrc33|Food Processing Ministry · Pulse output|https://mofpi.gov.in/sites/default/files/KnowledgeCentre/Economic%20Data%20Bank/Table13.pdf#page=1
+vrcov|Kerala Agriculture · Cotton|https://keralaagriculture.gov.in/wp-content/uploads/2021/04/pop2016.pdf#page=88
+vredu|Delhi University · Wood’s Despatch|https://www.du.ac.in/uploads/new-web/04012023_Appendix-116.pdf#page=98
+vrfr|ACS · Benzene|https://www.acs.org/molecule-of-the-week/archive/b/benzene.html
+vrgar|PRS · Antarctic Bill|https://prsindia.org/billtrack/the-indian-antarctic-bill-2022
+vrig|Defence Ministry · 2021 Act|https://www.ddpmod.gov.in/sites/default/files/EDSB_2021.pdf#page=1
+vrpad|PIB · Padma awards 2021|https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1692337&lang=2&reg=48
+vrpadm|Sangeet Natak Akademi · Kathak|https://www.sangeetnatak.gov.in/public/uploads/reports/164093195686478.pdf#page=73
+vrpet|Chicago Architecture Center · Pediments|https://www.architecture.org/online-resources/architecture-encyclopedia/pediment/
+vrpub|World Happiness Report · Publisher|https://www.worldhappiness.report/about/
+vrrabi|Pulses Directorate · Seasonal trends|https://dpd.gov.in/Retrospect%20and%20Prospects/Pulses%20Revolution%20From%20Food%20to%20Nutritional%20Security%202018.pdf#page=53
+vrram|Ramsar · Sarsai Nawar|https://rsis.ramsar.org/RISapp/files/RISrep/IN2411RIS_2002_en.pdf#page=7
+vrsh|Narthaki · Guru Debaprasad awards|https://www.narthaki.com/info/tdhc/tdhc34.html
+vrtee|Haryana culture department · Teej|https://artandculturalaffairshry.gov.in/teej-festival/
+vrura|Agriculture Ministry · Black gram|https://nfsm.gov.in/ReadyReckoner/NFSM_Package.pdf#page=7
+vrvk|Akashvani · Tamil New Year|https://newsonair.gov.in/traditional-harvest-festivals-including-vaisakhi-vishu-and-bohag-bihu-being-celebrated-in-various-parts-of-the-country-beginning-today/?noshow=1
+vrycup|UNI · 2025 edition|https://test.uniindia.com/third-edition-of-oriental-cup-from-july-21-onwards/sports/news/3518538.html
+vryo|Census India · Registration law|https://censusindia.gov.in/nada/index.php/catalog/45564/download/49761/CRS_Report_2022.pdf#page=10
+vrp24|Rajasthan · Lunar calendar|https://jankalyanfile.rajasthan.gov.in/Content/UploadFolder/OrderEntry/MAN_/2023/Publication/O_290823_878b0c37-b91b-401a-b415-2e4b11845714.pdf#page=172
+vrkad|Tribunal record · Sarsai Nawar|https://www.greentribunal.gov.in/sites/default/files/news_updates/REPORT%20BY%20MOEF%28WETLAND%20DIVISION%29%20IN%20OA%20NO.%20351%20of%202019%20%28RAJA%20MUZAFFAR%20BHAT%20VS.%20STATE%20OF%20J%20%26%20K%20%26%20ORS%29.pdf#page=169
+vrca|Water resources · Cauvery|https://v1.wii.gov.in/images/images/documents/ganga_project/NRCD_Cauvery_Report.pdf#page=39
+vrpstats|NITI Aayog · Pulse production|https://www.niti.gov.in/node/1853

@@ -1,0 +1,224 @@
+@Earth and atmosphere
+The solar system|Move out from the Sun. Four rocky planets come first, then the asteroid belt, two gas giants and two ice giants. Distance alone does not decide temperature.|5:4-10 0:394-399|Which planet matches?
+Mercury=Nearest to the Sun and shortest orbital period~One orbit takes about 88 Earth days.
+Venus=Hottest planet with a thick carbon dioxide atmosphere~The strong greenhouse effect traps heat.
+Earth=Third planet from the Sun and home of a single natural moon
+Mars=Red planet with Olympus Mons~Iron oxides colour its surface.
+Jupiter=Largest planet and home of the Great Red Spot
+Saturn=Planet famous for bright rings and the moon Titan
+Uranus=Ice giant rotating almost on its side
+Neptune=Outermost of the eight planets, with the moon Triton
+
+Day, year and season|Earth spins as it orbits the Sun. Its tilted axis changes the angle and length of sunlight during the year. This explains why the two hemispheres have opposite seasons.|5:10-14 0:406-407|Which term matches?
+Rotation=Earth’s west-to-east spin that causes day and night
+Revolution=Annual journey of Earth around the Sun
+Equinox=Both hemispheres receive nearly equal day and night
+June solstice=Sun overhead at the Tropic of Cancer
+December solstice=Sun overhead at the Tropic of Capricorn
+Perihelion=Earth is closest to the Sun, around early January
+Aphelion=Earth is farthest from the Sun, around early July
+
+Inside Earth|Visualise a thin crust, a thick mantle and a metallic core. Waves from earthquakes help us infer what lies below the surface.|5:15-20 0:400-405|Which term fits?
+Moho=Boundary between crust and mantle
+Gutenberg discontinuity=Boundary between mantle and outer core
+Outer core=Liquid iron-rich layer through which direct S waves cannot travel
+Inner core=Solid central region under immense pressure
+Focus=Point inside Earth where an earthquake rupture starts
+Epicentre=Point on the surface directly above the focus
+P waves=Fast compressional waves that pass through solids and liquids
+S waves=Shear waves that cannot travel through liquids
+
+Rock transformations|Follow a rock as it cools, breaks apart, gets buried or changes under heat and pressure. A metamorphic rock changes without completely melting.|5:21-24 0:435-436|Which rock fits?
+Granite=Coarse igneous rock formed by slow cooling below the surface
+Basalt=Fine igneous rock formed from lava, common in the Deccan Traps
+Sandstone=Sedimentary rock formed from cemented sand grains
+Limestone=Sedimentary rock rich in calcium carbonate
+Marble=Metamorphic product of limestone
+Slate=Fine metamorphic rock commonly formed from shale
+Quartzite=Metamorphic product of quartz-rich sandstone
+Gneiss=Banded metamorphic rock that can form from granite
+
+Landforms and agents|Ask which force moved the material. Rivers leave bends and fans, glaciers leave debris, wind sorts sand and underground water dissolves limestone.|5:24-28 0:415-416|Which feature fits?
+Ox-bow lake=Former river bend cut off from the channel
+Alluvial fan=Cone of river deposits where a steep stream enters a plain
+Delta=Deposits building land where a river enters standing water
+Moraine=Rock debris carried or deposited by a glacier
+Barchan=Crescent-shaped sand dune
+Stalactite=Mineral formation hanging from a cave roof~Think of the C in ceiling.
+Stalagmite=Mineral formation growing upward from a cave floor~Think of the G in ground.
+Lagoon=Shallow water body separated from the sea by a barrier
+
+Atmosphere and weather|Climb from the ground using T, S, M, T, E. Weather comes first, the ozone layer second and many meteors burn in the third.|5:29-32 0:408-409|Which layer is described?
+Troposphere=Lowest layer with most clouds and weather~Temperature generally falls with height here.
+Stratosphere=Region where ozone absorbs ultraviolet radiation and temperature rises with height
+Mesosphere=Layer above the stratosphere where many meteors burn up
+Thermosphere=Very hot upper layer where many auroras occur
+Exosphere=Outermost region gradually merging with space
+
+Winds and currents|Air and water carry heat between latitudes. Separate the direction a wind comes from from the route a current follows.|5:33-36 0:410-414 0:452-453|Which name fits?
+Trade winds=Persistent easterlies blowing from subtropical highs towards the equatorial low
+Westerlies=Prevailing winds from the west in middle latitudes
+Loo=Hot dry summer wind of northern India
+Chinook=Warm dry downslope wind east of the Rockies
+Gulf Stream=Warm Atlantic current passing the eastern United States
+Labrador Current=Cold current flowing south near eastern Canada
+Kuroshio=Warm current flowing northward near Japan
+Humboldt Current=Cold current along Peru and Chile
+
+@India on the map
+Lines and time|Latitude measures distance north or south. Longitude helps calculate time. Turn 360° in 24 hours and you get 15° per hour or 4 minutes per degree.|5:37-40 0:406-407 0:460|Which value fits?
+0° latitude=Equator
+0° longitude=Greenwich prime meridian
+23½° N=Approximate latitude of the Tropic of Cancer~It crosses Gujarat, Rajasthan, MP, Chhattisgarh, Jharkhand, West Bengal, Tripura and Mizoram.
+66½° N=Approximate latitude of the Arctic Circle
+82½° E=Standard meridian of India near Mirzapur~India is 5 hours 30 minutes ahead of UTC.
+8°4′ N=Southern latitude of mainland India
+37°6′ N=Northern latitude of India on the standard Indian extent map
+
+Himalayan ranges and passes|Travel north to south through the Greater, Lesser and Outer Himalayas. A pass is a route through a mountain barrier.|5:41-46 0:444-448|Which feature fits?
+Himadri=Greater Himalaya with very high snow-covered peaks
+Himachal=Lesser Himalayan belt including the Pir Panjal
+Shiwalik=Outer Himalayan foothills made largely of loose sediments
+Zoji La=Pass on the Srinagar–Leh route near the Kashmir–Ladakh transition
+Nathu La=Historic trade pass in Sikkim towards Tibet
+Shipki La=Himachal Pradesh pass near the entry of the Sutlej into India
+Bomdi La=Pass in Arunachal Pradesh on the route towards Tawang
+Karakoram Pass=High pass connecting Ladakh with the route towards Xinjiang
+
+Plains, hills and coasts|Walk downhill from the Himalayas to the plains. Streams vanish in pebbles and return in marshes. Then follow the coasts from north to south.|5:47-54 0:447-448|Which region is described?
+Bhabar=Porous pebble belt where streams disappear below the foothills
+Terai=Wet belt where those streams re-emerge
+Bhangar=Older alluvium often containing kankar nodules
+Khadar=Newer floodplain alluvium replenished by floods
+Aravalli=Ancient range extending from Gujarat towards Delhi~Guru Shikhar is its highest peak.
+Nilgiris=Hills at the meeting region of the Eastern and Western Ghats
+Konkan=West coast belt around Mumbai and Goa
+Malabar=Southern west coast associated with Kerala
+Coromandel=Southeastern coast receiving substantial retreating monsoon rain
+
+Rivers of the north|Match headstreams at their meeting place. Bhagirathi and Alaknanda meet at Devprayag. Downstream the river is called the Ganga.|5:55-59 0:417-420|Which river fits?
+Bhagirathi=Headstream emerging at Gaumukh near Gangotri glacier
+Alaknanda=Headstream joined by the Mandakini at Rudraprayag
+Yamuna=Rises near Yamunotri and meets the Ganga at Prayagraj
+Kosi=Himalayan river known for shifting channels and floods in Bihar
+Brahmaputra=Known as Yarlung Tsangpo in Tibet and Jamuna in Bangladesh
+Jhelum=Rises at Verinag and passes through Wular Lake
+Chenab=Formed by the Chandra and Bhaga at Tandi
+Indus=River flowing through Ladakh to the Arabian Sea near Karachi
+
+Peninsular drainage|Narmada and Tapi flow west through rift valleys. Most large east-flowing peninsular rivers build deltas along the Bay of Bengal.|5:59-62 0:421-423|Which river matches?
+Godavari=Longest peninsular river, rising near Trimbakeshwar~Its tributaries include the Pranhita and Indravati.
+Krishna=Rises near Mahabaleshwar and receives the Bhima and Tungabhadra
+Kaveri=Rises in the Brahmagiri hills in Kodagu and forms Shivanasamudra Falls~Its source is Talakaveri in Karnataka.
+Mahanadi=Rises in the Sihawa hills and flows through Odisha
+Narmada=Westward river from Amarkantak between the Vindhyas and Satpuras
+Tapi=Westward river from Multai passing through Surat
+Luni=River of western Rajasthan draining towards the Rann of Kutch
+
+Dams and reservoirs|Picture each dam as a pin on a river. Practice both directions by covering either the dam or the river.|5:63-67 0:417-423|On which river is this dam?
+Sutlej=Bhakra Dam, forming Gobind Sagar
+Mahanadi=Hirakud in Odisha
+Bhagirathi=Tehri in Uttarakhand
+Narmada=Sardar Sarovar in Gujarat
+Krishna=Nagarjuna Sagar and Srisailam
+Kaveri=Mettur Dam in Tamil Nadu
+Periyar=Idukki arch dam in Kerala
+Beas=Pong Dam in Himachal Pradesh
+Chambal=Gandhi Sagar in Madhya Pradesh
+
+Lakes and islands|Fresh water, brackish water, salt and floating vegetation are different clues. A lagoon can exchange water with the sea.|5:51-54 5:63-67 0:167-168|Which name matches?
+Chilika=Large brackish lagoon in Odisha
+Loktak=Manipur lake with floating phumdis
+Wular=Freshwater lake on the Jhelum in Kashmir
+Sambhar=Inland salt lake in Rajasthan
+Vembanad=Long backwater lake in Kerala
+Pulicat=Lagoon along the Andhra Pradesh–Tamil Nadu coast near Sriharikota
+Barren Island=Active volcano in the Andaman Sea
+Lakshadweep=Indian coral island group in the Arabian Sea
+Great Nicobar=Island containing Indira Point
+
+Why the monsoon moves|In summer the land heats rapidly. Moist winds move in from the ocean and rise over mountains. Rising air cools, so the windward side gets rain and the far side can be dry.|5:68-71 0:449-453|Which term fits?
+Southwest monsoon=Main rainy season over much of India from June to September
+Northeast monsoon=October–December rain source especially important to Tamil Nadu
+Western disturbances=Winter systems bringing rain to northwest India and snow to the Himalayas
+Orographic rain=Rain caused by air rising over a mountain barrier
+Rain shadow=Drier area on the leeward side of a mountain
+El Niño=Unusual warming of the central and eastern equatorial Pacific~It can weaken the Indian summer monsoon, though the link varies.
+La Niña=Unusual cooling of the central and eastern equatorial Pacific
+Mango showers=Pre-monsoon rain associated with Kerala and Karnataka
+
+Soils and crops|Choose soil by what it does. Clay holds water, rivers lay down silt and heavy rainfall washes soluble nutrients away.|5:75-81 0:425-434|Which soil fits?
+Black soil=Moisture-retaining regur of the Deccan, suited to cotton~It cracks deeply when dry.
+Alluvial soil=River deposits widespread across the northern plains and deltas
+Red soil=Colour largely due to iron oxides in weathered rocks
+Laterite soil=Strong leaching under hot and wet conditions
+Arid soil=Sandy soil low in humus, often saline in western Rajasthan
+Peaty soil=Dark soil rich in partly decomposed organic matter in wet areas
+
+Farm calendar|Kharif comes with monsoon rain, rabi uses the cooler months and zaid fills the summer gap. Crops can have other seasons in irrigated regions.|5:75-81 0:430-434|Which crop best fits?
+Rice=Common kharif cereal suited to warm, wet conditions and flooded fields
+Wheat=Major rabi cereal needing cool growth and a sunny ripening period
+Watermelon=Typical zaid fruit grown between rabi and kharif
+Jute=Golden fibre grown in the humid Ganga–Brahmaputra delta
+Tea=Plantation crop of Assam and Darjeeling requiring well-drained slopes
+Coffee=Shade-grown plantation crop associated with Chikkamagaluru and Kodagu
+Rubber=Latex crop associated with warm, humid Kerala
+Bajra=Pearl millet suited to dry sandy regions of Rajasthan
+
+Minerals and industries|Heavy industries often develop near raw materials, power or transport. Link each mineral belt to its product.|5:82-88 5:111-112 0:437-439|Which resource is closely associated with this location?
+Coal=Jharia and Raniganj fields in eastern India
+Iron ore=Bailadila and Kudremukh deposits
+Copper=Khetri and Malanjkhand belts
+Mica=Koderma and Nellore belts
+Petroleum=Digboi and Mumbai High
+Gold=Hutti and historic Kolar mines
+Bauxite=Panchpatmali deposits used to obtain aluminium
+Uranium=Jaduguda mines in Jharkhand
+
+Transport and ports|Start on the west coast, round the peninsula and come up the east. Inland waterways have their own numbering.|5:97-101 0:144-149|Which name matches?
+Deendayal Port=Gujarat port formerly called Kandla
+Jawaharlal Nehru Port=Container port at Nhava Sheva across from Mumbai
+Mormugao=Goa port at the mouth of the Zuari
+Kochi=Major natural harbour on the Kerala coast
+Visakhapatnam=Andhra Pradesh port sheltered by Dolphin’s Nose
+Paradip=Major port near the Mahanadi delta in Odisha
+National Waterway 1=Ganga–Bhagirathi–Hooghly route between Prayagraj and Haldia
+National Waterway 2=Brahmaputra route between Sadiya and Dhubri
+
+Census 2011|Keep the year attached. Density measures people per unit area. The sex ratio counts females per 1,000 males. The preliminary literacy rate was 74.04%. The final national table gives 72.98% for ages seven and above. Check which version the question names.|5:102-110 0:199-201 @census @early @literacy|Which state held this position among states in Census 2011?
+Uttar Pradesh=Largest population
+Sikkim=Smallest population
+Bihar=Highest population density among states
+Arunachal Pradesh=Lowest population density among states
+Kerala=Highest literacy and highest overall sex ratio among states
+Haryana=Lowest overall sex ratio among states
+
+@World geography
+Straits and channels|A strait is a narrow passage between waters. Picture a ship travelling from the Persian Gulf to East Asia through Hormuz and Malacca.|5:89-93 0:173-176|Which passage is described?
+Strait of Hormuz=Persian Gulf to Gulf of Oman
+Strait of Malacca=Malay Peninsula and Sumatra
+Bab el-Mandeb=Red Sea to Gulf of Aden
+Strait of Gibraltar=Atlantic to Mediterranean between Spain and Morocco
+Bering Strait=Alaska and eastern Russia
+Palk Strait=Tamil Nadu and Sri Lanka
+Ten Degree Channel=Andaman group and Nicobar group
+Nine Degree Channel=Minicoy and the rest of Lakshadweep
+Bosporus=Black Sea to Sea of Marmara through Istanbul
+
+World rivers and grasslands|Make a mental map. First put a major river on each continent, then add the local name for its grassland.|5:21-23 5:72-74 0:424 0:428-429|Which region is described?
+North America=Mississippi–Missouri system and Prairies
+South America=Amazon basin and temperate Pampas of Argentina and Uruguay
+Africa=Nile basin, tropical savannas and southern Veld
+Eurasia=Vast Steppe across the interior and the Volga flowing to the Caspian
+Australia=Murray–Darling basin and the Downs
+
+India’s neighbours|Connect capitals with rivers, mountains or currencies. Keep Sri Lanka’s legislative capital separate from Colombo.|5:37-40 5:89-93 0:181-182|Which capital matches?
+Thimphu=Bhutan, where the ngultrum is the currency
+Kathmandu=Nepal, in a valley on the Bagmati
+Dhaka=Bangladesh, on the Buriganga
+Naypyidaw=Myanmar, which uses the kyat
+Islamabad=Pakistan, near the Margalla Hills
+Sri Jayawardenepura Kotte=Legislative capital of Sri Lanka
+Malé=Maldives, an atoll nation in the Indian Ocean
+Beijing=China, home of the Forbidden City
+Kabul=Afghanistan, on the river of the same name

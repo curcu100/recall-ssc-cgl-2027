@@ -1,0 +1,45 @@
+fbpen1|English PEN · 2021 winner|https://www.englishpen.org/posts/news/tsitsi-dangarembga-awarded-pen-pinter-prize-2021/
+fbpen5|English PEN · 2018 winner|https://www.englishpen.org/posts/campaigns/waleed-abulkhair-wins-pen-pinter-prize-for-an-international-writer-of-courage/
+fblaw0|India Code · BNSS section 187|https://www.indiacode.nic.in/bitstream/123456789/21544/1/the_bharatiya_nagarik_suraksha_sanhita%2C_2023.pdf#page=74
+fblaw1|India Code · IT Act section 66C|https://www.indiacode.nic.in/bitstream/123456789/15413/1/20_the_information_technology_act%2C_2000%283%29.pdf#page=25
+fbhealth0|NCERT · The near point|https://ncert.nic.in/textbook/pdf/hesc113.pdf#page=9
+fbhealth4|NIH · The body clock|https://nigms.nih.gov/sites/nigms/files/migrated/pathways-spring-2020-magazine.pdf#page=2
+fbgib1|PIB · 2026 release programme|https://www.pib.gov.in/PressReleasePage.aspx?PRID=2318629&lang=1&reg=48
+fbgib0|PIB · Release in Rajasthan|https://www.pib.gov.in/PressReleasePage.aspx?PRID=2318842&lang=3&reg=3
+fbmath0|Athletics Federation of India · History|https://indianathletics.in/about-afi/
+fbmath2|PIB · Nomadic Elephant|https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2136156&lang=2&reg=48
+fbmath5|World Athletics · Gumi|https://www.worldathletics.org/en/news/nadeem-jeruto-singh-asian-championships-gumi-2025
+fbtech0|Transparency International · Score|https://www.transparency.org/en/cpi/2025?trk=article-ssr-frontend-pulse_little-text-block
+fbtech5|National Weather Service · Rainbow|https://www.weather.gov/media/mfr/summer2016.pdf#page=6
+fbtech9|ISRO · Solar wind observations|https://www.isro.gov.in/media_isro/pdf/Aditya_L1_second_booklet.pdf#page=11
+fbhistory0|Padma Awards · Gita Upadhyay|https://www.padmaawards.gov.in/Document/pdf/CitationsForTickets/2025/202556.pdf#page=1
+fbhistory3|Inter-State Council · Governor’s term|https://interstatecouncil.gov.in/wp-content/uploads/2015/06/volume2.pdf#page=74
+fbmusic1|Census of India · Kinnaur instruments|https://censusindia.gov.in/nada/index.php/catalog/30072/download/33253/22873_1961_KIN.pdf#page=63
+fbgov0|UP Legislative Council · Governors|https://vidhanparishadproceedings.up.gov.in/government/page/governor_tenure
+fbgov5|Census India · Fieldwork phases|https://censusindia.gov.in/nada/index.php/catalog/43487/download/47193/IM_HL_English_2011.pdf#page=10
+fbgov2|Heritage Foundation · Government size|https://economicfreedom.heritage.org/pages/about
+fbswim0|USGS · Glacial sediment|https://pubs.usgs.gov/of/2004/1216/tz/tz.html
+fbswim2|Penguin · Divakaruni|https://www.penguinrandomhouse.com/books/41283/arranged-marriage-by-chitra-banerjee-divakaruni/readers-guide/
+fbbengal0|District handbook · Solar plant|https://cdn.s3waas.gov.in/s3f9b902fc3289af4dd08de5d1de54f68f/uploads/2026/02/17719286412203.pdf#page=36
+fbbengal1|Nadia district · Bagha Jatin|https://nadia.gov.in/historical-perspective/
+fbbengal3|MCRHRDI · Water projects|https://www.mcrhrdi.gov.in/2024/aso2024/Bharath%20Darshan%20Reports/B14.pdf#page=12
+fbsports0|Athletics Federation · Meet record|https://events.indianathletics.in/63rdNOAC2024/gulveer-singh-improves-5000m-meet-record-sscb-takes-early-lead-in-mens-group/
+fbsports11|Athletics Federation · Inter-state javelin|https://events.indianathletics.in/63rdNISSAC2024/wp-content/uploads/2024/07/Results-Day-4__63rd-National-Inter-State-Senior-Athletics-Championships-2024.pdf#page=9
+fbsociety2|Consulate of India · Boundary talks|https://www.cgisittwe.gov.in/page/india-myanmar-relations/
+fbsociety11|PMO · BRICS science|https://www.pmindia.gov.in/en/news_updates/brics-new-delhi-declaration-building-for-resilience-innovation-cooperation-and-sustainability-september-12-2026/
+fbother0|AIFF · Season calendar|https://www.the-aiff.com/article/aiff-competitions-calendar-for-2024-25-season-released
+fbother2|Book profile · Entrepreneurship|https://www.researchgate.net/publication/404805938_School_to_Startup_Navigating_the_Path_of_Entrepreneurship
+fbother3|Orisports · Championship report|https://www.orisports.com/NewsDetails.aspx?nId=ODY0NA%3D%3D
+fbother9|Olympedia · Rapid-fire pistol|https://www.olympedia.org/results/321026
+fbbim0|SOAS · Bimaran casket|https://eprints.soas.ac.uk/32466/1/4737_Parker.pdf#page=101
+fbbeg0|The Met · Begram|https://www.metmuseum.org/exhibitions/listings/2009/afghanistan
+fbdeh0|NCERT · Delhi coinage|https://www.ncert.nic.in/textbook/pdf/gess103.pdf#page=1
+fbkan0|Tourism Ministry · Kanuma|https://utsav.gov.in/public/view-event/sankranti-festival-1
+fbdhr0|Dhar district · Procession|https://dhar.nic.in/en/festival/dharnath-ki-palki-chhabina/
+fbjudo2|British Judo · Grades|https://www.britishjudo.org.uk/wp-content/uploads/2024/10/Dan-Grade-Promotion-Syllabus-11-Oct-2024.pdf#page=2
+fbchair2|Parliament · Commission vacancies|https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4355_YcMRsd.pdf?source=lsapps#page=1
+fbscis0|ISRO · PSLV stages|https://www.isro.gov.in/ISRO_EN/PSLV_CON.html
+fbswims0|World Aquatics · Singapore 2025|https://www.worldaquatics.com/news/4332929/final-wrap
+fbsanskrit0|LBSNAA Library · Musical forms|https://gsl.lbsnaa.gov.in/opac-tmpl/bootstrap/Books/111437.pdf#page=123
+fbfinal0|Indian Super League · Durand Cup|https://www.indiansuperleague.com/news/durand-cup-2024-list-of-all-award-winners
+fbchess0|Chess.com · Zugzwang|https://www.chess.com/article/view/what-is-zugzwang-chess-terms

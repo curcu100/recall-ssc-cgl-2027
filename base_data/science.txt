@@ -1,0 +1,324 @@
+@Physics
+Measuring the world|A physical quantity needs a number and a unit. Build the chain from force to work to power. One newton acting along one metre does one joule of work. One joule per second is a watt.|0:522-526|Which SI unit fits?
+Newton=Force, measured in kg·m/s²
+Joule=Work, heat or energy
+Watt=Power, or energy transferred per second
+Pascal=Pressure, or force per square metre
+Hertz=Frequency, or cycles per second
+Kelvin=Thermodynamic temperature
+Mole=Amount of substance
+Candela=Luminous intensity
+Ampere=Electric current
+
+Motion on a straight road|A runner goes 100 m out and returns in 40 s. Distance is 200 m and displacement is zero. Average speed is 5 m/s while average velocity is zero.|0:527-531|Which quantity matches?
+Distance=Total path length with no direction
+Displacement=Change in position from start to finish with direction
+Average speed=Total distance divided by elapsed time
+Average velocity=Displacement divided by elapsed time
+Average acceleration=Change in velocity divided by elapsed time
+Momentum=Mass multiplied by velocity
+Weight=Gravitational force on an object, equal to mg near Earth
+
+Laws in everyday life|Read the action first. A passenger keeps moving when a bus stops because of inertia. A rocket accelerates as exhaust is pushed backward.|0:527-531 0:544-545|Which principle explains the clue?
+Newton’s first law=Motion remains uniform in a straight line unless a net force acts
+Newton’s second law=For constant mass the net force equals mass times acceleration
+Newton’s third law=Two interacting bodies exert equal and opposite forces on one another
+Universal gravitation=Attraction between point masses varies inversely with distance squared
+Archimedes’ principle=Buoyant force equals the weight of displaced fluid
+Pascal’s law=Pressure change in a confined fluid is transmitted throughout it~This explains hydraulic brakes.
+Bernoulli’s principle=In steady ideal flow at the same height, faster fluid has lower static pressure
+
+Work, energy and heat|A raised book stores gravitational energy. As it falls, speed increases. Energy changes form. Heat can travel through matter or across empty space.|0:532-533 0:541-543|Which process or quantity fits?
+Kinetic energy=Energy of motion, equal to ½mv² at ordinary speeds~Double the speed and it becomes four times as large.
+Gravitational potential energy=Energy gained by lifting mass m through height h near Earth, equal to mgh
+Work=Force component along displacement multiplied by displacement for a constant force
+Power=Rate of doing work
+Conduction=Heat travels along a metal spoon without bulk movement of matter
+Convection=Moving water or air carries thermal energy
+Radiation=Heat from the Sun reaches Earth through space
+Latent heat=Energy absorbed or released during a change of state at constant temperature
+
+Sound and waves|Count oscillations for pitch and look at amplitude for loudness. Sound needs matter to travel through. Light can cross a vacuum.|0:534-535 0:546-547|Which term fits?
+Frequency=Number of complete oscillations each second, closely linked to pitch
+Amplitude=Maximum displacement from equilibrium, linked to loudness
+Wavelength=Distance between successive compressions or successive crests
+Time period=Time for one full oscillation, the reciprocal of frequency
+Ultrasound=Frequency above 20,000 Hz, used in sonar
+Infrasound=Frequency below 20 Hz
+Echo=Reflected sound heard separately after the original
+Doppler effect=Observed frequency changes as a source and listener approach or move apart
+
+Light in daily life|Trace a ray. If it bounces, think reflection. If it changes speed in another medium, think refraction. Different colours can bend by different amounts.|0:548-552|Which effect fits?
+Reflection=Light returns from a polished mirror
+Refraction=A straw appears bent at the water surface
+Dispersion=White light separates into colours through a prism
+Scattering=Shorter visible wavelengths scatter strongly, helping make the daytime sky blue
+Total internal reflection=Light stays inside an optical fibre at suitable angles
+Diffraction=Light spreads as it passes through a very narrow slit
+Interference=Overlapping coherent waves form alternating bright and dark bands
+
+Lenses and mirrors|Convex lenses converge light in air. Convex mirrors spread reflected rays. Check whether the question says lens or mirror before choosing.|0:548-551 0:633-634|Which optical device fits?
+Concave lens=Diverging lens used to correct short-sightedness~In myopia distant objects focus in front of the retina without correction.
+Convex lens=Converging lens used to correct long-sightedness~In hypermetropia nearby objects would focus behind the retina.
+Convex mirror=Vehicle mirror giving a wide field and a smaller upright image
+Concave mirror=Shaving mirror that magnifies the face at close range
+Plane mirror=Flat mirror giving an upright virtual image of equal size
+Cylindrical lens=Lens used to correct astigmatism along a particular axis
+
+Electricity at home|Voltage pushes charge, resistance limits current. For a resistor obeying Ohm’s law, current is voltage divided by resistance. A 12 V supply across 4 Ω produces 3 A.|0:537-540|Which term fits?
+Volt=Unit of potential difference, one joule per coulomb
+Coulomb=Charge carried by one ampere in one second
+Ohm=Unit of electrical resistance
+Kilowatt-hour=Commercial unit of energy equal to 3.6 million joules
+Ammeter=Meter connected in series to measure current
+Voltmeter=Meter connected in parallel to measure potential difference
+Fuse=Safety wire that melts when excessive current flows
+Transformer=Device using mutual induction to change AC voltage
+Electric motor=Device converting electrical energy to mechanical motion
+Generator=Device converting mechanical motion to electrical energy
+
+Atoms and radiation|The nucleus holds protons and neutrons. Splitting a heavy nucleus and joining light nuclei can both release energy. Distinguish particles from electromagnetic waves.|0:553-554 0:588|Which term fits?
+Fission=A heavy nucleus splits into lighter nuclei
+Fusion=Light nuclei combine and power the Sun
+Alpha radiation=Helium nuclei with a charge of +2 elementary units
+Beta-minus radiation=Energetic electrons emitted in nuclear decay
+Gamma radiation=High-energy electromagnetic waves from nuclear transitions
+Half-life=Time for the expected number of undecayed nuclei to halve
+Becquerel=SI unit equal to one radioactive decay per second
+
+@Chemistry
+Inside an atom|Count protons to identify the element. Add neutrons for the mass number. Changing electrons creates ions while changing neutrons creates isotopes.|0:557-559|Which term fits?
+Atomic number=Number of protons in the nucleus
+Mass number=Total number of protons and neutrons
+Isotopes=Same proton count but different neutron counts, like carbon-12 and carbon-14
+Isobars=Different elements with the same mass number
+Isotones=Different elements with equal neutron counts
+Cation=Positive ion formed by losing electrons
+Anion=Negative ion formed by gaining electrons
+Valency=Combining capacity of an atom
+
+The periodic table|Read across a period and down a group. Elements in a main group share a similar outer electron pattern, which helps explain their similar behaviour.|0:573-577|Which group fits?
+Group 1=Alkali metals including lithium, sodium and potassium~Hydrogen occupies this group but is a non-metal.
+Group 2=Alkaline earth metals including magnesium and calcium
+Group 13=Boron family including aluminium
+Group 14=Carbon family including silicon and tin
+Group 15=Nitrogen family including phosphorus
+Group 16=Oxygen family including sulphur
+Group 17=Halogens including fluorine, chlorine and iodine
+Group 18=Noble gases including helium, neon and argon
+
+Acids in everyday life|An acidic water solution turns blue litmus red. A basic one turns red litmus blue. At 25°C neutral water has pH 7. Each pH step represents a tenfold change in hydrogen ion activity.|0:560-561 0:593-595|Which acid is associated with this clue?
+Citric acid=Lemons and oranges
+Acetic acid=Vinegar
+Lactic acid=Milk turning into curd
+Tartaric acid=Tamarind and grapes
+Oxalic acid=Oxalates in spinach
+Formic acid=Stings or defensive secretions of some ants
+Hydrochloric acid=Acid present in gastric juice
+Ascorbic acid=Chemical name for vitamin C
+
+Compounds in the kitchen|Read the small numbers carefully. Baking soda contains hydrogen. Washing soda has water of crystallisation. Quicklime becomes slaked lime on adding water.|0:564-565 0:593-595|Which formula matches?
+NaCl=Common salt
+NaHCO₃=Baking soda or sodium hydrogen carbonate
+Na₂CO₃·10H₂O=Washing soda
+CaCO₃=Main compound in limestone and chalk
+CaO=Quicklime
+Ca(OH)₂=Slaked lime
+CaSO₄·2H₂O=Gypsum
+CaSO₄·½H₂O=Plaster of Paris
+CuSO₄·5H₂O=Blue vitriol
+
+Reading a reaction|Watch what moves. Two substances can join, one can break apart, atoms can exchange partners or electrons can transfer. OIL RIG means oxidation is loss, reduction is gain of electrons.|0:562-563 0:568|Which reaction term fits?
+Combination=Two or more reactants form one product
+Decomposition=One compound breaks down into simpler substances
+Displacement=Zinc pushes copper out of copper sulphate solution
+Double displacement=Two compounds exchange ions, as when silver chloride precipitates from two salt solutions
+Neutralisation=Acid and base react to form salt and water in a standard school example
+Oxidation=Loss of electrons
+Reduction=Gain of electrons
+Exothermic reaction=Heat is released to the surroundings
+Endothermic reaction=Heat is absorbed from the surroundings
+
+Matter and solutions|A solution is uniform throughout. A suspension settles on standing. A colloid scatters a beam of light even though it may look uniform at first.|0:569-572|Which term fits?
+Sublimation=Solid changes directly into gas, as with dry ice
+Condensation=Gas becomes liquid, as on a cool glass
+Evaporation=Liquid escapes at its surface below boiling point
+Diffusion=Particles spread due to random motion, as perfume spreads in air
+Osmosis=Net movement of solvent through a selectively permeable membrane towards lower solvent potential
+Solute=Substance dissolved, such as salt in salt water
+Solvent=Medium in which a solute dissolves
+Tyndall effect=Scattering of light by colloidal particles
+
+Ores and metals|An ore contains a useful material that can be extracted economically. Keep the iron oxides apart by checking the oxygen count.|0:669-670 0:581|Which element is chiefly obtained from these ores?
+Aluminium=Bauxite
+Iron=Haematite and magnetite~Haematite is Fe₂O₃ and magnetite is Fe₃O₄.
+Zinc=Zinc blende and calamine
+Lead=Galena, PbS
+Mercury=Cinnabar, HgS
+Copper=Chalcopyrite, CuFeS₂
+Tin=Cassiterite, SnO₂
+Manganese=Pyrolusite, MnO₂
+
+Alloys and carbon|Mixing elements can change hardness, corrosion resistance and melting point. Brass and bronze both start with copper. Think of a brass zip for zinc and a bronze tin for tin.|0:578-580 0:583-586|Which material fits?
+Brass=Copper and zinc
+Bronze=Traditional alloy of copper and tin
+Stainless steel=Iron alloy containing enough chromium to resist corrosion
+Solder=Traditional low-melting tin and lead mixture used to join metals
+German silver=Copper, nickel and zinc with no actual silver
+Amalgam=Alloy containing mercury
+Graphite=Layered form of carbon that conducts electricity
+Diamond=Hard carbon structure in which each carbon bonds to four others
+
+Carbon compounds and polymers|Carbon forms chains. Look at the bond or the small group attached to the chain. A polymer is a large molecule built from repeating units.|0:583-587 0:589-590|Which term fits?
+Alkane=Hydrocarbon with only single carbon–carbon bonds, such as ethane
+Alkene=Hydrocarbon family containing a carbon–carbon double bond, such as ethene
+Alkyne=Hydrocarbon family containing a carbon–carbon triple bond, such as ethyne
+Alcohol=Organic family with a hydroxyl group on a saturated carbon, as in ethanol
+Carboxylic acid=Organic family identified by the –COOH group
+PVC=Polymer of vinyl chloride commonly used in pipes
+PTFE=Fluoropolymer used in non-stick coatings
+Bakelite=Thermosetting phenol-formaldehyde resin used in electrical fittings
+Nylon=Synthetic polyamide used in fibres
+
+@Biology
+A tour of the cell|Imagine a cell as a workshop. DNA carries instructions, ribosomes build proteins, membranes control entry and mitochondria supply much of the usable energy.|0:599-602|Which part performs this job?
+Nucleus=Stores most DNA in a typical eukaryotic cell
+Ribosome=Builds proteins by reading messenger RNA
+Mitochondrion=Produces most ATP during aerobic respiration in many eukaryotic cells
+Golgi apparatus=Modifies, sorts and packages cell products
+Lysosome=Breaks down worn components using digestive enzymes
+Chloroplast=Uses light energy for photosynthesis in plant cells
+Plasma membrane=Selectively controls movement into and out of the cell
+Cell wall=Rigid outer layer made mainly of cellulose in plants
+Vacuole=Large fluid-filled compartment helping plant cells stay firm
+
+Heredity and cell division|A gene is a section of genetic material. Different versions of a gene can produce different traits. Mendel studied patterns in pea plants.|0:603-604|Which term fits?
+Allele=Alternative version of a gene
+Genotype=Genetic makeup for a trait
+Phenotype=Observable characteristic resulting from genes and environment
+Homozygous=Having two identical alleles at a locus
+Heterozygous=Having two different alleles at a locus
+Mitosis=Division generally producing two genetically similar nuclei with the same chromosome number
+Meiosis=Division reducing chromosome number by half to form haploid cells
+Transcription=Production of RNA using a DNA template
+Translation=Production of a protein using an mRNA sequence
+
+Plants move water and food|Roots absorb water, leaves make sugars and two tissues transport them. Xylem carries water and minerals. Phloem carries sugars from a source to wherever they are needed.|0:605-607 0:664-668|Which structure or process fits?
+Root hair=Extension that increases surface area for absorption
+Xylem=Carries water and minerals from roots towards shoots
+Phloem=Transports sugars from sources such as leaves to sinks such as fruits
+Stomata=Small pores that allow gases and water vapour to pass
+Guard cells=Cells that open and close leaf pores
+Transpiration=Loss of water vapour from aerial plant parts
+Chlorophyll=Green pigment that absorbs light during photosynthesis
+Rhizobium=Nitrogen-fixing bacteria in legume root nodules
+
+Vitamins and deficiency|A, D, E and K dissolve in fats. B vitamins and C dissolve in water. Match deficiencies to their classic exam clues. Symptoms can have many causes.|0:609-611|Which vitamin fits?
+Vitamin A=Retinol family, deficiency classically linked to night blindness
+Vitamin B1=Thiamine, deficiency linked to beriberi
+Vitamin B2=Riboflavin, deficiency linked to cracks at the corners of the mouth
+Vitamin B3=Niacin, deficiency linked to pellagra
+Vitamin B9=Folate, needed for DNA synthesis and normal red cell formation
+Vitamin B12=Cobalamin, important for nerves and red blood cell formation
+Vitamin C=Ascorbic acid, deficiency linked to scurvy
+Vitamin D=Helps calcium absorption, deficiency linked to rickets in children
+Vitamin E=Tocopherols with antioxidant functions
+Vitamin K=Needed to make several blood clotting proteins
+
+Disease agents|Separate the organism that causes a disease from the vector that carries it. For example, a mosquito carries the malaria parasite.|0:611-615 0:622-623|Which agent causes this disease?
+Plasmodium=Malaria, transmitted by infected female Anopheles mosquitoes
+Dengue virus=Dengue, commonly spread by Aedes mosquitoes
+Vibrio cholerae=Cholera, a bacterial disease often spread through contaminated water
+Salmonella Typhi=Typhoid fever
+Mycobacterium tuberculosis=Tuberculosis
+Entamoeba histolytica=Amoebic dysentery
+Leishmania donovani=Visceral leishmaniasis or kala-azar in India, spread by sandflies
+HIV=Infection that can progress to AIDS
+Rabies virus=Rabies, transmitted through infected saliva, commonly by bites
+
+Animal groups|Work from body plan to example. Pores suggest sponges, jointed legs suggest arthropods and a notochord at some stage points to chordates.|0:617-621|Which animal group fits?
+Porifera=Sponges with a system of pores and canals
+Cnidaria=Hydra and jellyfish with stinging cells
+Platyhelminthes=Flatworms such as tapeworms
+Nematoda=Roundworms such as Ascaris
+Annelida=Segmented worms such as earthworms and leeches
+Arthropoda=Jointed appendages and an exoskeleton in insects and crabs
+Mollusca=Soft-bodied animals including snails and octopuses
+Echinodermata=Marine animals with a water vascular system, such as starfish
+Chordata=Animals with a notochord at some stage, including vertebrates
+
+Digestion step by step|Trace food from the mouth through the stomach to the small intestine. Bile breaks fat into small droplets so enzymes can reach more surface area.|0:624-625 0:645-646|Which term fits?
+Salivary amylase=Begins starch digestion in the mouth
+Oesophagus=Muscular tube moving swallowed food by peristalsis
+Pepsin=Protein-digesting enzyme active in the acidic stomach
+Liver=Produces bile
+Gall bladder=Stores and concentrates bile
+Pancreas=Releases digestive enzymes and bicarbonate into the small intestine
+Lipase=Enzyme that breaks down fats
+Villi=Finger-like projections increasing the absorbing surface of the small intestine
+Large intestine=Receives undigested material and recovers remaining water and salts
+
+Breathing and blood flow|Follow one red cell. From the right ventricle it goes to the lungs and returns to the left side of the heart. Arteries travel away from the heart regardless of oxygen content.|0:626-627 0:630-632|Which part matches?
+Diaphragm=Dome-shaped muscle that contracts and moves down during inhalation
+Alveoli=Tiny lung air sacs where gases diffuse between air and blood
+Right atrium=Receives oxygen-poor blood from the body through the venae cavae
+Right ventricle=Pumps blood towards the lungs
+Pulmonary artery=Carries oxygen-poor blood from the heart to the lungs after birth
+Pulmonary veins=Carry oxygen-rich blood from the lungs to the heart after birth
+Left atrium=Receives blood returning from the lungs
+Left ventricle=Thick-walled chamber pumping blood to the body
+Aorta=Main artery leaving the left ventricle
+
+Blood and kidneys|Blood transports substances and kidneys filter plasma. Useful water and dissolved materials can be recovered along each kidney tubule.|0:630-632 0:636-637|Which term fits?
+Erythrocytes=Red blood cells that carry oxygen using haemoglobin
+Leucocytes=White blood cells involved in immunity
+Platelets=Cell fragments helping to form blood clots
+Plasma=Liquid part of blood containing clotting factors
+Nephron=Structural and functional unit of a kidney
+Glomerulus=Capillary knot where filtration into Bowman’s capsule begins
+Ureter=Tube carrying urine from kidney to bladder
+Urethra=Passage carrying urine out of the bladder
+Urea=Nitrogenous waste produced mainly in the liver and removed by kidneys
+
+Brain and senses|Follow a signal from a receptor to the brain. Balance depends on the inner ear and on brain centres that coordinate movement.|0:628-629 0:633-635|Which structure fits?
+Cerebrum=Higher thought, memory and voluntary actions
+Cerebellum=Fine coordination, posture and balance
+Medulla oblongata=Brainstem region helping control breathing and heartbeat
+Spinal cord=Centre for many rapid reflexes
+Neuron=Cell specialised for transmitting nerve impulses
+Retina=Light-sensitive layer containing rods and cones
+Iris=Coloured ring controlling pupil size
+Cochlea=Coiled inner-ear structure concerned with hearing
+Semicircular canals=Inner-ear structures sensing head rotation
+
+Hormone messengers|Hormones are chemical messages. Learn insulin and glucagon as a pair because they move blood sugar in opposite directions.|0:641-645|Which hormone fits?
+Insulin=Pancreatic beta-cell hormone lowering blood glucose
+Glucagon=Pancreatic alpha-cell hormone raising blood glucose
+Thyroxine=Iodine-containing thyroid hormone involved in metabolic rate
+Adrenaline=Adrenal medulla hormone preparing the body for sudden action
+Growth hormone=Anterior pituitary hormone promoting body growth
+ADH=Hormone released from the posterior pituitary that increases kidney water reabsorption
+Melatonin=Pineal hormone linked with sleep timing
+Auxin=Plant hormone associated with shoot elongation and bending towards light
+Ethylene=Gaseous plant hormone associated with fruit ripening
+
+Reproduction in flowers|Trace pollen from the anther to the stigma. After fertilisation, the ovule develops into a seed and the ovary usually develops into a fruit.|0:647-649|Which term fits?
+Anther=Pollen-producing part of a stamen
+Stigma=Surface that receives pollen
+Style=Stalk between stigma and ovary
+Pollination=Transfer of pollen from anther to stigma
+Fertilisation=Fusion of male and female gametes
+Ovule=Structure that develops into a seed
+Ovary=Structure usually developing into the fruit
+Endosperm=Food-storing tissue typically formed by triple fusion in flowering plants
+
+Skeleton and reproduction|Keep two lists separate. One concerns bones and joints. The other follows a reproductive cell from its origin to the place of development.|0:638-640 0:650-652|Which structure fits?
+Femur=Thigh bone and longest bone in the human body
+Stapes=Tiny middle-ear bone, the smallest in the human body
+Patella=Kneecap
+Tendon=Tissue connecting muscle to bone
+Ligament=Tissue connecting bone to bone at a joint
+Ovary=Female gonad producing ova
+Fallopian tube=Usual site of human fertilisation
+Uterus=Organ whose lining normally receives the implanting blastocyst
+Placenta=Temporary organ mediating exchange between maternal and fetal circulations

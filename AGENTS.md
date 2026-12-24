@@ -1,0 +1,86 @@
+# AGENTS.md — Recall · SSC CGL 2027 (AMOLED Dark Offline PWA)
+
+This repository is the **single shared source of truth** for both **OpenAI Codex** (Web or CLI) and **Antigravity**.
+Every push to `main` (source branch) runs GitHub Actions (`.github/workflows/deploy-pages.yml`) to run `python3 build_pwa.py` and auto-deploy `dist/` to GitHub Pages:
+
+- **Live PWA:** https://curcu100.github.io/recall-ssc-cgl-2027/
+- **Target device:** OnePlus Nord 5 (`424×933` CSS viewport, true `#000000` AMOLED Dark by default; Light & System modes in Settings).
+
+## Repository Layout
+
+- `src/` — PWA source shell and UI (`index.html`, `styles.css`, `art.js`, `guide.js`, `path.js`, `papers.js`, `notes.js`, `app.js`, `manifest.webmanifest`, `sw.js`, `icons/` including `icon.svg`, `icon-192.png`, `icon-512.png`, `icon-maskable-512.png`).
+- `deep_notes/` — Integrated subject-PDF Master Notes packs + active-recall extra lessons:
+  - `polity.json` (23 lectures, 169 cleaned pages) + `polity_extra_lessons.json` (10 lessons, IDs `661–670`, `s=0`)
+  - `economics.json` (14 lectures, 121 cleaned pages) + `economics_extra_lessons.json` (8 lessons, IDs `671–678`, `s=3`)
+- `base_data/` — Original verified course text files, `audit/` unseen shift checks, `snapshots.json`, `expand_lists.py`, and `assess.py`. **Do not reorder or edit frozen lessons `0..660`.**
+- `cache/` — `books.json` (8 reference books, 1,195 pages) and `guide_names.json` (18 parts, 425 entries).
+- `scripts/` — Reference PDF compilers (`build_polity_notes.py`, `build_economics_notes.py`) showing watermark stripping, paragraph merging, inline errata patching, and JSON schema.
+- `build_pwa.py` — Deterministic compiler (uses only Python stdlib + relative paths). Builds `dist/`, `Recall-SSC-CGL-2027-AMOLED.html`, and (with `--zip`) `Recall-PWA-Nord5.zip`.
+
+## Non-Negotiable Invariants
+
+1. **Preserve lesson IDs `0..660`:** `build_pwa.py` checks exact SHA-256 hashes against `base_data/audit/snapshots.json` for snapshots `648` and `661` plus all 6 unseen shift scores. Never insert, delete, or reorder lessons before index `661`.
+2. **Keep `pack_order` append-only in `build_pwa.py`:**
+   ```python
+   pack_order = ['polity', 'economics']  # Append new packs at the END only!
+   ```
+   Existing users' `localStorage` progress maps by numeric lesson index (`661–670` Polity, `671–678` Economics). When adding a new subject PDF (e.g. `geography`), append `'geography'` to the END of `pack_order` so its lessons get IDs `679+`.
+3. **Never commit raw PDFs (>100 MB or copyrighted):** Keep source PDFs locally (ignored by `.gitignore` under `pdfs/` and `*.pdf`) and commit only the cleaned `deep_notes/<slug>.json`, `deep_notes/<slug>_extra_lessons.json`, and compiler script in `scripts/`.
+4. **Always bump `CACHE_NAME` in `src/sw.js`:** Increment `recall-cgl27-v3.0.0` → `v4.0.0` (etc.) on every release so Chrome on the OnePlus Nord 5 discards the old precache and serves the new bundle.
+5. **Subject-pack purity & zero watermarks:** Strip coaching watermarks, phone numbers, Telegram handles, batch banners, and poster/divider cover pages from `fullPages`. Verify `0` hits after compiling.
+6. **Verify time-sensitive SSC CGL facts online before patching:** Cross-check dates, officeholders, rates, amendments, and base years against official sources (PIB, RBI, ECI, SCI, MoSPI, Digital Sansad). Preserve historical context when noting a replaced rule/person.
+7. **Icons stay in `src/icons/`:** Keep `icon-192.png`, `icon-512.png`, `icon-maskable-512.png`, and `icon.svg` inside `src/icons/`.
+8. **Avoid parallel conflicting edits:** When switching between Codex and Antigravity, pull the latest `main` first (`git pull origin main`) or work on a feature branch / PR.
+
+## How to Integrate a New Subject PDF
+
+1. Install PyMuPDF locally if extracting PDF text: `pip install pymupdf` (do not commit the raw PDF or `cache/<slug>_pdf/`).
+2. Map lecture boundaries (skip poster/divider/promo pages), clean watermarks, merge broken mid-sentence wraps, and apply verified inline errata patches (see `scripts/build_economics_notes.py`).
+3. Create `deep_notes/<slug>.json` matching this schema:
+   ```json
+   {
+     "id": "geography",
+     "subjectIndex": 2,
+     "title": "Indian & World Geography · Complete Master Notes",
+     "badge": "Full XXX-Page PDF Integrated",
+     "subtitle": "...",
+     "note": "...",
+     "pdfIntegrated": true,
+     "chapters": [
+       {
+         "id": "g01-slug",
+         "num": "01",
+         "pdfRange": "PDF pp. 2–10",
+         "title": "...",
+         "tag": "Lecture 01 · ...",
+         "summary": "...",
+         "mnemonic": "...",
+         "traps": ["..."],
+         "tables": [{"caption": "...", "headers": ["A", "B"], "rows": [["1", "2"]]}],
+         "checks": [{"q": "...?", "opts": ["A", "B", "C", "D"], "ans": 0, "why": "..."}],
+         "fullPages": [{"p": 2, "lines": ["..."]}]
+       }
+     ]
+   }
+   ```
+   `subjectIndex` mapping: `0` Indian Polity · `1` History · `2` Geography · `3` Economics · `4` General Science · `5` Static GK · `6` Environment · `7` Current Affairs.
+4. Create `deep_notes/<slug>_extra_lessons.json` with high-yield active-recall lessons (`s` = `subjectIndex`, `len(f) >= 4`, `q` ends with `?`, `after` = anchor lesson index in `0..660`).
+5. Append `'<slug>'` to the end of `pack_order` in `build_pwa.py`.
+6. Update `src/sw.js` `CACHE_NAME` (bump version) and update `about()` in `src/app.js` (and optionally `src/manifest.webmanifest` shortcuts — keep ≤4). Note: `notes.js`, `path.js`, `directory()`, and `search()` automatically render all packs in `deepNotes`.
+7. Run `python3 build_pwa.py --zip` and confirm:
+   - `Verified snapshot 648: OK`
+   - `Verified snapshot 661: OK`
+   - `Verified all 6 unseen shift scores: OK`
+   - New pack + extra lessons loaded cleanly with expected counts.
+8. Verify in a headless browser at `424×933` (`device_scale_factor=2`, dark mode): `<=1px` horizontal overflow across all lectures, `0` console/page errors, inline MCQs work, Search auto-filter + `<mark>` highlight work, offline SW reload works, and `Recall-SSC-CGL-2027-AMOLED.html` opens cleanly via `file://`.
+9. Commit and push to `main` (never commit `pdfs/` or `dist/`). GitHub Actions builds and deploys `dist/` to GitHub Pages automatically.
+
+## Build & Local Verification Commands
+
+```bash
+python3 build_pwa.py         # builds dist/ and Recall-SSC-CGL-2027-AMOLED.html
+python3 build_pwa.py --zip   # also builds Recall-PWA-Nord5.zip
+python3 -m http.server 8080 -d dist
+```
+
+No Node build step or npm dependencies are required. The PWA uses vanilla ES modules/scripts, CSS custom properties, `<dialog>`, and a cache-first Service Worker (`src/sw.js`).

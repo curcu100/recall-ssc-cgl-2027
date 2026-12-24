@@ -1,0 +1,65 @@
+269|Hygrometer has a y for humidity in the sky. Hydrometer floats to compare liquid density.
+270|Milli, micro, nano step down by three powers of ten each. Square the factor for area.
+271|At constant acceleration, average the first and last velocity. Multiply by time for displacement.
+272|Mass travels with you. Weight changes with local gravity. An orbit is continuous free fall.
+273|Needle point means less area and more pressure. A floating ship displaces its own weight of water.
+274|Melting and boiling use energy while temperature stays steady at constant pressure. That hidden energy is latent heat.
+275|Isothermal holds temperature. Isobaric holds pressure. Isochoric holds volume. Adiabatic shuts out heat transfer.
+276|From low to high frequency, Radio Men Inspect Visible Umbrellas, X-rays, Gamma. Use the initials R M I V U X G.
+277|For a convex lens at twice the focal distance, the image is the same size. Move closer towards the focus and it grows.
+278|Series shares the current. Parallel shares the voltage. Two equal resistors double in series and halve in parallel.
+279|Left hand for a motor and right hand for a generator. Moving a wire to generate current points right.
+280|Oersted linked current to magnetism. Faraday reversed the question to produce current by induction.
+281|Ionic transfers electrons. Covalent shares them. A metal lets some move freely.
+282|Across a period atoms generally shrink. Down a group extra shells generally make them larger.
+283|Acids redden blue litmus. Bases turn phenolphthalein pink. Starch and iodine turn blue-black.
+284|Sodium hydroxide is caustic soda. Potassium hydroxide is caustic potash.
+285|Balance by changing the number in front. Changing a small subscript changes the compound.
+286|Boyle squeezes at fixed temperature. Charles warms at fixed pressure. Use kelvin in temperature ratios.
+287|Roast sulphides in air. Calcination is the usual school clue for heating carbonate ores in little or no air.
+288|Mercury is a liquid metal. Bromine is a liquid non-metal. Think room temperature.
+289|Alcohol ends in ol. Acids include COOH. Esters link the two building blocks.
+290|LPG stores liquefied gases. CNG compresses natural gas. Biogas comes from decaying organic waste.
+291|Lavoisier conserved mass. Proust fixed ratios. Dalton used multiple ratios.
+292|Rough ER has ribosomes and handles proteins. Smooth ER helps make lipids.
+293|Tt by Tt gives three appearances of tall to one short. The genotype counts split 1, 2, 1.
+294|Moss lacks vascular tissue. Fern adds vessels. Pine adds naked seeds. Flowering plants enclose seeds.
+295|Tips lengthen, cambium thickens. Collenchyma bends and sclerenchyma stiffens.
+296|Plant storage is starch. Animal storage is glycogen. The plant wall uses cellulose.
+297|Lactobacillus for curd, yeast for bread, Rhizobium for root nodules.
+298|Active immunity builds a response. Passive immunity borrows ready-made antibodies.
+299|Genus first with a capital, species epithet second in lowercase. Same first word means same genus.
+300|Amylase for starch, lipase for fat, lactase for lactose. Read what comes before ase.
+301|Air enters, gases cross, cells release energy. Those are breathing, gas exchange and cellular respiration.
+302|Read the letters on red cells. Group A has A markers and usually anti-B. O has neither A nor B marker.
+303|Rods work in dim light. Cones help colour vision. Cochlea converts sound into signals.
+304|Pituitary sends TSH. Thyroid responds with hormones. Rising hormone levels turn the signal down.
+305|Fertilisation makes a zygote. Repeated division comes before implantation in the uterus.
+306|Ligaments link bones. Tendons transmit muscle pull. Cartilage cushions joints.
+307|Entomology is insects. Etymology is word history. Keep the extra n with insects.
+308|Hooke saw cork. Leeuwenhoek saw living microbes. Brown described a nucleus.
+309|Birju for Kathak, Kelucharan for Odissi, the Reddys for Kuchipudi and Bipin Singh for Manipuri.
+310|Nritta is pure movement. Nritya adds expression. Natya tells a drama. Rasa is what the audience experiences.
+311|Three Chhau regions. Purulia and Seraikella use masks. Mayurbhanj generally leaves the face visible.
+312|Hojagiri for Tripura, Ponung for Arunachal, Chang Lo for Nagaland and Singhi Chham for Sikkim.
+313|Pluck, blow, beat a skin or strike a solid. Tata, Sushira, Avanaddha, Ghana.
+314|Raga guides melody, tala organises time, gharana passes on a style.
+315|Sahitya is literature. Lalit Kala is visual art. Sangeet Natak is performance.
+316|Rongali welcomes spring, Bhogali celebrates the harvest feast, Kongali recalls scarcity.
+317|Bali Jatra remembers voyages. Hemis centres on a monastery. Bastar Dussehra honours Danteshwari.
+318|Toda in Nilgiris, Apatani in Ziro, Khasi in Meghalaya and Jarawa in the Andamans.
+319|A constitutional schedule lists languages. Classical status is a separate recognition. A script can serve many languages.
+320|Mekhela chador is worn in Assam. Pitha is eaten. Link food and clothing to one place.
+321|GI means a geographical link. Put Darjeeling tea, Pochampally ikat and Channapatna toys on the map.
+322|Konark resembles a chariot. Belur and Halebidu have detailed Hoysala carving.
+323|Patan has Rani ki Vav. Abhaneri has Chand Baori. Walk down steps to recall a stepwell.
+324|Raj Ghat for Gandhi, Shanti Van for Nehru, Vijay Ghat for Shastri, Shakti Sthal for Indira.
+325|Stupa is a mound. Chaitya is a worship hall. Vihara is a residence.
+326|Ranji for first-class, Hazare for one day, Mushtaq Ali for twenty overs.
+327|Chepauk in Chennai, Eden in Kolkata, Wankhede in Mumbai and Chinnaswamy in Bengaluru.
+328|Think cricket pitch 22 yards, marathon 42.195 km, standard outdoor track 400 metres.
+329|Australia hard, France clay, Wimbledon grass, US hard. Say the four surfaces in calendar order.
+330|A raider returns in kabaddi. A seated chaser takes a turn in kho-kho. A pole suggests Mallakhamb.
+331|No legal move plus check is checkmate. No legal move without check is stalemate.
+332|New Delhi hosted the first Asian Games in 1951, again in 1982 and the Commonwealth Games in 2010.
+333|Milkha fourth in Rome. Usha fourth in Los Angeles. Pair the city with the distance and event.

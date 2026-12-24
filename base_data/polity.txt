@@ -1,0 +1,193 @@
+@The Constitution
+Making of the Constitution|Imagine writing the rules for a whole country. First the Assembly met, then a smaller team drafted the text. The Assembly adopted it before most of it took effect. Remember November for adoption and January for Republic Day.|4:3-4 0:336-338 @assembly|When did this happen?
+9 December 1946=The Constituent Assembly met for the first time~Members gathered in New Delhi. Sachchidananda Sinha chaired this first sitting.
+13 December 1946=Nehru moved the Objectives Resolution~It set out the goals that later shaped the Preamble.
+29 August 1947=The Drafting Committee was set up~B. R. Ambedkar chaired the committee.
+26 November 1949=The Assembly adopted the Constitution~India marks this date as Constitution Day. Some provisions took effect immediately.
+24 January 1950=Members signed the final copies~Signing came two days before India became a republic.
+26 January 1950=The Constitution came fully into force~India became a republic. The date recalled the Independence Day observed in 1930.
+
+People behind the text|Match each person to a job. The president ran the Assembly, the adviser prepared an initial draft and the drafting chair guided the committee.|4:3-4 0:336-337 @assembly|Who held this role?
+Sachchidananda Sinha=Temporary chairman at the first sitting
+Rajendra Prasad=Elected president of the Constituent Assembly~He later became the first President of India.
+B. R. Ambedkar=Chairman of the Drafting Committee
+B. N. Rau=Constitutional adviser to the Assembly
+Jawaharlal Nehru=Mover of the Objectives Resolution~He also chaired the Union Powers Committee.
+Vallabhbhai Patel=Chairman of the Provincial Constitution Committee
+Prem Behari Narain Raizada=Calligrapher of the original English text
+
+The Preamble|“We, the people” tells you where authority comes from. Read the five descriptions of India in order, then recall the goals of justice, liberty, equality and fraternity.|4:5 0:338-339 @constitution|Which term fits?
+Sovereign=India makes its own decisions in domestic and foreign affairs
+Socialist=The state aims for social and economic justice~This word was added by the 42nd Amendment.
+Secular=The state has no official religion of its own~The 42nd Amendment added this word and also inserted “integrity”.
+Democratic=People choose representatives through elections
+Republic=The head of state holds an elected, non-hereditary office~India’s President is elected indirectly.
+Fraternity=A sense of common belonging that protects dignity and unity
+
+Sources of the Constitution|Indian framers adapted ideas to local needs. Pair Britain with parliamentary government and Ireland with the goals given to government.|4:39 0:339 @constitution|Which country is commonly associated with this feature?
+United Kingdom=Cabinet government and collective responsibility
+United States=Fundamental Rights and judicial review
+Ireland=Directive Principles of State Policy
+Canada=A federation with residuary legislative powers at the Centre
+Australia=Concurrent List and joint sittings of the two Houses
+Former USSR=Fundamental Duties
+Japan=The phrase “procedure established by law”
+South Africa=The method of electing Rajya Sabha members by state legislators
+
+Parts, states and citizenship|Parts group rules by topic. Read the opening sequence as territory → people → rights → state goals → duties.|4:6-12 0:340-342 @constitution|Which Part covers this?
+Part I=The Union and its territory~Article 1 calls India a Union of States. Article 3 covers changes to state boundaries or names.
+Part II=Citizenship at the commencement of the Constitution~Article 11 gives Parliament the power to regulate citizenship by law.
+Part III=Fundamental Rights~Articles 12 to 35 include rights and safeguards.
+Part IV=Directive Principles of State Policy~Articles 36 to 51 guide governments.
+Part IVA=Fundamental Duties~Article 51A lists duties of citizens.
+Part V=Union institutions, including Parliament and the Supreme Court
+Part VI=State institutions, including High Courts
+
+Schedules I to VI|Schedules carry detailed lists. The first four cover territory, pay, oaths and seats. Five and six deal with special arrangements for particular areas.|4:6-7 0:383-386 @constitution|Which Schedule contains this?
+First Schedule=Names and territories of states and Union territories
+Second Schedule=Pay and allowances of specified constitutional offices
+Third Schedule=Forms of oath for ministers, MPs and certain judges~The President’s oath appears separately in Article 60.
+Fourth Schedule=Allocation of Rajya Sabha seats
+Fifth Schedule=Administration of Scheduled Areas and Scheduled Tribes outside the four Sixth Schedule states
+Sixth Schedule=Tribal areas of Assam, Meghalaya, Tripura and Mizoram~Remember the four initials A, M, T, M.
+
+Schedules VII to XII|Learn these in pairs. Seven divides powers, eight lists languages. Nine protects listed laws subject to judicial review, ten deals with defection. Eleven is rural, twelve is urban.|4:7 0:383-386 @constitution|Which Schedule should you open?
+Seventh Schedule=Union, State and Concurrent Lists~Defence is Union, police is State and education is Concurrent.
+Eighth Schedule=The 22 scheduled languages~Article 343 separately deals with the Union’s official language.
+Ninth Schedule=Specified laws linked to protection under Article 31B~The First Amendment added it. Protection is subject to limits.
+Tenth Schedule=Disqualification on grounds of defection~The 52nd Amendment added it.
+Eleventh Schedule=29 matters for Panchayats
+Twelfth Schedule=18 functions for municipalities
+
+@Rights and duties
+Equality and freedom|Start with a rule for every person. Then narrow down to discrimination, public jobs, untouchability and titles. The numbers run from 14 to 18.|4:13-14 0:343-345 @constitution|Which Article is the best match?
+Article 14=Equality before law and equal protection of the laws~It protects citizens and non-citizens.
+Article 15=Prohibition of discrimination against citizens on specified grounds~The grounds include religion, race, caste, sex and place of birth.
+Article 16=Equality of opportunity for citizens in public employment
+Article 17=Abolition of untouchability
+Article 18=Abolition of titles~Military and academic distinctions are exceptions.
+Article 19=Six freedoms for citizens including speech, assembly and movement~Reasonable restrictions can apply.
+
+Life, education and religion|Think of a person facing arrest, a child attending school and a group practising a religion. Each has a different safeguard.|4:13-15 0:343-345 @constitution|Which Article protects this?
+Article 20=Protection against double jeopardy and compelled self-incrimination
+Article 21=Protection of life and personal liberty~Privacy was recognised as a fundamental right in the Puttaswamy decision.
+Article 21A=Free and compulsory education for children aged 6 to 14~It was inserted by the 86th Amendment.
+Article 22=Safeguards against arrest and detention in certain cases
+Article 23=Prohibition of trafficking and forced labour
+Article 24=Ban on employing children below 14 in factories, mines and other hazardous work
+Article 25=Freedom of conscience and the right to profess, practise and propagate religion
+Article 30=Minorities’ right to establish and administer educational institutions
+
+Five constitutional writs|A writ is a court order. Ask what needs fixing. Is a person detained, a duty ignored, a case still going on, an order already passed or a public post disputed?|4:14-15 0:344-345 @constitution|Which writ best fits this situation?
+Habeas corpus=Produce a detained person so a court can examine the detention~Think “bring the body”.
+Mandamus=Direct a public authority to perform a legal duty~Think “we command”.
+Prohibition=Stop a lower court from continuing beyond its jurisdiction~Catch the proceeding while it is still underway.
+Certiorari=Quash an order already made by a tribunal without jurisdiction~Remember the order being set aside.
+Quo warranto=Ask by what authority someone holds a public office~The focus is the legal right to the post.
+
+Directive Principles|Courts cannot directly enforce these principles, but governments must use them in making laws. Connect each Article to one public goal.|4:16 0:345-346 @constitution|Which Article directs the state towards this goal?
+Article 39(d)=Equal pay for equal work for men and women
+Article 39A=Equal justice and free legal aid
+Article 40=Organisation of village panchayats
+Article 44=Uniform civil code for citizens
+Article 45=Early childhood care and education below age six~Contrast this age group with Article 21A.
+Article 47=Better nutrition, living standards and public health
+Article 48A=Protection of the environment, forests and wildlife
+Article 50=Separation of the judiciary from the executive in state public services
+Article 51=International peace and security
+
+Duties and legal remedies|Look for who acts. Citizens perform duties, the state follows policy principles and courts protect rights. Pair 32 with the Supreme Court and 226 with High Courts.|4:14-17 4:42-44 @constitution|Which Article fits?
+Article 32=Move the Supreme Court to enforce a Fundamental Right
+Article 37=Directive Principles are fundamental in governance but not enforceable by courts
+Article 51A(g)=Citizen’s duty to protect nature and show compassion to living creatures
+Article 51A(h)=Citizen’s duty to develop scientific temper and the spirit of inquiry
+Article 51A(k)=Parent or guardian’s duty to provide educational opportunities at ages 6 to 14~This was the eleventh duty.
+Article 226=High Court writs for Fundamental Rights and other legal rights
+Article 300A=No deprivation of property except by authority of law~Property remains a constitutional right outside Part III.
+
+@Government in action
+The Union executive|The President is the constitutional head. The Prime Minister leads the team that advises the President. Learn the office, then the power.|4:23-25 0:347-350 @constitution|Which Article covers this?
+Article 52=The office of President of India
+Article 54=The electoral college for President~Elected MPs and elected MLAs of states, Delhi and Puducherry take part.
+Article 61=Impeachment of the President for violation of the Constitution
+Article 63=The office of Vice-President
+Article 64=The Vice-President as ex officio Chairman of the Rajya Sabha
+Article 72=Presidential pardoning power, including death sentences
+Article 74=Council of Ministers to aid and advise the President
+Article 75=Appointment of the Prime Minister and collective responsibility to the Lok Sabha
+Article 123=Presidential ordinances when both Houses are not simultaneously in session
+
+Parliament in practice|Parliament consists of the President and two Houses. A bill’s type determines where it can start and whether a joint sitting is possible.|4:18-22 0:351-357 @constitution|Which Article governs this?
+Article 79=Composition of Parliament
+Article 80=Composition of the Council of States~The Rajya Sabha is a continuing House. About a third retire every two years.
+Article 85=Summoning Parliament~At most six months can separate the last sitting of a session and the first sitting of the next.
+Article 93=Speaker and Deputy Speaker of the Lok Sabha
+Article 108=Joint sitting to resolve certain deadlocks~Money Bills and constitutional amendment bills have no joint sitting.
+Article 110=Definition of a Money Bill~It starts only in the Lok Sabha. The Rajya Sabha has 14 days to return recommendations.
+Article 112=Annual financial statement of the Union~This is the constitutional name for the budget.
+Article 368=Parliament’s constituent power and amendment procedure
+
+Numbers worth keeping apart|Use a ladder for minimum ages. Start at 18 to vote, then climb to 25, 30 and 35. Retirement ages belong on a separate ladder.|4:18-24 4:42-44 @constitution|Which age applies?
+18 years=Minimum voting age for parliamentary elections~The 61st Amendment lowered it from 21.
+25 years=Minimum age to enter the Lok Sabha or a Legislative Assembly
+30 years=Minimum age for the Rajya Sabha or a Legislative Council
+35 years=Minimum age for President, Vice-President or state Governor
+62 years=Retirement age of a High Court judge
+65 years=Retirement age of a Supreme Court judge
+
+States and local government|Think in matching pairs. President and Governor are constitutional heads. Prime Minister and Chief Minister lead their respective ministries. Village and town bodies have separate Parts.|4:26-29 0:369-371 @constitution|Which Article applies?
+Article 153=Governor for each state~The same person can serve as Governor of two or more states.
+Article 161=Governor’s clemency power in matters within the state’s executive power
+Article 164=Appointment of Chief Minister and collective responsibility to the Legislative Assembly
+Article 169=Parliament creates or abolishes a state Legislative Council after a special Assembly resolution
+Article 213=Governor’s ordinance power
+Article 243B=Constitution of Panchayats under Part IX~The intermediate level is optional in a state with at most 20 lakh people.
+Article 243Q=Constitution of municipalities under Part IXA~Think of a Nagar Panchayat as a transitional area.
+
+Courts and judgments|A case name is easier to remember with the question it settled. Link each decision to its best-known principle.|4:40-44 0:387-390|Which case is associated with this ruling?
+Kesavananda Bharati (1973)=Parliament cannot destroy the basic structure through amendments
+Maneka Gandhi (1978)=A procedure affecting personal liberty must be fair, just and reasonable
+Minerva Mills (1980)=Limited amending power and balance between rights and Directive Principles
+S. R. Bommai (1994)=Judicial review of President’s Rule and the importance of federalism
+Vishaka (1997)=Guidelines against sexual harassment in the workplace
+K. S. Puttaswamy (2017)=Privacy recognised as a fundamental right
+
+Constitutional offices|Follow public money. The Finance Commission recommends sharing it, the CAG audits it and the GST Council recommends tax changes.|4:30-34 0:372-379 @constitution|Which Article is linked to this body or office?
+Article 76=Attorney General for India~The Union’s highest law officer can speak in Parliament without a vote by virtue of this office.
+Article 148=Comptroller and Auditor General of India
+Article 165=Advocate General for a state
+Article 279A=GST Council~The Union Finance Minister chairs it.
+Article 280=Finance Commission~The President constitutes it every five years or earlier.
+Article 315=Public Service Commissions for the Union and states
+Article 324=Election Commission of India~State Election Commissions supervise local body elections.
+Article 338=National Commission for Scheduled Castes
+Article 338A=National Commission for Scheduled Tribes
+Article 338B=National Commission for Backward Classes
+
+Emergencies and safeguards|Use three numbers. A threat to national security points to 352, a breakdown of state government to 356 and a financial threat to 360.|4:35-36 0:363-364 @constitution|Which Article is relevant?
+Article 352=Emergency due to war, external aggression or armed rebellion~Parliamentary approval is normally needed within one month.
+Article 355=Union’s duty to protect states against external aggression and internal disturbance
+Article 356=Failure of constitutional machinery in a state~Parliamentary approval is normally needed within two months.
+Article 358=Effect on Article 19 during emergency on grounds of war or external aggression
+Article 359=Presidential order suspending access to courts to enforce specified rights~Articles 20 and 21 are protected from this suspension.
+Article 360=Threat to financial stability or credit of India or any part of it
+
+Amendments to remember|Pair big changes with their numbers. Learn 42 and 44 together, then rural 73 before urban 74.|4:37-38 0:381-384 @constitution|Which amendment made this change?
+1st Amendment=Added the Ninth Schedule in 1951
+42nd Amendment=Added ten Fundamental Duties and changed the Preamble in 1976
+44th Amendment=Removed property from the list of Fundamental Rights and strengthened emergency safeguards
+52nd Amendment=Added the anti-defection law in 1985
+61st Amendment=Reduced the minimum voting age from 21 to 18
+73rd Amendment=Constitutional framework for Panchayats
+74th Amendment=Constitutional framework for municipalities
+86th Amendment=Inserted Article 21A on education
+101st Amendment=Created the constitutional framework for GST
+103rd Amendment=Enabled reservation for economically weaker sections
+
+Criminal law changes|Separate three questions. What is the offence? How is the case handled? What evidence can be used? The three new laws generally commenced on 1 July 2024 with a specified exception for BNS 106(2) and the related schedule entry.|7:78-88 0:390-391 @laws|Which law matches this clue?
+Bharatiya Nyaya Sanhita (BNS)=2023 code defining offences and punishments~It replaced the Indian Penal Code.
+Bharatiya Nagarik Suraksha Sanhita (BNSS)=2023 law on criminal procedure~It replaced the Code of Criminal Procedure.
+Bharatiya Sakshya Adhiniyam (BSA)=2023 law on evidence~It replaced the Indian Evidence Act.
+Indian Penal Code=1860 statute replaced by the BNS
+Code of Criminal Procedure=1973 statute replaced by the BNSS
+Indian Evidence Act=1872 statute replaced by the BSA

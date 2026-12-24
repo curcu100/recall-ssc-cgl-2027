@@ -1,0 +1,147 @@
+@How an economy works
+Choosing with limited resources|Suppose you have one hour and can either study or work. If you study, the wages you give up are an opportunity cost. Compare that with money you have already spent.|6:3-7 0:462-464|Which idea fits?
+Scarcity=Limited resources compared with competing wants
+Opportunity cost=Value of the next best alternative given up
+Sunk cost=Past expense that cannot be recovered
+Microeconomics=Study of individual consumers, firms and markets
+Macroeconomics=Study of economy-wide output, jobs and inflation
+Mixed economy=Private enterprise and government both take part in production
+
+Sectors and production|Follow cotton from field to factory to shop. The crop comes from nature, the mill transforms it and transport brings it to buyers.|6:3-7 0:462-469|Which category fits?
+Primary sector=Farming, fishing and extracting minerals
+Secondary sector=Manufacturing cloth or building houses
+Tertiary sector=Banking, retail, transport and other services
+Fixed capital=Durable equipment used repeatedly, such as a loom
+Working capital=Funds and inputs used in day-to-day production
+Human capital=Knowledge, skills and health embodied in people
+
+Demand and supply|Imagine tea costs more. If you buy less tea, you move along its demand curve. If coffee becomes dearer and you now want more tea at every tea price, the whole curve shifts.|6:8-15 0:470-471|Which term best describes this?
+Substitutes=Goods like tea and coffee that can replace one another
+Complements=Goods often used together, such as printers and ink
+Normal good=Demand rises as income rises, other things equal
+Inferior good=Demand falls as income rises, other things equal
+Equilibrium=Price at which quantity demanded equals quantity supplied
+Excess demand=Shortage when buyers want more than sellers offer
+Elastic demand=Quantity responds by a larger percentage than the change in price, in magnitude
+Inelastic demand=Quantity responds by a smaller percentage than the price change, in magnitude
+
+What kind of market?|Count sellers and buyers, then ask whether products differ. One seller and one buyer describe very different kinds of power.|6:11-15 0:467-469|Which market is described?
+Perfect competition=Many price-taking sellers offering an identical product
+Monopoly=One seller with no close substitute for its product
+Monopolistic competition=Many sellers offering differentiated products
+Oligopoly=A few large sellers whose decisions affect one another
+Duopoly=A market with exactly two sellers
+Monopsony=A market with just one buyer
+
+GDP without double counting|A mill buys wheat for ₹40 and sells flour for ₹65. A baker sells bread to a family for ₹100. Count the final ₹100 once, or add ₹40, ₹25 and ₹35 of value added. Adding all three sales would wrongly give ₹205.|6:16-19 0:472-474 @gdp|Which term fits?
+Final good=Bread bought by a household for consumption
+Intermediate good=Flour used up by a baker to make bread for sale
+Value added=Value of output less the value of intermediate inputs
+GDP=Market value of final production within domestic territory during a period
+Nominal GDP=Domestic output valued at current prices
+Real GDP=Domestic output valued at constant prices to separate changes in volume
+NDP=GDP less consumption of fixed capital~The deduction is often called depreciation.
+GNI=GDP plus net primary income from abroad
+GDP deflator=Nominal GDP divided by real GDP, multiplied by 100
+
+Prices and jobs|A fall in inflation from 7% to 4% means prices still rise, just more slowly. A fall in the general price level is a different event.|6:20-22 0:475-476 0:505-506 @cpi|Which term fits?
+Inflation=Sustained rise in the general price level
+Disinflation=A slowdown in the positive rate of price increase
+Deflation=Sustained fall in the general price level
+Stagflation=High inflation with stagnant output and weak employment
+Demand-pull inflation=Total spending grows beyond available productive capacity
+Cost-push inflation=Production costs rise and prices follow
+Disguised unemployment=Some workers can leave without reducing output
+Seasonal unemployment=Employment disappears during the off-season
+Frictional unemployment=Temporary unemployment while moving between jobs
+Structural unemployment=Jobseekers’ skills or locations no longer match available work
+
+@Public finance and banking
+Reading a budget|Treat borrowing like taking a loan. It supplies cash today and adds a liability. Tax income, by contrast, need not be repaid.|6:23-30 0:477-482|Which budget term fits?
+Revenue receipt=Tax or fee income that neither creates a liability nor reduces an asset
+Capital receipt=Borrowing, recovery of loans or sale of government equity
+Revenue expenditure=Routine spending such as interest and salaries
+Capital expenditure=Spending to build assets or reduce liabilities, such as constructing a government bridge
+Revenue deficit=Revenue expenditure minus revenue receipts
+Fiscal deficit=Total expenditure minus receipts excluding borrowings~For ₹100 of spending and ₹78 of non-borrowed receipts the gap is ₹22.
+Primary deficit=Fiscal deficit minus interest payments~With a ₹22 fiscal deficit and ₹6 interest bill, the primary deficit is ₹16.
+Fiscal policy=Government use of spending and taxation to influence the economy
+
+Taxes and GST|Start with who pays. Income tax is direct. GST is collected along the supply chain, with credit for eligible tax already paid on inputs.|6:25-30 0:480-482|Which term fits?
+Progressive tax=Average tax rate rises as the tax base increases
+Proportional tax=The same rate applies at every level of the tax base
+Customs duty=Levy associated with goods crossing national borders
+Corporate tax=Direct tax on a company’s taxable income
+CGST=Union component of GST on a supply within a state
+SGST=State component of GST on a supply within a state
+IGST=GST normally levied on an inter-state supply
+Input tax credit=Eligible tax on purchases can offset tax due on sales
+
+The RBI toolkit|If banks borrow from RBI, think repo. If they park funds there without collateral, think SDF. If the question mentions a share of deposits, check whether it asks for cash or liquid assets.|6:38-40 0:483-484 0:488-490|Which instrument fits?
+Repo rate=Policy rate for RBI lending to banks against eligible securities under a repurchase agreement
+Standing Deposit Facility=RBI facility absorbing liquidity without providing collateral
+Marginal Standing Facility=Overnight bank borrowing window that allows limited use of required SLR holdings
+Cash Reserve Ratio=Prescribed share of net demand and time liabilities held as cash with RBI
+Statutory Liquidity Ratio=Prescribed share of liabilities kept by banks in eligible liquid assets
+Open market operations=Outright purchases or sales of government securities by RBI~Purchases add liquidity and sales absorb it.
+Bank rate=Standard rate at which RBI is prepared to buy or rediscount eligible bills or commercial paper
+
+Institutions and their jobs|Follow the customer. A farmer, a share investor, an insurer and a pension subscriber are linked to different public institutions.|6:31-37 0:491-493|Which institution fits?
+RBI=India’s central bank, which began operations in 1935 and was nationalised in 1949
+SEBI=Regulator of the securities market with statutory powers since 1992
+NABARD=Apex development institution for agriculture and rural credit
+SIDBI=Development finance institution focused on micro, small and medium enterprises
+IRDAI=Insurance sector regulator
+PFRDA=Regulator overseeing the National Pension System
+NPCI=Retail payments organisation that developed UPI
+DICGC=Institution providing deposit insurance for eligible bank deposits
+
+Financial markets|A share makes you a part-owner. A bond makes you a lender. Then ask whether the security is being issued for the first time or traded between investors.|6:31-37 0:499-500|Which term fits?
+Equity share=Ownership stake with a residual claim on profits
+Bond=Debt security under which the issuer owes the holder money
+Treasury bill=Short-term government security issued at a discount and redeemed at face value
+Commercial paper=Unsecured short-term instrument issued by eligible borrowers such as companies
+Primary market=Market for new issues of securities
+Secondary market=Trading of previously issued securities
+Money market=Market for short-term funds, generally up to one year
+Capital market=Market for equity and long-term debt
+
+@India and the world
+Planning in India|Link the first plan with fields, the second with factories and the third with self-reliance. Planning shifted from the Planning Commission to NITI Aayog in 2015.|6:41-53 0:502-504|Which period or institution fits?
+First Plan=1951–56, priority to agriculture and irrigation
+Second Plan=1956–61, heavy industry and the Mahalanobis strategy
+Third Plan=1961–66, goal of a self-reliant economy disrupted by wars and drought
+Plan holiday=Three annual plans between 1966 and 1969
+Fifth Plan=Began in 1974 with emphasis on poverty removal and self-reliance
+Eighth Plan=First full five-year plan after the 1991 reforms, beginning in 1992
+Twelfth Plan=Final five-year plan covering 2012–17
+NITI Aayog=Policy institution launched in 2015 with a focus on cooperative federalism
+
+Reforms and foreign trade|The 1991 crisis made it hard to pay for imports. Think of LPG as fewer controls, more private participation and closer connections to world markets.|6:54-77 0:494-497|Which term fits?
+Liberalisation=Relaxing licences and government restrictions on economic activity
+Privatisation=Transfer of ownership or control of a public enterprise to private hands
+Globalisation=Growing cross-border integration of production, capital and trade
+Disinvestment=Government sells a stake in a public enterprise, possibly retaining control
+Devaluation=Official reduction of a currency’s value under a fixed exchange arrangement
+Depreciation=Market-driven fall in a currency’s external value
+Balance of trade=Value of merchandise exports minus merchandise imports
+Current account=Goods, services, primary income and current transfers in external accounts
+FDI=Cross-border investment intended to create lasting influence in an enterprise
+
+Development and poverty|A country can have rising income and unequal access to schools or health care. Match each measure with the question it answers.|6:78-86 0:507-508 0:517-518|Which measure or body fits?
+Human Development Index=Combines health, education and income dimensions~UNDP uses life expectancy, schooling measures and income per person.
+Multidimensional Poverty Index=Tracks overlapping deprivations in areas such as education, health and living standards
+Lorenz curve=Plots cumulative population shares against cumulative income shares
+Gini coefficient=Numerical measure of inequality, with zero representing perfect equality
+Tendulkar Committee=Indian poverty estimation group whose report appeared in 2009
+Rangarajan Committee=Expert group that submitted a revised poverty methodology in 2014
+Phillips curve=Classic relationship between unemployment and wage or price inflation
+
+Agriculture and food security|Follow grain from farm to ration shop. Price recommendations, procurement, storage and distribution are different tasks.|6:87-90 0:509-511|Which name matches?
+CACP=Commission that recommends minimum support prices
+FCI=Public agency that procures, stores and moves food grains for the central pool
+PDS=Distribution of essential goods through fair price shops
+Green Revolution=Expansion of high-yielding crops, especially wheat and rice, with irrigation and inputs
+Operation Flood=National dairy programme linked to Verghese Kurien and the White Revolution
+Blue Revolution=Growth of fisheries and aquaculture
+Kisan Credit Card=Bank credit facility introduced in 1998 for farmers’ production needs

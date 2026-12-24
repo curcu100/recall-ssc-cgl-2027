@@ -1,0 +1,41 @@
+zelec|ECI · Presidential election rules|https://www.eci.gov.in/faq/1/2
+zdates|61st Amendment · Gazette|https://www.legislative.gov.in/static/uploads/2025/07/749e79d462f9251fbf7d362009c2b4f7.pdf#page=2
+zprof|Supreme Court · Article 139A|https://api.sci.gov.in/jonew/judis/43801.pdf#page=40
+zcart|ECI · Assembly terms and seats|https://www.eci.gov.in/term-of-the-houses
+zupper|India.gov · Legislative Council|https://www.india.gov.in/category/governance-planning/subcategory/governance/details/website-of-legislative-council-uttar-pradesh
+zrad|PIB · Lieutenant Governor of Delhi|https://www.pib.gov.in/PressReleasePage.aspx?PRID=1827733&lang=2&reg=48
+zlawyers|Law Ministry · Law officers|https://legalaffairs.gov.in/sites/default/files/List%20of%20Law%20Officers%20latest%20update%20latest2.pdf#page=1
+zorig|PIB · Election Commissioner|https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1877681&lang=2&reg=48
+zmar2|Solicitor General · Appointment|https://cdnbbsr.s3waas.gov.in/s35065a82a3b4e103b6f33c206062dd768/uploads/2026/11/202611062110484238.pdf#page=35
+znasa|USGS · Radioactive decay|https://www.usgs.gov/observatories/yvo/news/hydrothermal-systems-heated-byradioactivity
+zsky|NCERT · Mineral resources|https://www.ncert.nic.in/textbook/pdf/jess105.pdf#page=9
+zlight|NCERT · Acids and bases|https://ncert.nic.in/textbook/pdf/jesc102.pdf#page=15
+zbm|NCERT · Reactions of silver salts|https://www.ncert.nic.in/pdf/publication/sciencelaboratorymanuals/classXI/chemistry/kelm207.pdf#page=10
+zpm|Ministry of MSME · PMEGP|https://my.msme.gov.in/MyMsme/Reg/COM_PMEGPForm.aspx
+zGH|MNRE · National Green Hydrogen Mission|https://nghm.mnre.gov.in/admin/uploads/16750786341791720230113_NationalGreenH2Mission.pdf#page=5
+zrbi|Reserve Bank · SAARC currency swap|https://www.rbi.org.in/scripts/FS_PressRelease.aspx?fn=2779&prid=58170
+zsafety|NHGRI · Pleiotropy|https://www.genome.gov/Multimedia/Slides/WGT/Lyon.pdf#page=8
+zSundari|Botanical Survey of India · Mangroves|https://bsi.gov.in/uploads/documents/Public_Information/publication/books/miscellaneous/Mangroves%20in%20India%20-%20Identification%20Manual.pdf#page=120
+zvar|NCERT · Markets in India|https://ncert.nic.in/textbook/pdf/lesy104.pdf#page=7
+zart2|Sangeet Natak Akademi · Yamini Krishnamurthy|https://sangeetnatak.gov.in/public/uploads/awardees/docs/1741288185_Yamini%20Krishnamurti.pdf#page=1
+zmovie|Recording Academy · Global Drum Project|https://www.grammy.com/albums/global-drum-project/
+zsports|Olympics · Women’s wrestling|https://www.olympics.com/ioc/news/the-indian-wrestling-club-prepping-stars-for-olympic-success
+zteam|FIBA · Basketball rules|https://assets.fiba.basketball/image/upload/documents-corporate-fiba-official-rules-2024-v10a.pdf#page=29
+zsport2|PIB · Shooting medals|https://www.pib.gov.in/PressReleasePage.aspx?PRID=2038138&lang=2&reg=48
+zstats|ISRO · Landing trial|https://www.isro.gov.in/ISRO_Completes_RLV_Technology_Demonstrations_RLV-LEX3.html
+zno|NASA · Mercury|https://science.nasa.gov/mercury/facts/
+zepic|Classical Tamil Digital Library · Manimekalai|https://library.cict.in/ebooks/manimekalai
+zkannada|NIOS · Kannada writing|https://digital.nios.ac.in/content/223en/CH.06.pdf#page=12
+znovel|Booker Prize · 2022|https://thebookerprizes.com/media-centre/press-releases/the-seven-moons-of-maali-almeida-wins-the-booker-prize-2022
+zetrans|WEF · Energy Transition Index|https://www.weforum.org/publications/fostering-effective-energy-transition-2025/about-the-eti
+zworld|World Bank · LPI|https://lpi.worldbank.org/en/about
+zcgopi|Kerala Tourism · Kerala Natanam|https://www.keralatourism.org/kerala-article/2020/kerala-natanam/975
+zchood|NCERT · Dance traditions|https://ncert.nic.in/textbook/pdf/iemr110.pdf#page=13
+zcchhau|Padma Awards · Honours|https://padmaawards.gov.in/Document/pdf/notifications/PadmaAwards/2020.pdf#page=4
+zcvij|Beijing · India’s boxing quarter-final|https://cuesportsindia.com/myweb/news/2008/n43.htm
+zcuniv|PIB · University Games|https://www.pib.gov.in/PressReleasePage.aspx?PRID=1603918&lang=2&reg=48
+zcSA|ICC · Women’s U19 tournament|https://www.icc-cricket.com/tournaments/icc-women-s-under-19-t20-world-cup-2027/news/south-africa-relishing-u19-women-s-t20wc-2027-challenge
+zcnov|Juggernaut · My Life as a Comrade|https://www.juggernaut.in/products/my-life-as-a-comrade
+zcpwr|INFLIBNET · Rajasekhara|https://ebooks.inflibnet.ac.in/engp11/chapter/rajashekhara-and-indian-poetics/
+zcball|Cambridge University Press · Age of Consent Act|https://www.cambridge.org/core/books/sex-law-and-the-politics-of-age/autoptic-child/B25D441E1B6218F328962D74D517F9E6
+zcquest|Inland Waterways Authority of India|https://iwai.nic.in/

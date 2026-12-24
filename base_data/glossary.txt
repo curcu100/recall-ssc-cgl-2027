@@ -1,0 +1,181 @@
+Constitution|The basic rules of a country. They say who holds power, what that power allows and what protects people against its misuse.
+Constituent Assembly~Assembly|The body that debated and adopted India’s Constitution. Its smaller Drafting Committee prepared the wording for discussion.
+Draft~drafted~drafting|A proposed version of a text. Members can debate and change it before they approve the final version.
+Adoption~adopted|Formal approval of a text. India adopted its Constitution on 26 November 1949. Most provisions came into force on 26 January 1950.
+Article~Articles|A numbered constitutional rule. A Part groups related articles and a Schedule supplies an organised list or further detail.
+Provision~provisions|A particular rule inside a law or agreement. Look for who can do what and under which conditions.
+Amendment~amendments|A formal change to an existing rule. An amendment can add, replace or remove words or entire articles.
+Sovereign~sovereignty|Having final authority to make decisions for the country. India decides its own domestic and foreign policy.
+Republic|A country where the head of state does not inherit the position. India elects its President indirectly.
+Secular~secularism|In India the state has no official religion. It protects freedom of religion subject to constitutional limits.
+Federal~federalism|Power is divided by the Constitution between the Union and the states. For example, defence is a Union subject and police is generally a State subject.
+Preamble|The opening statement describing the source, character and goals of the Constitution.
+Ratification~ratify|Formal approval by a body whose agreement is required. Some amendments also need approval from at least half of the state legislatures.
+Legislature~legislative|The body that debates and passes laws, such as Parliament at Union level.
+Executive|The part of government that puts laws and policies into action. Ministers and government departments are examples.
+Judiciary~judicial|The system of courts that interprets laws and settles legal disputes.
+Bicameral|Having two legislative chambers. Parliament has Lok Sabha and Rajya Sabha. A single chamber is called unicameral.
+Constituency|A geographical area whose voters choose a representative. In a Lok Sabha constituency, the candidate with the most valid votes wins.
+Electoral college|A defined group entitled to vote in an indirect election. The groups electing India’s President and Vice-President differ.
+Franchise~suffrage|The right to vote. Universal adult franchise means adult citizens can vote subject to the law’s qualifications.
+Bill~Bills|A proposed law. Once duly passed and given assent it becomes an Act. Some sections may begin on a later date.
+Assent|Formal approval of a Bill by the President or Governor, as applicable.
+Ordinance|A temporary law made by the President or Governor under specified conditions when the legislature cannot immediately act. It must then go before the legislature.
+Motion~motions|A formal proposal asking a House to discuss a matter or decide a question. A no-confidence motion tests support for the government.
+Quorum|Minimum attendance needed to conduct business. For either House of Parliament the normal rule is one-tenth of its total membership.
+Majority|More than half of the group being counted. A simple majority counts members present and voting. Abstentions are excluded from that count.
+Veto|A power to block or delay a decision. Returning a non-Money Bill for reconsideration is an example of a suspensive veto.
+Impeachment|A constitutional process for charging the President with violating the Constitution. Both Houses have a role.
+Collective responsibility|The ministry stands or falls together. The Union Council of Ministers must retain the confidence of Lok Sabha.
+Prorogation|Ending a session of a House. An adjournment pauses a sitting. Dissolution ends the life of a House such as Lok Sabha.
+Jurisdiction|The matters or geographical area a court can deal with. Original jurisdiction means a matter can begin there directly.
+Appeal~appellate|Asking a higher court to review the decision of a lower court.
+Writ~writs|A formal order from a court. For example, habeas corpus requires the custodian to produce a detained person and justify the detention.
+Judicial review|Courts checking whether a law or government act is consistent with the Constitution.
+Justiciable~enforceable|Capable of enforcement through a court. Fundamental Rights can be enforced directly. Directive Principles guide government policy.
+Statutory|Created or required by a law passed by the legislature. A constitutional body draws its authority directly from the Constitution.
+Ombudsman|A person or body that examines complaints against authorities. Lokpal deals with certain corruption complaints at the Union level.
+Audit~auditor|An independent examination of accounts or performance. For example, it can check whether public money was used for the approved purpose.
+Discretion~discretionary|Limited freedom to choose between lawful options. The decision still has to stay within the permitted rules.
+Cognizable offence|An offence for which the police may arrest without a warrant in accordance with the applicable law.
+BCE~BC|Before the Common Era. Larger BCE numbers are further in the past, so 600 BCE comes before 300 BCE.
+CE~AD|Common Era. The first century CE runs from 1 to 100. The eighteenth century runs from 1701 to 1800.
+Archaeology~archaeologist|Studying the past through physical remains such as pots, tools, buildings and bones.
+Inscription~inscriptions~epigraphy|Words written on durable material such as stone or metal. Epigraphy is the study of inscriptions.
+Edict~edicts|A public order or message from a ruler. Ashoka’s edicts conveyed his policies on rocks and pillars.
+Numismatics|The study of coins and currency. A coin can reveal a ruler, a script, religious symbols and trading links.
+Excavation~excavated|Carefully uncovering buried remains. The order of undisturbed soil layers can help put finds in sequence.
+Dynasty~dynasties|A line of rulers belonging to the same family or ruling house. Several dynasties can rule one empire in succession.
+Contemporary~contemporaries|Living or happening in the same period. A contemporary account was made near the time of the event.
+Chronicle~chronicler|An account of events, often arranged by time. A court chronicler may present the ruler’s point of view.
+Patron~patronage|Someone who supports artists, scholars or institutions with money or protection. This support is called patronage.
+Tribute~tributary state|A payment made by one ruler to acknowledge the authority of a stronger ruler.
+Annexation~annexed|Taking territory and making it part of another state. Indirect control can leave the local ruler in office.
+Regent~regency|Someone governing on behalf of a monarch, often because the monarch is a child.
+Succession|In history, who takes power after a ruler. In ecology, the gradual change of a community over time.
+Sect~sects|A group within a broader tradition whose members share particular beliefs or practices.
+Ascetic~asceticism|A person who gives up comforts and follows a strict way of life for spiritual reasons.
+Monastery~monasteries|A place where monks or nuns live, worship and often study. A Buddhist residence may be called a vihara.
+Relic~relics|An object or physical remain associated with a person or event. Some stupas were built to enshrine relics.
+Monolithic|Made from a single mass of stone. At Ellora, workers cut the Kailasa temple out of the surrounding rock.
+Revenue|Income received by a government or business. In historical questions, land revenue usually means the state’s claim on agricultural production or its value.
+Peasant~peasants~cultivator|Someone who works agricultural land. The person cultivating land and the person legally responsible for its tax may differ.
+Zamindar~zamindars|A landholder or revenue intermediary. Under the Permanent Settlement zamindars had to pay a fixed demand to the Company.
+Ryot~ryots~raiyat|A cultivator. The Ryotwari system assessed revenue directly on individual cultivators.
+Subsidiary Alliance|A ruler accepted a British force and restrictions on foreign relations, and paid for the force in money or territory.
+Nationalism~nationalist|A sense of belonging to a nation and a political movement for its interests or independence.
+Boycott~boycotting|Deliberately refusing to buy, attend or cooperate. Swadeshi encouraged local goods alongside refusal of imported goods.
+Civil disobedience|Openly and peacefully breaking a law considered unjust. Gandhi challenged the salt laws by making salt.
+Satyagraha|Gandhi’s method of resisting injustice through truth and non-violence, including a willingness to endure penalties.
+Communal electorate~separate electorates|An electoral arrangement in which voters of a particular community elect representatives for seats set aside for that community.
+Latitude~parallels|Angular distance north or south of the equator. Lines of latitude run east–west.
+Longitude~meridians|Angular distance east or west of the prime meridian. Earth turns 360° in about 24 hours, so 1° corresponds to 4 minutes of solar time.
+Altitude~elevation|Height above a reference surface, usually mean sea level. A town high in the hills has greater altitude than a coastal town.
+Axis~axial tilt|An imaginary line through Earth’s poles around which Earth turns. Its tilt helps cause seasons as Earth travels around the Sun.
+Orbit~orbiting|A curved path under gravity around another body. The Moon orbits Earth, and Earth orbits the Sun.
+Weathering|Rock breaking down or changing where it lies. Erosion involves removing material.
+Erosion~erode~eroded|Wearing away and removal of material by moving water, wind, ice or gravity.
+Deposition~deposits|Dropping transported material. A river flowing more slowly near its mouth may lay down sand and silt.
+Sediment~sediments|Loose particles such as sand, silt or clay carried by water, wind or ice.
+Alluvium~alluvial|Material deposited by flowing water. Repeated flooding can spread fresh alluvium across a plain.
+River basin~drainage basin~catchment|All land from which water drains to a particular river and its tributaries. A high ridge may divide adjacent basins.
+Tributary~tributaries|A stream that joins a larger river. The Yamuna joins the Ganga. A distributary branches away from the main river.
+Confluence|The place where two streams meet. Bhagirathi and Alaknanda meet at Devprayag.
+Estuary|The tidal mouth of a river where fresh water mixes with seawater. A delta is built from deposited sediment.
+Delta|Land formed by sediment accumulating near a river mouth. A delta often has several branching channels.
+Watershed~water divide|In many Indian school questions, high ground separating two drainage basins. The word can also mean the entire drainage area in other usage.
+Glacier~glaciers|A mass of land ice that moves slowly under its own weight. A glacier may carve a broad U-shaped valley.
+Plateau~plateaus|An extensive raised area with a fairly level top, such as the Deccan Plateau.
+Peninsula~peninsular|Land surrounded by water on three sides, such as southern India. An island has water on all sides.
+Strait~straits|A narrow natural passage connecting two larger water bodies. An isthmus is a narrow strip of land joining larger land areas.
+Monsoon|A seasonal reversal in the prevailing wind pattern. It brings much of India’s annual rain during the southwest monsoon.
+Precipitation|Water falling from clouds as rain, snow, sleet or hail. In chemistry it can also mean a solid forming from a solution.
+Condensation~condenses|Water vapour changing into liquid droplets, as on a cold glass. In the air, this helps form clouds.
+Humidity|The amount of water vapour in air. Relative humidity compares it with the saturation level at that temperature.
+Pressure|Force per unit area. Snowshoes spread weight over a large area and exert less pressure on snow.
+Rain shadow|A dry region on the far side of a mountain. Moist air drops rain while rising on the windward side and warms as it descends.
+Salinity~saline|How much dissolved salt water contains. Evaporation removes water and leaves most of the salt behind.
+Biodiversity|Variety of life at the level of genes, species and ecosystems.
+Habitat|Where an organism lives. Its niche is what it does there and how it uses resources.
+Trophic level~trophic|A step in a feeding chain. A plant occupies the first level and a herbivore eating it occupies the second.
+Biomass|The mass of living material in a place at a given time. As fuel, the term also includes organic waste and plant residues.
+Aerobic~anaerobic|Aerobic processes use oxygen. Anaerobic processes occur without oxygen, as in the formation of biogas.
+Census~enumeration|A count based on collecting information for the whole population. A sample survey studies a smaller selected group.
+Density|Amount per unit of space. Population density uses people per square kilometre. Physical density uses mass per unit volume.
+Per capita|Per person. Divide a total by the population. ₹50 lakh shared evenly among 100 people gives ₹50,000 per person.
+Opportunity cost|Value of the best option you give up. An hour spent revising history may cost an hour of your next best activity.
+Marginal|The change caused by one extra unit. If making 10 items costs ₹90 and 11 costs ₹97, marginal cost is ₹7.
+Elasticity|How strongly one variable responds to another in percentage terms. A 10% price rise causing a 20% fall in quantity demanded gives elasticity magnitude 2.
+GDP~Gross domestic product|Value of final goods and services produced within a country during a period. Counting the bread and its flour separately would count the flour twice.
+GVA~Gross value added|Output value minus the goods and services used up in producing it. Flour costing ₹30 turned into bread worth ₹50 adds ₹20.
+Depreciation|For a machine, the loss of value through wear or ageing. For a currency, a fall in its market exchange value.
+Inflation|A sustained rise in the general price level. The same ₹100 buys less on average. A single vegetable becoming expensive is insufficient evidence.
+Base year~base period|A reference period for comparison. If the index was 100 in the base year and is 125 now, prices in that basket are 25% higher.
+CPI~Consumer Price Index|Tracks changes in the price of a basket bought by consumers. A rise from 120 to 126 is 5%, calculated as 6 divided by 120.
+WPI~Wholesale Price Index|Tracks price changes of goods at the wholesale level. Its Indian basket does not measure retail services.
+Deficit|A shortfall. If spending is ₹110 and receipts excluding borrowing are ₹90, the fiscal deficit is ₹20.
+Fiscal policy~fiscal|Government decisions about taxes, spending and borrowing. Monetary policy deals with money, liquidity and interest rates.
+Monetary policy~monetary|A central bank’s actions to influence interest rates, credit and inflation. India’s MPC decides the policy repo rate.
+Liquidity~liquid assets|How quickly something can be used for payments or converted into cash without much loss. A house is less liquid than a bank deposit.
+RBI~Reserve Bank of India|India’s central bank. It conducts monetary policy, regulates banks and manages the currency system.
+Repo rate~repo|The policy interest rate at which RBI provides short-term funds to banks against eligible securities under a repurchase arrangement.
+Collateral|An asset pledged to secure a loan. A bank can lend against eligible securities because they provide backing.
+Credit|Borrowed purchasing power. When a bank grants a loan, it creates a repayment obligation for the borrower.
+Interest|The price paid for using borrowed money. At 5% simple annual interest, ₹1,000 costs ₹50 in interest for one year.
+Basis point~basis points|One hundredth of a percentage point. A policy rate moving from 6% to 6.25% rises by 25 basis points.
+Bond~bonds|In finance, a borrowing instrument issued by a government or company. In chemistry, a force holding atoms or ions together.
+Equity~shares|Part ownership of a company. A shareholder may receive a dividend. A lender generally earns interest.
+Subsidy~subsidies|Support that lowers a cost for producers or consumers. The government may pay part of the fertiliser price.
+GST~Goods and Services Tax|An indirect tax on supply. Eligible businesses deduct tax already paid on inputs when calculating what they owe on sales.
+Direct tax~indirect tax|Income tax directly taxes income. An indirect tax such as GST is usually collected by a seller through a sale.
+Tariff~customs duty|A tax on goods crossing a customs border, commonly a duty on imports.
+Balance of payments~BoP|The full record of transactions between residents and the rest of the world during a period. The trade balance covers only goods.
+FDI~foreign direct investment|Cross-border investment creating a lasting interest and significant influence in an enterprise. Portfolio investment generally buys financial assets without that influence.
+Poverty line|A threshold used to classify people for a particular measure of poverty. Check the year and method before comparing estimates.
+MSP~minimum support price|A publicly announced support price for specified crops. Actual procurement depends on crop, location and scheme.
+Scalar~vector|A scalar has magnitude only, like speed. A vector also has direction, like a velocity of 10 m/s east.
+Acceleration|Change in velocity per unit time. A speed rising from 2 to 8 m/s in 3 seconds in the same direction gives 2 m/s².
+Momentum|Mass times velocity. A 2 kg object moving east at 3 m/s has momentum 6 kg m/s east.
+Inertia|Resistance to a change of motion. When a bus brakes, a passenger tends to keep moving forward.
+Work~mechanical work|Energy transferred when force moves something. A 5 N force moving an object 2 m along the force does 10 joules of work.
+Power|Rate of doing work or transferring energy. A 60 W device uses 60 joules each second.
+Frequency|Number of cycles per second, measured in hertz. A higher sound frequency generally means a higher pitch.
+Wavelength|Distance between matching points on consecutive waves, for example crest to crest. Wave speed equals frequency times wavelength.
+Refraction|Change in a wave’s direction when it enters another medium at an angle and its speed changes. A stick in water can look bent.
+Voltage~potential difference|Energy transferred per unit charge between two points. One volt equals one joule per coulomb.
+Current~electric current|Rate of flow of electric charge. Two coulombs passing a point in one second give two amperes.
+Resistance|How strongly a component opposes electric current. At a fixed voltage, more resistance means less current.
+Conduction|Heat passing through a substance without bulk motion, like a metal spoon warming in hot tea.
+Convection|Heat carried by movement of liquid or gas. Warmer, less dense fluid can rise while cooler fluid sinks.
+Radiation|Energy travelling as waves or particles. Heat from the Sun reaches Earth through space by electromagnetic radiation.
+Atom~atoms|Smallest unit retaining the chemical identity of an element. It has a nucleus and electrons around it.
+Molecule~molecules|A group of atoms chemically bonded as a distinct unit. A water molecule contains two hydrogen atoms and one oxygen atom.
+Ion~ions|An atom or group with a net charge. Losing electrons makes a positive ion. Gaining them makes a negative ion.
+Isotope~isotopes|Atoms of one element with equal proton counts but different neutron counts. Carbon-12 and carbon-14 are examples.
+Valency|An atom’s combining capacity. In water each hydrogen forms one bond and oxygen forms two.
+Oxidation~reduction|Oxidation loses electrons. Reduction gains them. The two happen together because the lost electrons go somewhere.
+Catalyst~catalysts|A substance that changes a reaction rate and is regenerated overall. Enzymes are biological catalysts.
+pH|A scale related to hydrogen ion concentration. At 25°C pure water is near 7. Each step down represents about ten times the hydrogen ion activity.
+Solute~solvent|In salt water, the salt is the solute that dissolves and water is the solvent that dissolves it. Together they form a solution.
+Polymer~polymers|A very large molecule built from repeating units. A small starting molecule is called a monomer.
+Cell~cells|The basic living unit. A bacterium is one cell. The human body contains many specialised cells.
+Tissue~tissues|A group of cells working together. A number of different tissues work together in an organ such as the heart.
+Gene~genes|A stretch of genetic material carrying information for a functional product. Different versions of a gene are called alleles.
+Chromosome~chromosomes|A packaged structure containing DNA and associated proteins. Human body cells usually contain 23 pairs.
+Diffusion|Net movement of particles from higher to lower concentration, like perfume spreading across a room.
+Osmosis|Net movement of water through a selectively permeable membrane towards lower water potential. A raisin swells in plain water.
+Enzyme~enzymes|A biological catalyst. For example, amylase speeds up the breakdown of starch into smaller sugars.
+Hormone~hormones|A chemical messenger made in one part of the body that affects target cells. Insulin helps regulate blood glucose.
+Endocrine~exocrine|Endocrine glands release hormones into blood. Exocrine glands send products through ducts, like saliva into the mouth.
+Respiration|The cellular process of releasing usable energy from food. Breathing moves air into and out of the lungs.
+Photosynthesis|Using light energy to build sugars from carbon dioxide and water. Green plants release oxygen during the process.
+Pathogen~pathogens|An agent that can cause disease. A vector such as a mosquito may carry the pathogen between hosts.
+Antibody~antibodies|A protein made by immune cells that recognises a particular target, called an antigen.
+Vertebrate~vertebrates|An animal with a backbone. Fish, amphibians, reptiles, birds and mammals are major groups.
+Pollination|Transfer of pollen to a receptive stigma in flowering plants. Fertilisation occurs later when reproductive cells fuse.
+Gharana~gharanas|A school of performance passed from teacher to student, often named after a place. It preserves a distinctive musical or dance style.
+Raga~raag|A melodic framework that guides which notes and phrases a performer uses. Tala gives the repeating rhythmic cycle.
+Folk|A tradition shared and passed on within a community, often connected with work, seasons or celebrations.
+GI tag~geographical indication~GI|A sign identifying goods whose qualities, reputation or characteristics are linked to their geographical origin, such as Darjeeling tea.
+UNESCO|United Nations Educational, Scientific and Cultural Organization. It works on education, science and culture, including protection of World Heritage.
+PSU~CPSE|A PSU is a public sector undertaking. A CPSE is a central public sector enterprise. The Ratna categories relate to certain central enterprises.

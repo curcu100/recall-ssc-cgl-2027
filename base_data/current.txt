@@ -1,0 +1,67 @@
+@2026 updates
+The new base years|A base year gives an index a reference point. In the series released in 2026, GDP, wholesale prices (WPI) and industrial production (IIP) use the financial year 2022–23. Consumer prices (CPI) use the calendar year 2024. Check which series the question names.|6:17-21 @gdp @cpi @wpi @iip|Which base year applies?
+2022–23=New national accounts series released in February 2026
+2011–12=Previous GDP series replaced in 2026
+2024=Consumer Price Index base set to 100 in the new 2026 series
+2012=Previous Consumer Price Index base before the 2026 revision
+
+Union Budget 2026–27|Budget estimates are plans. They can differ from revised estimates and actual spending. The 2026–27 Budget put the fiscal deficit at 4.3% of GDP. Subtract non-debt receipts from total expenditure to estimate the gap in rupees.|@budget|Which 2026–27 Budget estimate fits?
+₹53.5 lakh crore=Total expenditure
+₹36.5 lakh crore=Receipts excluding new debt
+₹28.7 lakh crore=Net tax receipts of the Centre
+₹12.2 lakh crore=Public capital expenditure
+₹17.2 lakh crore=Gross market borrowing
+₹11.7 lakh crore=Net market borrowing through dated securities
+
+Padma Awards 2026|The Republic Day announcement listed 131 awards, including five Padma Vibhushans. Keep the award level and field together when recalling a name.|7:131-133 @padma|Which 2026 awardee fits?
+N. Rajam=Padma Vibhushan for art, violinist listed under Uttar Pradesh
+Dharmendra Singh Deol=Posthumous Padma Vibhushan for art, film actor
+P. Narayanan=Padma Vibhushan for literature and education from Kerala
+Vijay Amritraj=Padma Bhushan for sports, tennis
+Alka Yagnik=Padma Bhushan for art, playback singer from Maharashtra
+Mammootty=Padma Bhushan for art, actor from Kerala
+Uday Kotak=Padma Bhushan for trade and industry from Maharashtra
+
+Men’s T20 World Cup 2026|India beat New Zealand in Ahmedabad by 96 runs. Keep the tournament award separate from the final’s match award.|7:98-101 @icc @icc2|Which player fits the 2026 men’s T20 World Cup clue?
+Sanju Samson=Player of the Tournament and India’s top scorer in the final
+Jasprit Bumrah=Player of the Match in the final with bowling figures of 4 for 15
+Axar Patel=Left-arm spinner who took 3 for 27 in the final
+Abhishek Sharma=Indian opener who hit a half-century in 18 balls in the final
+Ishan Kishan=Left-hander who made 54 off 25 balls in the final
+
+Census 2027 preparations|These are announced plans. Keep them separate from population results. The first phase asks about homes, the second about people. Use Census 2011 only when that year is requested.|5:102-104 @census27 @mascots|Which term matches the 2026 announcements?
+House Listing Operation=First phase collecting data on housing conditions, assets and amenities
+Population Enumeration=Second phase covering individuals and announced to include caste
+Pragati=Female mascot introduced for Census 2027
+Vikas=Male mascot introduced for Census 2027
+
+@Recent heritage
+UNESCO additions in India|A tentative nomination is different from an inscription on the World Heritage List. Remember the two 2023 additions together, then Assam in 2024 and the forts in 2025.|7:62-64 @unesco|Which listed property matches?
+Kakatiya Rudreshwara Temple=Ramappa temple in Telangana, inscribed in 2021
+Santiniketan=Tagore’s West Bengal centre of learning, inscribed in 2023
+Sacred Ensembles of the Hoysalas=Karnataka temples at Belur, Halebidu and Somanathapura, inscribed in 2023
+Moidams=Ahom mound burials of Assam, inscribed in 2024
+Maratha Military Landscapes of India=Network of forts in Maharashtra and Tamil Nadu, inscribed in 2025
+
+@Recent awards, sport and space
+The 2026 Nobel Prizes|Learn the names alongside the field. The Peace Prize is presented in Oslo. Stockholm hosts the other ceremonies, including the separate prize in economic sciences in memory of Alfred Nobel.|@nobel @nobellist @nobelpeace @nobelphysics|Which prize did these 2026 recipients receive?
+Physics=Francis Halzen, for work on cosmic neutrinos using IceCube
+Chemistry=Henri B. Kagan and Kenso Soai, for work on asymmetric synthesis
+Physiology or Medicine=Karl Deisseroth, Peter Hegemann and Georg Nagel, for research on light-sensitive channels and optogenetics
+Literature=Anne Carson, Canadian poet and writer
+Peace=Navi Pillay, South African jurist recognised for her work on international law
+Economic Sciences=Robert E. Hall and Michael Woodford, for linking individual choices to policies that stabilise economies
+
+Asian Games 2026|The Aichi–Nagoya games took place in Japan. The Indian government’s post-Games report put India fourth. Use the sum of the three medal counts to check the total.|7:125-126 @asian|Which number fits India’s 2026 Asian Games record in the post-Games report?
+21=Gold medals~India won both the men’s and women’s hockey titles.
+27=Silver medals~The silver in weightlifting came after a gap of 28 years.
+37=Bronze medals~This was the largest of India’s three medal counts.
+85=Total medals~Add 21, 27 and 37.
+4=India’s position in the medal table
+
+Indian space milestones in 2025|Separate a spacecraft’s job from the vehicle that carried it. GSLV-F15 carried a navigation satellite, while GSLV-F16 carried a radar observatory. The Ax-4 astronaut and the SpaDeX docking demonstration were separate events.|7:156-161 @isro @nisar|Which mission or satellite fits this 2025 milestone?
+SpaDeX=Demonstration that two spacecraft could join in orbit and transfer power~India became the fourth country to demonstrate space docking.
+NVS-02=Navigation satellite launched on the 100th launch mission from Sriharikota
+NISAR=Joint radar satellite with NASA’s L-band and ISRO’s S-band instruments~It observes changes on Earth.
+Axiom-4=Mission that took Shubhanshu Shukla to the International Space Station~He was the first Indian to visit the ISS.
+BlueBird Block-2=Communication satellite launched by India’s LVM3-M6

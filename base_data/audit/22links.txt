@@ -1,0 +1,39 @@
+cash22|RBI · Money stock measures|https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=24071
+shg22|NABARD · Groups and bank linkage|https://www.nabard.org/auth/writereaddata/tender/1207192354SMFI%202018-19.pdf#page=12
+poverty22|PIB · Poverty estimates for 2011–12|https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=97365
+povrg22|PIB · Rangarajan poverty estimates|https://www.pib.gov.in/newsite/printrelease.aspx?lang=2&reg=48&relid=108291
+mpi22|NITI Aayog · National MPI baseline|https://www.niti.gov.in/sites/default/files/2021-11/National_MPI_India-11242021.pdf#page=27
+audit22|CAG · Administrative manual|https://cag.gov.in/uploads/media/Manual-Standing-Orders-Admin-20200726212802-20200727010855.pdf#page=16
+est22|Parliament · Committee on Estimates|https://sansad.in/getFile/LSSCOMMITTEE/Estimates/Introduction/Committee_Introduction.pdf?source=loksabhadocs#page=1
+isc22|PIB · Inter-State Council membership|https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=153075
+apy22|NPS · Atal Pension Yojana FAQ|https://www.npscra.proteantech.in/nsdl/faq/Final_APY_FAQs_English_18.10.2023.pdf#page=1
+abh22|PIB · Health infrastructure mission|https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=155684&id=155684&lang=2&reg=48
+hcl22|Hindustan Copper · Company background|https://www.hindustancopper.com/Content/PDF/HPG.pdf#page=4
+air22|NOAA · Composition of the atmosphere|https://gml.noaa.gov/outreach/lesson_plans/Teacher%20Background%20Information-%20The%20Earth%27s%20Atmosphere.pdf#page=1
+st22|Ministry of Tribal Affairs · Census 2011|https://tribal.nic.in/writereaddata/AnnualReport/ScheduledTribesinIndiaasRevealedinCensus2011.pdf#page=11
+barabar22|UNESCO · Barabar and Nagarjuni|https://whc.unesco.org/en/tentativelists/7065/
+belur22|Belur Math · The mission’s aims|https://vivekananda150.belurmath.org/about-us/about-ramakrishna-math-and-mission/
+pm22|PMO · Former prime ministers|https://www.pmindia.gov.in/en/former-prime-ministers/
+amp22|NCERT · Magnetic effects of current|https://ncert.waala.in/uploads/ncert-class-10/science/chapter-12-magnetic-effects-of-electric-current-1764840707.pdf#page=8
+cern22|CERN · Large Hadron Collider|https://home.cern/science/accelerators/large-hadron-collider/
+pluto22|NASA · Plutonium-238|https://science.nasa.gov/planetary-science/programs/radioisotope-power-systems/about-plutonium-238/
+sg22|RSC · Seaborgium|https://periodic-table.rsc.org/element/106/seaborgium
+bec22|Nobel Prize · Bose–Einstein condensation|https://www.nobelprize.org/uploads/2018/06/advanced-physicsprize2001.pdf#page=1
+darp22|Sangeet Natak Akademi · Mrinalini Sarabhai|https://www.sangeetnatak.gov.in/public/uploads/awardees/docs/1742275965_Mrinalini%20Sarabai1.pdf#page=1
+pad22|Gazette of India · 1992 Padma awards|https://www.padmaawards.gov.in/Document/pdf/notifications/PadmaAwards/1992.pdf#page=6
+band22|Ministry of Tourism · Guru Purnima|https://www.utsav.gov.in/view-event/mudiya-purnimaguru-purnima-fair-2025-1
+kej22|Grammys · Immersive audio in 2023|https://www.grammy.com/awards/categories/best-immersive-audio-album/2023/
+kejold22|Grammys · New age album in 2015|https://www.grammy.com/awards/categories/best-new-age-album/2015/
+bh22|PIB · National Sports Awards 2022|https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1875896&lang=2&reg=48
+bwf22|BWF · Court layout|https://www.badminton.no/contentassets/c0b5fd676d9a4a10bd7a14c673a7bad0/section-4.1---laws-of-badminton---26-april-2025-v5.0-1--1.pdf#page=2
+fih22|FIH · Rules of hockey|https://www.fih.hockey/static-assets/pdf/fih-Rules-of-hockey-2026-final.pdf#page=27
+t2022|ICC · T20 international playing conditions|https://images.icc-cricket.com/image/upload/prd/rz8dfczzfiwa0pwzmcs3.pdf#page=23
+ott22|IOC · Olympic values in Odisha|https://www.olympics.com/ioc/news/olympic-values-education-programme-launched-in-india-with-inaugural-project-in-odisha
+wc22|FIFA · 2018 World Cup|https://www.fifa.com/en/tournaments/mens/worldcup/russia-2018?country=DE&wtw-filter=ALL
+health22|WHO · Sexually transmitted infections|https://www.who.int/en/news-room/fact-sheets/detail/sexually-transmitted-infections-%28stis%29
+ago22|NCI · Agonists|https://www.cancer.gov/publications/dictionaries/cancer-terms/def/agonist
+mark22|IUPAC · Markovnikov’s rule|https://goldbook.iupac.org/terms/view/M03707
+nif22|DIPAM · National Investment Fund|https://www.dipam.gov.in/resources/pdf/induction-material/Sanction%20Strength%2003.03.2021.pdf#page=9
+vay22|Ministry of Civil Aviation · Vayudoot|https://www.civilaviation.gov.in/sites/default/files/migration/Annual%20Report%20-%202009-2010%20-%20English.pdf#page=67
+ant22|India Code · Indian Antarctic Act|https://www.indiacode.nic.in/bitstream/123456789/19581/1/aA2022-13.pdf#page=11
+rkold22|Grammys · New age album in 2022|https://www.grammy.com/awards/categories/best-new-age-album/2022/

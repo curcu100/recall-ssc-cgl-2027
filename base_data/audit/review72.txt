@@ -1,0 +1,72 @@
+0.10 636 fact vr1|Vayudoot began operating in 1981. Its regional links are a different clue from today’s airport schemes.
+0.12 639 fact vr2|Nitin Gupta became CBDT chairman in June 2022. Direct taxes include income tax.
+0.16 637 fact vr3|Kerala’s Poshaka Balyam supplied milk and eggs through anganwadis.
+0.17 637 fact vr4|Rajasthan proposed its camel protection and development policy in the 2022–23 budget.
+0.19 628 error vr5|The paper marks convex. In the standard diagram the maturing side is trans and concave. Convex belongs to the receiving cis side.
+1.1 644 fact vr6|D. Imman won for songs. Prabuddha Banerjee was honoured for background music in the same awards.
+1.15 646 fact vr7|The May 2022 junior shooting competition was in Suhl, Germany.
+1.18 633 error vr8 vrhs|The paper says 1927 and marks HRA. Saunders was killed at Lahore on 17 December 1928 after the reorganisation as HSRA. No option gives that full correction.
+1.20 641 fact vrgar vr9|All three apply in the Bill’s context. Nuclear explosions, non-sterile soil and dumping harmful garbage into the sea are barred. Regulated discharges are a separate clause.
+1.22 634 wording vr10 vrcov|Maize is the marked cereal. Cotton also grows with moderate rainfall, though it needs warmth. Without a clearer temperature or crop-type clue, do not memorise a unique answer.
+2.14 631 fact vr11|India was tenth among eleven in this specific 2021 Asia-Pacific index. The place does not apply to every health index.
+2.18 638 fact vr12 vrb12|All three statements fit the cited provisions. At that salary the pension was ₹2.5 lakh a month. The office limit was ₹1 lakh a year, staff numbered five, and one person could accompany the former President.
+3.20 636 fact vr13|The 1980 industrial policy put the tiny unit investment ceiling at ₹2 lakh. Keep the historical classification with its year.
+3.23 632 fact vrb14|Ricardo’s rent theory influenced British assessment in the Bombay Deccan. Ryotwari describes direct settlement with the cultivator.
+4.3 640 fact vr15|Shashi Prabha Dwivedi and Gurpreet Kaur Deo reached DGP rank together in Punjab. Rank alone does not identify the head of the force.
+4.10 637 fact vr16|Paray Shikshalaya took neighbourhood classes outdoors in West Bengal.
+4.21 639 fact vr17|General Anil Chauhan became the second Chief of Defence Staff on 30 September 2022.
+5.13 637 fact vr18|Chhattisgarh announced Hamar Beti Hamar Maan in September 2022 for girls’ safety.
+5.18 637 fact vr19|Uttar Pradesh reserved a day of Assembly debate for women MLAs in September 2022.
+6.8 628,566 error vr20|The marked description means a bisexual flower. Monoecious usually means separate male and female flowers borne on the same plant. No option gives that definition.
+7.10 633 error vr21|Swadeshi supported home-produced textiles. The 1905 mobilisation came before independence, so the key cannot explain the stated post-1947 timing as written.
+7.14 642,574 wording vr22 vrvk|The marked pair is Kerala and Tamil Nadu. Vishu is especially associated with Kerala. The Tamil New Year is Puthandu. Communities can celebrate across borders, so the state pair is weak evidence.
+7.22 630 wording vr23|The paper picks faster population growth. A drop in total income can also lower the average. Compare both growth rates before choosing a cause.
+9.18 641,578 wording y25cust|The option says 15 days and suggests extension. In ordinary BNSS remand, 15 days is the total police custody allowance, even across several orders. Longer detention periods are a separate issue.
+10.2 643 open vrpet|The key pairs a flat-arched entrance with a pediment. The question gives no church location. Learn the shape above the doorway, and avoid treating that pair as a universal Capuchin feature.
+10.3 642 resolved vrtee vrp24|Haryana’s culture department records the red monsoon insect as a belief about the name. This supports the question’s folklore clue. The celebration also falls on a third lunar day.
+10.20 630,602 wording qahappiness vrpub|The key accepts political freedom and rejects UNDP as publisher. The report actually uses life ratings. Freedom to make life choices and social support help explain differences. Political freedom is an imprecise substitute.
+11.3 641,578 resolved y25drive y25start|The question asks what the enacted section says. Its maximum is ten years and a fine. Section 106(2) was excluded from the 1 July 2024 commencement. The text and the commencement are separate facts.
+11.24 629,588 error vr29 vr291|The marked lactic-acid explanation conflates sudden cramps with later soreness. Lactate production rises during exertion. A cramp can have several contributors and delayed soreness has a different mechanism.
+12.10 644,605 error vr30 vrbook|The marked author Ruth Prawer Jhabvala is right for Heat and Dust. It won in 1975. The 1976 Booker went to David Storey for Saville.
+12.14 632,199 wording vr31 vredu|The paper favours Wood’s Despatch. The earlier 1835 decision on English education is missing. The 1854 plan favoured local languages for primary education and English at higher levels.
+12.16 633 resolved vr32|A government profile explicitly uses Agni of India for Durgawati Devi, also known as Durga Bhabhi. Remember her part in the Lahore escape.
+12.17 634 fact vrura vrc33 vrrabi vrpstats|Only the first statement stands. Black gram can grow in both seasons. Green gram is a minority share. Rabi pulse production did not generally fall across the stated span.
+13.1 635 wording vr34 qacauvery|The marked three states fit the basin. The main river runs through Karnataka and Tamil Nadu. Kerala contributes through tributaries. The full basin also includes Puducherry.
+13.4 645 fact vr35 vrb35|Bengal won six successive Santosh Trophy editions from 1993–94 through 1998–99. Count both end seasons.
+13.8 639 fact vr36 vrb36|Santosh Jha arrived as India’s High Commissioner in Colombo in December 2023 and served in the period asked about.
+13.11 639 fact vr37|A. S. Rajeev’s presidential warrant was dated 9 February 2024. He took the oath as Vigilance Commissioner in March.
+13.17 646 error vr38 vrycup|The venue was Dr Ambedkar Stadium in New Delhi. Reports place the third edition on 21–29 July 2025. The question says fourth edition on 7–16 July.
+13.22 629 maths|One round doubles the existing eight cells. Eight times two gives 16. This is a worked calculation using a rule supplied in the question.
+14.5 644 open vrsh vrpadm|The archive pairs Kathak dancer Shovana Narayan with the Guru Debaprasad honour. A 2013 arts report mentions her among past honorees. That does not independently establish a 2013 presentation.
+14.6 631 fact vr41|Kerala’s MEDISEP covers state employees and pensioners.
+14.18 638,616 wording zdates|The amendment’s short title says 1988. The Gazette records presidential assent on 28 March 1989. Both years were offered and the question does not say which event it wants.
+15.5 631 fact vr43|The national strategy announced in 2022 aimed at a 10% reduction in suicide mortality by 2030. It is a target.
+15.9 647 fact vr44|Faraday isolated benzene from lighting-gas residue in 1825. Kekulé’s ring proposal came in 1865.
+15.13 636 fact vr45|The 2021 figure was 28 cities identified for ring roads in Bharatmala Phase I. Selection is different from completion.
+15.16 645 fact vr46|Dibyendu Barua followed Viswanathan Anand as India’s second chess grandmaster.
+15.19 628 fact vr47|Schwann cells support peripheral nerve fibres. Oligodendrocytes form myelin in the central nervous system.
+15.20 631 wording vr48 vr481|The key gives 300 mg per day. This is a nutrition-labelling Daily Value. The paper’s description of it as a universal recommended intake is misleading.
+16.4 636 fact vr49|The dated ministry figures placed India second globally by road network length.
+16.6 640 fact vr50|Keshav Prasad Maurya was one of Uttar Pradesh’s two Deputy Chief Ministers in July 2023. Brajesh Pathak was the other.
+16.10 638 fact vr51|The Governor normally unfurls the national flag at the main state Republic Day ceremony. For Independence Day the corresponding role usually belongs to the Chief Minister.
+16.15 631 fact vr52|RSBY started operating in April 2008. The earlier 2007 announcement explains why the dates differ.
+16.17 645 fact vr53|Odisha took both overall titles at the first Janjatiya Khel Mahotsav in 2023.
+16.19 641 fact vr54 vrig|The law enabled orders against strikes, lockouts and layoffs in specified essential defence services. This was a temporary measure.
+16.21 639 fact vr55|Amit Khare became an adviser to the Prime Minister in October 2021 after senior education and broadcasting roles.
+16.25 644 fact vr56 vrpad|Carnatic violinist Annavarapu Ramaswamy received the Padma Shri in 2021.
+17.2 643 fact vrb57 vr57|Only the first statement fits. Mathura’s patrons included Kushan rulers as well as local communities. Carvings with trees and yakshis rule out the claim that nature was ignored.
+17.8 646 fact vr58|The Patiala institute was founded in 1961 and renamed for Netaji on 23 January 1973.
+17.11 630 fact vr59 vryo|The assertion on accurate reporting is sound. The reason says reporting is always accurate everywhere. A legal requirement cannot guarantee full registration.
+17.12 644 fact vr60|Only the first pairing is needed to select an option. Gokul Chandra Das is known for the dhak in Bengali folk music.
+17.23 635 wording vrram vrkad|Sarsai Nawar Jheel in Uttar Pradesh matches the sarus crane clue. The Ramsar record describes the largest flock in its region. It does not establish a current all-India population record.
+18.2 629,154 resolved vr62|The PDF page shows PM2.5. The extracted text had lost its subscript. The intended choice is 2.5 micrometres, understood as the approximate upper size, not millimetres.
+18.4 636 fact vr63|Private firms can use facilities and enter more markets. Innovation and market expansion are the supported effects.
+18.5 643 fact vr64|The Quwwat-ul-Islam Mosque in Delhi combines an arched screen with carved architectural elements from earlier Hindu and Jain temples.
+18.6 635 fact vrb65|Indian Ocean shipping lanes connect major trade routes between Asia, Africa and the oil-producing Gulf region.
+18.9 645 fact vr66|Vijayawada hosted the first national Kho-Kho championship in 1959.
+18.10 642 fact vr67|Deo Surya Mandir Mela is associated with the Sun Temple at Deo in Bihar.
+18.11 632 error zcball vr68|The 1891 Act changed the age of sexual consent from 10 to 12. The marked marriage-age answer describes another issue. None of the choices states the actual change.
+18.12 639 fact vr69|S. Jaishankar took office as External Affairs Minister in May 2019.
+18.14 635 error vr70|Both statements are wrong as written. The body is the Inland Waterways Authority of India. Domestic goods and people use the routes too. The key overlooks the misnamed body.
+18.22 643 fact vrb71|In the standard plan the vahana faces the shrine from in front of the sanctum. It may be in its own pavilion.
+18.25 629 maths|Convert two hours to 120 minutes first. At 18 breaths per minute the total is 18 × 120, or 2,160 breaths.

@@ -1,0 +1,255 @@
+"""Build script for Recall · SSC CGL 2027 — AMOLED Dark PWA (OnePlus Nord 5)."""
+import hashlib
+import json
+import re
+import shutil
+import sys
+import zipfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+SRC_ORIG = ROOT / 'base_data'
+SRC = ROOT / 'src'
+CACHE = ROOT / 'cache'
+DIST = ROOT / 'dist'
+DEEP = ROOT / 'deep_notes'
+
+sys.path.insert(0, str(SRC_ORIG))
+from expand_lists import extend  # noqa: E402
+from assess import audit  # noqa: E402
+
+def read(path: Path) -> str:
+    return path.read_text(encoding='utf-8-sig')
+
+def pack(data) -> str:
+    return json.dumps(data, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c')
+
+def patch_books_idempotent(books, links):
+    # Apply the two unpatched 61st Amendment corrections found in before-verification.zip
+    repls = [
+        (4, '18', '61st Amendment, 1989)', '61st Amendment Act, 1988, in force from 28 March 1989)'),
+        (4, '33', '61st Constitutional Amendment, 1989: Multi-member system, voting age 18 years',
+         'The 61st Amendment Act, 1988 reduced the voting age to 18 from 28 March 1989. It did not create a multi-member Election Commission.'),
+    ]
+    patched = 0
+    for b, p, old, new in repls:
+        s = books[b]['pages'][p]
+        if old in s:
+            books[b]['pages'][p] = s.replace(old, new, 1)
+            patched += 1
+    print(f'Patched unapplied book errata: {patched}')
+    return books
+
+def build_course_data():
+    books = json.loads((CACHE / 'books.json').read_text(encoding='utf-8'))
+    gnames = json.loads((CACHE / 'guide_names.json').read_text(encoding='utf-8'))
+
+    links = dict(l.split('|', 1) for l in read(SRC_ORIG / 'links.txt').splitlines() if l)
+    for file in sorted((SRC_ORIG / 'audit').glob('*links.txt')):
+        for s in read(file).splitlines():
+            if not s.strip():
+                continue
+            k, t, u = s.split('|')
+            assert k not in links and u.startswith('http') and t, s
+            links[k] = t + '|' + u
+
+    patch_books_idempotent(books, links)
+
+    lessons = []
+    subjects = []
+    for i, (file, name) in enumerate(zip(
+        'polity history geo econ science static env current'.split(),
+        ['Indian Polity', 'History', 'Geography', 'Economics', 'General Science', 'Static GK', 'Environment', 'Current Affairs']
+    )):
+        subjects.append(name)
+        group = ''
+        for chunk in re.split(r'\n\s*\n', read(SRC_ORIG / f'{file}.txt').strip()):
+            lines = chunk.strip().splitlines()
+            if lines[0].startswith('@'):
+                group = lines.pop(0)[1:]
+            title, intro, refs, ask = lines.pop(0).split('|')
+            assert group and len(lines) >= 4, title
+            facts = []
+            for line in lines:
+                a, clue = line.split('=', 1)
+                q, _, why = clue.partition('~')
+                assert q and a and a not in [r[0] for r in facts] and q not in [r[1] for r in facts], line
+                facts.append([a, q, why])
+            lessons.append(dict(s=i, g=group, t=title, intro=intro, r=refs, q=ask, f=facts))
+
+    # Expand units/*.txt
+    assert len(lessons) == 166
+    keys = {str(i): i for i in range(166)}
+    for i, l in enumerate(lessons):
+        l['after'] = i
+    for path in sorted((SRC_ORIG / 'units').glob('*.txt')):
+        lines = [s.strip() for s in read(path).splitlines() if s.strip()]
+        assert len(lines) % 2 == 0, path
+        for h, r in zip(lines[::2], lines[1::2]):
+            meta, title, intro, ask = h.split('|')
+            a, key, refs = meta.split(' ', 2)
+            given, _, ask = ask.rpartition('~')
+            assert ask.strip() and ask.endswith('?'), key
+            anchor = int(a)
+            f = []
+            for row in r.split('|'):
+                ans, descr = row.split('=', 1)
+                clue, _, why = descr.partition('~')
+                f.append([ans, clue, why])
+            assert len(f) >= 4, key
+            keys[key] = len(lessons)
+            lessons.append(dict(s=lessons[anchor]['s'], g=lessons[anchor]['g'], t=title, intro=intro, r=refs, q=ask, f=f, given=given, after=anchor))
+
+    # Rebuild guide from chapters.txt + guide_names.json
+    clines = [s.strip() for s in read(SRC_ORIG / 'chapters.txt').splitlines() if s.strip() and not s.startswith('#')]
+    guide = []
+    for line, (b, part, titles) in zip(clines, gnames):
+        assigns = line.split()
+        assert len(assigns) == len(titles), (part, len(assigns), len(titles))
+        guide.append([b, part, [[t, [keys[k] for k in ref.split(',')]] for t, ref in zip(titles, assigns)]])
+
+    extend(lessons, guide, books, links)
+
+    # Apply 107th Amendment edits to frozen lessons 12, 215, 227, 430 (matches assess.py exactly)
+    def edit(i, old, new, key):
+        raw = json.dumps(lessons[i], ensure_ascii=False)
+        assert old in raw, (i, old)
+        lessons[i] = json.loads(raw.replace(old, new, 1))
+        lessons[i]['r'] += ' @' + key
+    for i in (12, 215):
+        edit(i, 'Delhi and Puducherry', 'Delhi, Puducherry and Jammu and Kashmir', 'act107')
+    edit(227,
+         'The women’s reservation amendment provides for implementation after the specified census and delimitation steps.',
+         'The 106th Amendment introduced women’s reservation. Under the 107th it takes effect after the first delimitation following that amendment.',
+         'act107')
+    assert lessons[430]['f'][2][0] == '550'
+    lessons[430]['f'][2] = [
+        '850',
+        'Maximum elected strength of Lok Sabha under Article 81 after the 107th Amendment',
+        '815 for states plus 35 for Union territories. The ceiling was 550 before 12 December 2026. Read the exam date carefully.'
+    ]
+    lessons[430]['r'] += ' @act107 @start107'
+
+    # Corrected page links mapping (matches assess.py return dict)
+    corrected = {
+        '0/28': ['darp22'], '0/33': ['kej22'], '0/91': ['bwf22'], '0/302': ['zcball'],
+        '0/335': ['constitution26'], '0/340': ['pAccession'], '0/347': ['act107'],
+        '0/352': ['act107'], '0/358': ['act107'], '0/383': ['act107', 'start107'],
+        '0/385': ['pRTI'], '0/393': ['constitution26'], '0/593': ['vr291'], '0/668': ['vr20'],
+        '4/18': ['act107', 'zdates'], '4/26': ['act107'], '4/33': ['zdates'], '4/38': ['act107', 'start107']
+    }
+
+    checks = audit(lessons, links)
+    glossary = [s.split('|') for s in read(SRC_ORIG / 'glossary.txt').splitlines() if s.strip()]
+    examples = {}
+    for s in read(SRC_ORIG / 'examples.txt').splitlines():
+        if not s:
+            continue
+        i, q, a = s.split('|')
+        examples[i] = [q, a]
+
+    # Verify exact SHA-256 snapshots BEFORE appending new subject-PDF lessons!
+    for n, expected in json.loads((SRC_ORIG / 'audit' / 'snapshots.json').read_text()):
+        items = [lessons[:n], {k: v for k, v in examples.items() if int(k) < n}]
+        raw = json.dumps(items, sort_keys=True, ensure_ascii=False, separators=(',', ':')).encode()
+        got = hashlib.sha256(raw).hexdigest()
+        assert got == expected, f'Snapshot {n} mismatch!'
+        print(f'Verified snapshot {n}: OK')
+
+    # Verify fresh shift counts
+    for i, expected in enumerate([6, 5, 4, 13, 6, 12], 19):
+        assert sum(bool(q[1]) for q in checks[i]['rows']) == expected
+    print('Verified all 6 unseen shift scores: OK')
+
+    # Append subject-PDF active-recall lessons cleanly in stable ID order (661+)
+    pack_order = ['polity', 'economics']
+    order_key = lambda p: (
+        pack_order.index(p.name.replace('_extra_lessons.json', '').replace('.json', ''))
+        if p.name.replace('_extra_lessons.json', '').replace('.json', '') in pack_order
+        else len(pack_order),
+        p.name
+    )
+    for ep in sorted(DEEP.glob('*_extra_lessons.json'), key=order_key):
+        extras = json.loads(ep.read_text(encoding='utf-8'))
+        for ex in extras:
+            assert len(ex['f']) >= 4 and ex['q'].endswith('?'), ex['t']
+            lessons.append(ex)
+        print(f'Appended {len(extras)} extra lessons from {ep.name}')
+
+    # Load all modular Deep Notes JSON packs in stable order
+    deep_notes = {}
+    for p in sorted(DEEP.glob('*.json'), key=order_key):
+        if p.name.endswith('_extra_lessons.json'):
+            continue
+        d = json.loads(p.read_text(encoding='utf-8'))
+        deep_notes[d['id']] = d
+        print(f'Loaded Deep Notes pack: {d["id"]} ({len(d["chapters"])} chapters)')
+
+    return subjects, lessons, links, guide, glossary, corrected, checks, examples, books, deep_notes
+
+def build_pwa():
+    subjects, lessons, links, guide, glossary, corrected, checks, examples, books, deep_notes = build_course_data()
+
+    if DIST.exists():
+        shutil.rmtree(DIST)
+
+    (DIST / 'data').mkdir(parents=True, exist_ok=True)
+    (DIST / 'icons').mkdir(parents=True, exist_ok=True)
+
+    # Copy PWA shell & scripts
+    for name in ['index.html', 'styles.css', 'art.js', 'guide.js', 'path.js', 'papers.js', 'notes.js', 'app.js', 'manifest.webmanifest', 'sw.js']:
+        shutil.copy2(SRC / name, DIST / name)
+    for ic in (SRC / 'icons').iterdir():
+        if ic.is_file():
+            shutil.copy2(ic, DIST / 'icons' / ic.name)
+    (DIST / '.nojekyll').write_text('', encoding='utf-8')
+
+    # Write split JS data bundles
+    core_js = (
+        f'const subjects={pack(subjects)},lessons={pack(lessons)},links={pack(links)},'
+        f'guide={pack(guide)},glossary={pack(glossary)},corrected={pack(corrected)},'
+        f'checks={pack(checks)},examples={pack(examples)},deepNotes={pack(deep_notes)};\n'
+    )
+    books_js = f'window.RECALL_BOOKS={pack(books)};\n'
+    (DIST / 'data' / 'core.js').write_text(core_js, encoding='utf-8')
+    (DIST / 'data' / 'books.js').write_text(books_js, encoding='utf-8')
+
+    print(f'PWA data/core.js: {len(core_js)/1024:.1f} KB')
+    print(f'PWA data/books.js: {len(books_js)/1024:.1f} KB')
+    print(f'Lessons: {len(lessons)} | Recall facts: {sum(len(l["f"]) for l in lessons)} | Books pages: {sum(len(b["pages"]) for b in books)}')
+
+    # Also build standalone single-file HTML fallback!
+    html = read(SRC / 'index.html')
+    inline_css = f'<style>\n{read(SRC / "styles.css")}\n</style>'
+    html = html.replace('<link rel="stylesheet" href="./styles.css">', inline_css)
+    # Remove manifest/external links that would 404 from file://
+    html = re.sub(r'<link rel="manifest"[^>]*>\n?', '', html)
+    inline_scripts = (
+        '<script>\n"use strict";\n'
+        + core_js
+        + books_js
+        + read(SRC / 'art.js') + '\n'
+        + read(SRC / 'guide.js') + '\n'
+        + read(SRC / 'path.js') + '\n'
+        + read(SRC / 'papers.js') + '\n'
+        + read(SRC / 'notes.js') + '\n'
+        + read(SRC / 'app.js') + '\n</script>'
+    )
+    script_block_re = re.compile(r'<script src="\./data/core\.js"></script>.*?<script src="\./app\.js"></script>', re.S)
+    html = script_block_re.sub(lambda _: inline_scripts, html)
+    standalone = ROOT / 'Recall-SSC-CGL-2027-AMOLED.html'
+    standalone.write_text(html, encoding='utf-8')
+    print(f'Standalone HTML: {standalone.stat().st_size/1024:.1f} KB')
+
+def pack_zip():
+    zpath = ROOT / 'Recall-PWA-Nord5.zip'
+    with zipfile.ZipFile(zpath, 'w', compression=zipfile.ZIP_DEFLATED, compresslevel=6) as z:
+        for f in sorted(DIST.rglob('*')):
+            if f.is_file():
+                z.write(f, f.relative_to(DIST))
+    print(f'Zipped PWA: {zpath} ({zpath.stat().st_size/1024:.1f} KB)')
+
+if __name__ == '__main__':
+    build_pwa()
+    if '--zip' in sys.argv:
+        pack_zip()

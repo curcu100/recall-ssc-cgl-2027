@@ -1,0 +1,62 @@
+y25tax|Legislative Department · Tax sharing and GST|https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=186
+y25law|Legislative Department · Union lawmaking powers|https://www.legislative.gov.in/static/uploads/2025/07/76b9f1c47176fc65accc160f19c982b7.pdf#page=178
+y25om|Legislative Department · 43rd Amendment|https://www.legislative.gov.in/static/uploads/2025/07/92ab0775a464da9f13fa816c402823f8.pdf#page=2
+y25vp|Vice-President’s office · Swearing in|https://vicepresidentofindia.nic.in/about-department/profile-of-president-of-india/
+y25votec|ECI · Vice-presidential election|https://www.eci.gov.in/eci-backend/public/api/download?url=LMAhAK6sOPBp%2FNFF0iRfXbEB1EVSLT41NNLRjYNJJP1KivrUxbfqkDatmHy12e%2FzIC5IR1A3V88Anuk8RlyPGe5wAx9KElz%2FMrntZbUSdw5U7CT4RufW5GdjJTZLaanPhyiHHcRTVH1vrlRp0EJdTg%3D%3D#page=1
+y25cust|India Code · BNSS section 187|https://www.indiacode.nic.in/bitstream/123456789/21180/1/bharatiya_nagarik_suraksha_sanhita%2C_2023_1723877824_66c049c04ad7c_%281%29.pdf#page=73
+y25drive|India Code · BNS section 106|https://www.indiacode.nic.in/bitstream/123456789/20062/1/a2023-45.pdf#page=45
+y25start|Home Ministry · Commencement dates|https://www.pib.gov.in/PressReleasePage.aspx?PRID=2082757&lang=2&reg=48
+y25river|Jal Shakti · Mahakali Treaty|https://www.jalshakti-dowr.gov.in/static/uploads/2024/05/fc00cd887135cf39b2005ccf1539e0e5.pdf#page=106
+y25ganga|UN · 1996 Ganges treaty|https://digitallibrary.un.org/record/231765/files/A_51_806-EN.pdf#page=2
+y25route|PIB · India and the north–south corridor|https://www.pib.gov.in/PressReleasePage.aspx?PRID=1846716&lang=2&reg=48
+y25reserve|External Affairs · BRICS at Fortaleza|https://www.mea.gov.in/Images/attach/lu5181_05_04_2017_en.pdf#page=1
+y25speech|PM India · BRICS in Rio|https://www.pmindia.gov.in/en/news_updates/pms-statement-during-the-brics-session-on-environment-cop-30-and-global-health/?comment=disable&tag_term=pmspeech
+y25ties|Commerce Ministry · Export infrastructure|https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1907322&lang=2&reg=3
+y25udan|PIB · Regional aviation|https://www.pib.gov.in/FactsheetDetails.aspx?Id=151125&lang=2&reg=3
+y25pension|PIB · Farmer pensions|https://www.pib.gov.in/PressReleasePage.aspx?PRID=2152564&lang=2&reg=48
+y25gyan|Culture Ministry · Gyan Bharatam|https://www.pib.gov.in/PressReleasePage.aspx?PRID=2293807&lang=1&reg=3
+y25tree|Education Ministry · Tree planting|https://www.pib.gov.in/PressReleasePage.aspx?PRID=2133860&lang=2&reg=48
+y25school|Lok Sabha · Khelo India schools|https://sansad.in/getFile/loksabhaquestions/annex/172/AU4022.pdf?source=pqals#page=1
+y25hd|UNDP · Human development|https://hdr.undp.org/data-center/human-development-index
+y25happy|World Happiness Report · 2025|https://www.worldhappiness.report/ed/2025/
+y25city|Oxford Economics · Global Cities Index 2025|https://www.oxfordeconomics.com/resource/oxford-economics-global-cities-index-reveals-the-top-performing-cities-in-2025/
+y25fert|PIB · Sindri fertiliser plant|https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2010566&lang=2&reg=48
+y25alu|Indian Bureau of Mines · Production by state|https://ibm.gov.in/writereaddata/files/1734335648675fdca0b79dcBrief_summary_of_Minerals_Dec_24.pdf#page=1
+y25goods|IGNOU · Import policy|https://egyankosh.ac.in/bitstream/123456789/81327/1/Unit-3.pdf#page=2
+y25slide|USGS · Rotational landslides|https://pubs.usgs.gov/circ/1325/pdf/C1325_508.pdf#page=26
+y25dugong|Environment Ministry · Wildlife protection|https://www.pib.gov.in/PressReleasePage.aspx?PRID=1843396&lang=2&reg=48
+y25mars|Space Department · NGLV target|https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2329355&lang=2&reg=48
+y25gen|NASA · Generative design|https://etd.gsfc.nasa.gov/capabilities/capabilities-listing/generative-design/
+y25hole|NASA · Black holes|https://science.nasa.gov/universe/black-holes/anatomy/
+y25puls|NASA · Pulsars|https://imagine.gsfc.nasa.gov/educators/lessons/time/pulsars.html
+y25sky|NASA · SPHEREx|https://www.jpl.nasa.gov/press-kits/spherex/
+y25hanle|DAE · MACE at Hanle|https://www.pib.gov.in/PressReleasePage.aspx?PRID=2063169&lang=2&reg=48
+y25jump|World Athletics · Long jump|https://www.worldathletics.org/en/disciplines/jumps/long-jump
+y25vault|World Athletics · Pole vault|https://worldathletics.org/disciplines/throws/pole-vault
+y25basket|FIBA · Rules of basketball|https://www.fiba.basketball/documents/official-basketball-rules/current.pdf#page=17
+y25aman|PIB · Aman Sehrawat|https://www.pib.gov.in/FeaturesDeatils.aspx?ModuleId+=+2&NoteId=153305&lang=1&reg=3
+y25mary|NDTV · President’s Cup 2019|https://sports.ndtv.com/boxing/mary-kom-clinches-gold-medal-in-23rd-presidents-cup-2076590
+y25bwf|Badminton Association of India · India Open|https://www.badmintonindia.org/download/news/Tender%20Notice%20%281%29.pdf#page=1
+y25hock|FIH · Junior World Cup 2025|https://www.fih.hockey/static-assets/pdf/media_kit_fih_hockey_mens_junior_world_cup_tamil_nadu_2025.pdf#page=3
+y25cwg|Commonwealth Sport · Glasgow|https://amdavad2030.commonwealthsport.com/news/4408751/glasgow-2026-welcomes-amdavad-india-as-host-of-centenary-commonwealth-games
+y25tomb|UNESCO · Humayun’s Tomb|https://whc.unesco.org/en/list/232
+y25perini|Telangana Tourism · Perini|https://www.tourism.telangana.gov.in/page/arts-crafts
+y25hafiz|Sangeet Natak Akademi · Regional performance|https://sangeetnatak.gov.in/public/sections/ICH
+y25bard|PM India · Bhupen Hazarika|https://www.pmindia.gov.in/en/news_updates/pm-to-participate-in-closing-ceremony-of-birth-centenary-celebrations-of-bharat-ratna-dr-bhupen-hazarika-on-29-november/
+y25song|IGNOU · Carnatic music|https://egyankosh.ac.in/bitstream/123456789/47418/1/Unit-2.pdf#page=7
+y25jati|IGNOU · Early melodic forms|https://egyankosh.ac.in/bitstream/123456789/47373/1/Unit-3.pdf#page=2
+y25burnt|Booker Prizes · Burnt Sugar|https://thebookerprizes.com/the-booker-library/books/burnt-sugar
+y25james|Pulitzer · Fiction awards|https://www.pulitzer.org/prize-winners-by-category/219
+y25kaka|Penguin India · Kakababu|https://www.penguin.co.in/book_author/rimi/
+y25gupta|IGNCA · Court titles|https://ignca.gov.in/Asi_data/63227.pdf#page=89
+y25maurya|Andhra Pradesh · Mauryan administration|https://swreis.ap.gov.in/Jr.%20History%20-%20Minimum%20Study%20Material.pdf#page=3
+y25east|Tamil Nadu · Regulating Act|https://www.textbookcorp.tn.gov.in/Books/12/Std12-Hist-EM.pdf#page=12
+y25alliance|Tamil Nadu · Subsidiary Alliance|https://www.textbookcorp.tn.gov.in/Books/12/Std12-Hist-EM.pdf#page=25
+y25fall|USGS · Types of slope movement|https://www.usgs.gov/programs/landslide-hazards/what-a-landslide
+y25seagrass|Wildlife Institute of India · Dugongs|https://www.wii.gov.in/uploads/media/pdf/documents/RR_Milestones_of_Recovery_of_Dugongs_and_their_habitats_in_India.pdf#page=9
+y25exercise|Cleveland Clinic · Lactate and soreness|https://my.clevelandclinic.org/health/body/24521-lactic-acid
+y25grav|Physics Classroom · Surface gravity|https://www.physicsclassroom.com/getattachment/Physics-Video-Tutorial/Circular-Motion-and-Gravitation/Value-of-g/Lecture-Notes/LessonNotes.pdf?lang=en-US#page=1
+y25arch|Culture Ministry · Humayun’s Tomb|https://culture.gov.in/humayuns-tomb-delhi
+y25revival|Telangana SCERT · Perini revival|https://scert.telangana.gov.in/pdf/publication/ebooks/6%20english%202024-25.pdf#page=30
+y25age|Onmanorama · Paris Olympic wrestling record|https://www.onmanorama.com/sports/other-sports/2024/08/09/paris-2024-olympics-indian-wrestler-aman-sehrawat-wins-bronze.html
+y25novel|Booker Prizes · Tomb of Sand|https://thebookerprizes.com/the-booker-library/books/tomb-of-sand

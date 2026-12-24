@@ -1,0 +1,53 @@
+ssc|SSC · CGL 2026 notice and syllabus|https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf#page=25
+notice|SSC · Latest notices|https://ssc.gov.in/
+pib|Press Information Bureau · Updates|https://www.pib.gov.in/
+assembly|Constituent Assembly debates|https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/New-constituent_assembly_debates.html
+constitution|Legislative Department · Constitution of India|https://www.legislative.gov.in/static/uploads/2025/07/ca7ce5c746fa7480804bbdeb6cb704f0.pdf
+laws|Home Affairs · Criminal law changes|https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=2039055&lang=2&reg=48
+gdp|MoSPI · Revised GDP series|https://www.pib.gov.in/PressReleasePage.aspx?PRID=2233518&lang=2&reg=48
+cpi|MoSPI · CPI base change|https://www.pib.gov.in/PressReleasePage.aspx?PRID=2291051&lang=1&reg=1
+budget|Finance Ministry · Budget highlights|https://www.pib.gov.in/PressReleasePage.aspx?PRID=2221455&lang=1&reg=3
+census|Census 2011 · State data|https://statistics.py.gov.in/state-wise-population
+census27|Home Affairs · Census 2027 phases|https://www.pib.gov.in/PressReleasePage.aspx?PRID=2223099&lang=1&reg=6
+mascots|Home Affairs · Census mascots|https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=2235470&lang=2&reg=48
+padma|Home Affairs · Padma Awards 2026|https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2218547&lang=1&reg=3
+icc|ICC · Men’s 2026 T20 final|https://www.icc-cricket.com/tournaments/mens-t20-world-cup-2026/news/live-india-new-zealand-chase-world-cup-glory?appview=true
+icc2|ICC · Player of the Tournament|https://www.icc-cricket.com/tournaments/mens-t20-world-cup-2026/news/sanju-samson-adjudged-t20-world-cup-player-of-the-tournament
+dholavira|UNESCO · Dholavira|https://whc.unesco.org/en/list/1645
+unesco|UNESCO · India’s inscriptions|https://whc.unesco.org/en/statesparties/in/
+literacy|MoSPI · Census literacy table 3.1|https://www.mospi.gov.in/sites/default/files/reports_and_publication/statistical_publication/social_statistics/WM16Chapter3.pdf#page=5
+early|Census · 2011 provisional release|https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=71383
+wpi|Commerce Ministry · Wholesale prices|https://www.pib.gov.in/PressReleasePage.aspx?PRID=2272872&lang=1&reg=3
+iip|MoSPI · Industrial production series|https://www.pib.gov.in/PressReleasePage.aspx?PRID=2267531&lang=1&reg=3
+nobel|Nobel Prize · Laureate database|https://data.nobelprize.org/
+nobellist|DW · 2026 prize recipients|https://amp.dw.com/en/2026-nobel-prize-winners/a-79568630
+nobelpeace|Norwegian Nobel Committee · 2026|https://www.nobelpeaceprize.org/articles/announcement-of-the-nobel-peace-prize-2026
+nobelphysics|Royal Swedish Academy · Physics 2026|https://www.kva.se/en/news/the-nobel-prize-in-physics-2026/
+asian|PIB · Indian Asian Games contingent|https://www.pib.gov.in/PressReleasePage.aspx?PRID=2323214&lang=2&reg=3
+isro|ISRO · Space achievements in 2025|https://www.isro.gov.in/Achievements_Department_of_Space_2025.html
+nisar|ISRO · NISAR mission|https://www.isro.gov.in/ISRO_EN/Mission_GSLVF16_NISAR_Home.html
+bns|NCRB · Bharatiya Nyaya Sanhita|https://www.ncrb.mha.gov.in/uploads/SankalanPortal/ChaptersBNS.html
+bnss|NCRB · Criminal procedure|https://www.ncrb.mha.gov.in/uploads/SankalanPortal/ChaptersBNSS.html
+bsa|NCRB · Law of evidence|https://www.ncrb.mha.gov.in/uploads/SankalanPortal/ChaptersBSA.html
+rural|Rural Development Ministry · 1 July 2026|https://www.pib.gov.in/PressReleasePage.aspx?PRID=2279995&lang=1&reg=48
+
+ratnas|Department of Public Enterprises · Survey 2024–25, Appendix IX|https://www.dpe.gov.in/static/uploads/2025/12/59f1e4e0304212412539aa93f4a91056.pdf#page=409
+games|Sports Ministry · National game clarification|https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=3&relid=90573
+constitution26|Legislative Department · Constitution of India, 20 May 2026|https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=101
+accounts|Reserve Bank of India · Reporting codes for bank accounts|https://www.rbi.org.in/upload/notification/pdfs/52219.pdf
+defect|Lok Sabha Secretariat · Grounds for defection|https://sansad.in/uploads/Chapter5_bcef32a522_57941e8421.pdf#page=1
+tarapore|RBI · Capital account convertibility committee|https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=18545
+living|UNESCO · India’s living traditions|https://ich.unesco.org/en/state/india-IN?cp=IN&info=&topic=en-state
+puppet|Centre for Cultural Resources and Training · Puppetry|https://ccrtindia.gov.in/wp-content/uploads/2020/09/Pub_AOP1.pdf
+booker25|Booker Prize · 2025|https://thebookerprizes.com/the-booker-library/prize-years/2025
+booker26|International Booker · 2026|https://thebookerprizes.com/media-centre/press-releases/taiwan-travelogue-by-yang-shuang-zi-translated-by-lin-king-wins-the
+para24|International Paralympic Committee · Paris 2024|https://www.paralympic.org/paris-2024/feature/incredible-indian-athletes-make-their-mark-paris
+para16|International Paralympic Committee · India|https://www.paralympic.org/rio-2016/india
+nationalgames|Ministry of Youth Affairs and Sports · 38th National Games|https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2103368&lang=1&reg=46
+jalan|Reserve Bank of India · Economic capital committee|https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=45826
+bnss2|India Code · BNSS definitions, section 2|https://www.indiacode.nic.in/bitstream/123456789/21180/1/bharatiya_nagarik_suraksha_sanhita%2C_2023_1723877824_66c049c04ad7c_%281%29.pdf#page=16
+statebills|India Code · Articles 197 and 198|https://www.indiacode.nic.in/bitstream/123456789/16124/1/the_constitution_of_india.pdf#page=78
+judges|Department of Justice · Judicial appointments|https://www.doj.gov.in/static/uploads/2025/11/9a776a9763ffa708ce08ec44b06736ff.pdf#page=63
+hockey|Olympics · Dhyan Chand and India’s hockey golds|https://www.olympics.com/ioc/news/when-national-sports-day-celebrated-india-awards-dhyan-chand-birth-anniversary
+bop|International Monetary Fund · Secondary income and transfers|https://www.imf.org/external/pubs/ft/bop/2007/pdf/bpm6.pdf?lang=en#page=226
+drdo|DRDO · Akash|https://drdo.gov.in/drdo/en/offerings/products/akash
