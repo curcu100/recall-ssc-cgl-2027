@@ -12,9 +12,10 @@ Every push to `main` (source branch) runs GitHub Actions (`.github/workflows/dep
 - `deep_notes/` — Integrated subject-PDF Master Notes packs + active-recall extra lessons:
   - `polity.json` (23 lectures, 169 cleaned pages) + `polity_extra_lessons.json` (10 lessons, IDs `661–670`, `s=0`)
   - `economics.json` (14 lectures, 121 cleaned pages) + `economics_extra_lessons.json` (8 lessons, IDs `671–678`, `s=3`)
+  - `ancient_history.json` (12 lectures, 95 cleaned pages) + `ancient_history_extra_lessons.json` (10 lessons, IDs `679–688`, `s=1`)
 - `base_data/` — Original verified course text files, `audit/` unseen shift checks, `snapshots.json`, `expand_lists.py`, and `assess.py`. **Do not reorder or edit frozen lessons `0..660`.**
 - `cache/` — `books.json` (8 reference books, 1,195 pages) and `guide_names.json` (18 parts, 425 entries).
-- `scripts/` — Reference PDF compilers (`build_polity_notes.py`, `build_economics_notes.py`) showing watermark stripping, paragraph merging, inline errata patching, and JSON schema.
+- `scripts/` — Reference PDF compilers (`build_polity_notes.py`, `build_economics_notes.py`, `build_ancient_history_notes.py`) showing watermark stripping, paragraph merging, inline errata patching, and JSON schema.
 - `build_pwa.py` — Deterministic compiler (uses only Python stdlib + relative paths). Builds `dist/`, `Recall-SSC-CGL-2027-AMOLED.html`, and (with `--zip`) `Recall-PWA-Nord5.zip`.
 
 ## Non-Negotiable Invariants
@@ -22,11 +23,11 @@ Every push to `main` (source branch) runs GitHub Actions (`.github/workflows/dep
 1. **Preserve lesson IDs `0..660`:** `build_pwa.py` checks exact SHA-256 hashes against `base_data/audit/snapshots.json` for snapshots `648` and `661` plus all 6 unseen shift scores. Never insert, delete, or reorder lessons before index `661`.
 2. **Keep `pack_order` append-only in `build_pwa.py`:**
    ```python
-   pack_order = ['polity', 'economics']  # Append new packs at the END only!
+   pack_order = ['polity', 'economics', 'ancient_history']  # Append new packs at the END only!
    ```
-   Existing users' `localStorage` progress maps by numeric lesson index (`661–670` Polity, `671–678` Economics). When adding a new subject PDF (e.g. `geography`), append `'geography'` to the END of `pack_order` so its lessons get IDs `679+`.
+   Existing users' `localStorage` progress maps by numeric lesson index (`661–670` Polity, `671–678` Economics, `679–688` Ancient History). When adding a new subject PDF (e.g. `medieval_history` or `geography`), append it to the END of `pack_order` so its lessons get IDs `689+`.
 3. **Never commit raw PDFs (>100 MB or copyrighted):** Keep source PDFs locally (ignored by `.gitignore` under `pdfs/` and `*.pdf`) and commit only the cleaned `deep_notes/<slug>.json`, `deep_notes/<slug>_extra_lessons.json`, and compiler script in `scripts/`.
-4. **Always bump `CACHE_NAME` in `src/sw.js`:** Increment `recall-cgl27-v3.0.0` → `v4.0.0` (etc.) on every release so Chrome on the OnePlus Nord 5 discards the old precache and serves the new bundle.
+4. **Always bump `CACHE_NAME` in `src/sw.js`:** Increment `recall-cgl27-v4.0.0` → `v5.0.0` (etc.) on every release so Chrome on the OnePlus Nord 5 discards the old precache and serves the new bundle.
 5. **Subject-pack purity & zero watermarks:** Strip coaching watermarks, phone numbers, Telegram handles, batch banners, and poster/divider cover pages from `fullPages`. Verify `0` hits after compiling.
 6. **Verify time-sensitive SSC CGL facts online before patching:** Cross-check dates, officeholders, rates, amendments, and base years against official sources (PIB, RBI, ECI, SCI, MoSPI, Digital Sansad). Preserve historical context when noting a replaced rule/person.
 7. **Icons stay in `src/icons/`:** Keep `icon-192.png`, `icon-512.png`, `icon-maskable-512.png`, and `icon.svg` inside `src/icons/`.

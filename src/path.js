@@ -5,12 +5,12 @@ const pathParts=[
  ['Rights & government','Learn who decides, which article applies and what happens next. Practise the difference between the two Houses.',l=>l.s===0],
  ['India & the world','Sketch the mountains, rivers and coasts from memory. Place a crop, port or dam on the same sketch as you learn it.',l=>l.s===2],
  ['Money & the economy','Follow a rupee from a household to a firm, a bank and the government. Work out the numerical examples before revealing the answer.',l=>l.s===3],
- ['Ancient India','Build a timeline from stone tools to regional kingdoms. Recall one site, text or inscription for each period.',l=>l.g==='Ancient India'],
- ['Medieval India','Put dynasties in order. Pair a ruler with a policy, building or battle, then recall it in reverse.',l=>l.g==='Medieval India'],
- ['Modern India','Trace the shift from trade to Company rule and freedom. For each movement ask what triggered it, who led it and what changed.',l=>l.g==='Modern India'],
- ['Physics & chemistry','Picture the process first. Then recall the law, its unit and one use. Work through each calculation without a calculator.',l=>l.s===4&&l.g!=='Biology'],
- ['Life & the environment','Trace one process at a time, from digestion to a food chain. Pair protected areas with their states and species.',l=>l.s===6||l.g==='Biology'],
- ['Arts & culture','Locate each art form on an Indian map. Add the artist, the instrument or one visual clue.',l=>l.g==='Arts and culture'],
+ ['Ancient India','Build a timeline from stone tools to regional kingdoms. Recall one site, text or inscription for each period.',l=>l.g.startsWith('Ancient India')],
+ ['Medieval India','Put dynasties in order. Pair a ruler with a policy, building or battle, then recall it in reverse.',l=>l.g.startsWith('Medieval India')],
+ ['Modern India','Trace the shift from trade to Company rule and freedom. For each movement ask what triggered it, who led it and what changed.',l=>l.g.startsWith('Modern India')],
+ ['Physics & chemistry','Picture the process first. Then recall the law, its unit and one use. Work through each calculation without a calculator.',l=>l.s===4&&!l.g.startsWith('Biology')],
+ ['Life & the environment','Trace one process at a time, from digestion to a food chain. Pair protected areas with their states and species.',l=>l.s===6||l.g.startsWith('Biology')],
+ ['Arts & culture','Locate each art form on an Indian map. Add the artist, the instrument or one visual clue.',l=>l.g.startsWith('Arts and culture')],
  ['Sports, books & general knowledge','Recall each pair both ways. Separate a player from a trophy, a writer from a translator and a scheme from its ministry.',l=>l.s===5],
  ['Current affairs & final review','Study dated events. Add new events to your notebook each week, then take a timed mixed test and review your mistakes.',l=>l.s===7]
 ];

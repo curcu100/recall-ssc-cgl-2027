@@ -7,9 +7,13 @@ function deepNotePack(slug) {
   return (typeof deepNotes === 'object' && deepNotes) ? deepNotes[slug] : null;
 }
 
+function deepNotesForSubject(subjectIdx) {
+  if (typeof deepNotes !== 'object' || !deepNotes) return [];
+  return Object.values(deepNotes).filter(p => p.subjectIndex === subjectIdx);
+}
+
 function deepNoteForSubject(subjectIdx) {
-  if (typeof deepNotes !== 'object' || !deepNotes) return null;
-  return Object.values(deepNotes).find(p => p.subjectIndex === subjectIdx) || null;
+  return deepNotesForSubject(subjectIdx)[0] || null;
 }
 
 function notePromoCard(pack) {

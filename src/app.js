@@ -224,12 +224,12 @@ function lrow(i,t=L[i].t,desc=''){
 }
 function subject(){
   let a=subjectIds[arg],n=a.filter(i=>st.finished[i]).length;
-  const pack=deepNoteForSubject(arg);
+  const packs=deepNotesForSubject(arg);
   return before('All subjects','go:subjects')+
     '<div class="row gap">'+pic(arg)+'<div class="grow"><h1>'+subjects[arg]+'</h1><p class="muted">'+n+' of '+a.length+' lessons completed</p></div></div>'+
     bar(n,a.length)+
     '<div class="row wrap space">'+btn('Practice','drill:'+arg,'practice')+btn('Flashcards','startcards:sub:'+arg,'rev','secondary')+'</div>'+
-    (pack?'<div class="section">'+notePromoCard(pack)+'</div>':'')+
+    (packs.length?'<div class="section stack">'+packs.map(notePromoCard).join('')+'</div>':'')+
     (arg===7?'<div class="section stack"><div class="tip"><p class="fine" style="color:var(--ink)">These are dated updates up to December 2026. Add newer events weekly with date and source.</p></div>'+row('Current affairs notebook',st.personal.length+' personal cards · Add a new event','go:notebook','note')+'</div>':'')+
     subjectList(arg);
 }
@@ -477,7 +477,7 @@ function updateSearch(){
   let q=lastQuery.trim(),v=q.toLowerCase(),out='';
   if(!q){
     const packs=(typeof deepNotes==='object'&&deepNotes)?Object.values(deepNotes):[];
-    $('matches').innerHTML='<h3 class="subhead">Try a topic</h3><div class="tabs">'+['107th Amendment','Article 32','GST 2.0','Repo Rate','Harappa','Budget','Census','Vitamin'].map(t=>btn(t,'find:'+t,'','')).join('')+'</div>'+
+    $('matches').innerHTML='<h3 class="subhead">Try a topic</h3><div class="tabs">'+['107th Amendment','GST 2.0','Repo Rate','Dholavira','Barabar','Harappa','Budget','Vitamin'].map(t=>btn(t,'find:'+t,'','')).join('')+'</div>'+
       (packs.length?'<div class="stack space">'+packs.map(notePromoCard).join('')+'</div>':'')+
       '<div class="space">'+row('Browse source books','Open the offline reference library','go:library','subjects')+'</div>';
     return;
@@ -593,7 +593,7 @@ function about(){
   modal('About Recall','<div class="stack"><p class="fine">Offline-first AMOLED Dark General Awareness PWA for SSC CGL 2027. Includes '+L.length+' lessons, '+pool.length.toLocaleString('en-IN')+' recall prompts, '+countEntries()+' indexed book chapters, and modular Master Notes ready for subject-wise PDF integration.</p>'+
     '<div class="notice warm fine">'+subjectWarning+'</div>'+
     chapterLink()+row('Eight source PDFs','Browse the offline reference library','go:library','subjects')+
-    '<h3>Verified Dec 2026 updates</h3><p class="fine muted">Includes the 216-page Polity Complete English Notes PDF (23 lectures) and 147-page Economics Complete English Notes PDF (14 lectures) — watermark-free &amp; offline searchable. Verified updates: 107th Constitutional Amendment Act (effective 12 Dec 2026: Lok Sabha cap 850, State Assembly cap 650, J&amp;K in Article 54, 1971 freeze to 2051, Women’s Reservation post-delimitation), Supreme Court expanded to 38 judges (full 38 on 22 Dec 2026), 53rd CJI Justice Surya Kant, 15th VP C. P. Radhakrishnan, 16th Finance Commission (2026–31: 41% &amp; 10% GDP), 105th Amendment, RBI MPC 64th Meeting (4 Dec 2026: Repo 6.00%, SDF 5.75%, MSF 6.25%; Gov. Sanjay Malhotra), SEBI Chair Tuhin Kanta Pandey, GST 2.0 (0/5/18/40%), VB–G RAM G (125 days from 1 Jul 2026), GDP/WPI/IIP base 2022–23 &amp; CPI base 2024 (correcting Economics PDF p.62), Budget 2026–27 (4.3% FD), Padma Awards 2026, Men’s T20 WC 2026, and BNS/BNSS/BSA (1 Jul 2024).</p>'+
+    '<h3>Verified Dec 2026 updates</h3><p class="fine muted">Includes the 216-page Polity PDF (23 lectures), 147-page Economics PDF (14 lectures), and 122-page Ancient History PDF (12 lectures, duplicate p.113 removed) — watermark-free &amp; offline searchable. Verified updates &amp; corrections: 107th Constitutional Amendment Act (effective 12 Dec 2026: Lok Sabha cap 850, State Assembly cap 650, J&amp;K in Article 54, 1971 freeze to 2051, Women’s Reservation post-delimitation), Supreme Court 38 judges (22 Dec 2026), 53rd CJI Justice Surya Kant, 15th VP C. P. Radhakrishnan, 16th FC (2026–31: 41% &amp; 10% GDP), 105th Amendment, RBI MPC 64th Meeting (4 Dec 2026: Repo 6.00%, SDF 5.75%, MSF 6.25%; Gov. Sanjay Malhotra), SEBI Chair Tuhin Kanta Pandey, GST 2.0 (0/5/18/40%), VB–G RAM G (125 days from 1 Jul 2026), GDP/WPI/IIP 2022–23 &amp; CPI 2024 (correcting Econ p.62), Budget 2026–27 (4.3% FD), Dholavira UN Tourism Best Tourism Village 2026, Pali &amp; Prakrit Classical Languages (Oct 2024), Barabar Caves = Ajivika monks (correcting Hist p.55), Kharavela capital = Kalinganagara (p.63), Parantaka I “Maduraikonda” (p.118), Great Living Chola Temples (1987/2004), Padma Awards 2026, Men’s T20 WC 2026, and BNS/BNSS/BSA.</p>'+
     Object.keys(links).slice(0,8).map(ext).join('')+'</div>');
 }
 

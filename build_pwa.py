@@ -162,7 +162,7 @@ def build_course_data():
     print('Verified all 6 unseen shift scores: OK')
 
     # Append subject-PDF active-recall lessons cleanly in stable ID order (661+)
-    pack_order = ['polity', 'economics']
+    pack_order = ['polity', 'economics', 'ancient_history']
     order_key = lambda p: (
         pack_order.index(p.name.replace('_extra_lessons.json', '').replace('.json', ''))
         if p.name.replace('_extra_lessons.json', '').replace('.json', '') in pack_order
