@@ -27,16 +27,16 @@ function notePromoCard(pack, compact = false) {
   const shortTitle = isCompact ? pack.title.replace(/\s*·\s*Complete Master Notes$/i, '') : pack.title;
   const subLabel = isCompact
     ? (total + ' lectures' + (pages ? ' · ' + pages + ' pp.' : ''))
-    : (total + ' lectures' + (pages ? ' · ' + pages + ' pages' : '') + ' · Notes, traps & MCQs');
-  return '<button class="notes-banner ' + (isCompact ? 'shelf-card' : 'wide') + '" data-sub="' + sIdx + '" type="button" data-do="go:notes/' + esc(pack.id) + '">' +
-    '<span class="nb-icon">' + '<svg aria-hidden="true" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">' + (pictos[sIdx] || pictos[0]) + '</svg></span>' +
-    '<span class="grow nb-body">' +
+    : (total + ' lectures' + (pages ? ' · ' + pages + ' pages' : '') + ' · PDF, traps & MCQs');
+  return '<button class="notes-banner ' + (isCompact ? 'shelf-card' : 'wide') + ' t' + sIdx + '" data-sub="' + sIdx + '" type="button" data-do="go:notes/' + esc(pack.id) + '">' +
+    '<span class="nb-body">' +
       '<span class="nb-meta">' + esc(subjects[sIdx] || 'Master Notes') + (doneCount ? ' · ' + doneCount + '/' + total : (pages ? ' · PDF' : '')) + '</span>' +
       '<h3>' + esc(shortTitle) + '</h3>' +
       '<p>' + esc(subLabel) + '</p>' +
       '<span class="nb-bar" aria-hidden="true"><i style="width:' + pct + '%"></i></span>' +
     '</span>' +
-    (isCompact ? '' : '<span class="nb-go" aria-hidden="true">' + I('right', 17) + '</span>') +
+    '<span class="nb-art" aria-hidden="true">' + tileArt(sIdx) + '</span>' +
+    '<span class="nb-go" aria-hidden="true">' + I('arrowne', 15) + '</span>' +
   '</button>';
 }
 

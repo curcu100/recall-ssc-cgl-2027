@@ -5,7 +5,7 @@ const day=(d=new Date())=>[d.getFullYear(),pad(d.getMonth()+1),pad(d.getDate())]
 const dayIndex=()=>Math.round(Date.parse(day())/86400000);
 const shuffle=a=>{let r=a.slice();for(let i=r.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[r[i],r[j]]=[r[j],r[i]]}return r};
 const key='Recall.CGL.27.v1';
-const initial=()=>({version:1,one:false,goals:[4,15,10],theme:'dark',haptics:true,size:17,last:0,finished:{},activity:{},marks:{},saved:{},ratings:{},errors:{},logs:[],personal:[],daily:{},notes:{},noteRead:{},sessions:{},sourceMarks:{},position:{},checkpoints:{},correct:0,tries:0});
+const initial=()=>({version:1,one:false,goals:[4,15,10],theme:'dark',haptics:true,size:17,last:0,finished:{},activity:{},marks:{},saved:{},ratings:{},errors:{},logs:[],personal:[],daily:{},notes:{},noteRead:{},sessions:{},sourceMarks:{},position:{},checkpoints:{},subStats:{},correct:0,tries:0});
 let st=initial(),toastid,view,arg,subarg,slugArg='',chapterSlug='',active,visibleDay=day(),lastQuery='',showSource=false,searchLimit=30;
 let books=window.RECALL_BOOKS||null,booksLoading=null,booksLower=null,deferredInstall=null,installDismissed=false;
 const L=lessons,ids=L.map((_,i)=>i).sort((a,b)=>L[a].after-L[b].after||a-b),subjectIds=subjects.map((_,s)=>ids.filter(i=>L[i].s===s));
@@ -23,6 +23,7 @@ try{
     st={...base,...old};
     if(!st.noteRead||typeof st.noteRead!=='object'||Array.isArray(st.noteRead))st.noteRead={};
     if(!st.checkpoints||typeof st.checkpoints!=='object'||Array.isArray(st.checkpoints))st.checkpoints={};
+    if(!st.subStats||typeof st.subStats!=='object'||Array.isArray(st.subStats))st.subStats={};
     if(typeof st.haptics!=='boolean')st.haptics=true;
     if(!['dark','light','system','amoled'].includes(st.theme))st.theme='dark';
     if(st.theme==='amoled')st.theme='dark';
@@ -81,7 +82,7 @@ function applyPrefs(){
   const cm=document.querySelector('meta[name="color-scheme"]');
   if(cm)cm.content=st.theme==='system'?'light dark':eff;
   const tc=document.querySelector('meta[name="theme-color"]');
-  if(tc)tc.content=eff==='dark'?'#000000':'#f5f7f5';
+  if(tc)tc.content=eff==='dark'?'#000000':'#faf8f1';
   const bl=$('brandLogo');
   if(bl&&!bl.innerHTML)bl.innerHTML=logo;
 }
@@ -141,12 +142,16 @@ function updateReadProgress(){
 }
 
 function frame(){
-  let cur=({subject:'subjects',lesson:'subjects',reader:'subjects',chapters:'subjects',library:'subjects',notes:'subjects',note:'subjects',quiz:'practice',cards:'revision',report:'practice',papers:'practice',paper:'practice',review72:'practice',notebook:'revision'})[view]||view;
-  let nav=['Today','Roadmap','Subjects','Practice','Revision'].map((t,i)=>'<button type="button" data-do="go:'+t.toLowerCase()+'" '+(cur===t.toLowerCase()?'aria-current="page" class="on"':'')+'>'+I(['home','goal','subjects','practice','rev'][i],20)+t+'</button>').join('');
+  let cur=({subject:'subjects',lesson:'subjects',reader:'subjects',chapters:'subjects',library:'subjects',notes:'subjects',note:'subjects',quiz:'practice',cards:'revision',report:'practice',papers:'practice',paper:'practice',review72:'practice',notebook:'revision',roadmap:'today'})[view]||view;
+  let tabs=[['today','Today','home'],['subjects','Subjects','subjects'],['practice','Practice','practice'],['revision','Revise','rev'],['progress','Progress','progress']];
+  let nav=tabs.map(([id,lbl,ic])=>'<button type="button" data-do="go:'+id+'" '+(cur===id?'aria-current="page" class="on"':'')+'>'+I(ic,20)+lbl+'</button>').join('');
   if($('desktopNav'))$('desktopNav').innerHTML=nav;
-  if($('headerTools'))$('headerTools').innerHTML=icon('search','go:search','Search')+icon('settings','settings','Settings and backups');
+  const s=streak(),eff=resolvedTheme();
+  const streakBtn='<button type="button" class="streak-pill tnum" data-do="go:progress" aria-label="Study streak '+s+' days. View progress">'+I('fire',15,true)+'<span>'+s+'d</span></button>';
+  if($('headerTools'))$('headerTools').innerHTML=streakBtn+icon('search','go:search','Search')+icon(eff==='dark'?'sun':'moon','fliptheme',eff==='dark'?'Switch to warm paper light mode':'Switch to AMOLED dark mode')+icon('settings','settings','Settings and backups');
   $('mobile').className='nav';$('mobile').innerHTML=nav;
   applyPrefs();
+  document.body.classList.toggle('testing-mode',view==='quiz');
 }
 
 function render(keep=false){
@@ -167,13 +172,13 @@ function render(keep=false){
 
   const routes={
     today,roadmap,chapters,subjects:directory,subject,lesson,library,reader,search,
-    practice,papers,paper,review72,revision,quiz,cards,report,notebook,
+    practice,papers,paper,review72,revision,progress:progressView,quiz,cards,report,notebook,
     notes:()=>notesView(slugArg||'polity'),
     note:()=>noteChapterView(slugArg||'polity',chapterSlug)
   };
   if(!Object.hasOwn(routes,view))view='today';
   frame();
-  main.className=['today','subjects'].includes(view)?'':'narrow';
+  main.className=['today','subjects','progress'].includes(view)?'':view==='quiz'?'test-shell':'narrow';
   main.innerHTML=routes[view]();
   if(!keep){window.scrollTo(0,0);main.focus({preventScroll:true})}else window.scrollTo(0,y);
   if(view==='lesson'&&active?.i===arg){
@@ -197,7 +202,13 @@ function render(keep=false){
 
 function tile(s){
   let a=subjectIds[s],n=a.filter(i=>st.finished[i]).length;
-  return '<button type="button" class="row tile" data-do="go:subject/'+s+'">'+pic(s)+'<span class="grow"><b>'+subjects[s]+'</b><small>'+(n?n+' of ':'')+a.length+' lessons'+(n?' done':'')+'</small>'+(n?bar(n,a.length):'')+'</span>'+I('right',17)+'</button>';
+  return '<button type="button" class="tile atlas-tile t'+s+'" data-do="go:subject/'+s+'">'+
+    '<span class="tile-name">'+esc(subjects[s])+'</span>'+
+    '<small>'+(n?n+'/'+a.length+' done':a.length+' lessons')+'</small>'+
+    tileArt(s)+
+    '<span class="tile-open" aria-hidden="true">'+I('arrowne',15)+'</span>'+
+    (n?'<span class="tile-prog" aria-hidden="true"><i style="width:'+Math.min(100,Math.round(n*100/(a.length||1)))+'%"></i></span>':'')+
+  '</button>';
 }
 function minutes(i){return Math.max(2,Math.round((L[i].f.length*18+50)/60))}
 function dailyData(){
@@ -270,6 +281,13 @@ function feedback(k,a){
 function record(k,a){
   if(!a)return;
   track(1);st.tries++;
+  const sub=all[k]?.s;
+  if(Number.isInteger(sub)){
+    if(!st.subStats||typeof st.subStats!=='object')st.subStats={};
+    const ss=st.subStats[sub]??=[0,0];
+    ss[1]++;
+    if(k===a)ss[0]++;
+  }
   if(k===a){st.correct++;delete st.errors[k];if(!st.ratings[k]||st.ratings[k][1]<=dayIndex())st.ratings[k]=[0,dayIndex()+1];haptic(10)}
   else{st.errors[k]=(st.errors[k]||0)+1;st.ratings[k]=[0,dayIndex()];haptic([18,40,18])}
 }
@@ -303,12 +321,15 @@ function qtime(q){let n=Math.max(0,Math.ceil((q.end-Date.now())/1000));return {t
 function quiz(){
   let z=st.sessions.quiz,i=z.at,it=z.items[i],{k,o,rev}=it,f=all[k],a=z.answers[i],reveal=!!a&&!z.tier,n=z.items.length;
   const tm=z.tier?qtime(z):null;
-  return '<div class="between stickytools">'+btn(I('back',17)+' Practice','go:practice','','link')+'<div class="row">'+(z.tier?'<b id="timer" class="timer pill warm'+(tm.low?' low':'')+'">'+I('clock',16)+tm.txt+'</b>':bookmark(k))+btn('End set','submit','','link')+'</div></div>'+
-    '<div class="box"><div class="between"><h3 class="grow">'+esc(z.title)+'</h3><small class="tnum">'+Number(i+1)+' / '+n+'</small></div>'+bar(i+(a?1:0),n)+
-    '<div class="between space"><div class="eyebrow">'+subjects[f.s]+'</div><div class="row">'+(z.tier?icon('flag','flag','Flag question',z.flags[i]):'')+btn('All '+n,'jump','more','link')+'</div></div>'+
-    (it.match?matchHtml(it,a,reveal):questionContext(k)+'<p class="muted space">'+(rev?'Which clue correctly matches the following?':esc(f.q))+'</p><h3 class="question">'+esc(rev?f.a:f.c)+'</h3>'+options(k,o,a,'answer',reveal,rev)+(reveal?feedback(k,a):''))+
-    '<div class="between section">'+(i?btn('Previous','move:-1','','secondary'):'<span></span>')+(z.tier&&a?btn('Clear','clear','','link'):'')+btn(i===n-1?'Finish':a?'Next':'Skip',i===n-1?'submit':'move:1','arrow')+'</div></div>'+
-    '<p class="fine muted space">'+(z.tier?'The timer continues if you leave. Use “All” to jump between flagged or unanswered questions.':'Choose once for instant feedback. Revisit skipped items anytime via “All”.')+'</p>';
+  const rightSoFar=Object.entries(z.answers).filter(([idx,val])=>z.items[idx]?.k===val).length;
+  return '<div class="quiz-sheet">'+
+    '<div class="between quizbar">'+icon('close','go:practice','Pause quiz and return to Practice')+'<strong class="grow" style="text-align:center">'+esc(z.title)+'</strong><div class="row" style="gap:2px">'+(z.tier?'<b id="timer" class="timer pill warm'+(tm.low?' low':'')+'">'+I('clock',15)+tm.txt+'</b>':bookmark(k))+'</div></div>'+
+    '<div class="questiontop"><div class="between"><span class="tnum">Question '+(i+1)+' of '+n+'</span><small class="tnum">'+(z.tier?Object.keys(z.answers).length+' answered':rightSoFar+' correct')+'</small></div>'+bar(i+(a?1:0),n)+'</div>'+
+    '<div class="between space" style="align-items:center"><span class="topic-tag">'+esc(subjects[f.s])+'</span><div class="row" style="gap:2px">'+(z.tier?icon('flag','flag','Flag question',z.flags[i]):'')+btn('All '+n,'jump','more','link')+'</div></div>'+
+    (it.match?matchHtml(it,a,reveal):questionContext(k)+'<p class="muted space fine">'+(rev?'Which clue correctly matches this?':esc(f.q))+'</p><h1 class="question">'+esc(rev?f.a:f.c)+'</h1>'+options(k,o,a,'answer',reveal,rev)+(reveal?feedback(k,a):''))+
+    '<div class="qbuttons stack">'+btn(i===n-1?'Finish &amp; see results':a?'Next question':'Skip',i===n-1?'submit':'move:1','arrow',(a||i===n-1)?'primary wide':'secondary wide')+
+      '<div class="between">'+(i?btn('Previous','move:-1','','link'):'<span></span>')+(z.tier&&a?btn('Clear','clear','','link'):'')+btn('End set','submit','','link')+'</div></div>'+
+  '</div>';
 }
 function submit(auto=false){
   let z=st.sessions.quiz;if(!z)return;
@@ -652,7 +673,9 @@ document.addEventListener('click',ev=>{
     case 'goals':goalDialog();return;
     case 'size':sizeDialog();return;
     case 'text':st.size=n;save();applyPrefs();sizeDialog();return;
-    case 'settheme':st.theme=x;applyPrefs();save();if(view==='today')render(true);settings();haptic(8);return;
+    case 'settheme':st.theme=x;applyPrefs();save();frame();if(view==='today')render(true);settings();haptic(8);return;
+    case 'fliptheme':st.theme=resolvedTheme()==='dark'?'light':'dark';applyPrefs();save();frame();haptic(8);toast(st.theme==='light'?'Warm Paper Atlas mode':'AMOLED Atlas Dark mode');return;
+    case 'progperiod':progPeriod=n;render(true);return;
     case 'togglehaptics':st.haptics=!st.haptics;save();settings();if(st.haptics)haptic(14);return;
     case 'installpwa':if(deferredInstall){deferredInstall.prompt();deferredInstall.userChoice.finally(()=>{deferredInstall=null;if(view==='today')render(true)})}else toast('Use Chrome menu → Add to Home screen');return;
     case 'dismissinstall':installDismissed=true;render(true);return;

@@ -4,11 +4,11 @@ This repository is the **single shared source of truth** for both **OpenAI Codex
 Every push to `main` (source branch) runs GitHub Actions (`.github/workflows/deploy-pages.yml`) to run `python3 build_pwa.py` and auto-deploy `dist/` to GitHub Pages:
 
 - **Live PWA:** https://curcu100.github.io/recall-ssc-cgl-2027/
-- **Target device:** OnePlus Nord 5 (`424×933` CSS viewport, true `#000000` AMOLED Dark by default; Light & System modes in Settings).
+- **Target device:** OnePlus Nord 5 (`424×933` CSS viewport, Heritage Atlas dual themes: true `#000000` AMOLED Atlas Dark default + `#faf8f1` Warm Paper Atlas Light via 1-tap header toggle or Settings).
 
 ## Repository Layout
 
-- `src/` — PWA source shell and UI (`index.html`, `styles.css`, `art.js`, `guide.js`, `path.js`, `papers.js`, `notes.js`, `app.js`, `manifest.webmanifest`, `sw.js`, `icons/` including `icon.svg`, `icon-192.png`, `icon-512.png`, `icon-maskable-512.png`).
+- `src/` — PWA source shell and UI (`index.html`, `styles.css`, `art.js`, `guide.js`, `path.js`, `papers.js`, `notes.js`, `app.js`, `manifest.webmanifest`, `sw.js`, `icons/` including `icon.svg`, `icon-192.png`, `icon-512.png`, `icon-maskable-512.png`). Navigation has 5 tabs: **Today · Subjects · Practice · Revise · Progress**.
 - `deep_notes/` — Integrated subject-PDF Master Notes packs + active-recall extra lessons:
   - `polity.json` (23 lectures, 169 cleaned pages) + `polity_extra_lessons.json` (10 lessons, IDs `661–670`, `s=0`)
   - `economics.json` (14 lectures, 121 cleaned pages) + `economics_extra_lessons.json` (8 lessons, IDs `671–678`, `s=3`)
@@ -27,7 +27,7 @@ Every push to `main` (source branch) runs GitHub Actions (`.github/workflows/dep
    ```
    Existing users' `localStorage` progress maps by numeric lesson index (`661–670` Polity, `671–678` Economics, `679–688` Ancient History). When adding a new subject PDF (e.g. `medieval_history` or `geography`), append it to the END of `pack_order` so its lessons get IDs `689+`.
 3. **Never commit raw PDFs (>100 MB or copyrighted):** Keep source PDFs locally (ignored by `.gitignore` under `pdfs/` and `*.pdf`) and commit only the cleaned `deep_notes/<slug>.json`, `deep_notes/<slug>_extra_lessons.json`, and compiler script in `scripts/`.
-4. **Always bump `CACHE_NAME` in `src/sw.js`:** Increment `recall-cgl27-v4.1.0` → `v4.2.0` / `v5.0.0` (etc.) on every release so Chrome on the OnePlus Nord 5 discards the old precache and serves the new bundle.
+4. **Always bump `CACHE_NAME` in `src/sw.js`:** Increment `recall-cgl27-v5.0.0` → `v5.1.0` / `v6.0.0` (etc.) on every release so Chrome on the OnePlus Nord 5 discards the old precache and serves the new bundle.
 5. **Subject-pack purity & zero watermarks:** Strip coaching watermarks, phone numbers, Telegram handles, batch banners, and poster/divider cover pages from `fullPages`. Verify `0` hits after compiling.
 6. **Verify time-sensitive SSC CGL facts online before patching:** Cross-check dates, officeholders, rates, amendments, and base years against official sources (PIB, RBI, ECI, SCI, MoSPI, Digital Sansad). Preserve historical context when noting a replaced rule/person.
 7. **Icons stay in `src/icons/`:** Keep `icon-192.png`, `icon-512.png`, `icon-maskable-512.png`, and `icon.svg` inside `src/icons/`.

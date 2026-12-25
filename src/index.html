@@ -22,7 +22,7 @@
   var tc=document.querySelector('meta[name="theme-color"]');
   var eff=t==='system'?(window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark'):(t==='light'?'light':'dark');
   if(m)m.content=t==='system'?'light dark':eff;
-  if(tc)tc.content=eff==='dark'?'#000000':'#f5f7f5';
+  if(tc)tc.content=eff==='dark'?'#000000':'#faf8f1';
   document.documentElement.dataset.theme=eff;
 })();
 </script>
@@ -38,7 +38,6 @@
     <button class="brand row" data-do="go:today" type="button" aria-label="Recall home">
       <span id="brandLogo"></span>
       <b>Recall</b>
-      <span>CGL 2027</span>
     </button>
     <nav class="nav" id="desktopNav" aria-label="Main"></nav>
     <div class="row tools" id="headerTools"></div>

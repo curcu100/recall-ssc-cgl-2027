@@ -95,31 +95,100 @@ function planLink(label='What’s next?'){return btn(label,'go:today','arrow','s
 function stageOf(i){return stages.find(x=>x.a.includes(i))}
 function planRun(c){
  let [label,name,d,act,eyebrow]=pathAction(c);
- return '<section class="hero">'+getArt()+'<div><div class="eyebrow">'+I('book',16)+esc(eyebrow)+'</div><h2 class="'+(name.length>30?'long':'')+'">'+esc(name)+'</h2><div class="row meta">'+I('clock',16)+esc(d)+'</div>'+btn(label,act,'arrow')+'</div></section>'
+ return '<section class="hero">'+getArt()+'<div class="hero-copy"><div class="stamp">'+I('sparkle',14)+esc(eyebrow)+'</div><h2 class="'+(name.length>28?'long':'')+'">'+esc(name)+'</h2><div class="row meta">'+I('clock',14)+esc(d)+'</div>'+btn(label,act,'arrow','primary gold')+'</div></section>'
+}
+function dayOffsetKey(off){
+ const d=new Date();d.setHours(12,0,0,0);d.setDate(d.getDate()+off);
+ return [d.getFullYear(),pad(d.getMonth()+1),pad(d.getDate())].join('-');
 }
 function dayChecklist(c){
  let [l,q,f]=c.todo,ds=due().length;
  const steps=[
   ['Learn',l&&c.pending.length?Math.min(l,c.pending.length)+' lesson'+(Math.min(l,c.pending.length)===1?'':'s')+' left':'Done',l&&c.pending.length?'go:lesson/'+c.next:'go:roadmap',l===0||!c.pending.length],
-  ['Practise',q?q+' questions left':'Done',c.count||st.sessions.quiz?'pathquiz':'needlesson',!q],
-  ['Recall',f?Math.min(f,ds||f)+(ds?' due cards':' flashcards'):'Done',ds||c.count||st.sessions.cards?'pathcards':'needlesson',!f]
+  ['Practise',q?q+' left':'Done',c.count||st.sessions.quiz?'pathquiz':'needlesson',!q],
+  ['Recall',f?Math.min(f,ds||f)+(ds?' due':' cards'):'Done',ds||c.count||st.sessions.cards?'pathcards':'needlesson',!f]
  ];
  if(ds&&f)steps.unshift(steps.pop());
+ const qDone=(st.activity[day()]||[0,0,0])[1],qGoal=st.goals[1]||15;
+ const pct=Math.min(100,Math.round(qDone*100/(qGoal||1)));
  const doneCount=steps.filter(s=>s[3]).length;
- const pct=Math.round((doneCount/3)*100);
- const ring='<span class="progress-ring-wrapper" title="'+doneCount+' of 3 goals done"><progress value="'+pct+'" max="100" aria-label="Daily checklist progress" aria-valuetext="'+doneCount+' of 3 done" class="progress-ring" style="--value:'+pct+'"></progress><span class="progress-ring-content tnum" aria-hidden="true">'+doneCount+'/3</span></span>';
- return '<section class="box steps"><div class="between"><div class="row" style="gap:10px">'+ring+'<div><h3>Daily checklist</h3><small>'+doneCount+' of 3 complete</small></div></div>'+icon('settings','goals','Change study pace')+'</div><div class="steps-list">'+steps.map(([t,d,a,done],i)=>'<button class="row step" data-do="'+a+'"><span class="stepnum '+(done?'yes':'')+'">'+(done?I('tick',15):i+1)+'</span><span class="grow">'+t+'</span><small>'+d+'</small>'+I('right',14)+'</button>').join('')+'</div></section>'
+ const weekRow=Array.from({length:7},(_,i)=>{
+  const d=new Date();d.setHours(12,0,0,0);
+  const off=i-((d.getDay()+6)%7);
+  const wd=new Date(d);wd.setDate(d.getDate()+off);
+  const k=dayOffsetKey(off);
+  const studied=!!st.activity[k];
+  const isToday=off===0;
+  return '<div class="'+(isToday?'today ':'')+(studied?'studied':'')+'"><small>'+'MTWTFSS'[i]+'</small><span>'+(studied?I('tick',14):wd.getDate())+'</span></div>';
+ }).join('');
+ return '<section class="box goal-card">'+
+  '<div class="between goal-head"><h2>Daily goal</h2>'+icon('edit','goals','Edit daily goal')+'</div>'+
+  '<div class="between goal-score"><div class="goalnum"><strong>'+qDone+'</strong><span>/ '+qGoal+' <small>questions</small></span></div><button type="button" class="goal-pct tnum" data-do="go:progress">'+(qDone>=qGoal?I('tick',14)+' Goal met':doneCount+'/3 tasks · '+pct+'%')+'</button></div>'+
+  bar(qDone,qGoal)+
+  '<div class="week" aria-label="This week study activity">'+weekRow+'</div>'+
+  '<div class="steps-mini">'+steps.map(([t,d,a,done],i)=>'<button type="button" class="row mini-step" data-do="'+a+'"><span class="stepnum '+(done?'yes':'')+'">'+(done?I('tick',13):i+1)+'</span><span class="grow">'+t+'</span><small>'+d+'</small></button>').join('')+'</div>'+
+ '</section>';
+}
+function quickRevisionCard(){
+ const e=cleanKeys(st.errors).length,s=cleanKeys(st.saved).length,d=due().length;
+ return '<section class="box shortcuts"><h3>Quick revision</h3>'+
+  '<button type="button" class="shortcut" data-do="go:revision"><span class="sq sq-sage">'+I('rev',18)+'</span><span class="grow">Flashcards due</span><span class="count tnum">'+d+'</span>'+I('right',15)+'</button>'+
+  '<button type="button" class="shortcut" data-do="mistakes"><span class="sq sq-terra">'+I('again',18)+'</span><span class="grow">Mistakes</span><span class="count tnum">'+e+'</span>'+I('right',15)+'</button>'+
+  '<button type="button" class="shortcut" data-do="startcards:saved"><span class="sq sq-gold">'+I('save',18)+'</span><span class="grow">Saved facts</span><span class="count tnum">'+s+'</span>'+I('right',15)+'</button>'+
+  '<button type="button" class="shortcut" data-do="go:roadmap"><span class="sq sq-slate">'+I('goal',18)+'</span><span class="grow">12-stage roadmap</span><span class="count tnum">'+Object.keys(st.finished).length+'/'+L.length+'</span>'+I('right',15)+'</button>'+
+ '</section>';
 }
 function mapPreview(c){
  let x=c.checkpoint||c.stage,a=x.a.filter(i=>st.finished[i]).length,done=!c.pending.length&&!c.checkpoint;
- let upcoming=c.pending.slice(0,Math.min(4,c.todo[0]||st.goals[0]));
- return '<section class="box preview"><div class="between"><div class="eyebrow">Stage '+pad(x.p+1)+' of '+stages.length+'</div>'+btn('Roadmap','go:roadmap','arrow','link')+'</div><h2>'+x.name+'</h2><p class="muted fine">'+a+' of '+x.a.length+' lessons complete</p>'+bar(a,x.a.length)+
- '<p class="pathwhy">'+(done?'Keep revising missed questions and use the timed tests. Update your current affairs notebook every week.':x.why)+'</p>'+
- (c.checkpoint?btn('Stage checkpoint','checkpoint:'+x.p,'practice','secondary wide'):upcoming.length?'<div class="upnext"><div class="eyebrow">'+(c.todo[0]?'Next lessons':'Next study day')+'</div>'+upcoming.map(i=>'<button class="between" data-do="go:lesson/'+i+'"><span class="grow">'+esc(L[i].t)+'</span><small>'+minutes(i)+' min</small>'+I('right',15)+'</button>').join('')+'</div>':btn('Practise mistakes','mistakes','again','secondary wide'))+'</section>'
+ let upcoming=c.pending.slice(0,Math.min(3,c.todo[0]||st.goals[0]));
+ return '<section class="box preview"><div class="between"><div class="eyebrow">Stage '+pad(x.p+1)+' of '+stages.length+'</div>'+btn('Roadmap','go:roadmap','right','link')+'</div><h2>'+x.name+'</h2><p class="muted fine">'+a+' of '+x.a.length+' lessons complete</p>'+bar(a,x.a.length)+
+ (c.checkpoint?btn('Stage checkpoint','checkpoint:'+x.p,'practice','secondary wide space'):upcoming.length?'<div class="upnext">'+upcoming.map(i=>'<button class="between" data-do="go:lesson/'+i+'"><span class="grow">'+esc(L[i].t)+'</span><small>'+minutes(i)+' min</small>'+I('right',15)+'</button>').join('')+'</div>':btn('Practise mistakes','mistakes','again','secondary wide space'))+'</section>'
+}
+let progPeriod=7;
+function progressView(){
+ const days7=Array.from({length:7},(_,i)=>{const k=dayOffsetKey(i-6);const a=st.activity[k]||[0,0,0];const d=new Date();d.setHours(12,0,0,0);d.setDate(d.getDate()+i-6);return {k,lbl:d.toLocaleDateString('en',{weekday:'short'}),q:a[1],l:a[0],f:a[2],today:i===6}});
+ const sum7=days7.reduce((s,x)=>s+x.q,0);
+ const logRows=st.logs.filter(r=>!progPeriod||r.date>=dayOffsetKey(1-progPeriod));
+ const logRight=logRows.reduce((s,r)=>s+(r.right||0),0);
+ const logTries=logRows.reduce((s,r)=>s+(r.right||0)+(r.bad||0),0);
+ const dispRight=progPeriod?logRight:(st.correct||logRight);
+ const dispTries=progPeriod?logTries:(st.tries||logTries);
+ const acc=dispTries?Math.round(dispRight*100/dispTries):0;
+ const maxB=Math.max(1,...days7.map(x=>x.q));
+ const finishedN=Object.keys(st.finished).length;
+ const sCount=streak();
+ return '<div class="between wrap topline"><div><div class="atlas-eyebrow">SSC CGL <span>•</span> General Awareness</div><h1>Your progress</h1></div>'+
+  '<div class="switches period" role="group" aria-label="Time range"><button type="button" data-do="progperiod:7" class="'+(progPeriod?'chosen':'')+'">7 days</button><button type="button" data-do="progperiod:0" class="'+(!progPeriod?'chosen':'')+'">All time</button></div></div>'+
+  '<div class="prog-grid"><div class="stack">'+
+   '<section class="resultcard"><div class="stamp">'+(progPeriod?'Last 7 days':'All time')+'</div><h2>'+(dispTries?acc+'% accuracy':'Ready to begin?')+'</h2><p>'+(dispTries?dispRight+' correct out of '+dispTries+' answered':'Check an answer in Today or Practice to start tracking accuracy.')+'</p>'+
+    '<div class="rc-stats"><span><b>'+finishedN+'/'+L.length+'</b><small>lessons</small></span><span><b>'+sCount+'d</b><small>streak</small></span><span><b>'+sum7+'</b><small>7-day Qs</small></span></div>'+
+    (dispTries?'':btn('Start practicing','go:practice','arrow','primary gold'))+'</section>'+
+   '<section class="box chart-card"><h2>Questions answered</h2><p class="muted fine">Last 7 days</p>'+
+    '<div class="bars" aria-label="Questions answered in the last 7 days">'+days7.map(d=>'<div class="'+(d.today?'is-today':'')+'"><b class="tnum">'+d.q+'</b><i style="height:'+Math.max(d.q?8:3,Math.round(d.q/maxB*92))+'px"></i><span>'+d.lbl+'</span></div>').join('')+'</div></section>'+
+  '</div>'+
+  '<section class="box breakdown"><h2>Accuracy &amp; mastery by subject</h2><p class="muted fine">Quiz accuracy when attempted, alongside lesson progress.</p>'+
+   subjects.map((t,i)=>{
+    const ss=st.subStats?.[i];const tries=ss?ss[1]:0,ok=ss?ss[0]:0;
+    const subAcc=tries?Math.round(ok*100/tries):null;
+    const doneL=subjectIds[i].filter(j=>st.finished[j]).length;
+    const pctL=Math.round(doneL*100/(subjectIds[i].length||1));
+    const shown=subAcc!==null?subAcc:pctL;
+    return '<button type="button" class="part" data-do="go:subject/'+i+'"><div class="between"><b>'+esc(t)+'</b><small class="tnum">'+(subAcc!==null?subAcc+'% acc · ':'')+doneL+'/'+subjectIds[i].length+' lessons</small>'+I('right',14)+'</div>'+bar(shown,100)+'</button>';
+   }).join('')+
+   '<div class="section">'+btn('Open 12-stage roadmap','go:roadmap','arrow','secondary wide')+'</div>'+
+  '</section></div>';
 }
 function today(){
  const c=courseStatus(),todayName=new Date().toLocaleDateString('en-IN',{weekday:'short',day:'numeric',month:'short'});
- const packs=(typeof deepNotes==='object'&&deepNotes)?Object.values(deepNotes):[];return installBanner()+'<div class="between topline"><h1>Today’s plan</h1><div class="row date">'+(streak()?'<span class="pill warm">'+I('fire',14)+streak()+'d</span>':'')+I('cal',15)+todayName+'</div></div><div class="dash">'+planRun(c)+dayChecklist(c)+mapPreview(c)+'<section class="stack" style="align-self:start"><div class="box quizbox" id="qd">'+dailyBox()+'</div>'+noteShelf(packs)+'</section></div>'
+ const packs=(typeof deepNotes==='object'&&deepNotes)?Object.values(deepNotes):[];
+ return installBanner()+
+  '<div class="between topline"><div><div class="atlas-eyebrow">SSC CGL <span>•</span> General Awareness</div><h1>Today’s plan</h1></div><div class="row date">'+I('cal',15)+todayName+'</div></div>'+
+  '<div class="atlas-dash">'+
+   planRun(c)+
+   dayChecklist(c)+
+   '<section class="atlas-topics"><div class="between title"><h2>Explore subjects</h2>'+btn('All &amp; books','go:subjects','right','link')+'</div><div class="grid">'+subjects.map((_,s)=>tile(s)).join('')+'</div>'+noteShelf(packs)+'</section>'+
+   '<aside class="atlas-side">'+quickRevisionCard()+mapPreview(c)+'<div class="box quizbox" id="qd">'+dailyBox()+'</div></aside>'+
+  '</div>';
 }
 function describePace(c){
  const days=Math.ceil(c.pending.length/st.goals[0]);
