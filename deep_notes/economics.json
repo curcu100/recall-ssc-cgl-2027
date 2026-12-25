@@ -109,93 +109,108 @@
         {
           "p": 2,
           "lines": [
-            "• Economics is the study of how people, businesses, and governments use limited resources to produce, distribute, and consume goods and services.",
-            "BASICS OF ECONOMY",
-            "Aspects",
-            "Definition",
-            "Approach",
-            "Focus Area",
-            "Scope",
-            "Father",
-            "Examples",
-            "Macroeconomics",
-            "It studies the economy as a whole.",
-            "Top down",
-            "It is focused on the actions of government and countries that are taken to influence broader economics like aggregate demand, aggregate supply, prices, etc.",
-            "Large-scale, entire economy",
-            "J. M. Keynes (from England) wrote the \"General Theory of Employment, Interest and Money\"",
-            "GDP, inflation rates, fiscal policies, national income, unemployment rates",
-            "Microeconomics",
-            "It studies individual consumers, firms, and markets.",
-            "Bottom up",
-            "It is focused on the actions of individuals or businesses including concepts like demand, supply, etc.",
-            "Small-scale, specific sector Adam Smith (Founding Father of Modern",
-            "Economy) wrote the book \"The Wealth of Nations\"",
-            "• Father of Economy Alfred Marshall wrote the “Principles of Economics”",
-            "Pricing of a product, consumer , competition in a market",
-            "Scarcity Definition of Economic (Given by Lionel Robbins)",
-            "• Economics is the science that studies human behavior as a relationship between limited resources and unlimited wants.",
-            "Key wordings",
-            "• \"Most of the decisions are taken as a result of animal spirits\" - John",
-            "Maynard Keynes.",
-            "• \"Managing animal spirits requires active role of the government\" - Robert J. Shiller (Nobel Prize-winning economist).",
-            "• \"We need to revive the animal spirit in the country's economy\" - Manmohan Singh.",
-            "• Economics is broadly divided into two main categories: Macroeconomics and Microeconomics.",
-            "Branches of Economics"
+            "• Economics studies how people, businesses, and governments use limited resources to produce, distribute, and consume goods and services.",
+            "• Scarcity definition (Lionel Robbins): human behaviour as a relationship between limited resources and unlimited wants.",
+            "• “Animal spirits” — coined by J. M. Keynes; referenced by Robert J. Shiller & Manmohan Singh."
+          ],
+          "tables": [
+            {
+              "caption": "Microeconomics vs Macroeconomics (PDF p.2)",
+              "headers": [
+                "Aspect",
+                "Microeconomics",
+                "Macroeconomics"
+              ],
+              "rows": [
+                [
+                  "Definition",
+                  "Individual consumers, firms & markets",
+                  "Economy as a whole"
+                ],
+                [
+                  "Approach",
+                  "Bottom-up",
+                  "Top-down"
+                ],
+                [
+                  "Focus Area",
+                  "Demand, supply, firm pricing",
+                  "Aggregate demand/supply, inflation, GDP"
+                ],
+                [
+                  "Scope",
+                  "Small-scale / specific sector",
+                  "Large-scale / entire economy"
+                ],
+                [
+                  "Father / Key Book",
+                  "Adam Smith (Wealth of Nations); Alfred Marshall (Principles)",
+                  "J. M. Keynes (General Theory, 1936)"
+                ],
+                [
+                  "Examples",
+                  "Product price, consumer choice, market competition",
+                  "GDP, CPI, fiscal policy, unemployment"
+                ]
+              ]
+            }
           ]
         },
         {
           "p": 3,
           "lines": [
-            "The economic system can be classified based on ownership, motive and government role",
-            "Economic system",
-            "Ownership",
-            "Motive",
-            "Government role",
-            "1. Capitalist economy",
-            "2. Socialist economy",
-            "3. Mixed economy",
-            "Criteria",
-            "Ownership",
-            "Economic motive",
-            "Government role",
-            "Income distribution",
-            "Economic freedom",
-            "Example",
-            "Capitalist Economy",
-            "Private ownership",
-            "Profit",
-            "No role (Demand-supply)",
-            "Unequal (High Inequality)",
-            "Complete",
-            "USA",
-            "Socialist Economy",
-            "Public or State ownership",
-            "Social welfare",
-            "Complete involvement",
-            "Equal (Theoretically)",
-            "Lack of freedom",
-            "USSR, North Korea",
-            "Mixed Economy",
-            "Public + Private ownership",
-            "Both (Profit + Social welfare)",
-            "Limited role",
-            "Less unequal",
-            "Limited freedom",
-            "India",
-            "Adam smith",
-            "Known as: Father of Microeconomics",
-            "Key Work: The Wealth of Nations (1776).",
-            "Core Ideas:",
-            "• Invisible Hand: Markets regulate themselves through the forces of demand and supply, leading to efficient outcomes.",
-            "• Market Economy: Individuals pursuing their self-interest unintentionally promote overall economic welfare.",
-            "• Laissez-faire Policy: Advocated minimal government interference in economic activities.",
-            "Socialist economy (Central Planned economy)",
-            "• Government controls and makes decisions regarding production, exchange, and consumption of goods and services. E.g. USSR.",
-            "• Concept of Socialism given by Karl Marx- Radical form of socialism (Books of Karl Marx- “Das capital”",
-            "“The communist manifesto”",
-            "Spillover effect",
-            "• Macroeconomics considers \"spillover effect\", where an event in one part of the economy (or world) impacts others. E.g. The great US depression affecting others."
+            "• Adam Smith (Father of Microeconomics, Wealth of Nations 1776): Invisible Hand, Market Economy, Laissez-faire.",
+            "• Karl Marx (Radical socialism): Das Kapital & The Communist Manifesto.",
+            "• Spillover Effect: macroeconomic shock in one region affects others (e.g., 1929 Great Depression)."
+          ],
+          "tables": [
+            {
+              "caption": "Three Economic Systems Compared (PDF p.3)",
+              "headers": [
+                "Criterion",
+                "Capitalist",
+                "Socialist (Command)",
+                "Mixed (India)"
+              ],
+              "rows": [
+                [
+                  "Ownership",
+                  "Private ownership",
+                  "Public / State",
+                  "Public + Private"
+                ],
+                [
+                  "Motive",
+                  "Profit",
+                  "Social welfare",
+                  "Profit + Social welfare"
+                ],
+                [
+                  "Government Role",
+                  "Minimal (Demand–Supply)",
+                  "Complete involvement",
+                  "Limited / Regulatory"
+                ],
+                [
+                  "Income Distribution",
+                  "Unequal (High inequality)",
+                  "Equal (theoretically)",
+                  "Less unequal"
+                ],
+                [
+                  "Economic Freedom",
+                  "Complete",
+                  "Lack of freedom",
+                  "Limited freedom"
+                ],
+                [
+                  "Example",
+                  "USA",
+                  "USSR, North Korea",
+                  "India"
+                ]
+              ]
+            }
           ]
         },
         {
@@ -362,6 +377,9 @@
             "• It poses an impediment to government fiscal machinery, reduces national tax revenue, and distorts monetary stability."
           ]
         }
+      ],
+      "diagrams": [
+        "econ_intro_sectors"
       ]
     },
     {
@@ -1893,6 +1911,9 @@
             "• Operation Twist is a monetary policy tool used by the Reserve Bank of India in which it simultaneously buys long-term government securities and sells short-term securities to reduce long-term interest rates and manage the yield curve. When RBI buys long-term bonds, their prices increase and yields fall, making long-term loans cheaper."
           ]
         }
+      ],
+      "diagrams": [
+        "econ_budget_inflation"
       ]
     },
     {
@@ -2174,46 +2195,47 @@
         {
           "p": 63,
           "lines": [
-            "CPI Type",
-            "CPI - IW",
-            "CPI - AL",
-            "CPI - RL",
-            "CPI (Combined)",
-            "Target Group",
-            "Industrial Workers",
-            "Agricultural Labourers",
-            "Rural Labourers",
-            "Rural + Urban (General)",
-            "Published By",
-            "Labour Bureau (Min. of Labour)",
-            "Labour Bureau (Min. of Labour)",
-            "Labour Bureau (Min. of Labour)",
-            "NSO (MoSPI)",
-            "Base Year",
-            "2016",
-            "1986-87 (2019)",
-            "1986-87 (2019)",
-            "2012 (2024)",
-            "Producer Price Index (PPI)",
-            "• Measures the average change in selling prices received by domestic producers for their output.",
-            "• Perspective: Unlike CPI (buyer's perspective), PPI looks at inflation from the seller's perspective.",
-            "• Significance: It captures price changes at the \"factory gate\" before taxes and distribution costs are added.",
-            "• It is considered a leading indicator because cost increases here are usually passed on to consumers later.",
-            "• Stages Tracked: Raw materials, intermediate goods, and finished products.",
-            "Monetary policy framework agreement, MPFA",
-            "• It was signed between government and RBI in February 2015",
-            "• it mandates the RBI to maintain price stability while keeping growth in mindset with a goal to maintain CPI inflation at (4+/-2)",
-            "Core Inflation:",
-            "• Core inflation is a measure of inflation that excludes food and energy price. It’s calculated using the consumer price index, (CPI)",
-            "Core inflation = Headline inflation - Volatile inflation",
-            "• CPI-AL, CPI-RL, CPI-IW released by the labour Bureau",
-            "• CPI combined with use by RBI for inflation, targeting and formulating monetary policy",
-            "INDEX OF INDUSTRIAL PRODUCTION (IIP)",
-            "• While CPI/WPI measures prices, the IIP measures volume or growth in production.",
-            "• Definition: It is a statistical indicator that measures the growth of industrial production in a country over a specific period.",
-            "• Published by: National Statistical Organisation (NSO) under the Ministry of Statistics and Programme Implementation (MoSPI).",
-            "• Base Year: 2022-23",
-            "• Significance: It helps gauge the health of the industrial sector (Manufacturing, Mining, Electricity)."
+            "• Producer Price Index (PPI): seller / factory-gate perspective (leading indicator before taxes & distribution).",
+            "• MPFA (Feb 2015): RBI mandate for CPI Combined inflation target of 4% ± 2%.",
+            "• Core Inflation = Headline Inflation − Volatile Inflation (food & energy).",
+            "• IIP (Index of Industrial Production): measures volume growth (Mining, Manufacturing, Electricity) · NSO (MoSPI) · Base year: 2022–23."
+          ],
+          "tables": [
+            {
+              "caption": "Four Types of CPI in India (Updated 2026 Base)",
+              "headers": [
+                "CPI Type",
+                "Target Group",
+                "Published By",
+                "Base Year"
+              ],
+              "rows": [
+                [
+                  "CPI – IW",
+                  "Industrial Workers",
+                  "Labour Bureau (Min. of Labour)",
+                  "2016"
+                ],
+                [
+                  "CPI – AL",
+                  "Agricultural Labourers",
+                  "Labour Bureau (Min. of Labour)",
+                  "1986–87 (rev. 2019)"
+                ],
+                [
+                  "CPI – RL",
+                  "Rural Labourers",
+                  "Labour Bureau (Min. of Labour)",
+                  "1986–87 (rev. 2019)"
+                ],
+                [
+                  "CPI (Combined)",
+                  "Rural + Urban (RBI target)",
+                  "NSO (MoSPI)",
+                  "2024 (old: 2012)"
+                ]
+              ]
+            }
           ]
         },
         {
@@ -2719,6 +2741,9 @@
             "• NBFCs: Generally, NBFCs do not have specific PSL targets like commercial banks."
           ]
         }
+      ],
+      "diagrams": [
+        "econ_budget_inflation"
       ]
     },
     {
@@ -3076,36 +3101,50 @@
         {
           "p": 91,
           "lines": [
-            "MONETARY POLICY",
-            "• Monetary Policy is a process by which RBI controls the supply of money in the economy.",
-            "• Two types of tools used by RBI: Quantitative Instruments and Qualitative Instruments.",
-            "• Quantitative Instruments deal with the Assets and Liabilities of the banks.",
-            "Balance Sheet",
-            "• It is a financial statement that gives a snapshot of the bank's financial health at a given point of time.",
-            "Structure of Balance Sheet",
-            "Liabilities Assets",
-            "Deposits (liability for the bank) Loans granted by bank",
-            "Demand deposits",
-            "• Saving accounts",
-            "• Current accounts",
-            "Time/term Deposits",
-            "• Fixed deposits (FDs)",
-            "• Recurring deposits (RDs)",
-            "NDTL Consist",
-            "• Demand Liabilities: Deposits that can be withdrawn on demand (e.g., Savings and Current Accounts).",
-            "• Time Liabilities: Deposits payable after a specific period (e.g., Fixed Deposits, Recurring Deposits).",
-            "Reserves Maintained by Banks",
-            "• These are the portion of NDTL that banks are mandated by the RBI to keep aside and cannot use for lending.",
-            "• These reserves are of two types:",
-            "NET DEMAND AND TIME LIABILITY (NDTL)",
-            "• It refers to the total demand and time liabilities (deposits) that a bank holds with the public and other banks, after deducting the deposits it holds with other banks.",
-            "• These are the reserves maintained by Banks.",
-            "Cash Reserve Ratio",
-            "• Portion of NDTL kept with RBI",
-            "• Kept only in cash form",
-            "Statutory Liquidity Ratio",
-            "• Portion of NDTL kept with bank itself",
-            "• Kept in form of cash, gold, or Govt. Securities (G-Sec)"
+            "• Monetary policy controls money supply using Quantitative (affects bank assets/liabilities) and Qualitative tools.",
+            "• NDTL (Net Demand & Time Liabilities) = Demand (SA/CA) + Time (FD/RD) deposits held with public/other banks minus deposits kept with other banks."
+          ],
+          "tables": [
+            {
+              "caption": "Commercial Bank Balance Sheet Structure",
+              "headers": [
+                "Liabilities (Deposits)",
+                "Assets (Loans & Reserves)"
+              ],
+              "rows": [
+                [
+                  "Demand Deposits: Savings (SA) & Current (CA)",
+                  "Loans & Advances granted by bank"
+                ],
+                [
+                  "Time / Term Deposits: FDs & RDs",
+                  "Government Securities (G-Secs) & Investments"
+                ]
+              ]
+            },
+            {
+              "caption": "CRR vs SLR (Mandatory Reserves from NDTL)",
+              "headers": [
+                "Reserve",
+                "Where Kept",
+                "Form Allowed",
+                "Earns Interest?"
+              ],
+              "rows": [
+                [
+                  "CRR (3.00%)",
+                  "With RBI",
+                  "Pure Cash ONLY",
+                  "NO (₹0 interest)"
+                ],
+                [
+                  "SLR (18.00%)",
+                  "With the bank itself",
+                  "Cash, Gold, or G-Secs",
+                  "YES (govt bond yield)"
+                ]
+              ]
+            }
           ]
         },
         {
@@ -3160,38 +3199,36 @@
         {
           "p": 94,
           "lines": [
-            "Collateral",
-            "• Collateral is something valuable that a borrower gives as a guarantee for a loan. If the borrower fails to repay, the lender can take the collateral to recover the money.",
-            "5. Marginal Standing Facility (MSF)",
-            "• MSF is a way for banks to borrow money from the RBI in emergencies, when they don't have enough funds. It allows banks to get \"overnight loans\" but at a higher interest rate than the repo rate.",
-            "• \"If the bank fails to maintain the required CRR and SLR, it must pay a penal interest of 3% per annum above the Bank Rate on the shortfall amount for the first day of default, which increases to 5% per annum above the Bank Rate for each subsequent day of default.\"",
-            "• Under MSF, banks can use G-Secs within their SLR quota to borrow funds from RBI. Only scheduled commercial banks can access MSF.",
-            "• Limit: 2% of NDTL.",
-            "• Minimum rate below which banks are not allowed to lend money is called as Base Rate.",
-            "• Call Money Market: If banks face a temporary shortage of funds to meet CRR/SLR requirements, they borrow overnight (for 1 day) without collateral from other banks or Primary Dealers in the interbank call money market. (2–14 days is Notice Money; >14 days is Term Money).",
-            "• Call Money Rate: Determined by market demand and supply, but guided by the RBI's LAF",
-            "Corridor—bounded by the MSF Rate at the top (ceiling) and the SDF Rate (which replaced Reverse",
-            "Repo in 2022) at the bottom (floor), with the Repo Rate as the operating target. [DEC 2026 MPC UPDATE — 64th Meeting, 4 Dec 2026]: Repo Rate = 6.00%, SDF = 5.75%, MSF & Bank Rate = 6.25% (stance: calibrated tightening).",
-            "• Borrowing Limits: Scheduled Commercial Banks set their own board-approved limits. (Note: The 2% of NDTL limit applies to MSF borrowing from the RBI, not interbank call money).",
-            "Situation",
-            "• During inflation",
-            "• During deflation",
-            "RBI Action",
-            "Increase in CRR, SLR, BR,",
-            "RRR, RR",
-            "Decrease in CRR, SLR, BR,",
-            "RRR, RR",
-            "Effects",
-            "Decrease in money supply",
-            "Increase in money supply",
-            "Policy",
-            "Contractionary/Tight/Dear",
-            "/Hawkish Monetary Policy",
-            "Expansionary/Easy/Dovish",
-            "Monetary Policy",
-            "MCLR (Marginal Cost of Funds Based Lending Rate):",
-            "• MCLR is the minimum interest rate below which banks cannot lend, It was introduced by the Reserve",
-            "Bank of India in April 2016 to make loan interest rates more transparent and responsive to policy rate changes."
+            "• Collateral: guarantee asset pledged against a loan. MSF allows scheduled commercial banks overnight emergency borrowing up to 2% of NDTL using SLR G-Secs.",
+            "• Penal interest for CRR/SLR shortfall: Bank Rate + 3% (Day 1), Bank Rate + 5% (subsequent days).",
+            "• Call Money Market: 1-day interbank (2–14d = Notice Money; >14d = Term Money).",
+            "• DEC 2026 MPC (64th, 4 Dec 2026): Repo = 6.00%, SDF = 5.75%, MSF & Bank Rate = 6.25% (calibrated tightening).",
+            "• MCLR (introduced Apr 2016): Marginal Cost of Funds Based Lending Rate — floor lending rate."
+          ],
+          "tables": [
+            {
+              "caption": "RBI Monetary Policy Actions: Inflation vs Deflation",
+              "headers": [
+                "Situation",
+                "RBI Action",
+                "Effect on Money Supply",
+                "Policy Name"
+              ],
+              "rows": [
+                [
+                  "During Inflation",
+                  "RAISE CRR, SLR, Repo, SDF, Bank Rate",
+                  "Decreases money supply",
+                  "Contractionary / Tight / Dear / Hawkish"
+                ],
+                [
+                  "During Deflation",
+                  "LOWER CRR, SLR, Repo, SDF, Bank Rate",
+                  "Increases money supply",
+                  "Expansionary / Easy / Dovish"
+                ]
+              ]
+            }
           ]
         },
         {
@@ -3350,42 +3387,46 @@
         {
           "p": 100,
           "lines": [
-            "• Examples: Tea, coffee, machinery, etc.",
-            "2. Invisible Items (Trade in Services):",
-            "• It refers to the export and import of services (intangible items).",
-            "• Examples: Shipping, banking, IT services, tele-calling.",
-            "3. Transfer Payments (Unilateral Transfers):",
-            "• These are one-way transfers where no good or service is given in return.",
-            "• Components: Remittances, foreign aid, and grants.",
-            "Remittances: Money sent back to their home country by foreign workers.",
-            "• Global Ranking: India is currently the top remittance-receiving country in the world.",
-            "• Second Place: Mexico",
-            "Rank",
-            "1",
-            "2",
-            "3",
-            "4",
-            "5",
-            "Source Country",
-            "United States of America (USA)",
-            "United Arab Emirates (UAE)",
-            "United Kingdom (UK)",
-            "Saudi Arabia",
-            "Singapore",
-            "Share in Total Remittances (%)",
-            "27.70%",
-            "19.20%",
-            "10.80%",
-            "6.70%",
-            "6.60%",
-            "Capital Account",
-            "• This account records capital transactions, specifically the purchase and sale of assets (both financial and non-financial) such as land, property, and shares between a country and the rest of the world.",
-            "• It is mainly divided into the following categories:",
-            "1. Foreign Direct Investment (FDI):",
-            "• Definition: It refers to long-term investment made in the physical assets of a foreign country; it usually involves at least 10% equity ownership.",
-            "• Example: Walmart's acquisition of Flipkart is a prime example of FDI.",
-            "• In 2008, the Indian company Tata Motors acquired Jaguar Land Rover (JLR) from Ford Motor Company for approximately $2.3 billion USD; this is an example of Outward Foreign Direct",
-            "Investment (OFDI)."
+            "• Current Account records: (1) Visible goods (BoT), (2) Invisible services (IT, shipping, banking), (3) Unilateral transfers (remittances, aid, grants).",
+            "• Global ranking: India is #1 remittance recipient worldwide (Mexico #2).",
+            "• Capital Account records FDI (long-term ≥10% equity; e.g., Walmart–Flipkart; Tata–JLR OFDI $2.3B in 2008) & FPI."
+          ],
+          "tables": [
+            {
+              "caption": "Top 5 Remittance Source Countries to India (PDF p.100)",
+              "headers": [
+                "Rank",
+                "Source Country",
+                "Share (%)"
+              ],
+              "rows": [
+                [
+                  "1",
+                  "United States of America (USA)",
+                  "27.70%"
+                ],
+                [
+                  "2",
+                  "United Arab Emirates (UAE)",
+                  "19.20%"
+                ],
+                [
+                  "3",
+                  "United Kingdom (UK)",
+                  "10.80%"
+                ],
+                [
+                  "4",
+                  "Saudi Arabia",
+                  "6.70%"
+                ],
+                [
+                  "5",
+                  "Singapore",
+                  "6.60%"
+                ]
+              ]
+            }
           ]
         },
         {
@@ -3548,6 +3589,9 @@
             "• Grey-Listed (Increased Monitoring): Numerous jurisdictions actively work with the FATF to resolve strategic deficiencies; the complete and up-to-date roster of monitored countries can be verified directly via Extradition Solicitors."
           ]
         }
+      ],
+      "diagrams": [
+        "econ_bop_lpg"
       ]
     },
     {
@@ -3873,21 +3917,6 @@
             "Range: 0 (Perfect Equality) to 1 (Perfect Inequality).",
             "A",
             "A + B"
-          ]
-        },
-        {
-          "p": 121,
-          "lines": [
-            "💥 Join Now – Start Your",
-            "Smart Preparation Today!",
-            "💥 Join Now – Start Your",
-            "Smart Preparation Today!",
-            "💥 Join Now – Start Your",
-            "Smart Preparation Today!",
-            "💥 Join Now – Start Your",
-            "Smart Preparation Today!",
-            "💥 Join Now – Start Your",
-            "Smart Preparation Today!"
           ]
         }
       ],
@@ -4226,6 +4255,9 @@
             "(LERMS) was a transitional dual exchange rate mechanism introduced in India in March 1992 (and unified in March 1993) to move the Indian Rupee from a fixed regime to a market- determined exchange rate."
           ]
         }
+      ],
+      "diagrams": [
+        "econ_bop_lpg"
       ]
     },
     {
@@ -4618,34 +4650,42 @@
         {
           "p": 143,
           "lines": [
-            "this. With this, India declared itself a nuclear-armed nation.",
-            "• International Opposition and Economic Sanctions: Immediately after the tests, America, Japan, and several Western countries strongly protested and imposed economic and technical sanctions on India— under which US aid, military sales, and non-humanitarian loans from institutions like the World Bank were halted.",
-            "• Duration: 2002 – 2007",
-            "• Leadership: Atal Bihari Vajpayee and Manmohan Singh",
-            "• Target Growth Rate: 8%",
-            "• Actual Growth Rate: 7.6%",
-            "• Conclusion: Unsuccessful",
-            "Main Objectives:",
-            "• National Horticulture Mission (NHM) was promoted by the government.",
-            "• Jute Technology Mission was launched.",
-            "• Micro Irrigation Programme was started",
-            "Tenth Five-Year Plan",
-            "• Duration: 2007 – 2012",
-            "• Leadership: Dr. Manmohan Singh (Prime Minister)",
-            "Main Objectives:",
-            "• Towards faster and more inclusive growth.",
-            "• The global financial crisis coincided with the 11th Five-Year Plans.",
-            "Eleventh Five-Year Plan",
-            "Performance:",
-            "• Target Growth Rate: 9%",
-            "• Actual Growth Rate: 8%",
-            "• Conclusion: Unsuccessful",
-            "Twelfth Five-Year Plan",
-            "• Duration: 2012 – 2017",
-            "• Leadership: Dr. Manmohan Singh (Prime Minister)",
-            "Main Objectives:",
-            "• Towards faster, more inclusive, and sustainable growth.",
-            "• Target Growth Rate: 8%"
+            "• Pokhran-II nuclear tests (1998) drew US/Japan/Western sanctions halting non-humanitarian aid & loans temporarily."
+          ],
+          "tables": [
+            {
+              "caption": "10th, 11th & 12th Five-Year Plans Compared",
+              "headers": [
+                "Plan",
+                "Period",
+                "Leadership",
+                "Target / Actual",
+                "Main Objective / Schemes"
+              ],
+              "rows": [
+                [
+                  "10th FYP",
+                  "2002–2007",
+                  "Vajpayee / Manmohan",
+                  "8% / 7.6%",
+                  "NHM, Jute Tech Mission, Micro Irrigation"
+                ],
+                [
+                  "11th FYP",
+                  "2007–2012",
+                  "Dr. Manmohan Singh",
+                  "9% / 8%",
+                  "Faster & more inclusive growth (2008 crisis hit)"
+                ],
+                [
+                  "12th FYP",
+                  "2012–2017",
+                  "Dr. Manmohan Singh",
+                  "8% / (Last FYP)",
+                  "Faster, more inclusive & sustainable growth"
+                ]
+              ]
+            }
           ]
         },
         {
@@ -4711,6 +4751,9 @@
             "0"
           ]
         }
+      ],
+      "diagrams": [
+        "econ_intro_sectors"
       ]
     }
   ]

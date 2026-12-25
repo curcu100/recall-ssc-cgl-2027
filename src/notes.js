@@ -1,7 +1,7 @@
 // Modular Deep Notes Handbook engine (Polity 216-page PDF + every future subject PDF).
 let noteCheckState = {};
 let noteFilterText = '';
-let noteExpandAll = false;
+let noteExpandAll = true;
 
 function deepNotePack(slug) {
   return (typeof deepNotes === 'object' && deepNotes) ? deepNotes[slug] : null;
@@ -24,7 +24,7 @@ function notePromoCard(pack, compact = false) {
   const pct = total ? Math.round((doneCount / total) * 100) : 0;
   const sIdx = Number.isInteger(pack.subjectIndex) ? pack.subjectIndex : 2;
   const pages = pack.chapters.reduce((n, ch) => n + (ch.fullPages?.length || 0), 0);
-  const tblCount = pack.chapters.reduce((n, ch) => n + (ch.tables?.length || 0), 0);
+  const tblCount = pack.chapters.reduce((n, ch) => n + (ch.tables?.length || 0) + (ch.fullPages || []).reduce((m, pg) => m + (pg.tables?.length || 0), 0), 0);
   const dgCount = new Set(pack.chapters.flatMap(ch => ch.diagrams || [])).size;
   const shortTitle = isCompact ? pack.title.replace(/\s*·\s*Complete Master Notes$/i, '') : pack.title;
   const subLabel = isCompact
@@ -57,7 +57,7 @@ function notesView(slug) {
   const sIdx = Number.isInteger(pack.subjectIndex) ? pack.subjectIndex : 0;
   const doneCount = pack.chapters.filter(ch => st.noteRead?.[pack.id + ':' + ch.id]).length;
   const totalPages = pack.chapters.reduce((n, ch) => n + (ch.fullPages?.length || 0), 0);
-  const totalTables = pack.chapters.reduce((n, ch) => n + (ch.tables?.length || 0), 0);
+  const totalTables = pack.chapters.reduce((n, ch) => n + (ch.tables?.length || 0) + (ch.fullPages || []).reduce((m, pg) => m + (pg.tables?.length || 0), 0), 0);
   const totalDiagrams = new Set(pack.chapters.flatMap(ch => ch.diagrams || [])).size;
   const pdfNotice = pack.pdfIntegrated
     ? '<div class="tip pack-callout space" data-sub="' + sIdx + '"><div class="eyebrow">' + I('tick', 14) + esc(pack.badge || 'PDF Integrated') + '</div><p class="fine" style="color:var(--ink-2);margin-top:6px">' + esc(pack.note || 'All chapters from the source PDF are built in for offline reading.') + '</p></div>'
@@ -72,7 +72,7 @@ function notesView(slug) {
     pdfNotice +
     '<div class="row wrap space">' +
       '<span class="pill">' + pack.chapters.length + ' lectures</span>' +
-      (totalTables ? '<span class="pill">' + totalTables + ' comparison tables</span>' : '') +
+      (totalTables ? '<span class="pill">' + totalTables + ' structured tables</span>' : '') +
       (totalDiagrams ? '<span class="pill warm">' + totalDiagrams + ' visual diagrams</span>' : '') +
       (totalPages ? '<span class="pill cyan">' + totalPages + ' cleaned pages</span>' : '') +
       '<span class="pill">Updated Dec 2026</span>' +
@@ -80,10 +80,11 @@ function notesView(slug) {
     '<div class="stack section">' +
     pack.chapters.map((ch, idx) => {
       const read = !!st.noteRead?.[pack.id + ':' + ch.id];
+      const chTbl = (ch.tables?.length || 0) + (ch.fullPages || []).reduce((m, pg) => m + (pg.tables?.length || 0), 0);
       return '<button class="action ' + (read ? '' : idx === 0 ? 'current' : '') + '" type="button" data-do="go:note/' + esc(pack.id) + '/' + esc(ch.id) + '">' +
         '<span class="badge ' + (read ? 'done' : '') + '">' + (read ? I('tick', 17) : esc(ch.num || pad(idx + 1))) + '</span>' +
         '<span class="grow"><b>' + esc(ch.title) + '</b><small>' + esc(ch.pdfRange ? ch.pdfRange + ' · ' : '') +
-          (ch.tables?.length ? ch.tables.length + ' table' + (ch.tables.length > 1 ? 's' : '') : esc(ch.tag || 'Chapter')) +
+          (chTbl ? chTbl + ' table' + (chTbl > 1 ? 's' : '') : esc(ch.tag || 'Chapter')) +
           (ch.diagrams?.length ? ' · ' + ch.diagrams.length + ' visual' + (ch.diagrams.length > 1 ? 's' : '') : '') +
           (ch.checks?.length ? ' · ' + ch.checks.length + ' MCQ' + (ch.checks.length > 1 ? 's' : '') : '') +
           (read ? ' · Read' : '') + '</small></span>' + I('right', 17) + '</button>';
@@ -93,18 +94,37 @@ function notesView(slug) {
     '<div class="row wrap">' + btn('Practice ' + esc(subjects[pack.subjectIndex]), 'drill:' + pack.subjectIndex, 'practice', 'primary') + btn('Flashcards', 'startcards:sub:' + pack.subjectIndex, 'rev', 'secondary') + '</div></div>';
 }
 
-function renderNoteTable(tbl) {
+function renderNoteTable(tbl, q = '') {
   const rowCount = tbl.rows ? tbl.rows.length : 0;
+  const colCount = tbl.headers ? tbl.headers.length : 0;
+  const isTwo = colCount === 2;
+  const isThree = colCount === 3;
+  const isIdx = /^(#|no\.?|s\.?\s?no\.?)$/i.test(String(tbl.headers?.[0] || '').trim());
+  const cardCls = 'tbl-card' + (isTwo ? ' cols-2' : '');
+  const tblCls = 'note-table' + (isTwo ? ' cols-2' : isThree ? ' cols-3' : '') + (isIdx ? ' has-idx' : '');
+  const qStr = (typeof q === 'string') ? q : '';
+  const fmt = s => qStr ? highlight(s, qStr) : esc(s);
   const head = tbl.caption
-    ? '<div class="tbl-head between"><span class="tbl-title">' + esc(tbl.caption) + '</span><span class="tbl-rows tnum">' + rowCount + ' rows</span></div>'
+    ? '<div class="tbl-head between"><span class="tbl-title">' + fmt(tbl.caption) + '</span><span class="tbl-rows tnum">' + rowCount + ' rows</span></div>'
     : '';
-  return '<div class="tbl-card">' + head +
+  return '<div class="' + cardCls + '">' + head +
     '<div class="table-wrap" role="region" tabindex="0" aria-label="' + esc(tbl.caption || 'Comparison table') + '">' +
-    '<table class="note-table">' +
-    '<thead><tr>' + tbl.headers.map(h => '<th>' + esc(h) + '</th>').join('') + '</tr></thead>' +
-    '<tbody>' + tbl.rows.map(r => '<tr>' + r.map(cell => '<td>' + esc(cell) + '</td>').join('') + '</tr>').join('') + '</tbody>' +
+    '<table class="' + tblCls + '">' +
+    '<thead><tr>' + tbl.headers.map(h => '<th>' + fmt(h) + '</th>').join('') + '</tr></thead>' +
+    '<tbody>' + tbl.rows.map(r => '<tr>' + r.map(cell => '<td>' + fmt(cell) + '</td>').join('') + '</tr>').join('') + '</tbody>' +
     '</table></div>' +
-    '<div class="table-hint">Swipe table ↔ (first column pinned)</div></div>';
+    (isTwo ? '' : '<div class="table-hint">Swipe table ↔ (first column pinned)</div>') + '</div>';
+}
+
+function parseKvLine(line) {
+  const clean = line.replace(/^[•▸◦◆\-–*]\s*/, '').trim();
+  if (!clean || clean.length < 5 || /^https?:/i.test(clean)) return null;
+  const m = clean.match(/^([A-Za-z0-9()\/.,&'’\-\s°₹%]{2,44}?)\s*(?::|—|–|:-)\s+(.{2,})$/);
+  if (!m) return null;
+  const key = m[1].trim();
+  const val = m[2].trim();
+  if (/^https?$/i.test(key) || key.split(/\s+/).length > 7 || !/[A-Za-z0-9]/.test(key)) return null;
+  return [key, val];
 }
 
 function formatPdfLine(line, q) {
@@ -123,66 +143,96 @@ function formatPdfLine(line, q) {
   return '<p class="pdf-p">' + html + '</p>';
 }
 
+function formatPdfLinesStructured(lines, q) {
+  const out = [];
+  let i = 0;
+  let inList = false;
+  const closeList = () => { if (inList) { out.push('</ul>'); inList = false; } };
+  while (i < lines.length) {
+    const kvRun = [];
+    let j = i;
+    while (j < lines.length) {
+      const kv = parseKvLine(lines[j]);
+      if (!kv) break;
+      kvRun.push(kv);
+      j++;
+    }
+    if (kvRun.length >= 2) {
+      closeList();
+      const fmt = s => q ? highlight(s, q) : esc(s);
+      out.push('<div class="tbl-card pdf-kv-card"><table class="note-table kv-table"><tbody>' +
+        kvRun.map(([k, v]) => '<tr><td>' + fmt(k) + '</td><td>' + fmt(v) + '</td></tr>').join('') +
+        '</tbody></table></div>');
+      i = j;
+      continue;
+    }
+    const l = lines[i];
+    const isB = /^[•▸◦◆\-–*]\s*/.test(l);
+    if (isB && !inList) { out.push('<ul class="pdf-ul">'); inList = true; }
+    if (!isB && inList) { closeList(); }
+    out.push(formatPdfLine(l, q));
+    i++;
+  }
+  closeList();
+  return out.join('');
+}
+
+function filterPageItems(pages, q) {
+  const ql = q.toLowerCase();
+  if (!ql) return pages;
+  return pages.map(pg => {
+    const lines = (pg.lines || []).filter(l => l.toLowerCase().includes(ql));
+    const tables = (pg.tables || []).filter(t =>
+      (t.caption || '').toLowerCase().includes(ql) ||
+      (t.headers || []).some(h => String(h).toLowerCase().includes(ql)) ||
+      (t.rows || []).some(r => r.some(c => String(c).toLowerCase().includes(ql)))
+    );
+    return (lines.length || tables.length) ? { p: pg.p, lines, tables } : null;
+  }).filter(Boolean);
+}
+
+function renderPageCardsHtml(filtered, q) {
+  if (!filtered.length) return '<div class="box"><p class="muted fine">No lines or tables match “' + esc(q) + '” in this lecture.</p></div>';
+  return filtered.map((pg, idx) => {
+    const tCount = pg.tables?.length || 0;
+    const isOpen = noteExpandAll || !!q || idx === 0 || tCount > 0;
+    const autoKv = !tCount && (pg.lines || []).filter(l => !!parseKvLine(l)).length >= 2;
+    const badge = tCount
+      ? ' · <span class="pg-tbl-pill">' + tCount + ' table' + (tCount > 1 ? 's' : '') + '</span>'
+      : (autoKv ? ' · <span class="pg-tbl-pill subtle">table</span>' : '');
+    const tablesHtml = (pg.tables || []).map(t => renderNoteTable(t, q)).join('');
+    const linesHtml = (pg.lines || []).length ? formatPdfLinesStructured(pg.lines, q) : '';
+    const lnLen = pg.lines?.length || 0;
+    const lnLabel = lnLen ? ' <small>· ' + lnLen + ' line' + (lnLen === 1 ? '' : 's') + '</small>' : '';
+    return '<details class="pdf-page-card" ' + (isOpen ? 'open' : '') + '>' +
+      '<summary><span>PDF Page ' + pg.p + lnLabel + badge + '</span>' + I('right', 15) + '</summary>' +
+      '<div class="pdf-body">' + tablesHtml + linesHtml + '</div></details>';
+  }).join('');
+}
+
 function renderPdfPages(ch) {
   const pages = ch.fullPages || [];
   if (!pages.length) return '';
   const q = noteFilterText.trim();
-  const ql = q.toLowerCase();
-  const filtered = ql
-    ? pages.map(pg => ({ p: pg.p, lines: pg.lines.filter(l => l.toLowerCase().includes(ql)) })).filter(pg => pg.lines.length)
-    : pages;
-  const body = filtered.length
-    ? filtered.map((pg, idx) => {
-        const isOpen = noteExpandAll || !!ql || idx === 0;
-        let inList = false;
-        const inner = [];
-        for (const l of pg.lines) {
-          const isB = /^[•▸◦◆\-–*]\s*/.test(l);
-          if (isB && !inList) { inner.push('<ul class="pdf-ul">'); inList = true; }
-          if (!isB && inList) { inner.push('</ul>'); inList = false; }
-          inner.push(formatPdfLine(l, q));
-        }
-        if (inList) inner.push('</ul>');
-        return '<details class="pdf-page-card" ' + (isOpen ? 'open' : '') + '>' +
-          '<summary><span>PDF Page ' + pg.p + ' <small>· ' + pg.lines.length + ' lines</small></span>' + I('right', 15) + '</summary>' +
-          '<div class="pdf-body">' + inner.join('') + '</div></details>';
-      }).join('')
-    : '<div class="box"><p class="muted fine">No lines match “' + esc(q) + '” in this lecture.</p></div>';
+  const filtered = filterPageItems(pages, q);
+  const totalPgTbls = pages.reduce((n, pg) => n + (pg.tables?.length || 0), 0);
   return '<section class="section" id="pdfPagesSection">' +
-    '<div class="between wrap gap"><h3 class="subhead" style="margin:0">Complete PDF Text (' + pages.length + ' pages)</h3>' +
+    '<div class="between wrap gap"><h3 class="subhead" style="margin:0">Page-by-Page Notes (' + pages.length + ' pages' + (totalPgTbls ? ' · ' + totalPgTbls + ' tables' : '') + ')</h3>' +
     btn(noteExpandAll ? 'Collapse all' : 'Expand all', 'toggleexpandpdf', '', 'link') + '</div>' +
-    '<p class="muted fine" style="margin:4px 0 10px">Watermark-free reference text from your PDF with verified Dec 2026 updates inline.</p>' +
+    '<p class="muted fine" style="margin:4px 0 10px">Watermark-free PDF pages with reconstructed tables &amp; structured Key–Value grids on every page.</p>' +
     '<div class="searchbar" style="margin-bottom:12px">' + I('search', 18) +
-      '<input id="pdfFilter" type="search" maxlength="60" placeholder="Filter lines inside this lecture…" value="' + esc(noteFilterText) + '" aria-label="Filter lines in lecture">' +
+      '<input id="pdfFilter" type="search" maxlength="60" placeholder="Search lines or tables inside this lecture…" value="' + esc(noteFilterText) + '" aria-label="Filter lines in lecture">' +
       (q ? icon('close', 'clearpdffilter', 'Clear filter') : '') + '</div>' +
-    '<div class="stack" id="pdfPagesList">' + body + '</div></section>';
+    '<div class="stack" id="pdfPagesList">' + renderPageCardsHtml(filtered, q) + '</div></section>';
 }
 
 function updatePdfFilter() {
   const ch = deepNotePack(slugArg)?.chapters.find(c => c.id === chapterSlug);
   const el = $('pdfPagesList');
   if (!ch || !el) return;
-  const q = noteFilterText.trim(), ql = q.toLowerCase();
-  const pages = ch.fullPages || [];
-  const filtered = ql
-    ? pages.map(pg => ({ p: pg.p, lines: pg.lines.filter(l => l.toLowerCase().includes(ql)) })).filter(pg => pg.lines.length)
-    : pages;
-  el.innerHTML = filtered.length
-    ? filtered.map((pg, idx) => {
-        const isOpen = noteExpandAll || !!ql || idx === 0;
-        let inList = false; const inner = [];
-        for (const l of pg.lines) {
-          const isB = /^[•▸◦◆\-–*]\s*/.test(l);
-          if (isB && !inList) { inner.push('<ul class="pdf-ul">'); inList = true; }
-          if (!isB && inList) { inner.push('</ul>'); inList = false; }
-          inner.push(formatPdfLine(l, q));
-        }
-        if (inList) inner.push('</ul>');
-        return '<details class="pdf-page-card" ' + (isOpen ? 'open' : '') + '>' +
-          '<summary><span>PDF Page ' + pg.p + ' <small>· ' + pg.lines.length + ' lines</small></span>' + I('right', 15) + '</summary>' +
-          '<div class="pdf-body">' + inner.join('') + '</div></details>';
-      }).join('')
-    : '<div class="box"><p class="muted fine">No lines match “' + esc(q) + '” in this lecture.</p></div>';
+  const q = noteFilterText.trim();
+  const filtered = filterPageItems(ch.fullPages || [], q);
+  el.innerHTML = renderPageCardsHtml(filtered, q);
 }
 
 function noteChapterView(slug, chId) {
@@ -202,7 +252,7 @@ function noteChapterView(slug, chId) {
 
   const tablesHtml = (ch.tables || []).length
     ? '<section class="section" id="secTables"><h3 class="subhead" style="margin-top:0">Quick-recall table' + (ch.tables.length > 1 ? 's' : '') + ' (' + ch.tables.length + ')</h3>' +
-      ch.tables.map(renderNoteTable).join('') + '</section>'
+      ch.tables.map(t => renderNoteTable(t)).join('') + '</section>'
     : '';
 
   const checksHtml = (ch.checks || []).length ? (

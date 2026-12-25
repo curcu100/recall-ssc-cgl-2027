@@ -477,14 +477,10 @@ function reader(){
   const upgradeBanner=upgradedPack&&deepNotePack(upgradedPack)
     ? '<div class="space">'+notePromoCard(deepNotePack(upgradedPack),false)+'</div>'
     : '';
-  const bodyHtml=s.split('\n').map(x=>{
-    const clean=x.replace(/^[▸◦◆] /,'• ');
-    const h=clean.length<75&&clean===clean.toUpperCase()&&/[A-Z]{3}/.test(clean);
-    if(h)return '<h3>'+highlight(clean,lastQuery)+'</h3>';
-    const kv=clean.match(/^([•\-\s]{0,3}[A-Za-z0-9()\/.,&'’\-\s]{2,42}?)\s*[:–—]\s+(.{2,})$/);
-    if(kv&&!/^https?/i.test(kv[1].trim()))return '<div class="kv-row"><b>'+highlight(kv[1].replace(/^[•\-]\s*/,'').trim(),lastQuery)+'</b><span>'+highlight(kv[2].trim(),lastQuery)+'</span></div>';
-    return '<p>'+highlight(clean,lastQuery)+'</p>';
-  }).join('');
+  const rawLines=s.split('\n').map(x=>x.replace(/^[▸◦◆] /,'• '));
+  const bodyHtml=(typeof formatPdfLinesStructured==='function')
+    ? formatPdfLinesStructured(rawLines,lastQuery)
+    : rawLines.map(x=>{const h=x.length<75&&x===x.toUpperCase()&&/[A-Z]{3}/.test(x);return '<'+(h?'h3':'p')+'>'+highlight(x,lastQuery)+'</'+(h?'h3':'p')+'>'}).join('');
   return '<div class="between">'+before('Library','go:library')+'<div class="row" style="margin-top:-10px">'+icon('save','refmark','Save reference page',!!st.sourceMarks[k])+icon('search','refsearch','Search all pages')+btn('Aa','size','','link')+'</div></div>'+
     '<div class="eyebrow">'+b.name+'</div><h1 style="margin:6px 0 14px">'+t+'</h1><div class="stickytools">'+ctrl+'</div>'+
     upgradeBanner+
@@ -665,9 +661,16 @@ document.addEventListener('click',ev=>{
         const [,sl,cid]=target.split('/');
         const qlow=(view==='search'&&lastQuery.trim().length>=2)?lastQuery.trim().toLowerCase():'';
         const targetCh=qlow&&deepNotePack(sl)?.chapters.find(c=>c.id===cid);
-        const inPages=targetCh&&targetCh.fullPages?.some(pg=>pg.lines.some(l=>l.toLowerCase().includes(qlow)));
+        const inPages=targetCh&&targetCh.fullPages?.some(pg=>
+          (pg.lines||[]).some(l=>l.toLowerCase().includes(qlow)) ||
+          (pg.tables||[]).some(t=>
+            (t.caption||'').toLowerCase().includes(qlow) ||
+            (t.headers||[]).some(h=>String(h).toLowerCase().includes(qlow)) ||
+            (t.rows||[]).some(r=>r.some(cell=>String(cell).toLowerCase().includes(qlow)))
+          )
+        );
         noteFilterText=inPages?lastQuery.trim():'';
-        noteExpandAll=false;
+        noteExpandAll=true;
       }
       if(target==='search')showSource=false;
       if(view==='search'&&target.startsWith('lesson/')){

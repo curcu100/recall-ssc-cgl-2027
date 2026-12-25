@@ -558,40 +558,50 @@
         {
           "p": 18,
           "lines": [
-            "Pottery Used",
-            "• Ochre Coloured pottery",
-            "• Black - Red ware Pottery",
-            "• Painted - Grey ware Pottery",
-            "Possible Reasons for Decline of Hareppa Civilsotion",
-            "• Climate Change",
-            "• Deforestation",
-            "• Excessive Floods",
-            "• Shifting or Drying up of Rivers",
-            "• Foreign invasion",
-            "Pointed- Grey wore pottery.",
-            "• Hakra Pottery were seen in Earlg Harappan Phase from Cholistan region of Pakistan in Hakra - Ghaggar Region.",
-            "• Cord Impressed & Coarse Grey Pottery: Burzohom.",
-            "Sites",
-            "Harappa (1921) by Dayaram Sahni in Punjab; Pakistan Mohenjodaro (1922) by R.D",
-            "Banerjee in Sindh; Pakistan Chanhudaro in Sindh",
-            "Lothal in Gujarat by S.R Rao",
-            "Kalibangan in Rajasthan",
-            "Rakhigarhi in Haryana",
-            "River",
-            "Ravi",
-            "Indus",
-            "Indus",
-            "Bhogova",
-            "Ghaggar",
-            "Ghaggar",
-            "Characteristic Features",
-            "Six Granaries in a row",
-            "Great Bath, Great Granary, Protoshiva, Dancing",
-            "Girl statue, Goddess Earth, Bearded Man City without Citadel",
-            "Ancient Port / Dockyard; fire altar; Double",
-            "Burial",
-            "7 Fire Altars, Black bangles, Ploughed Fields",
-            "Largest IVC Site, Terracotta Wheel, Toys"
+            "• IVC Pottery: Ochre Coloured, Black-and-Red Ware, Painted Grey Ware; Hakra ware (Early Harappan, Cholistan); Cord-impressed grey (Burzahom).",
+            "• Decline theories: Climate change, deforestation, excessive floods, river shifts/drying, foreign invasion."
+          ],
+          "tables": [
+            {
+              "caption": "Major IVC Sites, Rivers & Characteristic Features (PDF p.18)",
+              "headers": [
+                "Site & Discoverer",
+                "River",
+                "Characteristic Features"
+              ],
+              "rows": [
+                [
+                  "Harappa (1921 · Dayaram Sahni)",
+                  "Ravi",
+                  "Six granaries in a row (Punjab, Pakistan)"
+                ],
+                [
+                  "Mohenjo-daro (1922 · R. D. Banerjee)",
+                  "Indus",
+                  "Great Bath, Great Granary, Protoshiva, Dancing Girl, Bearded Man"
+                ],
+                [
+                  "Chanhudaro (Sindh)",
+                  "Indus",
+                  "ONLY city without a citadel"
+                ],
+                [
+                  "Lothal (Gujarat · S. R. Rao)",
+                  "Bhogava",
+                  "Ancient port / dockyard, fire altar, double burial"
+                ],
+                [
+                  "Kalibangan (Rajasthan)",
+                  "Ghaggar",
+                  "7 fire altars, black bangles, ploughed fields"
+                ],
+                [
+                  "Rakhigarhi (Haryana)",
+                  "Ghaggar",
+                  "Largest IVC site, terracotta wheel & toys"
+                ]
+              ]
+            }
           ]
         },
         {
@@ -856,56 +866,120 @@
         {
           "p": 25,
           "lines": [
-            "Important Upanishads of Atharva Veda",
-            "• Mundaka Upanishad: Satyameva Jayate taken from here.",
-            "• Maha Upanishad: Vasudhaiva Kutumbkham (meaning: \"the whole world is one family\") taken from",
-            "Chapter 6 of Maha Upanishad.",
-            "• Mandukya Upanishad.",
-            "• Mundaka Upanishad is longer than Mandukya Upanishad.",
-            "6 Schools of Philosophy",
-            "Samkhya (oldest of all); mentioned about Purusha and Prakriti",
-            "Nyaya (School of Logic and Reasoning)",
-            "Vaisheshika (About Physics (atom))",
-            "Yoga (Synchronisation of Body and Mind)",
-            "Uttar Mimansa (Vedanta)",
-            "Purva Mimansa (Karm-Kanda)",
-            "Propounded By",
-            "Kapila",
-            "Gautam (scientific approach)",
-            "Kannada",
-            "Patanjali",
-            "Badrayana",
-            "Jaimini",
-            "Orthodox Schools of Philosophy",
-            "Vedangas",
-            "• They are tools to understand Vedas.",
-            "• Upanishads (known as Vedanta) contain the philosophical teachings of vedas.",
-            "• There are total six Vendangas",
-            "1. Siksha:- Study of Phonetics",
-            "2. Kalpa:- Study of Practices",
-            "3. Vyankaran:- Study of Grammar",
-            "4. Nirukta:- Study of Etymology",
-            "5. Jyoti:- Study of Light / Astronomy",
-            "6. Chhanda:- Study of poetic matters",
-            "Early Vedic Age: Rig Veda",
-            "• Mention of: Himvanta (Himalaya) and (Hindu Kush) in Rig Veda.",
-            "• Mention of Sapta Sindhu in Rig Veda.",
-            "Rivers",
-            "Indus",
-            "Jhelum",
-            "Chenab",
-            "Ravi",
-            "Beas",
-            "Sutlej",
-            "Saraswati",
-            "Old Name",
-            "Sindhu",
-            "Vitasta",
-            "Askini",
-            "Purushini",
-            "Bipasha",
-            "Shutudri",
-            "A Mythical River"
+            "• Atharva Veda Upanishads: Mundaka (Satyameva Jayate — longer than Mandukya), Maha Upanishad Ch.6 (Vasudhaiva Kutumbakam), Mandukya.",
+            "• Early Vedic (Rig Veda) mentions Himvanta (Himalayas), Hindu Kush, and Sapta Sindhu (7 rivers)."
+          ],
+          "tables": [
+            {
+              "caption": "Six Orthodox Schools of Indian Philosophy",
+              "headers": [
+                "School",
+                "Core Focus",
+                "Propounded By"
+              ],
+              "rows": [
+                [
+                  "Samkhya (oldest)",
+                  "Purusha & Prakriti dualism",
+                  "Kapila"
+                ],
+                [
+                  "Nyaya",
+                  "Logic, reasoning & scientific method",
+                  "Gautama"
+                ],
+                [
+                  "Vaisheshika",
+                  "Atomism / Physics",
+                  "Kanada"
+                ],
+                [
+                  "Yoga",
+                  "Body & mind synchronisation",
+                  "Patanjali"
+                ],
+                [
+                  "Purva Mimansa",
+                  "Karma-Kanda / Vedic rituals",
+                  "Jaimini"
+                ],
+                [
+                  "Uttara Mimansa (Vedanta)",
+                  "Philosophical culmination",
+                  "Badarayana"
+                ]
+              ]
+            },
+            {
+              "caption": "Six Vedangas (Limbs of the Vedas)",
+              "headers": [
+                "Vedanga",
+                "Study Of"
+              ],
+              "rows": [
+                [
+                  "1. Siksha",
+                  "Phonetics"
+                ],
+                [
+                  "2. Kalpa",
+                  "Rituals & Practices"
+                ],
+                [
+                  "3. Vyakarana",
+                  "Grammar"
+                ],
+                [
+                  "4. Nirukta",
+                  "Etymology"
+                ],
+                [
+                  "5. Jyotisha",
+                  "Astronomy / Light"
+                ],
+                [
+                  "6. Chhanda",
+                  "Poetic metre"
+                ]
+              ]
+            },
+            {
+              "caption": "Sapta Sindhu — Rigvedic vs Modern River Names",
+              "headers": [
+                "Modern Name",
+                "Rigvedic Name"
+              ],
+              "rows": [
+                [
+                  "Indus",
+                  "Sindhu"
+                ],
+                [
+                  "Jhelum",
+                  "Vitasta"
+                ],
+                [
+                  "Chenab",
+                  "Askini (Asikni)"
+                ],
+                [
+                  "Ravi",
+                  "Parushni"
+                ],
+                [
+                  "Beas",
+                  "Vipasha"
+                ],
+                [
+                  "Sutlej",
+                  "Shutudri"
+                ],
+                [
+                  "Saraswati",
+                  "Sacred / Naditarna (50+ mentions)"
+                ]
+              ]
+            }
           ]
         },
         {
@@ -952,59 +1026,81 @@
         {
           "p": 27,
           "lines": [
-            "Deities",
-            "Indra",
-            "Prithvi",
-            "Agni",
-            "Soma",
-            "Vayu",
-            "Rudra",
-            "Aditi",
-            "Savitri",
-            "Sinivali",
-            "Raka",
-            "Religion",
-            "• They worshiped nature (naturalistic polytheism) and no animals were worshipped.",
-            "• They did not worship any idol.",
-            "• They performed sacrificial prayers.",
-            "God Of",
-            "Purandara; destroyer of forts (lord of plough)",
-            ".",
-            "Intermediary between human and God",
-            "Lord of Plants",
-            ".",
-            "Protector of cattles",
-            "Mother of Indra",
-            "Gayatri Mantra is dedicated to her",
-            "Goddess of Fertility",
-            "Goddess of Prosperity ; associated with full moon.",
-            "Three Main Types of Political Yajna",
-            "1. Rajsuya Yajna",
-            "• Performed for \"Coronation\"",
-            "2. Vajpeya Yajna",
-            "• Performed after Rajsuya Yajna, also known as \"Drink of Strength\"",
-            "3. Ashwamedha Yajna",
-            "• Performed for Territorial Expansion (spelled \"Expension\" in the image)",
-            "Pottery:- Ochre / Black and Red ware coloured pottery was used",
-            "LATER VEDIC PERIOD (1000-600 BC)",
-            "Aryan’s Expansion",
-            "• Aryans expanded from Punjab to western Uttar Pradesh.",
-            "• Upper portion: Kuru",
-            "• Middle part: Panchal",
-            "• Iron was used for the first time.",
-            "• Towards the later vedic period, they shift from Doab area to eastern UP.",
-            "• Expansion was possible due to: Iron weapons + Horses",
-            "• Krishna Ayas/Shyam Ayas (black metal)",
-            "• Ayas means: Metals",
-            "• Ganga is mentioned only one time in Rig",
-            "Veda while Yamuna is mentioned three times and Saraswati is mentioned more than 50 times.",
-            "Agriculture",
-            "• It was a chief means of livelihood.",
-            "• King also did manual labour in the field.",
-            "• Vrihi means rice.",
-            "• Godhuma: Wheat",
-            "• Yava means barley.",
-            "• Dhanya: Grains and Cereals"
+            "• Rigvedic religion: Naturalistic polytheism; NO idols, NO animal worship; sacrificial prayers.",
+            "• Later Vedic (1000–600 BCE): Expansion from Punjab → Western UP (Kuru–Panchala) → Eastern UP using Iron (Krishna/Shyam Ayas) + horses.",
+            "• Ganga mentioned 1×, Yamuna 3×, Saraswati 50+× in Rigveda. Crops: Vrihi (rice), Godhuma (wheat), Yava (barley), Dhanya (grains)."
+          ],
+          "tables": [
+            {
+              "caption": "Key Rigvedic Deities & Roles (PDF p.27)",
+              "headers": [
+                "Deity",
+                "God / Goddess Of"
+              ],
+              "rows": [
+                [
+                  "Indra",
+                  "Purandara (destroyer of forts); lord of rain/war"
+                ],
+                [
+                  "Prithvi",
+                  "Earth"
+                ],
+                [
+                  "Agni",
+                  "Fire — intermediary between humans & gods"
+                ],
+                [
+                  "Soma",
+                  "Lord of plants & sacred drink"
+                ],
+                [
+                  "Vayu",
+                  "Wind"
+                ],
+                [
+                  "Rudra",
+                  "Protector of cattle / storm"
+                ],
+                [
+                  "Aditi",
+                  "Mother of Indra"
+                ],
+                [
+                  "Savitri",
+                  "Solar deity — Gayatri Mantra dedicated to her"
+                ],
+                [
+                  "Sinivali",
+                  "Goddess of fertility"
+                ],
+                [
+                  "Raka",
+                  "Goddess of prosperity / full moon"
+                ]
+              ]
+            },
+            {
+              "caption": "Three Political Yajnas",
+              "headers": [
+                "Yajna",
+                "Purpose"
+              ],
+              "rows": [
+                [
+                  "Rajsuya Yajna",
+                  "Coronation of the king"
+                ],
+                [
+                  "Vajpeya Yajna",
+                  "“Drink of Strength” (chariot race, after Rajsuya)"
+                ],
+                [
+                  "Ashwamedha Yajna",
+                  "Territorial expansion (horse sacrifice)"
+                ]
+              ]
+            }
           ]
         },
         {
@@ -1049,22 +1145,41 @@
         },
         {
           "p": 29,
-          "lines": [
-            "Difference between Early and Later Vedic Period",
-            "Early Vedic Period",
-            "• Tribal kinship",
-            "• Pastoral community",
-            "• Better women condition",
-            "• Varna system was based on profession and was not rigid",
-            "• No idol worship",
-            "• Rigveda was compiled during this time",
-            "Later Vedic Period",
-            "• Territorial Polity",
-            "• Agriculturists",
-            "• Condition of women deteriorated",
-            "• Varna system became hereditary and rigid",
-            "• Idol worship started",
-            "• Samaveda, Yajurveda, and Atharvaveda were compiled during this time (partially covered by an icon)"
+          "lines": [],
+          "tables": [
+            {
+              "caption": "Early Vedic vs Later Vedic Period (PDF p.29)",
+              "headers": [
+                "Early Vedic (1500–1000 BCE)",
+                "Later Vedic (1000–600 BCE)"
+              ],
+              "rows": [
+                [
+                  "Tribal kinship",
+                  "Territorial polity"
+                ],
+                [
+                  "Pastoral community",
+                  "Settled agriculturists"
+                ],
+                [
+                  "Better status of women",
+                  "Status of women deteriorated"
+                ],
+                [
+                  "Varna based on profession (flexible)",
+                  "Varna hereditary & rigid"
+                ],
+                [
+                  "No idol worship",
+                  "Idol worship began"
+                ],
+                [
+                  "Rigveda compiled",
+                  "Samaveda, Yajurveda & Atharvaveda compiled"
+                ]
+              ]
+            }
           ]
         }
       ],
@@ -1268,61 +1383,67 @@
         {
           "p": 34,
           "lines": [
-            "• On the other hand, the Jains who stayed in Magadha, led by Sthulabhadra, adopted more liberal monastic rules, permitting monks to wear white clothes. This group became known as Shwetambaras (white-clad).",
-            "Jain Council",
-            "1st Jain Council",
-            "• Leader: Sthulabhadra",
-            "• Place: Pataliputra",
-            "• Time period: 298 BC",
-            "• Text: 12 Angas were compiled.",
-            "• Bhadrabahu boycotted 1st Jain Council, 2nd Jain Council",
-            "• Time Period: 512 AD",
-            "• Place: Valabhi, Gujarat",
-            "Important Books of Jains",
-            "1. Bhagavati sutra (mentions about Mahajanapadas)",
-            "2. Tattvartha sutra",
-            "3. Agam sutra (sacred books of Jain religion)",
-            "4. Kalpa sutra",
-            "• Gomteshwar was son of Rishabh dev.",
-            "• Mahamatsyabhisheka festival celebrated in Sravanbelagola in every 12 years.",
-            "Jain Texts",
-            "• Parishishtaparvan",
-            "• Trishashtilakshana Mahapurana (or Mahapurana).",
-            "• Uttaradhyayana Sutra (known for its verses on monk conduct, sermons and poetic teachings).",
-            "• Jain literature is written in Prakrit language",
-            "Architecture",
-            "• Statue of Rishabh Dev (Statue of Ahimsa) is 108 ft tall, located at",
-            "Mangi Tungi in Nashik,",
-            "Maharashtra.",
-            "• Statue of Gommateshwara Bahubali (son of Rishabh Dev) is 57 ft tall, located in Shravanabelagola, Karnataka, where",
-            "Mahamastakabhisheka festival is celebrated every 12 years.",
-            "Jain Architecture",
-            "Architecture",
-            "Rock Cut Cave Temples",
-            "Hathigumpha Caves",
-            "Udayagiri and",
-            "Khandagiri Caves",
-            "Dilwara Jain Temple",
-            "Statue of Gomateshwara",
-            "/Bahubali",
-            "Ellora Caves",
-            "Khajuraho",
-            ":",
-            ":",
-            ":",
-            ":",
-            ":",
-            ":",
-            ":",
-            "Places",
-            "Odisha",
-            "Odisha, Kharavela",
-            "Odisha",
-            "Rajasthan (Mt. Abu)",
-            "Karnataka,",
-            "Shravanabelagola",
-            "Maharashtra",
-            "Madhya Pradesh"
+            "• Shwetambaras (white-clad, Magadha, Sthulabhadra) adopted liberal rules after the famine split vs Digambaras (sky-clad, Bhadrabahu).",
+            "• Key Jain books: Bhagavati Sutra (lists 16 Mahajanapadas), Tattvartha Sutra, Agamas, Kalpa Sutra, Parishishtaparvan, Mahapurana, Uttaradhyayana Sutra (in Prakrit).",
+            "• Iconic statues: Statue of Ahimsa (Rishabhdev, 108 ft, Mangi Tungi, Nashik) · Gommateshwara Bahubali (57 ft, Shravanabelagola; Mahamastakabhisheka every 12 yrs)."
+          ],
+          "tables": [
+            {
+              "caption": "First & Second Jain Councils",
+              "headers": [
+                "Council",
+                "Year",
+                "Place",
+                "Chair / Key Result"
+              ],
+              "rows": [
+                [
+                  "1st Jain Council",
+                  "c. 298 BCE",
+                  "Pataliputra",
+                  "Sthulabhadra · 12 Angas compiled (Bhadrabahu boycotted)"
+                ],
+                [
+                  "2nd Jain Council",
+                  "512 CE",
+                  "Valabhi (Gujarat)",
+                  "Devardhi · Final compilation of Jain canon"
+                ]
+              ]
+            },
+            {
+              "caption": "Major Jain Monuments & Locations (PDF p.34)",
+              "headers": [
+                "Monument / Cave",
+                "Location / Patron"
+              ],
+              "rows": [
+                [
+                  "Hathigumpha Caves",
+                  "Odisha (King Kharavela)"
+                ],
+                [
+                  "Udayagiri & Khandagiri Caves",
+                  "Odisha"
+                ],
+                [
+                  "Dilwara Jain Temple",
+                  "Mt. Abu, Rajasthan"
+                ],
+                [
+                  "Statue of Gommateshwara / Bahubali",
+                  "Shravanabelagola, Karnataka"
+                ],
+                [
+                  "Ellora Caves (Jain group)",
+                  "Maharashtra"
+                ],
+                [
+                  "Khajuraho Jain Temples",
+                  "Madhya Pradesh"
+                ]
+              ]
+            }
           ]
         },
         {
@@ -1728,51 +1849,117 @@
         {
           "p": 44,
           "lines": [
-            "Mahajanapadas",
-            "Anga",
-            "Magadh",
-            "Kasi",
-            "Vatsa",
-            "Kosala",
-            "Surasena",
-            "Panchala",
-            "Kuru",
-            "Matsya",
-            "Chedi / Chetiya",
-            "Avanti",
-            "Gandhar",
-            "Kamboj",
-            "Asmaka",
-            "Vajji",
-            "Malla",
-            "Capital",
-            "Champa (Ganga)",
-            "Rajagir / Pataliputra (Ganga & Son)",
-            "Varanasi (Ganga)",
-            "Kausambi (Yamuna)",
-            "Sravasti / Ayodhya (Sarayu)",
-            "Mathura (Yamuna)",
-            "Achichchatra / Kampilya (Ganga)",
-            "Indraprastha (Yamuna)",
-            "Viratnagar (Chambal / Yamuna basin)",
-            "Sothivati / Banda (Ken & Betwa)",
-            "Ujjain (North) / Mahismati (South) (Shipra & Narmada)",
-            "Taxila (Indus)",
-            "Pooncha (Poonch / Jhelum)",
-            "Pratisthan / Paithan / Potana (Godavari)",
-            "Vaishali (Gandak)",
-            "Kusinara (Hiranyavati (Gandak tributary / Sarayu besin))",
-            "16 Mahajanpadas",
-            "Factors Contributing to the Rise of Mahajanapadas",
-            "• Use of Iron: Iron tools increased agricultural productivity and supported larger population.",
-            "• Urbanisation: Growth of cities like Rajagriha, Vaishali, Varanasi, Ujjain, Taxila.",
-            "• Rise of trade: Trade got boosted due to trade route and these routes were started to get controlled.",
-            "• Decline of Tribal polity: As the population grew, there was a need to set permanent boundaries.",
-            "• Strong military Organisation: To solve conflicts over fertile land armies need to be organized.",
-            "• Social Stratification (Varna System): Varna system supported the emergences of Kshatriya who controlled territories.",
-            "• Geographical Factors: Ganga plain had fertile alluvial soil which gave more productivity in agriculture.",
-            "• Vajji consisted of eight clans and three of them were the most powerful kingdoms Jnatrika, Videha, Lichchavi.",
-            "• In the beginning Kasi was the most powerful Mahajanapada followed by Kosala then Magadha became the most powerful one."
+            "• Rise factors: Iron tools, urbanisation, trade routes, decline of tribal polity, armies, Varna stratification, fertile Ganga plains.",
+            "• Vajji was an 8-clan republic (Jnatrika, Videha, Lichchhavi). Early leader Kasi → Kosala → finally Magadha rose supreme."
+          ],
+          "tables": [
+            {
+              "caption": "All 16 Mahajanapadas, Capitals & Rivers (PDF p.44)",
+              "headers": [
+                "#",
+                "Mahajanapada",
+                "Capital",
+                "River / Basin"
+              ],
+              "rows": [
+                [
+                  "1",
+                  "Anga",
+                  "Champa",
+                  "Ganga"
+                ],
+                [
+                  "2",
+                  "Magadha",
+                  "Rajgriha / Pataliputra",
+                  "Ganga & Son"
+                ],
+                [
+                  "3",
+                  "Kasi",
+                  "Varanasi",
+                  "Ganga"
+                ],
+                [
+                  "4",
+                  "Vatsa",
+                  "Kaushambi",
+                  "Yamuna"
+                ],
+                [
+                  "5",
+                  "Kosala",
+                  "Sravasti / Ayodhya",
+                  "Sarayu"
+                ],
+                [
+                  "6",
+                  "Surasena",
+                  "Mathura",
+                  "Yamuna"
+                ],
+                [
+                  "7",
+                  "Panchala",
+                  "Ahichchhatra / Kampilya",
+                  "Ganga"
+                ],
+                [
+                  "8",
+                  "Kuru",
+                  "Indraprastha",
+                  "Yamuna"
+                ],
+                [
+                  "9",
+                  "Matsya",
+                  "Viratanagara",
+                  "Chambal / Yamuna"
+                ],
+                [
+                  "10",
+                  "Chedi (Chetiya)",
+                  "Shuktimati (Banda)",
+                  "Ken & Betwa"
+                ],
+                [
+                  "11",
+                  "Avanti",
+                  "Ujjain (N) / Mahishmati (S)",
+                  "Shipra & Narmada"
+                ],
+                [
+                  "12",
+                  "Gandhara",
+                  "Taxila",
+                  "Indus"
+                ],
+                [
+                  "13",
+                  "Kamboja",
+                  "Pooncha",
+                  "Poonch / Jhelum"
+                ],
+                [
+                  "14",
+                  "Asmaka (Assaka)",
+                  "Potana / Paithan",
+                  "Godavari (ONLY South)"
+                ],
+                [
+                  "15",
+                  "Vajji (Republic)",
+                  "Vaishali",
+                  "Gandak"
+                ],
+                [
+                  "16",
+                  "Malla (Republic)",
+                  "Kushinara / Pava",
+                  "Hiranyavati / Gandak"
+                ]
+              ]
+            }
           ]
         },
         {
@@ -2148,44 +2335,98 @@
         {
           "p": 56,
           "lines": [
-            "Five Provinces under Mauryan Administration",
-            "Province",
-            "Prachyapatha (East)",
-            "Avantipatha (West)",
-            "Uttarapatha (North)",
-            "Dakshinapatha (South)",
-            "Prachi (At present: UP + Bihar)",
-            "Capital",
-            "Tosali",
-            "Ujjain",
-            "Taxila",
-            "Suvarnagiri",
-            "Patliputra",
-            "Officer",
-            "• Sannidhata: Chief treasury officer (CTO)",
-            "• Samaharta: Collector general of revenue",
-            "• Gopa: Responsible for account",
-            "• Akshapatalik: Accountant General/Audit Officer",
-            "• Nagaraka: Responsible for city administration",
-            "• Sitadhyaksha: Superintendent of Agriculture",
-            "• Samsthadhyaksha: Responsible for market",
-            "• Navadhyaksha: Superintendent of ships",
-            "• Ashwadhyaksha: Commanding officer of the cavalry (Ghode wali fauj)",
-            "• Shutkadhyaksha: Superintendent of Toll Tax",
-            "• Dhamma Mahamatta: New post created by Ashoka to check if people are following the concepts of Dhamma According to Megasthenes",
-            "Administration consisted of (as mentioned in Indica)",
-            "• Municipal administration of 6 committees with 5 members each.",
-            "• Army of 6 committees with 5 members each.",
-            "• Kautilya proposes a seven-part structure for the state including the king, ministers, territory, forts, treasury, military, and allies (also known as the Saptanga Theory).",
-            "Megasthenes divided Mauryan society into 7 classes.",
-            "TRICK (PCS TWO C)",
-            "• Philosophers - P",
-            "• Cultivators/Farmers - C",
-            "• Hunters and Shepherd - S",
-            "• Traders - T",
-            "• Warrior - W",
-            "• Overseer (spy) - O",
-            "• Councillor - C"
+            "• Megasthenes (Indica): Municipal & Army each had 6 committees × 5 members. Kautilya’s Saptanga Theory: 7 limbs (King, Ministers, Territory, Forts, Treasury, Military, Allies).",
+            "• Megasthenes’ 7 social classes (PCS TWO C): Philosophers, Cultivators, Shepherds/Hunters, Traders, Warriors, Overseers (spies), Councillors."
+          ],
+          "tables": [
+            {
+              "caption": "Five Mauryan Provinces & Capitals",
+              "headers": [
+                "Province",
+                "Region",
+                "Capital"
+              ],
+              "rows": [
+                [
+                  "Prachyapatha",
+                  "East",
+                  "Tosali"
+                ],
+                [
+                  "Avantipatha",
+                  "West",
+                  "Ujjain"
+                ],
+                [
+                  "Uttarapatha",
+                  "North",
+                  "Taxila"
+                ],
+                [
+                  "Dakshinapatha",
+                  "South",
+                  "Suvarnagiri"
+                ],
+                [
+                  "Prachi",
+                  "UP + Bihar (Centre)",
+                  "Pataliputra"
+                ]
+              ]
+            },
+            {
+              "caption": "Key Mauryan Officers (PDF p.56)",
+              "headers": [
+                "Officer",
+                "Responsibility"
+              ],
+              "rows": [
+                [
+                  "Sannidhata",
+                  "Chief Treasury Officer (CTO)"
+                ],
+                [
+                  "Samaharta",
+                  "Collector-General of Revenue"
+                ],
+                [
+                  "Gopa",
+                  "Accounts officer"
+                ],
+                [
+                  "Akshapatalik",
+                  "Accountant-General / Audit"
+                ],
+                [
+                  "Nagaraka",
+                  "City administration"
+                ],
+                [
+                  "Sitadhyaksha",
+                  "Superintendent of Agriculture"
+                ],
+                [
+                  "Samsthadhyaksha",
+                  "Markets"
+                ],
+                [
+                  "Navadhyaksha",
+                  "Ships / Navigation"
+                ],
+                [
+                  "Ashwadhyaksha",
+                  "Cavalry"
+                ],
+                [
+                  "Shulkadhyaksha",
+                  "Toll taxes"
+                ],
+                [
+                  "Dhamma Mahamatta",
+                  "Created by Ashoka to spread Dhamma"
+                ]
+              ]
+            }
           ]
         },
         {
@@ -2384,37 +2625,45 @@
         {
           "p": 62,
           "lines": [
-            "• Architecture:",
-            "• Many Chaityas and Viharas were cut out of rock, such as the Bhaja, Kanheri, and Karla caves (all in Maharashtra).",
-            "• The initial construction of the Ajanta Caves took place during his reign.",
-            "• Stupas built: Amaravati and Nagarjunakonda (Andhra Pradesh).",
-            "• They developed the Amaravati school of art (known for deep and intricate carvings).",
-            "• Developed in the Krishna-Godavari valley under the patronage of the Satavahana and Ikshvaku rulers, the 'Amaravati School of Art' uses marble-like white limestone to create highly intricate, lively, and narrative depictions of the Buddha's life and Jataka tales.",
-            "• Transition from Symbolic to Anthropomorphic (Human-form) Depiction",
-            "• Symbolic Phase (Hinayana Influence): In the early sculptural panels of Sanchi, Bharhut, and Amaravati, the Buddha was never carved in human form; instead, he was represented through an empty throne, footprints, the Bodhi tree, or the Dharmachakra (Wheel of Dharma).",
-            "• Anthropomorphic Phase (Mahayana Influence): During the Kushan period (reign of Kanishka), with the rise of the Mahayana sect, the first human-form statues of the Buddha were created in the Mathura and Gandhara schools of art, following which the human-form depiction of the Buddha also began in the later phase of the Amaravati style.",
-            "Symbol",
-            "Bodhi Tree (Peepal)",
-            "Wheel (Dharmachakra)",
-            "Lotus and Bull",
-            "Horse",
-            "Stupa / Footprints",
-            "Major Event",
-            "Attainment of Enlightenment (Bodh Gaya)",
-            "First Sermon (Sarnath)",
-            "Birth (Lumbini)",
-            "Renunciation of Home (Great Departure)",
-            "Death (Kushinagar)",
-            "Buddhist Historical Terminology",
-            "Sambodhi / Nirvana",
-            "Dharmachakrapravartana",
-            "Janma (Birth)",
-            "Mahabhinishkramana",
-            "Mahaparinirvana",
-            "Major symbols related to the life of Buddha’s (symbolic depication)",
-            "Chedi Dynasty",
-            "• Ruler: King Kharavela (associated with the Hathigumpha inscription) – The Hathigumpha inscription is specifically located in the Udayagiri",
-            "Hill (Udayagiri-Khandagiri twin hills, Bhubaneswar, Odisha)."
+            "• Satavahana/Ikshvaku art: Amaravati & Nagarjunakonda stupas (white limestone). Symbolic Hinayana phase vs anthropomorphic Mahayana phase (Mathura/Gandhara).",
+            "• Chedi Dynasty (Kalinga): King Kharavela · Hathigumpha inscription at Udayagiri–Khandagiri hills (Bhubaneswar, Odisha) · Capital: Kalinganagara."
+          ],
+          "tables": [
+            {
+              "caption": "Five Symbols of Buddha’s Life & Terms (PDF p.62)",
+              "headers": [
+                "Symbol",
+                "Major Event & Place",
+                "Buddhist Term"
+              ],
+              "rows": [
+                [
+                  "Lotus and Bull",
+                  "Birth (Lumbini)",
+                  "Janma"
+                ],
+                [
+                  "Horse",
+                  "Great Departure (Renunciation)",
+                  "Mahabhinishkramana"
+                ],
+                [
+                  "Bodhi Tree (Peepal)",
+                  "Enlightenment (Bodh Gaya)",
+                  "Sambodhi / Nirvana"
+                ],
+                [
+                  "Wheel (Dharmachakra)",
+                  "First Sermon (Sarnath)",
+                  "Dharmachakrapravartana"
+                ],
+                [
+                  "Stupa / Footprints",
+                  "Death (Kushinagar)",
+                  "Mahaparinirvana"
+                ]
+              ]
+            }
           ]
         },
         {
@@ -2545,6 +2794,9 @@
             "Gandhara School of Art and Mathura School of Art.\""
           ]
         }
+      ],
+      "diagrams": [
+        "hist_post_maurya"
       ]
     },
     {
@@ -2655,40 +2907,36 @@
         {
           "p": 71,
           "lines": [
-            "Sangam Age",
-            "• Time Period: 3rd century BCE - 3rd century CE",
-            "• Meaning of the word 'Sangam': Assemblies",
-            "• Region situated south of the Krishna and Tungabhadra rivers.",
-            "• A total of 3 Sangams were organized and all were patronized by the Pandyas.",
-            "• Assemblies were held in Tamil Nadu and were known as Muchchangam.",
-            "Sangam",
-            "1st",
-            "2nd",
-            "3rd",
-            "Places",
-            "Madurai",
-            "Kapadapuram",
-            "Madurai",
-            "Chairman",
-            "Rishi Agastya",
-            "Tolkappiyar",
-            "Nakkirar",
-            "The assemblies during Sangam Age",
-            "Sangam Literature",
-            "They are in two forms",
-            "1. Narrative (story):",
-            "• They are collectively called Melkannakku -> 18 major work.",
-            "• Ex: Ettuthokai, Pattupattu, Pathin etc.",
-            "2. Didactic (poetic):",
-            "• They are collectively called Kilkanakku -> 18 minor works (these are about Love (Akam) and War (Puram).",
-            "• Ex: Tirukkural, Naladiyar, Inna Narpathu.",
-            "• They were composed in the Tamil language.",
-            "• No texts have been found/recovered from the First Sangam.",
-            "• Patinenmelkanakku: A collection of the oldest surviving Tamil poems.",
-            "• Tolkappiyam is the earliest Tamil grammar text, which was composed by Tolkappiyar during the Second Sangam.",
-            "• 'Ashtadhyayi', composed by Maharishi Panini, is the oldest and most authentic treatise on Sanskrit grammar, whose period of composition is believed to be between the 5th and 4th centuries BCE (around 400 BCE).",
-            "• 'Ettuthokai' (8 anthologies – short and independent poems)",
-            "• 'Pattuppattu' (10 songs – long and continuous narrative poetry)"
+            "• Sangam Age (3rd c. BCE – 3rd c. CE): Tamil assemblies (Muchchangam) patronised by Pandyas south of Krishna–Tungabhadra.",
+            "• Literature in Tamil: Melkannakku (18 narrative: Ettuthokai 8 anthologies, Pattupattu 10 long songs) & Kilkanakku (18 didactic: Tirukkural, Naladiyar). Tolkappiyam (2nd Sangam, grammar).",
+            "• Panini’s Ashtadhyayi (~400 BCE): oldest treatise on Sanskrit grammar."
+          ],
+          "tables": [
+            {
+              "caption": "The Three Sangams (PDF p.71)",
+              "headers": [
+                "Sangam",
+                "Place",
+                "Chairman"
+              ],
+              "rows": [
+                [
+                  "1st Sangam",
+                  "Madurai",
+                  "Rishi Agastya (no texts survive)"
+                ],
+                [
+                  "2nd Sangam",
+                  "Kapadapuram",
+                  "Tolkappiyar (Tolkappiyam survives)"
+                ],
+                [
+                  "3rd Sangam",
+                  "Madurai",
+                  "Nakkirar"
+                ]
+              ]
+            }
           ]
         },
         {
@@ -2720,42 +2968,40 @@
         {
           "p": 73,
           "lines": [
-            "Cheras",
-            "• They were ruling in Kerala and parts of Tamil Nadu.",
-            "• Capital: Vanji/Vanchi/Karur",
-            "• Port cities: Muziris/Muchiris and Tondi (mainly for trading).",
-            "• Emblem: Bow and Arrow",
-            "• Greatest Chera: Senguttuvan (He is also known as 'Red Chera' : He founded Pattini cult.",
-            "• They worshipped Kannagi (Goddess of purity and chastity Pattini cult was related to this).",
-            "• Pugalur Inscription of Karur, Tamil Nadu mentions about them.",
-            "Chola",
-            "• Known as 'Cholamandalam' (Coromandels).",
-            "• Capital: Puhar and Uraiyur (alternate capital).",
-            "• Puhar is a port city and is also known as Kaveripattinam.",
-            "• Emblem: Tiger",
-            "• Earliest ruler: Elara",
-            "• Greatest ruler: Karikala (he fought Battle of Venni along the Kaveri river and also defeated the combined armies of Chera and Pandya)",
-            "• They traded in cotton cloth (from Uraiyur).",
-            "• They were known for their efficient Naval power.",
-            "Pandyas",
-            "• They ruled in Tamil Nadu.",
-            "• Capital: Madurai (on the banks of Vaigai river)",
-            "• Emblem: Fish",
-            "• They were the first to be mentioned in Megasthenes book as \"As being famous for their pearl trade\".",
-            "• Port city: Korkai",
-            "• They traded with Roman Empire.",
-            "Class",
-            "Ruling Classes",
-            "Traders",
-            "Rich class",
-            "Lower class (landless labourers / slaves)",
-            "Ordinary Ploughmen",
-            "Term",
-            "Arasar",
-            "Vaisiyar",
-            "Vellalar (rich landlords)",
-            "Kadaisiyar / Adimai",
-            "Uzhavur"
+            "• Cheras (Kerala/TN): Capital Vanji/Karur · Ports Muziris & Tondi · Emblem Bow & Arrow · Greatest Senguttuvan (Red Chera, Pattini/Kannagi cult) · Pugalur inscr.",
+            "• Cholas (Cholamandalam): Capitals Puhar (Kaveripattinam port) & Uraiyur · Emblem Tiger · Earliest Elara · Greatest Karikala (Battle of Venni).",
+            "• Pandyas (TN): Capital Madurai (Vaigai river) · Port Korkai (pearls, Roman trade) · Emblem Fish."
+          ],
+          "tables": [
+            {
+              "caption": "Sangam Social Classes & Tamil Terms",
+              "headers": [
+                "Social Class",
+                "Tamil Term"
+              ],
+              "rows": [
+                [
+                  "Ruling class",
+                  "Arasar"
+                ],
+                [
+                  "Traders / Merchants",
+                  "Vaisiyar"
+                ],
+                [
+                  "Rich landlords",
+                  "Vellalar"
+                ],
+                [
+                  "Ordinary ploughmen",
+                  "Uzhavar"
+                ],
+                [
+                  "Landless labourers / slaves",
+                  "Kadaisiyar / Adimai"
+                ]
+              ]
+            }
           ]
         },
         {
@@ -2919,38 +3165,39 @@
         {
           "p": 78,
           "lines": [
-            "Samudragupta is considered undefeated in battles.",
-            "• According to the Prayag Prashasti, Samudragupta conducted campaigns in Aryavarta (North India) in two phases—defeating 3 rulers in the first campaign (Achyuta, Nagasena, Kotakulaja/Ganapatinaga) and 9 rulers in the second campaign (which also re-included the rulers from the first campaign).",
-            "Additionally, he conquered the Atavika (forest) kingdoms, frontier states, and republics.",
-            "• V. A. Smith called him the \"Napoleon of India\".",
-            "• Other titles assumed by him: Param Bhagavata, Sarva-raj-ochchhetta (uprooter of all kings), Lichchhavi, and Kaviraja.",
-            "• He is depicted playing the Veena on coins.",
-            "• Samudragupta permitted Meghavarman, the Buddhist king of Ceylon (Sri Lanka), to build a monastery at Bodh Gaya.",
-            "• Because of this act, he was called \"Anukampavan\" (Compassionate).",
-            "Allahabad Pillar Inscription: Language, Script, and Subject",
-            "Ruler",
-            "1. Ashoka",
-            "2. Samudragupta",
-            "3. Jahangir",
-            "Language",
-            "1. Prakrit",
-            "2. Sanskrit",
-            "(Champu",
-            "style)",
-            "3. Persian",
-            "Script",
-            "1. Brahmi",
-            "2. Gupta Brahmi",
-            "3. Nastaliq",
-            "Nature and Main Subject of the Inscription",
-            "1. Royal edicts and donation details (not a eulogy)— Mentions 6 pillar edicts, an order to prevent schism in the Sangha (monastic order), and donations made by Queen Karuvaki.",
-            "2. Prayag Prashasti (only this one is a eulogy)",
-            "— Composed by court poet Harishena, glorifying the conquests and virtues of Samudragupta.",
-            "3. Genealogy and coronation details —Mentions his coronation in 1605 CE and his lineage from Timur to Akbar (Calligrapher: Mir",
-            "Abdullah Mushkin Qalam).",
-            "Chandragupta II",
-            "• Time Period: 380 CE – 415 CE",
-            "• He gained power by killing his brother Ramagupta and the Shaka invader."
+            "• Samudragupta (“Napoleon of India”, V. A. Smith): undefeated; titles Param Bhagavata, Kaviraja, Sarva-raj-ochchhetta, Anukampavan; Veena coins.",
+            "• Chandragupta II (380–415 CE): took power after defeating Ramagupta & Shakas."
+          ],
+          "tables": [
+            {
+              "caption": "Allahabad Pillar Inscription — 3 Rulers Compared",
+              "headers": [
+                "Ruler",
+                "Language",
+                "Script",
+                "Main Subject"
+              ],
+              "rows": [
+                [
+                  "1. Ashoka",
+                  "Prakrit",
+                  "Brahmi",
+                  "6 Pillar Edicts, Sangha unity, Queen Karuvaki donations"
+                ],
+                [
+                  "2. Samudragupta",
+                  "Sanskrit (Champu)",
+                  "Gupta Brahmi",
+                  "Prayag Prashasti (eulogy by Harisena)"
+                ],
+                [
+                  "3. Jahangir",
+                  "Persian",
+                  "Nastaliq",
+                  "1605 CE coronation & Timur–Akbar lineage"
+                ]
+              ]
+            }
           ]
         },
         {
@@ -2977,48 +3224,91 @@
         {
           "p": 80,
           "lines": [
-            "Navratna",
-            "Amarasimha",
-            "Dhanvantari",
-            "Ghatakarpara",
-            "Kalidasa",
-            "Shanku",
-            "Varahamihira",
-            "Vararuchi",
-            "Vetala Bhatta",
-            "Kshapanaka",
-            "Position",
-            "Lexicographer, Dictionary compiler",
-            "Physician",
-            "Poet",
-            "Shakespeare of India",
-            "Architect",
-            "Astronomer",
-            "Grammarian, Sanskrit scholar",
-            "Scholar and Brahmin theologian Astrologer",
-            "Navratana in Vikramaditya’s court",
-            "Authors",
-            "Kalidasa",
-            "Vetala Bhatta",
-            "Vishakhadatta",
-            "Aryabhata",
-            "Varahamihira",
-            "Amarasimha",
-            "Shudraka",
-            "Works",
-            "Abhijnanashakuntalam, Malavikagnimitram, Raghuvamsham, Meghadutam",
-            "Kumarasambhavam, Ritusamhara Niti Pradipa, Mantrashastra Mudrarakshasa (About Chandragupta Maurya) and Devichandraguptam (About",
-            "Ramagupta and Chandragupta II)",
-            "Surya Siddhanta",
-            "Panchasiddhantika (6th Century AD)",
-            "Amarakosha",
-            "Mrichchhakatik (5th Century AD); love story of Charudatta and Vasantasena (also known as \"The Little Clay Cart\")",
-            "Books:",
-            "Kumaragupta I",
-            "• He was the son of Chandragupta II.",
-            "• His empire was attacked by Huns.",
-            "• He founded Nalanda University, which was later destroyed by Bakhtiyar Khilji.",
-            "• He is associated with the Mehrauli Iron Pillar"
+            "• Kumaragupta I: son of Chandragupta II; faced Huna attacks; founded Nalanda University (later destroyed by Bakhtiyar Khilji). (Note: Mehrauli Iron Pillar is generally attributed to Chandragupta II.)"
+          ],
+          "tables": [
+            {
+              "caption": "Nine Gems (Navratnas) of Vikramaditya’s Court",
+              "headers": [
+                "Navratna",
+                "Expertise / Position"
+              ],
+              "rows": [
+                [
+                  "Amarasimha",
+                  "Lexicographer / Dictionary compiler"
+                ],
+                [
+                  "Dhanvantari",
+                  "Physician (Ayurveda)"
+                ],
+                [
+                  "Ghatakarpara",
+                  "Poet"
+                ],
+                [
+                  "Kalidasa",
+                  "Poet & Dramatist (“Shakespeare of India”)"
+                ],
+                [
+                  "Shanku",
+                  "Architect"
+                ],
+                [
+                  "Varahamihira",
+                  "Astronomer"
+                ],
+                [
+                  "Vararuchi",
+                  "Grammarian & Sanskrit scholar"
+                ],
+                [
+                  "Vetala Bhatta",
+                  "Scholar & theologian"
+                ],
+                [
+                  "Kshapanaka",
+                  "Astrologer"
+                ]
+              ]
+            },
+            {
+              "caption": "Key Gupta Authors & Works (PDF p.80)",
+              "headers": [
+                "Author",
+                "Major Works"
+              ],
+              "rows": [
+                [
+                  "Kalidasa",
+                  "Abhijnanashakuntalam, Malavikagnimitram, Raghuvamsham, Meghadutam, Kumarasambhavam, Ritusamhara"
+                ],
+                [
+                  "Vetala Bhatta",
+                  "Niti Pradipa, Mantrashastra"
+                ],
+                [
+                  "Vishakhadatta",
+                  "Mudrarakshasa (Chandragupta Maurya), Devichandraguptam"
+                ],
+                [
+                  "Aryabhata",
+                  "Aryabhatiya, Surya Siddhanta"
+                ],
+                [
+                  "Varahamihira",
+                  "Panchasiddhantika, Brihat Samhita"
+                ],
+                [
+                  "Amarasimha",
+                  "Amarakosha"
+                ],
+                [
+                  "Shudraka",
+                  "Mrichchhakatika (“Little Clay Cart”)"
+                ]
+              ]
+            }
           ]
         },
         {
@@ -3138,6 +3428,9 @@
             "Most famously, he appears in a late-5th-century mural painting inside Cave 1 of the Ajanta Caves"
           ]
         }
+      ],
+      "diagrams": [
+        "hist_gupta_post"
       ]
     },
     {
@@ -3449,6 +3742,9 @@
             "• Successors: Vijayanagara Empire"
           ]
         }
+      ],
+      "diagrams": [
+        "hist_gupta_post"
       ]
     },
     {
@@ -4131,29 +4427,40 @@
         {
           "p": 120,
           "lines": [
-            "• Committee members were elected through the Kudavolai system (lottery method), famously recorded in the Uttiramerur Inscriptions (Chingleput, Tamil Nadu).",
-            "• Ownership of property or land was a mandatory prerequisite for electoral participation.",
-            "• Every committee member was chosen for a tenure of 3 years.",
-            "Term",
-            "Brahmadeya",
-            "Vellanvagi",
-            "Devadana",
-            "Pallichchhadam",
-            "Shalabhoga",
-            "Meaning",
-            "Land donated to Brahmans",
-            "Land donated to non-Brahmans/Peasants",
-            "Land donated to temples",
-            "Land donated to Jain community",
-            "Land donated for maintenance of school",
-            "There are two types of taxes governed by Chola Empire",
-            "• Vetti- Forced labour",
-            "• Kadamai - Land Revenue tax",
-            "The Nataraja:",
-            "• Depicts Lord Shiva as the cosmic dancer performing the Ananda Tandava (Dance of Bliss) inside a flaming halo (Prabhamandala).",
-            "Symbolism of the Posture",
-            "• Upper Right Hand (Damaru): Holds a small hourglass-shaped drum in damaru-hasta mudra, representing the primordial sound and rhythm of creation.",
-            "• Upper Left Hand (Agni): Holds a tongue of fire, symbolizing destruction and transformation of the universe."
+            "• Chola village elections used Kudavolai (lottery) per Uttiramerur inscriptions; committee tenure = 3 years; land ownership mandatory.",
+            "• Taxes: Vetti (forced labour) & Kadamai (land revenue).",
+            "• Nataraja (Ananda Tandava inside Prabhamandala): Upper right hand Damaru (creation) · Upper left hand Agni (destruction/transformation)."
+          ],
+          "tables": [
+            {
+              "caption": "Chola Land Grant Categories (PDF p.120)",
+              "headers": [
+                "Term",
+                "Meaning"
+              ],
+              "rows": [
+                [
+                  "Brahmadeya",
+                  "Land donated to Brahmans"
+                ],
+                [
+                  "Vellanvagi",
+                  "Land donated to non-Brahmans / peasants"
+                ],
+                [
+                  "Devadana",
+                  "Land donated to temples"
+                ],
+                [
+                  "Pallichchhadam",
+                  "Land donated to Jain community"
+                ],
+                [
+                  "Shalabhoga",
+                  "Land donated for school maintenance"
+                ]
+              ]
+            }
           ]
         },
         {

@@ -978,8 +978,22 @@ dialog.dg-dialog{width:min(880px,96vw);max-height:92dvh;padding:18px 18px 20px}
   border-right:1px solid var(--line);
 }
 .note-table th:first-child{z-index:3}
-.note-table td:first-child{font-weight:700;color:var(--ink);min-width:112px;max-width:168px}
+.note-table td:first-child{font-weight:700;color:var(--ink);min-width:74px;max-width:152px}
 .note-table tr:last-child td{border-bottom:0}
+.tbl-card.cols-2 .table-hint{display:none}
+.note-table.cols-2{min-width:0;width:100%;table-layout:fixed}
+.note-table.cols-2 th,.note-table.cols-2 td{white-space:normal;overflow-wrap:anywhere;word-break:break-word;padding:8px 10px}
+.note-table.cols-2 th:first-child,.note-table.cols-2 td:first-child{position:static;width:38%;min-width:0;max-width:none}
+.note-table.cols-3{min-width:0;width:100%}
+.note-table.cols-3 th{white-space:normal;padding:8px 9px}
+.note-table.cols-3 td{padding:8px 9px;overflow-wrap:anywhere}
+.note-table.cols-3 th:first-child,.note-table.cols-3 td:first-child{min-width:60px;max-width:110px}
+.note-table.has-idx{min-width:420px}
+.note-table.has-idx th:first-child,.note-table.has-idx td:first-child{
+  width:32px;min-width:32px;max-width:36px;text-align:center;padding:8px 4px;
+}
+.note-table.has-idx th{white-space:normal;padding:8px 8px}
+.note-table.has-idx td{padding:8px 8px}
 
 /* Reference Library clean key-value mini rows */
 .kv-row{
@@ -997,16 +1011,37 @@ dialog.dg-dialog{width:min(880px,96vw);max-height:92dvh;padding:18px 18px 20px}
 .note-section h3{color:var(--green);margin-bottom:8px;font-size:1.05rem}
 .note-section p{font-size:var(--read);line-height:1.68;color:var(--ink);max-width:62ch}
 .note-section ul{margin:10px 0 0;padding-left:19px;display:grid;gap:7px;font-size:calc(var(--read) - 0.04rem);color:var(--ink-2);line-height:1.56}
-.pdf-page-card{border-radius:16px;border:1px solid var(--line);background:var(--surface);padding:0 15px;box-shadow:var(--sheen)}
+.pdf-page-card{border-radius:16px;border:1px solid var(--line);background:var(--surface);padding:0 14px;box-shadow:var(--sheen)}
 .pdf-page-card[open]{border-color:var(--line-strong)}
 .pdf-page-card>summary{font-size:0.9rem;padding:13px 0;color:var(--ink)}
 .pdf-page-card[open]>summary{color:var(--green);border-bottom:1px solid var(--line);margin-bottom:10px}
 .pdf-page-card[open]>summary svg{transform:rotate(90deg)}
-.pdf-body{padding-bottom:15px;font-size:calc(var(--read) - 0.04rem);line-height:1.66;overflow-wrap:anywhere;max-width:62ch}
-.pdf-head{margin:15px 0 6px;font-size:var(--read);font-weight:750;color:var(--green);font-family:var(--sans);letter-spacing:-.01em}
+.pg-tbl-pill{
+  display:inline-flex;align-items:center;padding:2px 8px;border-radius:99px;
+  background:var(--soft);color:var(--green);font-size:0.68rem;font-weight:750;
+  letter-spacing:.02em;vertical-align:middle;white-space:nowrap;
+}
+.pg-tbl-pill.subtle{background:var(--surface-2);color:var(--low);font-weight:650}
+.pdf-body{padding-bottom:15px;font-size:calc(var(--read) - 0.04rem);line-height:1.66;overflow-wrap:anywhere;max-width:none}
+.pdf-body .tbl-card{margin:10px 0 12px}
+.pdf-kv-card{margin:10px 0}
+.kv-table{width:100%;min-width:0;table-layout:fixed}
+.kv-table td{overflow-wrap:anywhere;word-break:break-word;font-size:0.81rem;padding:8px 10px}
+.kv-table th:first-child,.kv-table td:first-child{
+  position:static;width:35%;min-width:0;max-width:170px;
+  border-right:1px solid var(--line);
+}
+.kv-table td:first-child{
+  font-weight:700;color:var(--green);
+  background:color-mix(in oklab,var(--surface-2) 60%,var(--surface));
+}
+.kv-table tbody tr:nth-child(even) td:first-child{
+  background:color-mix(in oklab,var(--surface-2) 82%,var(--surface));
+}
+.pdf-head{margin:15px 0 6px;font-size:var(--read);font-weight:750;color:var(--green);font-family:var(--sans);letter-spacing:-.01em;max-width:62ch}
 .pdf-head:first-child{margin-top:4px}
-.pdf-p{margin:7px 0;color:var(--ink)}
-.pdf-ul{margin:6px 0 10px;padding-left:18px;display:grid;gap:6px;color:var(--ink-2)}
+.pdf-p{margin:7px 0;color:var(--ink);max-width:62ch}
+.pdf-ul{margin:6px 0 10px;padding-left:18px;display:grid;gap:6px;color:var(--ink-2);max-width:62ch}
 .pdf-li{line-height:1.58}
 
 /* Lessons & Facts */

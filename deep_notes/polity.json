@@ -131,72 +131,100 @@
             "• Tradition of Constitution began in: USA (in 1787).",
             "• Independence of USA: 4th July 1776.",
             "• While all democratic countries are likely to have a Constitution, it is not necessary that all countries that have a Constitution are democratic.",
-            "• Democratic Government: A democratic government is a form of government in which power is held by the people and exercised through their elected representatives.",
-            "Forms of Government",
-            "Communist",
-            "Source or means of",
-            "production controlled",
-            "by government.",
-            "e.g- China",
-            "Oligarchic",
-            "A government ruled by",
-            "a few.",
-            "e.g- China, Russia",
-            "Monarchic",
-            "A government by a single",
-            "person specifically King",
-            "or a monarch.",
-            "e.g- Saudi Arabia, UK",
-            "Totalitarian",
-            "It refers to total control over lives of citizens by whoever is ruling.",
-            "e.g- North Korea",
-            "CONSTITUENT ASSEMBLY",
-            "Timeline:",
-            "1928:",
-            "The early draft of the Indian Constitution (Nehru Report) was submitted by the All Parties",
-            "Conference at Lucknow chaired by Motilal Nehru.",
-            "1934:",
-            "M. N. Roy first proposed the idea of a Constituent Assembly for India.",
-            "1935:",
-            "The Indian National",
-            "Congress officially",
-            "demanded a",
-            "Constitutional Assembly",
-            "1938:",
-            "Jawaharlal Nehru, on behalf of the INC, declared that 'the Constitution of free",
-            "India must be framed without outside interference, by a Constituent Assembly elected on the basis of adult franchise'",
-            "Making of the Indian Constitution"
+            "• Democratic Government: A government in which power is held by the people and exercised through their elected representatives."
+          ],
+          "tables": [
+            {
+              "caption": "Forms of Government (PDF p.2)",
+              "headers": [
+                "Form",
+                "Definition",
+                "Examples"
+              ],
+              "rows": [
+                [
+                  "Communist",
+                  "Source or means of production controlled by government",
+                  "China"
+                ],
+                [
+                  "Oligarchic",
+                  "A government ruled by a few",
+                  "China, Russia"
+                ],
+                [
+                  "Monarchic",
+                  "A government by a single person (King or monarch)",
+                  "Saudi Arabia, UK"
+                ],
+                [
+                  "Totalitarian",
+                  "Total control over lives of citizens by the ruler",
+                  "North Korea"
+                ]
+              ]
+            },
+            {
+              "caption": "Constituent Assembly Demand Timeline (1928–1938)",
+              "headers": [
+                "Year",
+                "Milestone"
+              ],
+              "rows": [
+                [
+                  "1928",
+                  "Early draft (Nehru Report) submitted by All Parties Conference at Lucknow, chaired by Motilal Nehru."
+                ],
+                [
+                  "1934",
+                  "M. N. Roy first proposed the idea of a Constituent Assembly for India."
+                ],
+                [
+                  "1935",
+                  "Indian National Congress (INC) officially demanded a Constituent Assembly."
+                ],
+                [
+                  "1938",
+                  "Jawaharlal Nehru declared the Constitution must be framed without outside interference by an Assembly elected on adult franchise."
+                ]
+              ]
+            }
           ]
         },
         {
           "p": 3,
           "lines": [
-            "Offers from Britain:",
-            "Reason: Ongoing World War II (1939–1945)",
-            "• August Offer: 1940",
-            "• Cripps Proposal: 1942",
-            "• Wavell Plan: 1945",
-            "Cabinet Mission Plan: 1946 with 3 British Cabinet members: Pethick-Lawrence (chairman), Stafford",
-            "Cripps, and A.V. Alexander. Only Cabinet Mission Plan was accepted by both the Congress and the Muslim",
-            "League, hence Constituent Assembly was formed according to it.",
-            "Reasons for Rejection of Former ones:",
-            "Congress demanded Purna Swaraj, but Britishers offered Dominion Status.",
-            "CABINET MISSION PLAN",
-            "Provisions of Cabinet Mission Plan Total seats: 389",
-            "Elected",
-            "Members: 296",
-            "Represented British India",
-            "Nominated",
-            "Members: 93",
-            "represented Princely States (members to be nominated by rulers of that princely state)",
-            "Out of 296",
-            "292 members",
-            "came from Governor's",
-            "Provinces (11 provinces in total)",
-            "4 members",
-            "came from Chief Commissioner's",
-            "Provinces (4 provinces).",
-            "Mahatma Gandhi- describing its offer of post-war dominion status as a \"post-dated cheque on a crashing bank.\""
+            "• Offers from Britain during World War II (1939–1945): August Offer (1940), Cripps Proposal (1942), Wavell Plan (1945).",
+            "• Reasons for rejection of earlier offers: Congress demanded Purna Swaraj, while the British offered Dominion Status.",
+            "• Mahatma Gandhi described the Cripps offer of post-war dominion status as a “post-dated cheque on a crashing bank.”",
+            "• Cabinet Mission Plan (1946) had 3 British Cabinet members: Pethick-Lawrence (Chairman), Stafford Cripps, and A. V. Alexander. Accepted by both Congress and Muslim League."
+          ],
+          "tables": [
+            {
+              "caption": "Cabinet Mission Plan — Seat Allocation (Total: 389)",
+              "headers": [
+                "Category",
+                "Seats",
+                "How Filled / Breakdown"
+              ],
+              "rows": [
+                [
+                  "British India (Elected)",
+                  "296",
+                  "292 from Governor’s Provinces (11) + 4 from Chief Commissioner’s Provinces (4)"
+                ],
+                [
+                  "Princely States (Nominated)",
+                  "93",
+                  "Nominated by rulers of the respective princely states"
+                ],
+                [
+                  "Total Strength",
+                  "389",
+                  "Reduced to 299 remaining after Partition / Muslim League boycott"
+                ]
+              ]
+            }
           ]
         },
         {
@@ -227,165 +255,316 @@
         {
           "p": 5,
           "lines": [
-            "Portfolio",
-            "• Vice President, External Affairs, and Commonwealth Relations",
-            "• Home Affairs, Information, and Broadcasting",
-            "• Agriculture and Food",
-            "• Commerce",
-            "• Defence",
-            "• Finance",
-            "• Health",
-            "• Labour",
-            "• Law",
-            "• Education and Arts",
-            "• Communications, Post and Air",
-            "• Industries and Supplies",
-            "• Works, Mines and power",
-            "Members & party",
-            "Jawaharlal Nehru (INC)",
-            "Sardar Vallabhbhai",
-            "Rajendra Prasad (INC)",
-            "Ibrahim Ismail Chundrigar (ML)",
-            "Baldev Singh (INC)",
-            "Liaquat Ali Khan (ML - 1st PM of Pakistan)",
-            "Ghazanfar Ali Khan (ML)",
-            "Jagjivan Ram (INC)",
-            "Jogendra Nath Mandal (ML)",
-            "C. Rajagopalachari (INC)",
-            "Abdur Rab Nishtar (ML)",
-            "John Mathai (INC)",
-            "C•H Bhabha",
-            "Objective Resolution:",
-            "The Objective Resolution, moved by Jawaharlal Nehru on 13 December 1946 in the Constituent Assembly, laid the fundamental principles and philosophy for the Indian Constitution & was adopted on 22 Jan 1947.",
-            "Working of Constituent Assembly",
-            "• 1st meeting 9 dec 1946 (211 or 207 members participated)",
-            "• Whenever the assembly met as the constituent body it was chaired by Dr. Rajendra Prasad and when it met as the legislative body it was chaired by G. V. Mavalankar.",
-            "• Temporary President (before elections): Dr. Sachchidananda Sinha",
-            "• President (after elections): Dr. Rajendra Prasad",
-            "• Vice President: V. T. Krishnamachari and H. C. Mukherjee",
-            "• it read: \"This Constituent Assembly declares its firm and solemn resolve to proclaim India as an Independent Sovereign Republic and to draw up for her future governance a Constitution:\"",
-            "• Wherein the territories that now comprise British India, the territories that now form the Indian States and such other parts of India as are outside India and the States as well as other territories as are willing to be constituted into the independent sovereign India, shall be a Union of them all.",
-            "• Wherein all power and authority of the sovereign independent India, its constituent parts and organs of Government are derived from the people."
+            "Working of the Constituent Assembly & Objective Resolution:",
+            "• 1st meeting: 9 Dec 1946 (211 / 207 members participated).",
+            "• Dual chair: Dr. Rajendra Prasad chaired constituent body; G. V. Mavalankar chaired legislative body.",
+            "• Temporary President: Dr. Sachchidananda Sinha · Elected President: Dr. Rajendra Prasad.",
+            "• Vice-Presidents: V. T. Krishnamachari and H. C. Mukherjee.",
+            "• Objective Resolution: Moved by Jawaharlal Nehru on 13 Dec 1946; adopted on 22 Jan 1947. Declared India an Independent Sovereign Republic with all power derived from the people."
+          ],
+          "tables": [
+            {
+              "caption": "Interim Government of India (2 Sep 1946) — All 13 Portfolios",
+              "headers": [
+                "Portfolio",
+                "Member & Party"
+              ],
+              "rows": [
+                [
+                  "Vice-President, External Affairs & Commonwealth",
+                  "Jawaharlal Nehru (INC)"
+                ],
+                [
+                  "Home Affairs, Information & Broadcasting",
+                  "Sardar Vallabhbhai Patel (INC)"
+                ],
+                [
+                  "Agriculture and Food",
+                  "Rajendra Prasad (INC)"
+                ],
+                [
+                  "Commerce",
+                  "Ibrahim Ismail Chundrigar (ML)"
+                ],
+                [
+                  "Defence",
+                  "Baldev Singh (INC)"
+                ],
+                [
+                  "Finance",
+                  "Liaquat Ali Khan (ML — 1st PM of Pakistan)"
+                ],
+                [
+                  "Health",
+                  "Ghazanfar Ali Khan (ML)"
+                ],
+                [
+                  "Labour",
+                  "Jagjivan Ram (INC)"
+                ],
+                [
+                  "Law",
+                  "Jogendra Nath Mandal (ML)"
+                ],
+                [
+                  "Education and Arts",
+                  "C. Rajagopalachari (INC)"
+                ],
+                [
+                  "Communications, Post and Air",
+                  "Abdur Rab Nishtar (ML)"
+                ],
+                [
+                  "Industries and Supplies",
+                  "John Mathai (INC)"
+                ],
+                [
+                  "Works, Mines and Power",
+                  "C. H. Bhabha"
+                ]
+              ]
+            }
           ]
         },
         {
           "p": 6,
           "lines": [
-            "Committees",
-            "• Union Powers Committee",
-            "• Union Constitution Committee",
-            "• States Committee",
-            "• Provincial Constitution Committee",
-            "• Advisory Committee on Fundamental Rights, Minorities, and Tribal and Excluded Areas",
-            "• Fundamental Rights sub-committee",
-            "• Minorities sub-committee",
-            "• Tribal and excluded areas sub-committee",
-            "• Drafting Committee",
-            "• Rules of Procedure Committee",
-            "• Steering Committee",
-            "Heads",
-            "Jawaharlal Nehru",
-            "Jawaharlal Nehru",
-            "Jawaharlal Nehru",
-            "Sardar Patel",
-            "Sardar Patel",
-            "J. B. Kripalani",
-            "H. C. Mukherjee",
-            "A. V. Thakkar",
-            "Dr. B. R. Ambedkar",
-            "Dr. Rajendra Prasad",
-            "Dr. Rajendra Prasad",
-            "Major committees of constituent Assembly",
-            "Committees of constituent Assembly",
-            "• 8 Major",
-            "• 13 minor",
-            "Minor committees of constituent Assembly",
-            "Committees",
-            "• Finance and Staff Committee",
-            "• Ad-hoc Committee on the National Flag",
-            "• Credentials Committee",
-            "• House Committee",
-            "• Committee on Chief Commissioners' Provinces",
-            "• Order of Business Committee",
-            "• Committee on the Functions of the Constituent Assembly",
-            "• Ad-hoc Committee on the Supreme Court",
-            "• Ad-hoc Committee on Citizenship",
-            "• Expert Committee on the Financial Provisions of the Union Constitution",
-            "• Linguistic Provinces Commission",
-            "• Special Committee to Examine the Draft Constitution",
-            "• Press Gallery Committee",
-            "Heads",
-            "Dr. Rajendra Prasad",
-            "Dr. Rajendra Prasad",
-            "Alladi Krishnaswami Ayyar",
-            "B. Pattabhi Sitaramayya",
-            "B. Pattabhi Sitaramay",
-            "Dr. K. M. Munshi",
-            "G. V. Mavalankar",
-            "S. Varadachariar",
-            "S. Varadachariar",
-            "Nalini Ranjan Sarkar",
-            "S. K. Dhar",
-            "Jawaharlal Nehru",
-            "Usha Nath Sen",
-            "“Bismark of India”"
+            "• Committees of the Constituent Assembly: 8 Major committees and 13 Minor committees (Sardar Patel — “Bismarck of India”)."
+          ],
+          "tables": [
+            {
+              "caption": "Major Committees & Sub-Committees (PDF p.6)",
+              "headers": [
+                "Committee",
+                "Chairman / Head"
+              ],
+              "rows": [
+                [
+                  "Union Powers Committee",
+                  "Jawaharlal Nehru"
+                ],
+                [
+                  "Union Constitution Committee",
+                  "Jawaharlal Nehru"
+                ],
+                [
+                  "States Committee",
+                  "Jawaharlal Nehru"
+                ],
+                [
+                  "Provincial Constitution Committee",
+                  "Sardar Patel"
+                ],
+                [
+                  "Advisory Comm. on FRs, Minorities & Tribal Areas",
+                  "Sardar Patel"
+                ],
+                [
+                  "Fundamental Rights Sub-Committee",
+                  "J. B. Kripalani"
+                ],
+                [
+                  "Minorities Sub-Committee",
+                  "H. C. Mukherjee"
+                ],
+                [
+                  "Tribal & Excluded Areas Sub-Committee",
+                  "A. V. Thakkar"
+                ],
+                [
+                  "Drafting Committee",
+                  "Dr. B. R. Ambedkar"
+                ],
+                [
+                  "Rules of Procedure Committee",
+                  "Dr. Rajendra Prasad"
+                ],
+                [
+                  "Steering Committee",
+                  "Dr. Rajendra Prasad"
+                ]
+              ]
+            },
+            {
+              "caption": "All 13 Minor Committees of the Constituent Assembly",
+              "headers": [
+                "Minor Committee",
+                "Chairman / Head"
+              ],
+              "rows": [
+                [
+                  "Finance and Staff Committee",
+                  "Dr. Rajendra Prasad"
+                ],
+                [
+                  "Ad-hoc Committee on the National Flag",
+                  "Dr. Rajendra Prasad"
+                ],
+                [
+                  "Credentials Committee",
+                  "Alladi Krishnaswami Ayyar"
+                ],
+                [
+                  "House Committee",
+                  "B. Pattabhi Sitaramayya"
+                ],
+                [
+                  "Committee on Chief Commissioners’ Provinces",
+                  "B. Pattabhi Sitaramayya"
+                ],
+                [
+                  "Order of Business Committee",
+                  "Dr. K. M. Munshi"
+                ],
+                [
+                  "Committee on the Functions of the CA",
+                  "G. V. Mavalankar"
+                ],
+                [
+                  "Ad-hoc Committee on the Supreme Court",
+                  "S. Varadachariar"
+                ],
+                [
+                  "Ad-hoc Committee on Citizenship",
+                  "S. Varadachariar"
+                ],
+                [
+                  "Expert Comm. on Financial Provisions",
+                  "Nalini Ranjan Sarkar"
+                ],
+                [
+                  "Linguistic Provinces Commission",
+                  "S. K. Dhar"
+                ],
+                [
+                  "Special Comm. to Examine Draft Constitution",
+                  "Jawaharlal Nehru"
+                ],
+                [
+                  "Press Gallery Committee",
+                  "Usha Nath Sen"
+                ]
+              ]
+            }
           ]
         },
         {
           "p": 7,
           "lines": [
-            "DRAFTING COMMITTEE:",
-            "• Set up on: 29th August 1947",
-            "• Total members of Drafting Committee: 7",
-            "• Sat for 141 days",
-            "• 1st meeting: Aug 30, 1947",
-            "Drafting committee members",
-            "• Dr. B. R. Ambedkar (also known as \"Modern Manu\" or \"Modern Man\")",
-            "• K. M. Munshi",
-            "• Muhammad Saadullah",
-            "• Alladi Krishnaswami Ayyar",
-            "• N. Gopalaswami Ayyangar",
-            "• B. L. Mitter (replaced by N. Madhav Rau)",
-            "• D. P. Khaitan (replaced by T. T. Krishnamachari)",
-            "Drafts of Constituent Assembly",
-            "21 Feb 1948 (Draft 1)",
-            "• First draft was published.",
-            "It took 8 months for people of India to discuss.",
-            "21 Oct 1948 (Draft 2)",
-            "• 2nd draft",
-            "4 Nov 1948 (Draft 3)",
-            "• B. R. Ambedkar introduced the final draft before",
-            "Constituent Assembly.",
-            "Readings of the Constituent",
-            "1st Reading",
-            "• 5 days",
-            "• 4th Nov 1948- 9th Nov 1948",
-            "2nd Reading",
-            "• 11 months and 2 days",
-            "• 15 Nov 1948- 17 oct 1949",
-            "3rd Reading",
-            "• Completed on 26 Nov 1949",
-            "Important sessions:",
-            "Particulars",
-            "• Total Sessions Held",
-            "• Total Time Taken for Drafting",
-            "• Members Who Signed on 24th Jan 1950",
-            "• Budget to Frame the Constitution",
-            "• 1st Session",
-            "• 10th Session",
-            "• 11th Session (Last Session)",
-            "• Date of Adoption",
-            "Facts & Figures",
-            "11 sessions for 165 days",
-            "2 years 11 months 18 days",
-            "284 members (including 15 female members)",
-            "₹64 lakhs",
-            "9–23rd December 1946",
-            "6–17th October 1949",
-            "14–26th November 1949",
-            "26th November 1949 (Celebrated as Constitution Day)",
-            "• S.N Mukherjee- Chief Draftsman",
-            "• B.N Rau- Constitutional Advisor"
+            "• Drafting Committee set up: 29 August 1947 · 7 members · Sat for 141 days · 1st meeting: 30 Aug 1947.",
+            "• Chief Draftsman: S. N. Mukherjee · Constitutional Advisor: B. N. Rau."
+          ],
+          "tables": [
+            {
+              "caption": "7 Members of the Drafting Committee",
+              "headers": [
+                "Member",
+                "Role / Replacement"
+              ],
+              "rows": [
+                [
+                  "Dr. B. R. Ambedkar",
+                  "Chairman (“Modern Manu”)"
+                ],
+                [
+                  "K. M. Munshi",
+                  "Member"
+                ],
+                [
+                  "Muhammad Saadullah",
+                  "Member"
+                ],
+                [
+                  "Alladi Krishnaswami Ayyar",
+                  "Member"
+                ],
+                [
+                  "N. Gopalaswami Ayyangar",
+                  "Member"
+                ],
+                [
+                  "B. L. Mitter",
+                  "Replaced by N. Madhav Rau"
+                ],
+                [
+                  "D. P. Khaitan",
+                  "Replaced by T. T. Krishnamachari"
+                ]
+              ]
+            },
+            {
+              "caption": "Three Drafts & Three Readings (1948–1949)",
+              "headers": [
+                "Stage",
+                "Date / Duration",
+                "Key Event"
+              ],
+              "rows": [
+                [
+                  "Draft 1",
+                  "21 Feb 1948",
+                  "1st draft published (8 months public discussion)"
+                ],
+                [
+                  "Draft 2",
+                  "21 Oct 1948",
+                  "Revised 2nd draft"
+                ],
+                [
+                  "Draft 3",
+                  "4 Nov 1948",
+                  "Dr. Ambedkar introduced final draft in CA"
+                ],
+                [
+                  "1st Reading",
+                  "4–9 Nov 1948 (5 days)",
+                  "General discussion"
+                ],
+                [
+                  "2nd Reading",
+                  "15 Nov 1948–17 Oct 1949",
+                  "Clause-by-clause (11 months 2 days)"
+                ],
+                [
+                  "3rd Reading",
+                  "Completed 26 Nov 1949",
+                  "Motion passed & adopted"
+                ]
+              ]
+            },
+            {
+              "caption": "Key Constituent Assembly Facts & Figures",
+              "headers": [
+                "Particulars",
+                "Fact / Figure"
+              ],
+              "rows": [
+                [
+                  "Total Sessions Held",
+                  "11 sessions over 165 days"
+                ],
+                [
+                  "Total Time Taken",
+                  "2 years, 11 months, 18 days"
+                ],
+                [
+                  "Members Signed (24 Jan 1950)",
+                  "284 members (including 15 women)"
+                ],
+                [
+                  "Budget / Cost",
+                  "₹64 lakh"
+                ],
+                [
+                  "1st / 10th / 11th Session",
+                  "9–23 Dec 1946 · 6–17 Oct 1949 · 14–26 Nov 1949"
+                ],
+                [
+                  "Date of Adoption",
+                  "26 Nov 1949 (Constitution Day)"
+                ]
+              ]
+            }
           ]
         },
         {
@@ -666,41 +845,71 @@
         {
           "p": 13,
           "lines": [
-            "Federal Features",
-            "• Written Constitution",
-            "• Supremacy of the Constitution",
-            "• Rigidity of the Constitution",
-            "• Separate State Services",
-            "• Bicameralism",
-            "• Dual Government",
-            "• Independent Judiciary",
-            "Unitary Features",
-            "• Single Constitution",
-            "• Single Citizenship",
-            "• Flexibility of the Constitution",
-            "• All India Services",
-            "• Emergency provisions",
-            "• Integrated Judiciary",
-            "• Appointment of governors by centre",
-            "• India has Parliamentary form of government (taken from UK), having 3 organs of government (No Strict Separation of Power)",
-            "LEGISLATIVE",
-            "makes laws",
-            "EXECUTIVE",
-            "carries out laws",
-            "JUDICIARY",
-            "evaluates laws",
-            "3 organs of government",
-            "Comments on Indian federalism",
-            "• Quasi Federal",
-            "• By K.C. Wheare",
-            "• Cooperative Federalism",
-            "• By Granville Austin",
-            "• Bargaining Federalism",
-            "• By Morris Jones",
-            "• Federalism with",
-            "Centralising tendency",
-            "• By Ivor Jennings",
-            "• In USA- strict separation of powers"
+            "• India has a Parliamentary form of government (borrowed from UK) with 3 organs (no strict separation of powers; USA has strict separation)."
+          ],
+          "tables": [
+            {
+              "caption": "Federal vs Unitary Features of the Indian Constitution",
+              "headers": [
+                "Federal Features",
+                "Unitary Features"
+              ],
+              "rows": [
+                [
+                  "Written Constitution",
+                  "Single Constitution"
+                ],
+                [
+                  "Supremacy of the Constitution",
+                  "Single Citizenship"
+                ],
+                [
+                  "Rigidity of the Constitution",
+                  "Flexibility of the Constitution"
+                ],
+                [
+                  "Separate State Services",
+                  "All India Services (IAS/IPS/IFoS)"
+                ],
+                [
+                  "Bicameralism",
+                  "Emergency Provisions"
+                ],
+                [
+                  "Dual Government",
+                  "Integrated Judiciary"
+                ],
+                [
+                  "Independent Judiciary",
+                  "Appointment of Governors by Centre"
+                ]
+              ]
+            },
+            {
+              "caption": "Famous Comments on Indian Federalism",
+              "headers": [
+                "Description",
+                "Scholar"
+              ],
+              "rows": [
+                [
+                  "Quasi-Federal",
+                  "K. C. Wheare"
+                ],
+                [
+                  "Cooperative Federalism",
+                  "Granville Austin"
+                ],
+                [
+                  "Bargaining Federalism",
+                  "Morris Jones"
+                ],
+                [
+                  "Federalism with Centralising Tendency",
+                  "Ivor Jennings"
+                ]
+              ]
+            }
           ]
         },
         {
@@ -1095,85 +1304,149 @@
         {
           "p": 26,
           "lines": [
-            "Parts",
-            "Part 1",
-            "Part 2",
-            "Part 3",
-            "Part 4",
-            "Part 4A",
-            "Part 5",
-            "Part 6",
-            "Part 8",
-            "Part 9",
-            "Part 9A",
-            "Part 9B",
-            "Part 10",
-            "Part 11",
-            "Part 12",
-            "Part 13",
-            "Part 14",
-            "Part 14A",
-            "Part 15",
-            "Part 16",
-            "Part 17",
-            "Part 18",
-            "Part 19",
-            "Part 20",
-            "Part 21",
-            "Part 22",
-            "Article no.",
-            "Articles 1 to 4",
-            "Articles 5 to 11",
-            "Articles 12 to 35",
-            "Articles 36 to 51",
-            "Articles 51 A",
-            "Articles 52 to 151",
-            "Articles 152 to 237",
-            "Articles 239 to 242",
-            "Articles 243 to 243’O’",
-            "Articles 234P to 243ZG",
-            "Article 243ZH to 243ZT",
-            "Article 244 to 244A",
-            "Articles 245 to 263",
-            "Articles 264 to 300A",
-            "Articles 301 to 307",
-            "Articles 308 to 323",
-            "Articles 323A to 323B",
-            "Articles 324 to 329A",
-            "Articles 330 to 342A",
-            "Articles 343 to 351A",
-            "Articles 352 to 360",
-            "Articles 361 to 367",
-            "Articles 368",
-            "Articles 369 to 392",
-            "Articles 393 to 395",
-            "Subject",
-            "The Union and its Territory",
-            "Citizenship",
-            "Fundamental Rights",
-            "Directive principles of state policy",
-            "Fundamental Duties",
-            "The Union",
-            "The States",
-            "The Union Territories",
-            "The panchayats",
-            "The Municipalities",
-            "The co-operation societies",
-            "The scheduled and Tribal Areas Realation Between the Union and the Sates",
-            "Finance, Property, Contracts and suits",
-            "Trade, Commerce and intercourse within the India Services Under Union & States",
-            "Tribunals",
-            "Elections",
-            "Special Provisions relating to Certain Classes",
-            "Official Language",
-            "Emergency Provisions",
-            "Miscellaneous",
-            "Amendment of the Constitution",
-            "Temporary, Transitional & Special Provisions",
-            "Short Title, Commencement, authoritative text",
-            "In Hindu and Repeals"
+            "• Corrected two source typos from PDF p.26: Part IXA is Articles 243P–243ZG (not 234P) and Part XXII mentions authoritative text in Hindi (not Hindu)."
+          ],
+          "tables": [
+            {
+              "caption": "Complete Index of All 25 Parts (PDF p.26 Reconstructed)",
+              "headers": [
+                "Part",
+                "Articles",
+                "Subject"
+              ],
+              "rows": [
+                [
+                  "Part I",
+                  "1–4",
+                  "The Union and its Territory"
+                ],
+                [
+                  "Part II",
+                  "5–11",
+                  "Citizenship"
+                ],
+                [
+                  "Part III",
+                  "12–35",
+                  "Fundamental Rights"
+                ],
+                [
+                  "Part IV",
+                  "36–51",
+                  "Directive Principles of State Policy (DPSP)"
+                ],
+                [
+                  "Part IVA",
+                  "51A",
+                  "Fundamental Duties (42nd Amend)"
+                ],
+                [
+                  "Part V",
+                  "52–151",
+                  "The Union"
+                ],
+                [
+                  "Part VI",
+                  "152–237",
+                  "The States"
+                ],
+                [
+                  "Part VIII",
+                  "239–242",
+                  "The Union Territories"
+                ],
+                [
+                  "Part IX",
+                  "243–243O",
+                  "The Panchayats"
+                ],
+                [
+                  "Part IXA",
+                  "243P–243ZG",
+                  "The Municipalities"
+                ],
+                [
+                  "Part IXB",
+                  "243ZH–243ZT",
+                  "The Co-operative Societies"
+                ],
+                [
+                  "Part X",
+                  "244–244A",
+                  "Scheduled and Tribal Areas"
+                ],
+                [
+                  "Part XI",
+                  "245–263",
+                  "Relations between Union and States"
+                ],
+                [
+                  "Part XII",
+                  "264–300A",
+                  "Finance, Property, Contracts and Suits"
+                ],
+                [
+                  "Part XIII",
+                  "301–307",
+                  "Trade, Commerce and Intercourse"
+                ],
+                [
+                  "Part XIV",
+                  "308–323",
+                  "Services under Union & States"
+                ],
+                [
+                  "Part XIVA",
+                  "323A–323B",
+                  "Tribunals"
+                ],
+                [
+                  "Part XV",
+                  "324–329A",
+                  "Elections"
+                ],
+                [
+                  "Part XVI",
+                  "330–342A",
+                  "Special Provisions for Certain Classes"
+                ],
+                [
+                  "Part XVII",
+                  "343–351",
+                  "Official Language"
+                ],
+                [
+                  "Part XVIII",
+                  "352–360",
+                  "Emergency Provisions"
+                ],
+                [
+                  "Part XIX",
+                  "361–367",
+                  "Miscellaneous"
+                ],
+                [
+                  "Part XX",
+                  "368",
+                  "Amendment of the Constitution"
+                ],
+                [
+                  "Part XXI",
+                  "369–392",
+                  "Temporary, Transitional & Special Provisions"
+                ],
+                [
+                  "Part XXII",
+                  "393–395",
+                  "Short Title, Commencement, Hindi Text & Repeals"
+                ]
+              ]
+            }
           ]
         }
+      ],
+      "diagrams": [
+        "polity_preamble"
       ]
     },
     {
@@ -1452,6 +1725,9 @@
             "• Karnataka (Article 371J): Establishes a special development board and local education/job quotas for the backward Kalyana-Karnataka region"
           ]
         }
+      ],
+      "diagrams": [
+        "polity_union_states"
       ]
     },
     {
@@ -1629,6 +1905,9 @@
             "• In India Both Citizens By Birth and Citizens By Naturalisation (acquired citizenship) are eligible for the office of President unlike in USA where Naturalisation is not eligible to become President."
           ]
         }
+      ],
+      "diagrams": [
+        "polity_citizenship"
       ]
     },
     {
@@ -2089,6 +2368,9 @@
             "The Supreme Court, notably in Mohini Jain v. State of Karnataka (1992) and Unnikrishnan v. State of Andhra Pradesh (1993), expanded the scope of Article 21 to include the right to education as a fundamental right."
           ]
         }
+      ],
+      "diagrams": [
+        "polity_art19"
       ]
     },
     {
@@ -2667,6 +2949,9 @@
             "• Require legislative enactment, Courts cannot invalidate laws violating DPSP."
           ]
         }
+      ],
+      "diagrams": [
+        "polity_dpsp"
       ]
     },
     {
@@ -2941,6 +3226,9 @@
             "• Amendment- Special Majority of Parliament + State Ratification by Simple Majority."
           ]
         }
+      ],
+      "diagrams": [
+        "polity_amendments"
       ]
     },
     {
@@ -3262,130 +3550,226 @@
           "p": 91,
           "lines": [
             "Judicial Powers of the President:",
-            "• Appoints Chief Justice and judges of the Supreme Court and High Courts.",
-            "• Can seek advice from Supreme Court on any law or fact (advice tendered by SC is not binding).",
-            "• Exercises pardoning powers as mentioned above.",
-            "• President is immune from any criminal proceedings during his term of office.",
-            "• After giving 2 months' notice, civil proceedings can be carried against him.",
-            "President of India",
-            "Dr. Rajendra Prasad",
-            "Dr. Sarvepalli Radhakrishnan Dr. Zakir Husain V. V. Giri",
-            "Fakhruddin Ali Ahmed",
-            "Neelam Sanjiva Reddy",
-            "Giani Zail Singh",
-            "R. Venkataraman",
-            "Dr. Shankar Dayal Sharma",
-            "K. R. Narayanan",
-            "Dr. A. P. J. Abdul Kalam",
-            "Pratibha Patil",
-            "Pranab Mukherjee",
-            "Ram Nath Kovind",
-            "Droupadi Murmu",
-            "Term",
-            "1950–1962",
-            "1962–1967",
-            "1967–1969",
-            "1969–1974",
-            "1974–1977",
-            "1977–1982",
-            "1982–1987",
-            "1987–1992",
-            "1992–1997",
-            "1997–2002",
-            "2002–2007",
-            "2007–2012",
-            "2012–2017",
-            "2017–2022",
-            "2022–Present",
-            "1",
-            "2",
-            "3",
-            "4",
-            "5",
-            "6",
-            "7",
-            "8",
-            "9",
-            "10",
-            "11",
-            "12",
-            "13",
-            "14",
-            "15",
-            "• Dr. Rajendra Prasad: Longest serving and the 1st President of India (1950-62).",
-            "• Dr. Sarvepalli Radhakrishnan: Served twice as Vice President.",
-            "• Dr. Zakir Hussain was the first Muslim President and died in harness. Also the first Muslim",
-            "Vice President of India.",
-            "• V.V Giri was the first acting President to be later elected.",
-            "• Fakhruddin Ali Ahmed died in office and B.D Jatti was appointed as acting President.",
-            "• Neelam Sanjiva Reddy was the only president who was elected unopposed.",
-            "• Giani Zail Singh was the first Sikh President of India.",
-            "• R. Venkataraman: served during the coalition era."
+            "• Appoints CJI and judges of Supreme Court & High Courts; can seek advisory opinion (Art 143, non-binding).",
+            "• Exercises pardoning powers (Art 72). Immune from criminal proceedings in office; civil cases require 2 months’ notice."
+          ],
+          "tables": [
+            {
+              "caption": "All 15 Presidents of India (1950–Present)",
+              "headers": [
+                "#",
+                "President",
+                "Term",
+                "Key Exam Fact"
+              ],
+              "rows": [
+                [
+                  "1",
+                  "Dr. Rajendra Prasad",
+                  "1950–1962",
+                  "1st & longest-serving President"
+                ],
+                [
+                  "2",
+                  "Dr. S. Radhakrishnan",
+                  "1962–1967",
+                  "Served twice as VP"
+                ],
+                [
+                  "3",
+                  "Dr. Zakir Husain",
+                  "1967–1969",
+                  "1st Muslim Pres.; died in office"
+                ],
+                [
+                  "4",
+                  "V. V. Giri",
+                  "1969–1974",
+                  "1st acting Pres. later elected"
+                ],
+                [
+                  "5",
+                  "Fakhruddin Ali Ahmed",
+                  "1974–1977",
+                  "Died in office (B. D. Jatti acting)"
+                ],
+                [
+                  "6",
+                  "Neelam Sanjiva Reddy",
+                  "1977–1982",
+                  "Only President elected unopposed"
+                ],
+                [
+                  "7",
+                  "Giani Zail Singh",
+                  "1982–1987",
+                  "1st Sikh President (pocket veto on Post Bill)"
+                ],
+                [
+                  "8",
+                  "R. Venkataraman",
+                  "1987–1992",
+                  "Served during coalition era"
+                ],
+                [
+                  "9",
+                  "Dr. Shankar Dayal Sharma",
+                  "1992–1997",
+                  "Former VP"
+                ],
+                [
+                  "10",
+                  "K. R. Narayanan",
+                  "1997–2002",
+                  "1st Dalit President"
+                ],
+                [
+                  "11",
+                  "Dr. A. P. J. Abdul Kalam",
+                  "2002–2007",
+                  "“Missile Man” / People’s President"
+                ],
+                [
+                  "12",
+                  "Pratibha Patil",
+                  "2007–2012",
+                  "1st Woman President"
+                ],
+                [
+                  "13",
+                  "Pranab Mukherjee",
+                  "2012–2017",
+                  "Former Finance Minister"
+                ],
+                [
+                  "14",
+                  "Ram Nath Kovind",
+                  "2017–2022",
+                  "2nd Dalit President"
+                ],
+                [
+                  "15",
+                  "Droupadi Murmu",
+                  "2022–Present",
+                  "1st Tribal & 2nd Woman President"
+                ]
+              ]
+            }
           ]
         },
         {
           "p": 92,
           "lines": [
-            "• K.R Narayanan: was the first Dalit President.",
-            "• Dr. A.P.J Abdul Kalam: was also known as 'Missile Man' and 'People's President'.",
-            "• Pratibha Patil: first Woman President of India.",
-            "• Pranab Mukherjee: ex-Finance Minister",
-            "• Ram Nath Kovind: Second Dalit President",
-            "• Droupadi Murmu: First Tribal and Second Woman President of India.",
-            "1",
-            "2",
-            "3",
-            "4",
-            "5",
-            "6",
-            "7",
-            "8",
-            "9",
-            "10",
-            "11",
-            "12",
-            "13",
-            "14",
-            "15",
-            "Voice President of India",
-            "Dr. Sarvepalli Radhakrishnan Dr. Zakir Husain V. V. Giri",
-            "Gopal Swarup Pathak",
-            "B. D. Jatti",
-            "Mohammad Hidayatullah",
-            "R. Venkataraman",
-            "Shankar Dayal Sharma",
-            "K. R. Narayanan",
-            "Krishan Kant",
-            "Bhairon Singh Shekhawat",
-            "Mohammad Hamid Ansari",
-            "M. Venkaiah Naidu",
-            "Jagdeep Dhankhar",
-            "C. P. Radhakrishnan",
-            "Term",
-            "1952-1962",
-            "1962-1967",
-            "1967-1969",
-            "1969-1974",
-            "1974-1979",
-            "1979-1984",
-            "1984-1987",
-            "1987-1992",
-            "1992-1997",
-            "1997-2002",
-            "2002-2007",
-            "2007-2017",
-            "2017-2022",
-            "2022-2025",
-            "2025-Present",
-            "• Dr. Sarvepalli Radhakrishnan: First Vice President",
-            "• Dr. Zakir Husain: First Muslim Vice President",
-            "• Krishan Kant: Died while in office",
-            "• C. P. Radhakrishnan: Current Vice President",
-            "Article 73 (PART V - THE UNION)",
-            "73 of the Indian Constitution defines the extent of executive power held by the Union government.",
-            "This power allows the Union to manage matters for which Parliament can make laws. It also includes the rights and authorities that the Government of India can exercise based on treaties or agreements made with other nations. This means that the Union government has the."
+            "• Article 73: Extent of executive power of the Union (co-extensive with Parliament’s law-making powers and international treaties).",
+            "• Note: Corrected source typo “Voice President” → “Vice-President”."
+          ],
+          "tables": [
+            {
+              "caption": "All 15 Vice-Presidents of India (1952–Present)",
+              "headers": [
+                "#",
+                "Vice-President",
+                "Term",
+                "Key Fact"
+              ],
+              "rows": [
+                [
+                  "1",
+                  "Dr. S. Radhakrishnan",
+                  "1952–1962",
+                  "1st VP (2 terms)"
+                ],
+                [
+                  "2",
+                  "Dr. Zakir Husain",
+                  "1962–1967",
+                  "1st Muslim VP"
+                ],
+                [
+                  "3",
+                  "V. V. Giri",
+                  "1967–1969",
+                  "Became 4th President"
+                ],
+                [
+                  "4",
+                  "Gopal Swarup Pathak",
+                  "1969–1974",
+                  "Did not become President"
+                ],
+                [
+                  "5",
+                  "B. D. Jatti",
+                  "1974–1979",
+                  "Acting President (1977)"
+                ],
+                [
+                  "6",
+                  "Mohammad Hidayatullah",
+                  "1979–1984",
+                  "Only CJI to act as President"
+                ],
+                [
+                  "7",
+                  "R. Venkataraman",
+                  "1984–1987",
+                  "Later 8th President"
+                ],
+                [
+                  "8",
+                  "Shankar Dayal Sharma",
+                  "1987–1992",
+                  "Later 9th President"
+                ],
+                [
+                  "9",
+                  "K. R. Narayanan",
+                  "1992–1997",
+                  "Later 10th President"
+                ],
+                [
+                  "10",
+                  "Krishan Kant",
+                  "1997–2002",
+                  "Died in office"
+                ],
+                [
+                  "11",
+                  "Bhairon Singh Shekhawat",
+                  "2002–2007",
+                  "Former CM of Rajasthan"
+                ],
+                [
+                  "12",
+                  "M. Hamid Ansari",
+                  "2007–2017",
+                  "2 terms"
+                ],
+                [
+                  "13",
+                  "M. Venkaiah Naidu",
+                  "2017–2022",
+                  "13th VP"
+                ],
+                [
+                  "14",
+                  "Jagdeep Dhankhar",
+                  "2022–2025",
+                  "Resigned in 2025"
+                ],
+                [
+                  "15",
+                  "C. P. Radhakrishnan",
+                  "2025–Present",
+                  "Current 15th VP (since 12 Sep 2025)"
+                ]
+              ]
+            }
           ]
         }
+      ],
+      "diagrams": [
+        "polity_pres_vp"
       ]
     },
     {
@@ -3602,6 +3986,9 @@
             "PRIME MINISTERS OF INDIA"
           ]
         }
+      ],
+      "diagrams": [
+        "polity_pres_vp"
       ]
     },
     {
@@ -3735,110 +4122,162 @@
         {
           "p": 103,
           "lines": [
-            "Note:",
-            "• Election of RS members is borrowed from South Africa.",
-            "• Nomination of RS members is taken from Ireland.",
-            "Present strength of RS:",
-            "• 245 (233 elected, 12 nominated); 5 seats are vacant for PoK, Aksai Chin, etc.",
-            "Representation in RS",
-            "• Members are indirectly elected by means of Proportional Representation and Single",
-            "Transferable Vote (STV).",
-            "• Unequal representation in RS (based on population).",
-            "28 states + 3 UTs (Delhi 3, Puducherry 1, Jammu & Kashmir 4 = 8 UT seats + 225 State seats + 12 nominated = 245)",
-            "• Uttar Pradesh - 31",
-            "• Maharashtra - 19",
-            "• Tamil Nadu - 18",
-            "• West Bengal - 16",
-            "• Bihar - 16",
-            "• Karnataka - 12",
-            "• Andhra Pradesh - 11",
-            "• Gujarat - 11",
-            "• Madhya Pradesh - 11",
-            "Rajya sabha seat Across all states",
-            "• Odisha - 10",
-            "• Rajasthan - 10",
-            "• Kerala - 9",
-            "• Assam - 7",
-            "• Punjab - 7",
-            "• Telangana - 7",
-            "• Jharkhand - 6",
-            "• Chhattisgarh - 5",
-            "• Haryana - 5",
-            "• Himachal Pradesh - 3",
-            "• Jammu & Kashmir - 4",
-            "• Uttarakhand - 3",
-            "• Delhi - 3",
-            "• Arunachal Pradesh - 1",
-            "• Goa - 1",
-            "• Manipur - 1",
-            "• Meghalaya - 1",
-            "• Mizoram - 1",
-            "• Nagaland - 1",
-            "• Sikkim - 1",
-            "• Tripura - 1",
-            "• Puducherry - 1",
-            "Use open ballot systems in RS Election",
-            "Article 81: Composition of House of the People (Lok Sabha)",
-            "Maximum Ceiling: 850 under 107th Amendment Act, 2026 (raised from 550 on 12 Dec 2026; 2024 election contested on 543 seats)",
-            "815 cap from states (was 530 before Dec 2026)",
-            "35 cap from Union Territories (was 20 before Dec 2026)",
-            "There is no nominated member",
-            "Present strength:",
-            "• 543 elected members.",
-            "• 2 Anglo-Indians were nominated by the President under Article 331, however this provision was removed through the 104th CAA, 2019."
+            "• RS election borrowed from South Africa; RS nomination borrowed from Ireland. Open ballot + PR via Single Transferable Vote (STV).",
+            "• Present RS strength: 245 (225 States + 8 UTs [Delhi 3, Puducherry 1, J&K 4] + 12 nominated).",
+            "• Art 81 (Lok Sabha): 107th Amend (12 Dec 2026) raised ceiling to 850 (815 States + 35 UTs); active contested seats remain 543. No Anglo-Indian nomination (104th Amend)."
+          ],
+          "tables": [
+            {
+              "caption": "Rajya Sabha Seats — Top States & UTs (Total Elected: 233)",
+              "headers": [
+                "State / UT",
+                "Seats",
+                "State / UT",
+                "Seats"
+              ],
+              "rows": [
+                [
+                  "Uttar Pradesh",
+                  "31",
+                  "Assam / Punjab / Telangana",
+                  "7 each"
+                ],
+                [
+                  "Maharashtra",
+                  "19",
+                  "Jharkhand",
+                  "6"
+                ],
+                [
+                  "Tamil Nadu",
+                  "18",
+                  "Chhattisgarh / Haryana",
+                  "5 each"
+                ],
+                [
+                  "West Bengal / Bihar",
+                  "16 each",
+                  "Jammu & Kashmir (UT)",
+                  "4"
+                ],
+                [
+                  "Karnataka",
+                  "12",
+                  "Himachal / Uttarakhand / Delhi (UT)",
+                  "3 each"
+                ],
+                [
+                  "AP / Gujarat / MP",
+                  "11 each",
+                  "Goa, Manipur, Meghalaya, Mizoram",
+                  "1 each"
+                ],
+                [
+                  "Odisha / Rajasthan",
+                  "10 each",
+                  "Arunachal, Nagaland, Sikkim, Tripura",
+                  "1 each"
+                ],
+                [
+                  "Kerala",
+                  "9",
+                  "Puducherry (UT)",
+                  "1"
+                ]
+              ]
+            }
           ]
         },
         {
           "p": 104,
           "lines": [
-            "Representation in LS:",
-            "• Directly elected by citizens; parity maintained among and within states.",
-            "Lok Sabha Seats of States and UTs:",
-            "• Uttar Pradesh: 80",
-            "• Maharashtra: 48",
-            "• West Bengal: 42",
-            "• Bihar: 40",
-            "• Tamil Nadu: 39",
-            "• Madhya Pradesh: 29",
-            "• Karnataka: 28",
-            "• Gujarat: 26",
-            "• Andhra Pradesh: 25",
-            "• Rajasthan: 25",
-            "• Odisha: 21",
-            "• Kerala: 20",
-            "• Telangana: 17",
-            "• Jharkhand: 14",
-            "• Assam: 14",
-            "• Punjab: 13",
-            "• Chhattisgarh: 11",
-            "• Haryana: 10",
-            "• Delhi (NCR): 7",
-            "• Jammu and Kashmir: 5",
-            "• Uttarakhand: 5",
-            "• Himachal Pradesh: 4",
-            "• Arunachal Pradesh: 2",
-            "• Goa: 2",
-            "• Manipur: 2",
-            "• Meghalaya: 2",
-            "• Tripura: 2",
-            "• Mizoram: 1",
-            "• Nagaland: 1",
-            "• Sikkim: 1",
-            "• Andaman and Nicobar: 1",
-            "• Chandigarh: 1",
-            "• Dadra and Nagar Haveli",
-            "and Daman and Diu: 2",
-            "• Lakshadweep: 1",
-            "• Puducherry: 1",
-            "• Ladakh: 1",
-            "Symbolism of House Colors:",
-            "• Green colour in Lok Sabha represents that",
-            "India is an agricultural land and people here are elected from the grassroots level.",
-            "• Red colour in Rajya Sabha represents royalty and symbolizes the sacrifices done by freedom fighters and the blood they shed to gain independence for India.",
-            "Article 82: Readjustment after Each Census",
-            "• Delimitation Commission established after every Census (in 10 years) to divide constituencies based on population.",
-            "• \"Delimitation\" means the act or process of fixing limits or boundaries of territorial constituencies. •",
-            "• Important Delimitation Acts: 1st: 1952, 2nd: 1962, 3rd: 1972, 4th: 2002."
+            "• Lok Sabha green carpet = grassroots agriculture; Rajya Sabha red carpet = royalty & freedom fighters’ sacrifice.",
+            "• Article 82 Delimitation Acts: 1952 (1st), 1962 (2nd), 1972 (3rd), 2002 (4th)."
+          ],
+          "tables": [
+            {
+              "caption": "Lok Sabha Seats — All 28 States & 8 UTs (543 Active Seats)",
+              "headers": [
+                "State / UT",
+                "Seats",
+                "State / UT",
+                "Seats"
+              ],
+              "rows": [
+                [
+                  "Uttar Pradesh",
+                  "80",
+                  "Punjab",
+                  "13"
+                ],
+                [
+                  "Maharashtra",
+                  "48",
+                  "Chhattisgarh",
+                  "11"
+                ],
+                [
+                  "West Bengal",
+                  "42",
+                  "Haryana",
+                  "10"
+                ],
+                [
+                  "Bihar",
+                  "40",
+                  "Delhi (NCR)",
+                  "7"
+                ],
+                [
+                  "Tamil Nadu",
+                  "39",
+                  "J&K / Uttarakhand",
+                  "5 each"
+                ],
+                [
+                  "Madhya Pradesh",
+                  "29",
+                  "Himachal Pradesh",
+                  "4"
+                ],
+                [
+                  "Karnataka",
+                  "28",
+                  "Arunachal / Goa / Manipur / Meghalaya / Tripura",
+                  "2 each"
+                ],
+                [
+                  "Gujarat",
+                  "26",
+                  "DNH & Daman and Diu (UT)",
+                  "2"
+                ],
+                [
+                  "Andhra Pradesh / Rajasthan",
+                  "25 each",
+                  "Mizoram / Nagaland / Sikkim",
+                  "1 each"
+                ],
+                [
+                  "Odisha",
+                  "21",
+                  "Andaman & Nicobar / Chandigarh",
+                  "1 each"
+                ],
+                [
+                  "Kerala",
+                  "20",
+                  "Lakshadweep / Puducherry / Ladakh",
+                  "1 each"
+                ],
+                [
+                  "Telangana",
+                  "17",
+                  "Jharkhand / Assam",
+                  "14 each"
+                ]
+              ]
+            }
           ]
         },
         {
@@ -4170,6 +4609,9 @@
             "• Parliament may by law fix salaries and allowances of members of both Houses."
           ]
         }
+      ],
+      "diagrams": [
+        "polity_motions_state"
       ]
     },
     {
@@ -4905,6 +5347,9 @@
             "Article 203 : Procedure in Legislature with Respect to Estimates (Demands for grants made only on the recommendation of the Governor)."
           ]
         }
+      ],
+      "diagrams": [
+        "polity_motions_state"
       ]
     },
     {
@@ -5718,107 +6163,143 @@
         {
           "p": 166,
           "lines": [
-            "• Article 243(N): Continuance of Existing laws and Panchayats",
-            "• Article 243N ensures a smooth transition to the new Panchayati Raj System by allowing all existing laws to remain temporarily valid, while the State makes necessary changes to comply with updated constitutional framework.",
-            "• Article 243(O): Bar to Interference by Courts in Electoral Matters",
-            "• Courts cannot interfere in the process of defining Panchayat constituencies, or assigning seats.",
-            "Some provisions are",
-            "• Mandatory: reservations for SC/ST, 1/3rd seats for women",
-            "• Voluntary: reservation for OBC",
-            "TRICK for Articles related to Panchayat and Municipalities",
-            "Art 243",
-            "Art 243A",
-            "Art 243B",
-            "Art 243C",
-            "Art 243D",
-            "Art 243E",
-            "Art 243F",
-            "Art 243G",
-            "Art 243H",
-            "Art 243I",
-            "Art 243J",
-            "Art 243K",
-            "Art 243L",
-            "Art 243M",
-            "Art 243N",
-            "Art 2430",
-            "Definition",
-            "Assembly (Gram Sabha)",
-            "Banana",
-            "Composition",
-            "Dalit",
-            "Duration 5 years (Letter E is 5th)",
-            "Fail",
-            "Goli khake power as gyi",
-            "House-tax",
-            "Income",
-            "Jaanch",
-            "Kiske elections",
-            "Lieutenant Governor in UTs",
-            "Modifications",
-            "Continuance",
-            "Bar",
-            "Definition",
-            "Assembly (Gram Sabha)",
-            "Constitute karna",
-            "Composition",
-            "Reservation",
-            "Duration 5 years",
-            "Disqualify",
-            "Powers & Authority",
-            "Taxes",
-            "Finance Commission",
-            "Audit of accounts",
-            "Panchayat Elections",
-            "Application to UTs",
-            "Exempted areas",
-            "Continuance of existing laws and Panchayats",
-            "Bar to interference by courts in electoral matters"
+            "• Mandatory provisions: SC/ST reservations, ≥⅓ seats for women. Voluntary: OBC reservation.",
+            "• Source mnemonic: A=Assembly, B=Banana (constitute), C=Composition, D=Dalit (reservation), E=5th letter (5 yrs), F=Fail, G=Power, H=House tax, I=Income, J=Jaanch (audit), K=Kiske elections, L=LG in UTs, M=Modifications, N=Continuance, O=Bar."
+          ],
+          "tables": [
+            {
+              "caption": "All 16 Panchayat Articles (243 to 243O)",
+              "headers": [
+                "Article",
+                "Mnemonic Cue",
+                "Subject"
+              ],
+              "rows": [
+                [
+                  "Art 243",
+                  "Definitions",
+                  "Definitions"
+                ],
+                [
+                  "Art 243A",
+                  "Assembly",
+                  "Gram Sabha"
+                ],
+                [
+                  "Art 243B",
+                  "Banana",
+                  "Constitution of Panchayats (3-tier)"
+                ],
+                [
+                  "Art 243C",
+                  "Composition",
+                  "Composition of Panchayats"
+                ],
+                [
+                  "Art 243D",
+                  "Dalit",
+                  "Reservation of seats (SC/ST/Women ≥⅓)"
+                ],
+                [
+                  "Art 243E",
+                  "E = 5th letter",
+                  "Duration (5 years)"
+                ],
+                [
+                  "Art 243F",
+                  "Fail",
+                  "Disqualifications for membership"
+                ],
+                [
+                  "Art 243G",
+                  "Goli khake power",
+                  "Powers, authority & 11th Sch."
+                ],
+                [
+                  "Art 243H",
+                  "House tax",
+                  "Power to impose taxes"
+                ],
+                [
+                  "Art 243I",
+                  "Income",
+                  "State Finance Commission"
+                ],
+                [
+                  "Art 243J",
+                  "Jaanch",
+                  "Audit of accounts"
+                ],
+                [
+                  "Art 243K",
+                  "Kiske elections",
+                  "State Election Commission"
+                ],
+                [
+                  "Art 243L",
+                  "LG in UTs",
+                  "Application to Union Territories"
+                ],
+                [
+                  "Art 243M",
+                  "Modifications",
+                  "Exempted Scheduled / NE areas"
+                ],
+                [
+                  "Art 243N",
+                  "Continuance",
+                  "Continuance of existing laws"
+                ],
+                [
+                  "Art 243O",
+                  "Bar",
+                  "Bar to court interference in elections"
+                ]
+              ]
+            }
           ]
         },
         {
           "p": 167,
           "lines": [
-            "MUNICIPALITIES",
-            "• Introduced through: 74th CA, 1992",
-            "• Part IXA, Art 243P–243ZG.",
-            "• Added 12th Schedule that contains 18 functional items.",
-            "• First Municipal Corporation was set up in Madras in 1687–1688.",
-            "• 1870: Lord Mayo presented resolution of Financial Decentralisation.",
-            "• Ripon's resolution of 1882 is known as \"Magna Carta of Local Self-Government\".",
-            "• Municipal Corporations in Calcutta & Bombay were set up in: 1726.",
-            "• The municipal commissioner is responsible for implementing decisions made by municipal corporations, councils and standing committees.",
-            "• All seats are filled through direct elections. Elections conducted by: State Election Commission.",
-            "Ripon is also known as",
-            "\"Father of Local Self-Government\".",
-            "3 Types of Municipalities",
-            "02. Municipal Council:",
-            "For a small urban Area.",
-            "e.g: Chhindwara, Shimla",
-            "• Head- Chairman",
-            "• Administrative head-",
-            "Chief officer",
-            "01. Municipal Corporation:",
-            "For a larger urban Area.",
-            "e.g: Indore, Mumbai",
-            "• Head- mayor",
-            "• Administrative head-",
-            "Municipal commissioner",
-            "03. Nagar Panchayat:",
-            "For a Transitional Area.",
-            "e.g: Kalyanpur",
-            "• Head- Chairperson",
-            "• Administrative head-",
-            "Executive officer",
-            "There are 8 types of Urban Local Government",
-            "1. Municipal Corporation",
-            "2. Municipality",
-            "3. Notified Area Committee",
-            "4. Cantonment Board (Military)",
-            "5. Township",
-            "6. Town Area Committee",
-            "7. Port Trust",
-            "8. Special Purpose Agency"
+            "• 74th CA (1992) · Part IXA (Art 243P–243ZG) · 12th Schedule (18 items).",
+            "• 1st Municipal Corp: Madras (1687–88) · Calcutta & Bombay (1726) · Mayo (1870) Financial Decentralisation · Ripon (1882) “Magna Carta / Father of Local Self-Government”.",
+            "• 8 types of Urban Local Govt: Municipal Corporation, Municipality, Notified Area Committee, Cantonment Board, Township, Town Area Committee, Port Trust, Special Purpose Agency."
+          ],
+          "tables": [
+            {
+              "caption": "Three Types of Municipalities (74th Amendment)",
+              "headers": [
+                "Type",
+                "Area",
+                "Elected Head",
+                "Admin Head",
+                "Example"
+              ],
+              "rows": [
+                [
+                  "1. Municipal Corporation",
+                  "Larger urban area",
+                  "Mayor",
+                  "Municipal Commissioner",
+                  "Indore, Mumbai"
+                ],
+                [
+                  "2. Municipal Council",
+                  "Smaller urban area",
+                  "Chairman",
+                  "Chief Officer",
+                  "Chhindwara, Shimla"
+                ],
+                [
+                  "3. Nagar Panchayat",
+                  "Transitional area",
+                  "Chairperson",
+                  "Executive Officer",
+                  "Kalyanpur"
+                ]
+              ]
+            }
           ]
         },
         {
@@ -6257,36 +6738,37 @@
         {
           "p": 181,
           "lines": [
-            "Constitutional and Non-Constitutional Bodies",
-            "Bodies",
-            "Constitutional Body",
-            "Mentioned under any Article within the Constitution.",
-            "Statutory Body",
-            "Created by an Act of",
-            "Parliament / Law.",
-            "Non-Statutory / Executive Body",
-            "Created by an executive resolution or government proposal.",
-            "Election Commission of India",
-            "• Articles 324–329 (Part XV).",
-            "• Permanent and independent body.",
-            "• Conducts elections for the Lok Sabha, Rajya Sabha, Legislative Assembly, Legislative Council, President, and Vice-President, but not for Panchayat and Municipality elections.",
-            "• Established on January 26, 1950.",
-            "• Note: The Voter Photo Identity Card (EPIC) was introduced in 1993.",
-            "Structure",
-            "• Chief Election Commissioner (CEC) + 2 Election Commissioners (as determined by the President).",
-            "• Originally, it was a single-member body. It became a multi-member body for the first time in 1989, and has been permanently so since October 1, 1993.",
-            "• The 61st Amendment of 1988 reduced the voting age from 21 years to 18 years.",
-            "Term of Office (Tenure)",
-            "• Chief Election Commissioner's Tenure: 6 years or up to the age of 65 years (whichever is earlier).",
-            "• Other Election Commissioners' Tenure: 6 years or up to the age of 62 years (whichever is earlier).",
-            "• Note: An Election Commissioner cannot be reappointed to the same post.",
-            "Appointment",
-            "• By the President.",
-            "Removal from Office",
-            "• By the President; follows a procedure similar to the removal of a Supreme Court Judge (specifically for the CEC); other Election Commissioners are removed by the President upon the recommendation of the Chief Election Commissioner.",
-            "Salary: Same as a Judge of the Supreme Court.",
-            "Nature of Functions: Administrative, Advisory, Quasi-judicial.",
-            "Constitutional Body:"
+            "Election Commission of India (Art 324–329, Part XV):",
+            "• Permanent & independent; est. 26 Jan 1950; EPIC Voter ID (1993). Conducts LS, RS, VS, VC, Pres. & VP elections (NOT Panchayat/Municipal).",
+            "• Multi-member permanently since 1 Oct 1993 (CEC + 2 ECs). 61st Amend (1988) lowered voting age 21 → 18.",
+            "• Tenure: CEC 6 yrs / 65 yrs; other ECs 6 yrs / 62 yrs (as cited in PDF). Removed like SC judge (CEC); salary = SC judge."
+          ],
+          "tables": [
+            {
+              "caption": "Classification of Indian Bodies",
+              "headers": [
+                "Type",
+                "Basis",
+                "Examples"
+              ],
+              "rows": [
+                [
+                  "Constitutional Body",
+                  "Mentioned under an Article in Constitution",
+                  "ECI (324), UPSC (315), CAG (148), FC (280)"
+                ],
+                [
+                  "Statutory Body",
+                  "Created by an Act of Parliament / Law",
+                  "SEBI, NHRC, CVC, Lokpal, RBI"
+                ],
+                [
+                  "Executive / Non-Statutory",
+                  "Created by executive resolution / proposal",
+                  "NITI Aayog, Law Commission"
+                ]
+              ]
+            }
           ]
         },
         {
@@ -6628,6 +7110,9 @@
             "• FEOA, 2018 (Fugitive Economic Offenders Act): This Act was passed in 2018 (not in 2008)! This law gives the authority to attach (confiscate) the property of economic offenders who flee the country (such as Vijay Mallya, Nirav Modi)."
           ]
         }
+      ],
+      "diagrams": [
+        "polity_bodies_acts"
       ]
     },
     {
@@ -7258,6 +7743,9 @@
             "1st and last Indian Governor General: C. Rajagopalachari"
           ]
         }
+      ],
+      "diagrams": [
+        "polity_bodies_acts"
       ]
     }
   ]
