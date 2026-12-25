@@ -7,10 +7,11 @@ https://curcu100.github.io/recall-ssc-cgl-2027/
 
 ## Install on OnePlus Nord 5 (Android)
 1. Open the live URL above in **Google Chrome** while online.
-2. Wait ~2 seconds for the Service Worker (`recall-cgl27-v5.0.0`) to precache offline assets.
+2. Wait ~2 seconds for the Service Worker (`recall-cgl27-v5.1.0`) to precache offline assets.
 3. Tap **⋮ → Install app** (or the in-app **Install Recall** banner). After that, it runs fullscreen with **zero internet required**.
 
-## Current Content & Design (v5.0.0 · Dec 2026)
+## Current Content & Design (v5.1.0 · Dec 2026)
+- **Visual Study Diagrams & Complete Tables (v5.1.0):** All **49/49 Master Note lectures** now include **98 structured comparison tables** (sticky first column + zebra striping) plus **20 handcrafted, theme-aware inline SVG diagrams & schematic maps** (tap-to-zoom modal; covers IVC/Ashokan Edicts/Mahajanapadas/Sangam–Tripartite maps, Nagara/Dravida/Vesara temple cross-section, Demand/Supply, GDP bridge, Lorenz/Phillips/Laffer/Kuznets curves, M0–M4 money supply, RBI LAF corridor, 5 Writs, Parliament bills, Judiciary pyramid, 73rd/74th PR, Emergencies), plus a quick-jump section bar and Key–Value formatting in the raw Reference Library.
 - **Heritage Atlas UI:** Deep forest India Gate sunset hero + gold CTA, 8 bespoke multi-color monument subject tiles, illustrated Master Notes shelf, 7-day study calendar strip, dedicated **Progress** tab (`7 days / All time` accuracy + 7-day bar chart + per-subject mastery), distraction-free quiz sheet with circular `A/B/C/D` badges, warm gold streak pill, and 1-tap Sun/Moon theme toggle.
 - **689 active-recall lessons** · **5,838 recall questions** · **1,195 indexed book pages** · **49 Master Note lectures**
 - **Indian Polity Complete Master Notes** — Full 216-page PDF integrated (23 lectures, 169 cleaned pages, 10 extra lessons IDs `661–670`, watermark-free, offline searchable, Dec 2026 updates including 107th Amendment, SC 38 judges, CJI Surya Kant, 15th VP C. P. Radhakrishnan, 16th Finance Commission)

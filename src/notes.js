@@ -24,13 +24,15 @@ function notePromoCard(pack, compact = false) {
   const pct = total ? Math.round((doneCount / total) * 100) : 0;
   const sIdx = Number.isInteger(pack.subjectIndex) ? pack.subjectIndex : 2;
   const pages = pack.chapters.reduce((n, ch) => n + (ch.fullPages?.length || 0), 0);
+  const tblCount = pack.chapters.reduce((n, ch) => n + (ch.tables?.length || 0), 0);
+  const dgCount = new Set(pack.chapters.flatMap(ch => ch.diagrams || [])).size;
   const shortTitle = isCompact ? pack.title.replace(/\s*·\s*Complete Master Notes$/i, '') : pack.title;
   const subLabel = isCompact
-    ? (total + ' lectures' + (pages ? ' · ' + pages + ' pp.' : ''))
-    : (total + ' lectures' + (pages ? ' · ' + pages + ' pages' : '') + ' · PDF, traps & MCQs');
+    ? (total + ' lectures' + (tblCount ? ' · ' + tblCount + ' tables' : '') + (dgCount ? ' · ' + dgCount + ' visuals' : ''))
+    : (total + ' lectures · ' + tblCount + ' tables · ' + dgCount + ' diagrams' + (pages ? ' · ' + pages + ' pp.' : ''));
   return '<button class="notes-banner ' + (isCompact ? 'shelf-card' : 'wide') + ' t' + sIdx + '" data-sub="' + sIdx + '" type="button" data-do="go:notes/' + esc(pack.id) + '">' +
     '<span class="nb-body">' +
-      '<span class="nb-meta">' + esc(subjects[sIdx] || 'Master Notes') + (doneCount ? ' · ' + doneCount + '/' + total : (pages ? ' · PDF' : '')) + '</span>' +
+      '<span class="nb-meta">' + esc(subjects[sIdx] || 'Master Notes') + (doneCount ? ' · ' + doneCount + '/' + total : (pages ? ' · Visual PDF' : '')) + '</span>' +
       '<h3>' + esc(shortTitle) + '</h3>' +
       '<p>' + esc(subLabel) + '</p>' +
       '<span class="nb-bar" aria-hidden="true"><i style="width:' + pct + '%"></i></span>' +
@@ -55,12 +57,14 @@ function notesView(slug) {
   const sIdx = Number.isInteger(pack.subjectIndex) ? pack.subjectIndex : 0;
   const doneCount = pack.chapters.filter(ch => st.noteRead?.[pack.id + ':' + ch.id]).length;
   const totalPages = pack.chapters.reduce((n, ch) => n + (ch.fullPages?.length || 0), 0);
+  const totalTables = pack.chapters.reduce((n, ch) => n + (ch.tables?.length || 0), 0);
+  const totalDiagrams = new Set(pack.chapters.flatMap(ch => ch.diagrams || [])).size;
   const pdfNotice = pack.pdfIntegrated
     ? '<div class="tip pack-callout space" data-sub="' + sIdx + '"><div class="eyebrow">' + I('tick', 14) + esc(pack.badge || 'PDF Integrated') + '</div><p class="fine" style="color:var(--ink-2);margin-top:6px">' + esc(pack.note || 'All chapters from the source PDF are built in for offline reading.') + '</p></div>'
-    : '<div class="notice warm space"><div class="eyebrow" style="color:var(--gold)">' + I('alert', 14) + 'Ready for PDF</div><p class="fine" style="margin-top:4px">' + esc(pack.note || '') + '</p></div>';
+    : '<div class="notice warm space"><div class="eyebrow" style="color:var(--gold-ink)">' + I('alert', 14) + 'Ready for PDF</div><p class="fine" style="margin-top:4px">' + esc(pack.note || '') + '</p></div>';
   return before(subjects[pack.subjectIndex] || 'Subjects', 'go:subject/' + pack.subjectIndex) +
     '<div class="notes-header" data-sub="' + sIdx + '">' +
-    '<div class="between wrap gap" style="align-items:flex-end"><div><div class="eyebrow" style="color:var(--pack-fg,var(--green))">' + I('layers', 14) + 'Offline Master Handbook</div><h1 style="margin-top:6px">' + esc(pack.title) + '</h1></div>' +
+    '<div class="between wrap gap" style="align-items:flex-end"><div><div class="eyebrow" style="color:var(--pack-fg,var(--green))">' + I('layers', 14) + 'Visual Offline Master Handbook</div><h1 style="margin-top:6px">' + esc(pack.title) + '</h1></div>' +
     '<span class="pill tnum" style="color:var(--pack-fg,var(--green));background:var(--pack-icon,var(--soft))">' + doneCount + ' / ' + pack.chapters.length + ' read</span></div>' +
     '<p class="muted space" style="line-height:1.58">' + esc(pack.subtitle) + '</p>' +
     '<div class="bar"><i style="width:' + (pack.chapters.length ? Math.round((doneCount / pack.chapters.length) * 100) : 0) + '%;background:var(--pack-fg,var(--green))"></i></div>' +
@@ -68,9 +72,10 @@ function notesView(slug) {
     pdfNotice +
     '<div class="row wrap space">' +
       '<span class="pill">' + pack.chapters.length + ' lectures</span>' +
+      (totalTables ? '<span class="pill">' + totalTables + ' comparison tables</span>' : '') +
+      (totalDiagrams ? '<span class="pill warm">' + totalDiagrams + ' visual diagrams</span>' : '') +
       (totalPages ? '<span class="pill cyan">' + totalPages + ' cleaned pages</span>' : '') +
       '<span class="pill">Updated Dec 2026</span>' +
-      '<span class="pill warm">Offline ready</span>' +
     '</div>' +
     '<div class="stack section">' +
     pack.chapters.map((ch, idx) => {
@@ -78,23 +83,28 @@ function notesView(slug) {
       return '<button class="action ' + (read ? '' : idx === 0 ? 'current' : '') + '" type="button" data-do="go:note/' + esc(pack.id) + '/' + esc(ch.id) + '">' +
         '<span class="badge ' + (read ? 'done' : '') + '">' + (read ? I('tick', 17) : esc(ch.num || pad(idx + 1))) + '</span>' +
         '<span class="grow"><b>' + esc(ch.title) + '</b><small>' + esc(ch.pdfRange ? ch.pdfRange + ' · ' : '') +
-          esc(ch.tag || 'Chapter') +
-          (ch.tables?.length ? ' · ' + ch.tables.length + ' table' + (ch.tables.length > 1 ? 's' : '') : '') +
+          (ch.tables?.length ? ch.tables.length + ' table' + (ch.tables.length > 1 ? 's' : '') : esc(ch.tag || 'Chapter')) +
+          (ch.diagrams?.length ? ' · ' + ch.diagrams.length + ' visual' + (ch.diagrams.length > 1 ? 's' : '') : '') +
           (ch.checks?.length ? ' · ' + ch.checks.length + ' MCQ' + (ch.checks.length > 1 ? 's' : '') : '') +
           (read ? ' · Read' : '') + '</small></span>' + I('right', 17) + '</button>';
     }).join('') +
     '</div>' +
-    '<div class="box stack space"><h3>Lock it into memory</h3><p class="fine muted">Jump straight into ' + esc(subjects[pack.subjectIndex]) + ' drills (including new active-recall lessons built from this PDF) or swipe flashcards.</p>' +
+    '<div class="box stack space"><h3>Lock it into memory</h3><p class="fine muted">Jump straight into ' + esc(subjects[pack.subjectIndex]) + ' drills (including active-recall lessons built from this PDF) or swipe flashcards.</p>' +
     '<div class="row wrap">' + btn('Practice ' + esc(subjects[pack.subjectIndex]), 'drill:' + pack.subjectIndex, 'practice', 'primary') + btn('Flashcards', 'startcards:sub:' + pack.subjectIndex, 'rev', 'secondary') + '</div></div>';
 }
 
 function renderNoteTable(tbl) {
-  const cap = tbl.caption ? '<caption>' + esc(tbl.caption) + '</caption>' : '';
-  return '<div class="table-hint">Swipe table ↔</div><div class="table-wrap" role="region" tabindex="0" aria-label="' + esc(tbl.caption || 'Comparison table') + '">' +
-    '<table class="note-table">' + cap +
+  const rowCount = tbl.rows ? tbl.rows.length : 0;
+  const head = tbl.caption
+    ? '<div class="tbl-head between"><span class="tbl-title">' + esc(tbl.caption) + '</span><span class="tbl-rows tnum">' + rowCount + ' rows</span></div>'
+    : '';
+  return '<div class="tbl-card">' + head +
+    '<div class="table-wrap" role="region" tabindex="0" aria-label="' + esc(tbl.caption || 'Comparison table') + '">' +
+    '<table class="note-table">' +
     '<thead><tr>' + tbl.headers.map(h => '<th>' + esc(h) + '</th>').join('') + '</tr></thead>' +
     '<tbody>' + tbl.rows.map(r => '<tr>' + r.map(cell => '<td>' + esc(cell) + '</td>').join('') + '</tr>').join('') + '</tbody>' +
-    '</table></div>';
+    '</table></div>' +
+    '<div class="table-hint">Swipe table ↔ (first column pinned)</div></div>';
 }
 
 function formatPdfLine(line, q) {
@@ -139,9 +149,9 @@ function renderPdfPages(ch) {
       }).join('')
     : '<div class="box"><p class="muted fine">No lines match “' + esc(q) + '” in this lecture.</p></div>';
   return '<section class="section" id="pdfPagesSection">' +
-    '<div class="between wrap gap"><h3 class="subhead" style="margin:0">Complete PDF Notes (' + pages.length + ' pages)</h3>' +
+    '<div class="between wrap gap"><h3 class="subhead" style="margin:0">Complete PDF Text (' + pages.length + ' pages)</h3>' +
     btn(noteExpandAll ? 'Collapse all' : 'Expand all', 'toggleexpandpdf', '', 'link') + '</div>' +
-    '<p class="muted fine" style="margin:4px 0 10px">Watermark-free text from your PDF with verified Dec 2026 updates inline.</p>' +
+    '<p class="muted fine" style="margin:4px 0 10px">Watermark-free reference text from your PDF with verified Dec 2026 updates inline.</p>' +
     '<div class="searchbar" style="margin-bottom:12px">' + I('search', 18) +
       '<input id="pdfFilter" type="search" maxlength="60" placeholder="Filter lines inside this lecture…" value="' + esc(noteFilterText) + '" aria-label="Filter lines in lecture">' +
       (q ? icon('close', 'clearpdffilter', 'Clear filter') : '') + '</div>' +
@@ -185,10 +195,18 @@ function noteChapterView(slug, chId) {
   const isRead = !!st.noteRead?.[readKey];
   const prev = pack.chapters[idx - 1], next = pack.chapters[idx + 1];
 
-  const tablesHtml = (ch.tables || []).map(renderNoteTable).join('');
+  const diagramsHtml = (ch.diagrams || []).length && typeof renderDiagram === 'function'
+    ? '<section class="section" id="secVisual"><h3 class="subhead" style="margin-top:0">Visual diagram' + (ch.diagrams.length > 1 ? 's' : '') + '</h3><div class="stack">' +
+      ch.diagrams.map(renderDiagram).join('') + '</div></section>'
+    : '';
+
+  const tablesHtml = (ch.tables || []).length
+    ? '<section class="section" id="secTables"><h3 class="subhead" style="margin-top:0">Quick-recall table' + (ch.tables.length > 1 ? 's' : '') + ' (' + ch.tables.length + ')</h3>' +
+      ch.tables.map(renderNoteTable).join('') + '</section>'
+    : '';
 
   const checksHtml = (ch.checks || []).length ? (
-    '<section class="section"><h3 class="subhead">Quick self-check</h3><div class="stack">' +
+    '<section class="section" id="secChecks"><h3 class="subhead" style="margin-top:0">Quick self-check</h3><div class="stack">' +
     ch.checks.map((ck, ci) => {
       const ckKey = readKey + ':' + ci;
       const picked = noteCheckState[ckKey];
@@ -205,16 +223,28 @@ function noteChapterView(slug, chId) {
     }).join('') + '</div></section>'
   ) : '';
 
+  const jumps = [
+    diagramsHtml ? ['Visual (' + ch.diagrams.length + ')', 'secVisual'] : null,
+    tablesHtml ? ['Tables (' + ch.tables.length + ')', 'secTables'] : null,
+    checksHtml ? ['MCQs (' + ch.checks.length + ')', 'secChecks'] : null,
+    (ch.fullPages || []).length ? ['PDF (' + ch.fullPages.length + 'p)', 'pdfPagesSection'] : null
+  ].filter(Boolean);
+  const jumpBar = jumps.length
+    ? '<nav class="jump-bar" aria-label="Jump to section">' + jumps.map(([lbl, sid]) => '<button type="button" data-do="jumpsec:' + sid + '">' + esc(lbl) + '</button>').join('') + '</nav>'
+    : '';
+
   return '<article class="lesson">' +
     '<div class="between">' + before(pack.title, 'go:notes/' + esc(pack.id)) + btn('Aa', 'size', '', 'link') + '</div>' +
     '<div class="row wrap" style="margin-top:4px"><span class="eyebrow">' + I('layers', 14) + 'Lecture ' + esc(ch.num || pad(idx + 1)) + '</span>' +
       (ch.pdfRange ? '<span class="pill cyan">' + esc(ch.pdfRange) + '</span>' : '') +
       (ch.tag ? '<span class="pill">' + esc(ch.tag) + '</span>' : '') + '</div>' +
     '<h1>' + esc(ch.title) + '</h1>' +
+    jumpBar +
     '<div class="tip"><div class="eyebrow">' + I('bulb', 16) + 'Core idea</div><p class="lead">' + esc(ch.summary) + '</p></div>' +
     (ch.mnemonic ? '<div class="memo"><span class="eyebrow">' + I('bolt', 15) + 'Memory cue</span><p>' + esc(ch.mnemonic) + '</p></div>' : '') +
     (ch.traps?.length ? '<div class="trap"><span class="eyebrow">' + I('alert', 15) + 'SSC CGL 2027 exam traps & updates</span><ul>' + ch.traps.map(t => '<li>' + esc(t) + '</li>').join('') + '</ul></div>' : '') +
-    (tablesHtml ? '<div class="section">' + tablesHtml + '</div>' : '') +
+    diagramsHtml +
+    tablesHtml +
     checksHtml +
     renderPdfPages(ch) +
     '<div class="box stack section">' +

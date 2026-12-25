@@ -197,7 +197,7 @@ def build_pwa():
     (DIST / 'icons').mkdir(parents=True, exist_ok=True)
 
     # Copy PWA shell & scripts
-    for name in ['index.html', 'styles.css', 'art.js', 'guide.js', 'path.js', 'papers.js', 'notes.js', 'app.js', 'manifest.webmanifest', 'sw.js']:
+    for name in ['index.html', 'styles.css', 'art.js', 'diagrams.js', 'guide.js', 'path.js', 'papers.js', 'notes.js', 'app.js', 'manifest.webmanifest', 'sw.js']:
         shutil.copy2(SRC / name, DIST / name)
     for ic in (SRC / 'icons').iterdir():
         if ic.is_file():
@@ -229,6 +229,7 @@ def build_pwa():
         + core_js
         + books_js
         + read(SRC / 'art.js') + '\n'
+        + read(SRC / 'diagrams.js') + '\n'
         + read(SRC / 'guide.js') + '\n'
         + read(SRC / 'path.js') + '\n'
         + read(SRC / 'papers.js') + '\n'

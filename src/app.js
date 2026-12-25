@@ -473,12 +473,25 @@ function reader(){
   if(arg===0&&p===335)updates.push({text:'Article 155 covers Governor appointment; Article 156(1) covers President’s pleasure; Article 310 concerns specified services.',refs:['constitution26']});
   if(arg===0&&p===393)updates.push({text:'Article 341 specifies Scheduled Castes; Article 342 specifies Scheduled Tribes.',refs:['constitution']});
   if(arg===0&&p===204)updates.push({text:'Rakhigarhi is inland in Hisar; remember Lothal for the dockyard and Dholavira for water storage.',refs:['dholavira']});
+  const upgradedPack=({1:'ancient-history',4:'polity',6:'economics'})[arg];
+  const upgradeBanner=upgradedPack&&deepNotePack(upgradedPack)
+    ? '<div class="space">'+notePromoCard(deepNotePack(upgradedPack),false)+'</div>'
+    : '';
+  const bodyHtml=s.split('\n').map(x=>{
+    const clean=x.replace(/^[▸◦◆] /,'• ');
+    const h=clean.length<75&&clean===clean.toUpperCase()&&/[A-Z]{3}/.test(clean);
+    if(h)return '<h3>'+highlight(clean,lastQuery)+'</h3>';
+    const kv=clean.match(/^([•\-\s]{0,3}[A-Za-z0-9()\/.,&'’\-\s]{2,42}?)\s*[:–—]\s+(.{2,})$/);
+    if(kv&&!/^https?/i.test(kv[1].trim()))return '<div class="kv-row"><b>'+highlight(kv[1].replace(/^[•\-]\s*/,'').trim(),lastQuery)+'</b><span>'+highlight(kv[2].trim(),lastQuery)+'</span></div>';
+    return '<p>'+highlight(clean,lastQuery)+'</p>';
+  }).join('');
   return '<div class="between">'+before('Library','go:library')+'<div class="row" style="margin-top:-10px">'+icon('save','refmark','Save reference page',!!st.sourceMarks[k])+icon('search','refsearch','Search all pages')+btn('Aa','size','','link')+'</div></div>'+
     '<div class="eyebrow">'+b.name+'</div><h1 style="margin:6px 0 14px">'+t+'</h1><div class="stickytools">'+ctrl+'</div>'+
+    upgradeBanner+
     (corrected[k]?'<details class="space"><summary>Corrected study text · Official refs</summary>'+corrected[k].map(ext).join('')+'</details>':'')+
     updates.map(u=>'<div class="tip stack space"><b>Study correction</b><p style="color:var(--ink)">'+u.text+'</p>'+u.refs.map(ext).join('')+'</div>').join('')+
     '<div class="notice warm fine space">'+subjectWarning+'</div>'+linkedPage(arg,p)+
-    '<article class="box reading space">'+s.split('\n').map(x=>{let h=x.length<75&&x===x.toUpperCase()&&/[A-Z]{3}/.test(x);return '<'+(h?'h3':'p')+'>'+highlight(x.replace(/^[▸◦◆] /,'• '),lastQuery)+'</'+(h?'h3':'p')+'>'}).join('')+'</article>'+
+    '<article class="box reading space">'+bodyHtml+'</article>'+
     '<div class="space">'+ctrl+'</div><form id="pageform" class="row space"><input type="number" aria-label="PDF page" inputmode="numeric" min="'+lo+'" max="'+hi+'" placeholder="Page '+lo+'–'+hi+'" required><button class="secondary">Go</button></form>';
 }
 
@@ -545,6 +558,7 @@ function updateSearch(){
 }
 
 function modal(t,body){
+  if(!body.includes('dg-zoom-wrap'))dlg.classList.remove('dg-dialog');
   dlg.innerHTML='<div class="between" style="margin-bottom:14px"><h2 id="dialogTitle">'+t+'</h2>'+icon('close','dismiss','Close')+'</div>'+body;
   if(!dlg.open)dlg.showModal();dlg.scrollTop=0;
 }
@@ -690,6 +704,14 @@ document.addEventListener('click',ev=>{
     }
     case 'toggleexpandpdf':noteExpandAll=!noteExpandAll;render(true);return;
     case 'clearpdffilter':noteFilterText='';if($('pdfFilter')){$('pdfFilter').value='';updatePdfFilter();$('pdfFilter').focus()}return;
+    case 'jumpsec':{const targetEl=$(x);if(targetEl)targetEl.scrollIntoView({behavior:'smooth',block:'start'});return}
+    case 'viewdiagram':{
+      const dg=(typeof STUDY_DIAGRAMS==='object'&&STUDY_DIAGRAMS)?STUDY_DIAGRAMS[x]:null;
+      if(!dg)return;
+      dlg.classList.add('dg-dialog');
+      modal(esc(dg.title),'<div class="dg-zoom-wrap">'+dg.svg+'</div><p class="fine muted space">'+esc(dg.caption)+'</p><p class="dg-hint">Swipe sideways or pinch to zoom on phone.</p>');
+      return;
+    }
     case 'export':backup();return;
     case 'import':$('importfile').click();return;
     case 'mark':
