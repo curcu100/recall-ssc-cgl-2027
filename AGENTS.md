@@ -27,7 +27,7 @@ Every push to `main` (source branch) runs GitHub Actions (`.github/workflows/dep
    ```
    Existing users' `localStorage` progress maps by numeric lesson index (`661–670` Polity, `671–678` Economics, `679–688` Ancient History). When adding a new subject PDF (e.g. `medieval_history` or `geography`), append it to the END of `pack_order` so its lessons get IDs `689+`.
 3. **Never commit raw PDFs (>100 MB or copyrighted):** Keep source PDFs locally (ignored by `.gitignore` under `pdfs/` and `*.pdf`) and commit only the cleaned `deep_notes/<slug>.json`, `deep_notes/<slug>_extra_lessons.json`, and compiler script in `scripts/`.
-4. **Always bump `CACHE_NAME` in `src/sw.js`:** Increment `recall-cgl27-v4.0.0` → `v5.0.0` (etc.) on every release so Chrome on the OnePlus Nord 5 discards the old precache and serves the new bundle.
+4. **Always bump `CACHE_NAME` in `src/sw.js`:** Increment `recall-cgl27-v4.1.0` → `v4.2.0` / `v5.0.0` (etc.) on every release so Chrome on the OnePlus Nord 5 discards the old precache and serves the new bundle.
 5. **Subject-pack purity & zero watermarks:** Strip coaching watermarks, phone numbers, Telegram handles, batch banners, and poster/divider cover pages from `fullPages`. Verify `0` hits after compiling.
 6. **Verify time-sensitive SSC CGL facts online before patching:** Cross-check dates, officeholders, rates, amendments, and base years against official sources (PIB, RBI, ECI, SCI, MoSPI, Digital Sansad). Preserve historical context when noting a replaced rule/person.
 7. **Icons stay in `src/icons/`:** Keep `icon-192.png`, `icon-512.png`, `icon-maskable-512.png`, and `icon.svg` inside `src/icons/`.

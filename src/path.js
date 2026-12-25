@@ -105,7 +105,10 @@ function dayChecklist(c){
   ['Recall',f?Math.min(f,ds||f)+(ds?' due cards':' flashcards'):'Done',ds||c.count||st.sessions.cards?'pathcards':'needlesson',!f]
  ];
  if(ds&&f)steps.unshift(steps.pop());
- return '<section class="box steps"><div class="between"><h3>Daily checklist</h3>'+icon('settings','goals','Change study pace')+'</div>'+steps.map(([t,d,a,done],i)=>'<button class="row step" data-do="'+a+'"><span class="stepnum '+(done?'yes':'')+'">'+(done?I('tick',16):i+1)+'</span><span class="grow">'+t+'</span><small>'+d+'</small>'+I('right',14)+'</button>').join('')+'</section>'
+ const doneCount=steps.filter(s=>s[3]).length;
+ const pct=Math.round((doneCount/3)*100);
+ const ring='<span class="progress-ring-wrapper" title="'+doneCount+' of 3 goals done"><progress value="'+pct+'" max="100" aria-label="Daily checklist progress" aria-valuetext="'+doneCount+' of 3 done" class="progress-ring" style="--value:'+pct+'"></progress><span class="progress-ring-content tnum" aria-hidden="true">'+doneCount+'/3</span></span>';
+ return '<section class="box steps"><div class="between"><div class="row" style="gap:10px">'+ring+'<div><h3>Daily checklist</h3><small>'+doneCount+' of 3 complete</small></div></div>'+icon('settings','goals','Change study pace')+'</div><div class="steps-list">'+steps.map(([t,d,a,done],i)=>'<button class="row step" data-do="'+a+'"><span class="stepnum '+(done?'yes':'')+'">'+(done?I('tick',15):i+1)+'</span><span class="grow">'+t+'</span><small>'+d+'</small>'+I('right',14)+'</button>').join('')+'</div></section>'
 }
 function mapPreview(c){
  let x=c.checkpoint||c.stage,a=x.a.filter(i=>st.finished[i]).length,done=!c.pending.length&&!c.checkpoint;
@@ -116,7 +119,7 @@ function mapPreview(c){
 }
 function today(){
  const c=courseStatus(),todayName=new Date().toLocaleDateString('en-IN',{weekday:'short',day:'numeric',month:'short'});
- const packs=(typeof deepNotes==='object'&&deepNotes)?Object.values(deepNotes):[];return installBanner()+'<div class="between topline"><h1>Today’s plan</h1><div class="row date">'+(streak()?'<span class="pill warm">'+I('fire',15)+streak()+' day'+(streak()>1?'s':'')+'</span>':'')+I('cal',17)+todayName+'</div></div><div class="dash">'+planRun(c)+dayChecklist(c)+mapPreview(c)+'<section class="stack" style="align-self:start"><div class="box quizbox" id="qd">'+dailyBox()+'</div>'+packs.map(notePromoCard).join('')+'</section></div>'
+ const packs=(typeof deepNotes==='object'&&deepNotes)?Object.values(deepNotes):[];return installBanner()+'<div class="between topline"><h1>Today’s plan</h1><div class="row date">'+(streak()?'<span class="pill warm">'+I('fire',14)+streak()+'d</span>':'')+I('cal',15)+todayName+'</div></div><div class="dash">'+planRun(c)+dayChecklist(c)+mapPreview(c)+'<section class="stack" style="align-self:start"><div class="box quizbox" id="qd">'+dailyBox()+'</div>'+noteShelf(packs)+'</section></div>'
 }
 function describePace(c){
  const days=Math.ceil(c.pending.length/st.goals[0]);

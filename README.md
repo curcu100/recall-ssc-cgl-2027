@@ -7,7 +7,7 @@ https://curcu100.github.io/recall-ssc-cgl-2027/
 
 ## Install on OnePlus Nord 5 (Android)
 1. Open the live URL above in **Google Chrome** while online.
-2. Wait ~2 seconds for the Service Worker (`recall-cgl27-v4.0.0`) to precache offline assets.
+2. Wait ~2 seconds for the Service Worker (`recall-cgl27-v4.1.0`) to precache offline assets.
 3. Tap **⋮ → Install app** (or the in-app **Install Recall** banner). After that, it runs fullscreen with **zero internet required**.
 
 ## Current Content (v4.0.0 · Dec 2026)

@@ -16,37 +16,61 @@ function deepNoteForSubject(subjectIdx) {
   return deepNotesForSubject(subjectIdx)[0] || null;
 }
 
-function notePromoCard(pack) {
+function notePromoCard(pack, compact = false) {
   if (!pack) return '';
+  const isCompact = compact === true;
+  const total = pack.chapters.length;
   const doneCount = pack.chapters.filter(ch => st.noteRead?.[pack.id + ':' + ch.id]).length;
-  return '<button class="notes-banner wide" type="button" data-do="go:notes/' + esc(pack.id) + '">' +
-    '<span class="badge">' + I('layers', 22) + '</span>' +
-    '<span class="grow" style="text-align:left">' +
-      '<span class="eyebrow">' + I('shield', 14) + esc(pack.badge || 'Master Notes') + '</span>' +
-      '<h3>' + esc(pack.title) + '</h3>' +
-      '<p>' + esc(pack.chapters.length + ' lectures · Complete PDF text, exam traps & MCQs') +
-        (doneCount ? ' · ' + doneCount + '/' + pack.chapters.length + ' read' : '') + '</p>' +
-    '</span>' + I('right', 18) + '</button>';
+  const pct = total ? Math.round((doneCount / total) * 100) : 0;
+  const sIdx = Number.isInteger(pack.subjectIndex) ? pack.subjectIndex : 2;
+  const pages = pack.chapters.reduce((n, ch) => n + (ch.fullPages?.length || 0), 0);
+  const shortTitle = isCompact ? pack.title.replace(/\s*·\s*Complete Master Notes$/i, '') : pack.title;
+  const subLabel = isCompact
+    ? (total + ' lectures' + (pages ? ' · ' + pages + ' pp.' : ''))
+    : (total + ' lectures' + (pages ? ' · ' + pages + ' pages' : '') + ' · Notes, traps & MCQs');
+  return '<button class="notes-banner ' + (isCompact ? 'shelf-card' : 'wide') + '" data-sub="' + sIdx + '" type="button" data-do="go:notes/' + esc(pack.id) + '">' +
+    '<span class="nb-icon">' + '<svg aria-hidden="true" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">' + (pictos[sIdx] || pictos[0]) + '</svg></span>' +
+    '<span class="grow nb-body">' +
+      '<span class="nb-meta">' + esc(subjects[sIdx] || 'Master Notes') + (doneCount ? ' · ' + doneCount + '/' + total : (pages ? ' · PDF' : '')) + '</span>' +
+      '<h3>' + esc(shortTitle) + '</h3>' +
+      '<p>' + esc(subLabel) + '</p>' +
+      '<span class="nb-bar" aria-hidden="true"><i style="width:' + pct + '%"></i></span>' +
+    '</span>' +
+    (isCompact ? '' : '<span class="nb-go" aria-hidden="true">' + I('right', 17) + '</span>') +
+  '</button>';
+}
+
+function noteShelf(packs) {
+  if (!packs || !packs.length) return '';
+  return '<section class="notes-shelf-wrap" aria-label="Master Notes handbooks">' +
+    '<div class="between shelf-head"><h3 class="row"><span>' + I('layers', 16) + '</span>Master Notes</h3>' +
+    '<button type="button" class="link" data-do="go:subjects">All (' + packs.length + ')' + I('right', 14) + '</button></div>' +
+    '<div class="notes-shelf">' + packs.map(p => notePromoCard(p, true)).join('') + '</div>' +
+  '</section>';
 }
 
 function notesView(slug) {
   const pack = deepNotePack(slug) || deepNotePack('polity');
   if (!pack) return before('Subjects', 'go:subjects') + title('Master Notes', 'No handbook packs loaded yet.');
+  const sIdx = Number.isInteger(pack.subjectIndex) ? pack.subjectIndex : 0;
   const doneCount = pack.chapters.filter(ch => st.noteRead?.[pack.id + ':' + ch.id]).length;
   const totalPages = pack.chapters.reduce((n, ch) => n + (ch.fullPages?.length || 0), 0);
   const pdfNotice = pack.pdfIntegrated
-    ? '<div class="tip space"><div class="eyebrow">' + I('tick', 15) + esc(pack.badge || 'PDF Integrated') + ' · Updated Dec 2026</div><p class="fine" style="color:var(--ink);margin-top:4px">' + esc(pack.note || 'All chapters from the source PDF are built in for offline reading.') + '</p></div>'
+    ? '<div class="tip pack-callout space" data-sub="' + sIdx + '"><div class="eyebrow">' + I('tick', 14) + esc(pack.badge || 'PDF Integrated') + '</div><p class="fine" style="color:var(--ink-2);margin-top:6px">' + esc(pack.note || 'All chapters from the source PDF are built in for offline reading.') + '</p></div>'
     : '<div class="notice warm space"><div class="eyebrow" style="color:var(--gold)">' + I('alert', 14) + 'Ready for PDF</div><p class="fine" style="margin-top:4px">' + esc(pack.note || '') + '</p></div>';
   return before(subjects[pack.subjectIndex] || 'Subjects', 'go:subject/' + pack.subjectIndex) +
-    '<div class="between wrap gap"><div><div class="eyebrow">' + I('layers', 14) + 'Offline Master Handbook</div><h1 style="margin-top:6px">' + esc(pack.title) + '</h1></div>' +
-    '<span class="pill cyan tnum">' + doneCount + ' / ' + pack.chapters.length + ' read</span></div>' +
-    '<p class="muted space" style="line-height:1.55">' + esc(pack.subtitle) + '</p>' +
-    bar(doneCount, pack.chapters.length) +
+    '<div class="notes-header" data-sub="' + sIdx + '">' +
+    '<div class="between wrap gap" style="align-items:flex-end"><div><div class="eyebrow" style="color:var(--pack-fg,var(--green))">' + I('layers', 14) + 'Offline Master Handbook</div><h1 style="margin-top:6px">' + esc(pack.title) + '</h1></div>' +
+    '<span class="pill tnum" style="color:var(--pack-fg,var(--green));background:var(--pack-icon,var(--soft))">' + doneCount + ' / ' + pack.chapters.length + ' read</span></div>' +
+    '<p class="muted space" style="line-height:1.58">' + esc(pack.subtitle) + '</p>' +
+    '<div class="bar"><i style="width:' + (pack.chapters.length ? Math.round((doneCount / pack.chapters.length) * 100) : 0) + '%;background:var(--pack-fg,var(--green))"></i></div>' +
+    '</div>' +
     pdfNotice +
     '<div class="row wrap space">' +
       '<span class="pill">' + pack.chapters.length + ' lectures</span>' +
-      (totalPages ? '<span class="pill cyan">' + totalPages + ' cleaned PDF pages</span>' : '') +
-      '<span class="pill warm">0% internet needed</span>' +
+      (totalPages ? '<span class="pill cyan">' + totalPages + ' cleaned pages</span>' : '') +
+      '<span class="pill">Updated Dec 2026</span>' +
+      '<span class="pill warm">Offline ready</span>' +
     '</div>' +
     '<div class="stack section">' +
     pack.chapters.map((ch, idx) => {
