@@ -1,4 +1,4 @@
-// Handcrafted, theme-aware SVG visual diagrams & schematic maps for Master Notes (v5.4.0 · 59 diagrams, 49/49 dedicated + 9 Polity page visuals).
+// Handcrafted, theme-aware SVG visual diagrams & schematic maps for Master Notes (v6.2.0 · 69 diagrams, 49/49 dedicated + 9 Polity + 10 Economics page visuals).
 // Adapts automatically to AMOLED Atlas Dark (#000000) and Warm Paper Atlas Light (#faf8f1).
 const STUDY_DIAGRAMS = {
   // ===== POLITY (23 Chapter + 9 PDF Page Diagrams) =====
@@ -2486,6 +2486,268 @@ const STUDY_DIAGRAMS = {
       <text x="504" y="114" text-anchor="middle" class="dg-tiny-bold">Governor + Executive Council</text>
       <text x="504" y="131" text-anchor="middle" class="dg-micro-r">NOT answerable to Provincial Legis. Council</text>
       <text x="504" y="150" text-anchor="middle" class="dg-micro">Police · Justice · Prison · Land Revenue · Finance</text>
+    </svg>`
+  },
+
+  // ===== v6.2.0 ECONOMICS IN-PAGE VISUAL DIAGRAMS (+10 → 69 total) =====
+
+  pg_e13_indifference: {
+    title: 'Indifference Curve — Chai & Samosa (PDF p.13)',
+    caption: 'Convex to the origin (diminishing MRS): moving from A→B→C→D, the consumer sacrifices fewer Samosas (6 → 2 → 1) for each extra Chai.',
+    svg: `<svg viewBox="0 0 680 184" class="dg-svg" role="img" aria-label="Indifference curve plotting Chai vs Samosa combinations A, B, C, and D">
+      <line x1="92" y1="24" x2="92" y2="152" stroke="var(--dg-line-strong)" stroke-width="1.8"/>
+      <line x1="92" y1="152" x2="360" y2="152" stroke="var(--dg-line-strong)" stroke-width="1.8"/>
+      <text x="72" y="90" text-anchor="middle" class="dg-tiny-bold" transform="rotate(-90 72 90)">Samosa</text>
+      <text x="226" y="172" text-anchor="middle" class="dg-tiny-bold">Chai (cups)</text>
+      <path d="M126 34 C150 96 208 118 334 134" fill="none" stroke="var(--dg-green)" stroke-width="2.6"/>
+      <text x="342" y="138" class="dg-tiny-bold" fill="var(--dg-green)">IC</text>
+      <line x1="92" y1="40" x2="128" y2="40" stroke="var(--dg-line)" stroke-dasharray="3 3"/>
+      <line x1="128" y1="40" x2="128" y2="152" stroke="var(--dg-line)" stroke-dasharray="3 3"/>
+      <line x1="92" y1="90" x2="176" y2="90" stroke="var(--dg-line)" stroke-dasharray="3 3"/>
+      <line x1="176" y1="90" x2="176" y2="152" stroke="var(--dg-line)" stroke-dasharray="3 3"/>
+      <line x1="92" y1="112" x2="232" y2="112" stroke="var(--dg-line)" stroke-dasharray="3 3"/>
+      <line x1="232" y1="112" x2="232" y2="152" stroke="var(--dg-line)" stroke-dasharray="3 3"/>
+      <line x1="92" y1="124" x2="288" y2="124" stroke="var(--dg-line)" stroke-dasharray="3 3"/>
+      <line x1="288" y1="124" x2="288" y2="152" stroke="var(--dg-line)" stroke-dasharray="3 3"/>
+      <circle cx="128" cy="40" r="4.5" fill="var(--dg-gold)"/>
+      <circle cx="176" cy="90" r="4.5" fill="var(--dg-gold)"/>
+      <circle cx="232" cy="112" r="4.5" fill="var(--dg-gold)"/>
+      <circle cx="288" cy="124" r="4.5" fill="var(--dg-gold)"/>
+      <text x="142" y="42" class="dg-micro-b">A (1, 12)</text>
+      <text x="190" y="88" class="dg-micro-b">B (2, 6)</text>
+      <text x="242" y="106" class="dg-micro-b">C (3, 4)</text>
+      <text x="292" y="118" class="dg-micro-b">D (4, 3)</text>
+      <rect x="404" y="34" width="248" height="114" rx="12" fill="var(--dg-card)" stroke="var(--dg-line-strong)"/>
+      <text x="528" y="60" text-anchor="middle" class="dg-head-g">IC KEY PROPERTIES</text>
+      <text x="528" y="80" text-anchor="middle" class="dg-tiny-bold">MRS = Δ Sacrifice ÷ Δ Gain</text>
+      <text x="528" y="102" text-anchor="middle" class="dg-micro">Convex to origin (diminishing MRS)</text>
+      <text x="528" y="119" text-anchor="middle" class="dg-micro">Two ICs NEVER intersect</text>
+      <text x="528" y="136" text-anchor="middle" class="dg-micro">Higher IC = Higher satisfaction</text>
+    </svg>`
+  },
+
+  pg_e16_curves: {
+    title: 'Supply, Equilibrium & Perfectly Elastic Demand (PDF p.16)',
+    caption: 'Positive-sloping Supply Curve (Price ↑ → Supply ↑), Market Clearing Equilibrium (Qd = Qs), and Horizontal Perfectly Elastic Demand (e = ∞).',
+    svg: `<svg viewBox="0 0 680 176" class="dg-svg" role="img" aria-label="Three curves: Supply, Equilibrium, and Perfectly Elastic Demand">
+      <rect x="18" y="18" width="202" height="140" rx="12" fill="var(--dg-card)" stroke="var(--dg-line-strong)"/>
+      <text x="119" y="38" text-anchor="middle" class="dg-head-g">SUPPLY CURVE</text>
+      <line x1="50" y1="50" x2="50" y2="128" stroke="var(--dg-line-strong)" stroke-width="1.5"/>
+      <line x1="50" y1="128" x2="194" y2="128" stroke="var(--dg-line-strong)" stroke-width="1.5"/>
+      <path d="M62 118 Q128 96 184 56" fill="none" stroke="var(--dg-green)" stroke-width="2.4"/>
+      <text x="160" y="64" class="dg-micro-b" fill="var(--dg-green)">S</text>
+      <text x="119" y="145" text-anchor="middle" class="dg-micro">Price ↑ → Supply ↑ (Direct)</text>
+
+      <rect x="239" y="18" width="202" height="140" rx="12" fill="var(--dg-card)" stroke="var(--dg-line-strong)"/>
+      <text x="340" y="38" text-anchor="middle" class="dg-head-y">EQUILIBRIUM</text>
+      <line x1="271" y1="50" x2="271" y2="128" stroke="var(--dg-line-strong)" stroke-width="1.5"/>
+      <line x1="271" y1="128" x2="415" y2="128" stroke="var(--dg-line-strong)" stroke-width="1.5"/>
+      <line x1="286" y1="58" x2="400" y2="118" stroke="var(--dg-bad)" stroke-width="2.2"/>
+      <line x1="286" y1="118" x2="400" y2="58" stroke="var(--dg-green)" stroke-width="2.2"/>
+      <circle cx="343" cy="88" r="4.5" fill="var(--dg-gold)"/>
+      <text x="356" y="88" class="dg-micro-b">E</text>
+      <text x="340" y="145" text-anchor="middle" class="dg-micro">Qd = Qs (Market Clearing)</text>
+
+      <rect x="460" y="18" width="202" height="140" rx="12" fill="var(--dg-card)" stroke="var(--dg-line-strong)"/>
+      <text x="561" y="38" text-anchor="middle" class="dg-head-b">PERFECTLY ELASTIC</text>
+      <line x1="492" y1="50" x2="492" y2="128" stroke="var(--dg-line-strong)" stroke-width="1.5"/>
+      <line x1="492" y1="128" x2="636" y2="128" stroke="var(--dg-line-strong)" stroke-width="1.5"/>
+      <line x1="492" y1="86" x2="626" y2="86" stroke="var(--dg-blue)" stroke-width="2.6"/>
+      <text x="559" y="76" text-anchor="middle" class="dg-tiny-bold" fill="var(--dg-blue)">e = ∞ (Horizontal)</text>
+      <text x="561" y="145" text-anchor="middle" class="dg-micro">Tiny P ↑ → Demand drops to 0</text>
+    </svg>`
+  },
+
+  pg_e21_cross_mp_mc: {
+    title: 'Cross-Price, Marginal Product & Marginal Cost (PDF p.21)',
+    caption: 'Complementary goods show negative cross-price elasticity (P of Y ↑ → Qty of X ↓); MP peaks then falls, while MC is U-shaped.',
+    svg: `<svg viewBox="0 0 680 176" class="dg-svg" role="img" aria-label="Three curves: Cross-Price Elasticity, Marginal Product, and Marginal Cost">
+      <rect x="18" y="18" width="202" height="140" rx="12" fill="var(--dg-card)" stroke="var(--dg-line-strong)"/>
+      <text x="119" y="38" text-anchor="middle" class="dg-head-b">CROSS-PRICE (COMP.)</text>
+      <line x1="50" y1="50" x2="50" y2="126" stroke="var(--dg-line-strong)" stroke-width="1.5"/>
+      <line x1="50" y1="126" x2="194" y2="126" stroke="var(--dg-line-strong)" stroke-width="1.5"/>
+      <line x1="66" y1="58" x2="182" y2="116" stroke="var(--dg-blue)" stroke-width="2.4"/>
+      <text x="119" y="144" text-anchor="middle" class="dg-micro">Negative: P(Y) ↑ → Q(X) ↓</text>
+
+      <rect x="239" y="18" width="202" height="140" rx="12" fill="var(--dg-card)" stroke="var(--dg-line-strong)"/>
+      <text x="340" y="38" text-anchor="middle" class="dg-head-r">MARGINAL PRODUCT</text>
+      <line x1="271" y1="50" x2="271" y2="126" stroke="var(--dg-line-strong)" stroke-width="1.5"/>
+      <line x1="271" y1="108" x2="415" y2="108" stroke="var(--dg-line-strong)" stroke-width="1.4"/>
+      <path d="M280 94 Q326 42 388 122" fill="none" stroke="var(--dg-bad)" stroke-width="2.4"/>
+      <text x="340" y="144" text-anchor="middle" class="dg-micro">Rises → peaks → turns negative</text>
+
+      <rect x="460" y="18" width="202" height="140" rx="12" fill="var(--dg-card)" stroke="var(--dg-line-strong)"/>
+      <text x="561" y="38" text-anchor="middle" class="dg-head-g">MARGINAL COST (MC)</text>
+      <line x1="492" y1="50" x2="492" y2="126" stroke="var(--dg-line-strong)" stroke-width="1.5"/>
+      <line x1="492" y1="126" x2="636" y2="126" stroke="var(--dg-line-strong)" stroke-width="1.5"/>
+      <path d="M502 90 Q540 138 622 58" fill="none" stroke="var(--dg-green)" stroke-width="2.4"/>
+      <text x="561" y="144" text-anchor="middle" class="dg-micro">U-shaped short-run MC curve</text>
+    </svg>`
+  },
+
+  pg_e22_afc_avc: {
+    title: 'AFC (Rectangular Hyperbola) vs AVC (U-Shaped) (PDF p.22)',
+    caption: 'AFC falls continuously as fixed cost is spread over more units (never hits zero); AVC falls then rises (U-shaped). ATC = AVC + AFC.',
+    svg: `<svg viewBox="0 0 680 172" class="dg-svg" role="img" aria-label="AFC rectangular hyperbola and AVC U-shaped curves">
+      <rect x="28" y="18" width="298" height="136" rx="12" fill="var(--dg-card)" stroke="var(--dg-line-strong)"/>
+      <text x="177" y="40" text-anchor="middle" class="dg-head-r">AVERAGE FIXED COST (AFC)</text>
+      <line x1="74" y1="52" x2="74" y2="124" stroke="var(--dg-line-strong)" stroke-width="1.6"/>
+      <line x1="74" y1="124" x2="292" y2="124" stroke="var(--dg-line-strong)" stroke-width="1.6"/>
+      <path d="M90 56 Q108 104 282 114" fill="none" stroke="var(--dg-bad)" stroke-width="2.5"/>
+      <text x="272" y="106" class="dg-micro-b" fill="var(--dg-bad)">AFC</text>
+      <text x="177" y="142" text-anchor="middle" class="dg-micro">TFC ÷ Output · Rectangular Hyperbola</text>
+
+      <rect x="354" y="18" width="298" height="136" rx="12" fill="var(--dg-card)" stroke="var(--dg-line-strong)"/>
+      <text x="503" y="40" text-anchor="middle" class="dg-head-y">AVERAGE VARIABLE COST (AVC)</text>
+      <line x1="400" y1="52" x2="400" y2="124" stroke="var(--dg-line-strong)" stroke-width="1.6"/>
+      <line x1="400" y1="124" x2="618" y2="124" stroke="var(--dg-line-strong)" stroke-width="1.6"/>
+      <path d="M416 74 Q500 132 606 66" fill="none" stroke="var(--dg-gold)" stroke-width="2.5"/>
+      <text x="602" y="60" class="dg-micro-b" fill="var(--dg-gold)">AVC</text>
+      <text x="503" y="142" text-anchor="middle" class="dg-micro">TVC ÷ Output · U-Shaped · ATC = AVC + AFC</text>
+    </svg>`
+  },
+
+  pg_e28_circular_flow: {
+    title: 'Circular Flow of Income — Two-Sector Model (PDF p.28)',
+    caption: 'Households supply factors (Land, Labour, Capital, Entrepreneur) to Firms for payments (Rent, Wages, Interest, Profit), then spend it back on goods & services.',
+    svg: `<svg viewBox="0 0 680 182" class="dg-svg" role="img" aria-label="Circular flow of income between Households and Firms">
+      <text x="340" y="24" text-anchor="middle" class="dg-kicker">PRODUCT METHOD · EXPENDITURE METHOD · INCOME METHOD</text>
+      <rect x="44" y="64" width="160" height="62" rx="12" fill="var(--dg-green-soft)" stroke="var(--dg-green)" stroke-width="1.7"/>
+      <text x="124" y="92" text-anchor="middle" class="dg-head-g">HOUSEHOLDS</text>
+      <text x="124" y="109" text-anchor="middle" class="dg-micro">Own factors · Consume goods</text>
+      <rect x="476" y="64" width="160" height="62" rx="12" fill="var(--dg-blue-soft)" stroke="var(--dg-blue)" stroke-width="1.7"/>
+      <text x="556" y="92" text-anchor="middle" class="dg-head-b">FIRMS</text>
+      <text x="556" y="109" text-anchor="middle" class="dg-micro">Produce goods · Pay incomes</text>
+      <path d="M204 74 Q340 34 476 74" fill="none" stroke="var(--dg-gold)" stroke-width="2.2"/>
+      <path d="M469 68 L477 74 L468 78" fill="none" stroke="var(--dg-gold)" stroke-width="2"/>
+      <text x="340" y="47" text-anchor="middle" class="dg-micro-b">Consumer Expenditure (₹)  →  Goods &amp; Services</text>
+      <path d="M476 116 Q340 156 204 116" fill="none" stroke="var(--dg-green)" stroke-width="2.2"/>
+      <path d="M211 111 L203 116 L212 121" fill="none" stroke="var(--dg-green)" stroke-width="2"/>
+      <text x="340" y="148" text-anchor="middle" class="dg-micro-b">← Wages, Rent, Interest, Profit  |  Factors of Production →</text>
+      <rect x="148" y="158" width="384" height="18" rx="6" fill="var(--dg-card)" stroke="var(--dg-line)"/>
+      <text x="340" y="170" text-anchor="middle" class="dg-micro">Leakages (money leaving flow): Savings · Taxes · Imports</text>
+    </svg>`
+  },
+
+  pg_e61_phillips_stag: {
+    title: 'Phillips Curve vs Stagflation (PDF p.61)',
+    caption: 'Phillips Curve shows an inverse Inflation–Unemployment trade-off; Stagflation defies it (GDP ↓, Demand ↓, Unemployment ↑, Inflation ↑).',
+    svg: `<svg viewBox="0 0 680 182" class="dg-svg" role="img" aria-label="Phillips curve and stagflation comparison">
+      <rect x="20" y="18" width="346" height="146" rx="12" fill="var(--dg-card)" stroke="var(--dg-line-strong)"/>
+      <text x="193" y="39" text-anchor="middle" class="dg-head-b">PHILLIPS CURVE (INVERSE)</text>
+      <line x1="66" y1="50" x2="66" y2="132" stroke="var(--dg-line-strong)" stroke-width="1.6"/>
+      <line x1="66" y1="132" x2="338" y2="132" stroke="var(--dg-line-strong)" stroke-width="1.6"/>
+      <path d="M88 54 Q132 118 320 124" fill="none" stroke="var(--dg-blue)" stroke-width="2.5"/>
+      <circle cx="116" cy="79" r="4.5" fill="var(--dg-bad)"/>
+      <circle cx="216" cy="116" r="4.5" fill="var(--dg-green)"/>
+      <text x="128" y="75" class="dg-micro-b">B: High Infl · Low Unemp</text>
+      <text x="224" y="108" class="dg-micro-b">A: Low Infl · High Unemp</text>
+      <text x="193" y="150" text-anchor="middle" class="dg-micro">Unemployment Rate % (horizontal) vs Inflation % (vertical)</text>
+
+      <rect x="386" y="18" width="274" height="146" rx="12" fill="var(--dg-pink)" stroke="var(--dg-bad)" stroke-width="1.5"/>
+      <text x="523" y="42" text-anchor="middle" class="dg-head-r">STAGFLATION (DEFIES CURVE)</text>
+      <text x="523" y="61" text-anchor="middle" class="dg-micro">Stagnation + Inflation</text>
+      <rect x="408" y="76" width="106" height="32" rx="8" fill="var(--dg-card)" stroke="var(--dg-bad)"/>
+      <text x="461" y="96" text-anchor="middle" class="dg-tiny-bold">GDP ↓</text>
+      <rect x="532" y="76" width="106" height="32" rx="8" fill="var(--dg-card)" stroke="var(--dg-bad)"/>
+      <text x="585" y="96" text-anchor="middle" class="dg-tiny-bold">Demand ↓</text>
+      <rect x="408" y="118" width="106" height="32" rx="8" fill="var(--dg-card)" stroke="var(--dg-gold)"/>
+      <text x="461" y="138" text-anchor="middle" class="dg-tiny-bold">Unemployment ↑</text>
+      <rect x="532" y="118" width="106" height="32" rx="8" fill="var(--dg-card)" stroke="var(--dg-gold)"/>
+      <text x="585" y="138" text-anchor="middle" class="dg-tiny-bold">Inflation ↑</text>
+    </svg>`
+  },
+
+  pg_e107_laundering: {
+    title: 'Three Stages of Money Laundering (PDF p.107)',
+    caption: 'Illegal proceeds enter the financial system (Placement), are disguised through complex transfers (Layering), and re-enter legally (Integration).',
+    svg: `<svg viewBox="0 0 680 148" class="dg-svg" role="img" aria-label="Three stages of money laundering: Placement, Layering, Integration">
+      <rect x="26" y="34" width="184" height="84" rx="14" fill="var(--dg-pink)" stroke="var(--dg-bad)" stroke-width="1.6"/>
+      <text x="118" y="60" text-anchor="middle" class="dg-head-r">1. PLACEMENT</text>
+      <text x="118" y="81" text-anchor="middle" class="dg-micro">Illegal cash enters</text>
+      <text x="118" y="96" text-anchor="middle" class="dg-micro">the financial system</text>
+      <path d="M214 76h28m-6-5 6 5-6 5" stroke="var(--dg-gold)" stroke-width="2.2" fill="none"/>
+      <rect x="248" y="34" width="184" height="84" rx="14" fill="var(--dg-gold-soft)" stroke="var(--dg-gold)" stroke-width="1.6"/>
+      <text x="340" y="60" text-anchor="middle" class="dg-head-y">2. LAYERING</text>
+      <text x="340" y="81" text-anchor="middle" class="dg-micro">Complex transfers hide</text>
+      <text x="340" y="96" text-anchor="middle" class="dg-micro">origin from source</text>
+      <path d="M436 76h28m-6-5 6 5-6 5" stroke="var(--dg-gold)" stroke-width="2.2" fill="none"/>
+      <rect x="470" y="34" width="184" height="84" rx="14" fill="var(--dg-blue-soft)" stroke="var(--dg-blue)" stroke-width="1.6"/>
+      <text x="562" y="60" text-anchor="middle" class="dg-head-b">3. INTEGRATION</text>
+      <text x="562" y="81" text-anchor="middle" class="dg-micro">Funds re-enter economy</text>
+      <text x="562" y="96" text-anchor="middle" class="dg-micro">appearing legitimate</text>
+    </svg>`
+  },
+
+  pg_e115_epi_mvi: {
+    title: 'Export Preparedness Index (EPI) 4 Pillars & MVI (PDF p.115)',
+    caption: 'NITI Aayog EPI splits weight across Policy (20%), Business Ecosystem (40%), Export Ecosystem (20%), and Export Performance (20%).',
+    svg: `<svg viewBox="0 0 680 184" class="dg-svg" role="img" aria-label="Export Preparedness Index 4 pillars with weights and UNGA MVI dimensions">
+      <text x="340" y="24" text-anchor="middle" class="dg-kicker">NITI AAYOG · EXPORT PREPAREDNESS INDEX (EPI — 100%)</text>
+      ${[
+        [20, 'POLICY (20%)', 'Export Promo. (10%)', 'Institutional (10%)', '—', 'var(--dg-green-soft)', 'var(--dg-green)'],
+        [182, 'BUSINESS ECO. (40%)', 'Business Env. (15%)', 'Infrastructure (10%)', 'Transport Conn. (15%)', 'var(--dg-gold-soft)', 'var(--dg-gold)'],
+        [344, 'EXPORT ECO. (20%)', 'Export Infra. (5%)', 'Trade Support (10%)', 'R&D Infra. (5%)', 'var(--dg-blue-soft)', 'var(--dg-blue)'],
+        [506, 'PERFORMANCE (20%)', 'Growth & Orient. (10%)', 'Diversification (10%)', '—', 'var(--dg-pink)', 'var(--dg-bad)']
+      ].map(([x, h, a, b, c, bg, br]) => `
+        <rect x="${x}" y="36" width="154" height="90" rx="11" fill="${bg}" stroke="${br}" stroke-width="1.5"/>
+        <text x="${x + 77}" y="58" text-anchor="middle" class="dg-micro-b">${h}</text>
+        <text x="${x + 77}" y="78" text-anchor="middle" class="dg-micro">${a}</text>
+        <text x="${x + 77}" y="94" text-anchor="middle" class="dg-micro">${b}</text>
+        ${c !== '—' ? `<text x="${x + 77}" y="110" text-anchor="middle" class="dg-micro">${c}</text>` : ''}
+      `).join('')}
+      <rect x="20" y="138" width="640" height="32" rx="10" fill="var(--dg-card)" stroke="var(--dg-line-strong)"/>
+      <text x="340" y="158" text-anchor="middle" class="dg-micro-b">UNGA MVI:  Vulnerability (Social · Economic · Environmental)  +  Resilience (Social · Economic · Environmental)</text>
+    </svg>`
+  },
+
+  pg_e120_lorenz: {
+    title: 'Lorenz Curve & Gini Coefficient (PDF p.120 / p.146)',
+    caption: 'Gini = A ÷ (A + B), where A is the gap between the 45° Line of Perfect Equality and the Lorenz Curve. Range: 0 (equality) to 1 (inequality).',
+    svg: `<svg viewBox="0 0 680 182" class="dg-svg" role="img" aria-label="Lorenz curve showing Line of Perfect Equality, area A, and area B">
+      <line x1="120" y1="24" x2="120" y2="148" stroke="var(--dg-line-strong)" stroke-width="1.8"/>
+      <line x1="120" y1="148" x2="310" y2="148" stroke="var(--dg-line-strong)" stroke-width="1.8"/>
+      <polygon points="120,148 310,24 310,148" fill="var(--dg-bad)" fill-opacity="0.22"/>
+      <path d="M120 148 Q242 138 310 24 Z" fill="var(--dg-green)" fill-opacity="0.28" stroke="var(--dg-green)" stroke-width="2.4"/>
+      <line x1="120" y1="148" x2="310" y2="24" stroke="var(--dg-gold)" stroke-width="2" stroke-dasharray="5 3"/>
+      <text x="208" y="102" class="dg-tiny-bold" fill="var(--dg-green)">A</text>
+      <text x="266" y="128" class="dg-tiny-bold" fill="var(--dg-bad)">B</text>
+      <text x="190" y="68" class="dg-micro-b" transform="rotate(-33 190 68)">45° Perfect Equality</text>
+      <text x="215" y="166" text-anchor="middle" class="dg-micro">Cumulative % of Population (low → high)</text>
+      <text x="96" y="86" text-anchor="middle" class="dg-micro" transform="rotate(-90 96 86)">% of Income</text>
+      <rect x="378" y="34" width="268" height="114" rx="12" fill="var(--dg-card)" stroke="var(--dg-line-strong)"/>
+      <text x="512" y="60" text-anchor="middle" class="dg-head-g">GINI COEFFICIENT</text>
+      <text x="512" y="84" text-anchor="middle" class="dg-tiny-bold">Gini = A ÷ (A + B)</text>
+      <text x="512" y="106" text-anchor="middle" class="dg-micro">0 = Perfect Equality (equal income)</text>
+      <text x="512" y="123" text-anchor="middle" class="dg-micro">1 = Perfect Inequality (1 person holds all)</text>
+      <text x="512" y="139" text-anchor="middle" class="dg-micro">Farther curve from 45° → higher inequality</text>
+    </svg>`
+  },
+
+  pg_e145_hdi: {
+    title: 'Human Development Index (HDI) Framework (PDF p.145)',
+    caption: 'UNDP HDI (created 1990 by Mahbub ul Haq & Amartya Sen) combines 3 equal dimensions. HDR 2025: India ranked 130/193 (HDI 0.685).',
+    svg: `<svg viewBox="0 0 680 182" class="dg-svg" role="img" aria-label="HDI framework with 3 dimensions feeding into HDI score">
+      ${[
+        [24, '1. LONG & HEALTHY LIFE', 'Life expectancy at birth', 'Life Expectancy Index', 'var(--dg-green-soft)', 'var(--dg-green)'],
+        [78, '2. KNOWLEDGE', 'Expected + Mean yrs schooling', 'Education Index', 'var(--dg-blue-soft)', 'var(--dg-blue)'],
+        [132, '3. STANDARD OF LIVING', 'GNI per capita (PPP $)', 'GNI Index', 'var(--dg-gold-soft)', 'var(--dg-gold)']
+      ].map(([y, d, ind, ix, bg, br]) => `
+        <rect x="26" y="${y}" width="188" height="40" rx="10" fill="${bg}" stroke="${br}" stroke-width="1.5"/>
+        <text x="120" y="${y + 24}" text-anchor="middle" class="dg-micro-b">${d}</text>
+        <path d="M214 ${y + 20}h20" stroke="var(--dg-line-strong)" stroke-width="1.8"/>
+        <rect x="234" y="${y}" width="204" height="40" rx="10" fill="var(--dg-card)" stroke="var(--dg-line-strong)"/>
+        <text x="336" y="${y + 18}" text-anchor="middle" class="dg-micro-b">${ind}</text>
+        <text x="336" y="${y + 32}" text-anchor="middle" class="dg-micro">${ix}</text>
+        <path d="M438 ${y + 20}h24" stroke="var(--dg-gold)" stroke-width="1.8"/>
+      `).join('')}
+      <line x1="462" y1="44" x2="462" y2="152" stroke="var(--dg-gold)" stroke-width="2"/>
+      <path d="M462 98h26m-5-5 5 5-5 5" stroke="var(--dg-gold)" stroke-width="2" fill="none"/>
+      <rect x="492" y="48" width="162" height="100" rx="14" fill="var(--dg-green-soft)" stroke="var(--dg-green)" stroke-width="1.8"/>
+      <text x="573" y="79" text-anchor="middle" class="dg-head-g">HDI SCORE</text>
+      <text x="573" y="101" text-anchor="middle" class="dg-tiny-bold">India: 0.685 (130/193)</text>
+      <text x="573" y="118" text-anchor="middle" class="dg-micro">Top: Iceland (0.972)</text>
+      <text x="573" y="133" text-anchor="middle" class="dg-micro">193rd: S. Sudan (0.388)</text>
     </svg>`
   }
 };

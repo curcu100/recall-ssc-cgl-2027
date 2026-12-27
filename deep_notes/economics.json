@@ -216,56 +216,123 @@
         {
           "p": 4,
           "lines": [
-            "Alfred Marshall",
-            "• Also Known as: Father of Microeconomics.",
-            "• Key Work: Principles of Economics (1890).",
-            "• Core Contributions: Developed the modern theory of demand and supply; introduced concepts like elasticity of demand, consumer surplus, and partial equilibrium analysis.",
-            "John Maynard Keynes",
-            "• Known as: Father of Macroeconomics.",
-            "• Key Work: The General Theory of Employment, Interest and Money (1936).",
-            "• Core Ideas: Unlike the strict Laissez-Faire approach, Keynes argued that government intervention is necessary to manage \"Animal spirits\" and revive the economy during downturns; supported fiscal policy and public spending to boost demand and employment.",
-            "Excludability (paid)",
-            "• Is it possible to prevent someone who hasn't paid from using the good?",
-            "• Excludable: You must pay to use it (e.g. buying a ticket).",
-            "• Non-Excludable: You cannot prevent anyone from using it (e.g. air, free YouTube videos).",
-            "Rivalry (Limited)",
-            "• Does one person's consumption reduce the availability for others?",
-            "• Rivalrous: If I consume it, you cannot (e.g.",
-            "eating an apple, buying a limited edition car).",
-            "• Non-Rivalrous: My consumption does not affect yours (e.g. watching a sunset, breathing air).",
-            "Classification of goods",
-            "• Goods are classified based on two criteria: Excludability and Rivalry.",
-            "Excludable",
-            "RIVALROUS",
-            "PRIVATE GOODS",
-            "• Excludable & Rivalrous. Paid for, and consumption reduces availability for others.",
-            "Examples: Food, clothing, cars, parking spaces.",
-            "NON-RIVALROUS",
-            "CLUB GOODS",
-            "• Excludable & Non-Rivalrous. Paid for, but can be shared simultaneously without reducing supply.",
-            "Examples: Cinemas, private parks, Netflix subscription."
+            "• Classification of Goods: Goods are classified using two criteria — Excludability (paid/restricted?) and Rivalry (limited supply?)."
+          ],
+          "tables": [
+            {
+              "caption": "Founders — Microeconomics vs Macroeconomics",
+              "headers": [
+                "Economist",
+                "Title & Key Book",
+                "Core Contributions"
+              ],
+              "rows": [
+                [
+                  "Alfred Marshall",
+                  "Father of Microeconomics · Principles of Economics (1890)",
+                  "Modern demand & supply, price elasticity, consumer surplus, partial equilibrium"
+                ],
+                [
+                  "John Maynard Keynes",
+                  "Father of Macroeconomics · General Theory (1936)",
+                  "Challenged laissez-faire; govt intervention manages “animal spirits” via fiscal spending"
+                ]
+              ]
+            },
+            {
+              "caption": "Two Criteria for Classifying Goods",
+              "headers": [
+                "Criterion",
+                "Yes",
+                "No"
+              ],
+              "rows": [
+                [
+                  "Excludability (can non-payers be blocked?)",
+                  "Excludable: must pay (e.g., movie ticket)",
+                  "Non-Excludable: free to all (e.g., air, free YouTube)"
+                ],
+                [
+                  "Rivalry (does one’s use reduce supply?)",
+                  "Rivalrous: limited (e.g., apple, limited-edition car)",
+                  "Non-Rivalrous: shareable (e.g., sunset, breathing air)"
+                ]
+              ]
+            },
+            {
+              "caption": "Goods Matrix — Excludable Half (see p.5 for Non-Excludable)",
+              "headers": [
+                "Good Type",
+                "Properties",
+                "Examples"
+              ],
+              "rows": [
+                [
+                  "Private Goods",
+                  "Excludable & Rivalrous (paid, finite)",
+                  "Food, clothing, cars, paid parking spaces"
+                ],
+                [
+                  "Club Goods",
+                  "Excludable & Non-Rivalrous (paid, shareable)",
+                  "Cinemas, private parks, Netflix subscription"
+                ]
+              ]
+            }
           ]
         },
         {
           "p": 5,
           "lines": [
-            "Opportunity Cost: The value of the next best alternative given up. Natural resources like sunlight often have zero opportunity cost for the consumer.",
-            "Free Rider Problem: A challenge with Public Goods where people benefit without paying (e.g., using a street light without paying taxes).",
-            "RIVALROUS",
-            "COMMON POOL RESOURCES",
-            "• Excludability: Non-Excludable & Rivalrous. Free to access, but finite supply (prone to depletion).",
-            "Examples: Fish stocks in the ocean, timber in a forest, coal.",
-            "NON-RIVALROUS",
-            "PUBLIC GOODS",
-            "• Excludability: Non-Excludable & Non-Rivalrous.",
-            "Free to all; one's use doesn't hurt another's.",
-            "Examples: National defense, air, street lights, free-to-air TV.",
-            "Non- Excludable",
-            "Sectors of economy",
-            "• There are three sector of economy on the basis of nature of activities:",
-            "1. Primary sector",
-            "2. Secondary sector",
-            "3. Tertiary sector"
+            "• Opportunity Cost: Value of the next best alternative given up (natural resources like sunlight often have zero opportunity cost for the consumer).",
+            "• Free Rider Problem: Challenge with Public Goods where people benefit without paying (e.g., street lights without paying taxes)."
+          ],
+          "tables": [
+            {
+              "caption": "Goods Matrix — Non-Excludable Half",
+              "headers": [
+                "Good Type",
+                "Properties",
+                "Examples"
+              ],
+              "rows": [
+                [
+                  "Common Pool Resources",
+                  "Non-Excludable & Rivalrous (free, prone to depletion)",
+                  "Ocean fish stocks, forest timber, coal"
+                ],
+                [
+                  "Public Goods",
+                  "Non-Excludable & Non-Rivalrous (free, non-depleting)",
+                  "National defence, air, street lights, free-to-air TV"
+                ]
+              ]
+            },
+            {
+              "caption": "Three Sectors of Economy (by Nature of Activity)",
+              "headers": [
+                "Sector",
+                "Activity Focus",
+                "PDF Examples"
+              ],
+              "rows": [
+                [
+                  "1. Primary",
+                  "Extraction & natural resources",
+                  "Agriculture, mining, fishing, livestock, forestry"
+                ],
+                [
+                  "2. Secondary",
+                  "Manufacturing & utilities",
+                  "Construction, manufacturing, water supply, solar power, electricity"
+                ],
+                [
+                  "3. Tertiary",
+                  "Services & distribution",
+                  "Healthcare, trade & logistics, communications, banking, transport"
+                ]
+              ]
+            }
           ]
         },
         {
@@ -600,34 +667,49 @@
         {
           "p": 13,
           "lines": [
-            "Indifference Curve (IC)",
-            "• Definition: A consumer's indifference curve is a graph that shows different combinations of two goods that provide the consumer with the same level of satisfaction or happiness.",
-            "Example: Point A",
-            "• we have 1 unit of food",
-            "and 12 units of clothing",
-            "Point B",
-            "• we have 2 units of food",
-            "and 6 units of clothing",
-            "Both points make one equally happy, so they lie on the same indifference curve.",
-            "Law of Diminishing Marginal Utility",
-            "• States that as a person consumes more units of a goods, the additional satisfaction (utility) derived from each extra unit gradually decreases, assuming all other factor remain constant.",
-            "• Example (Golgappa / Panipuri): The 1st Golgappa gives immense joy. By the 10th one, the satisfaction drops significantly.",
-            "Graph Properties:",
-            "• Shape: Convex to the origin (Rectangular Hyperbola).",
-            "• Slope: Determined by the Marginal Rate of Substitution (MRS) — the rate at which a consumer is willing to give up one good for another to maintain the same satisfaction.",
-            "• No Intersection: Two ICs never intersect.",
-            "Example: \"Chai & Samosa\" Combination",
-            "• Scenario: you love, both chai and Samosas. You are equally happy (indifferent)with any of these combinations.",
-            "• Combo A: 1 Chai + 12 Samosas (Starting point).",
-            "• Combo B: Want a 2nd Chai → Willing to sacrifice 6 Samosas.",
-            "New Total: 2 Chai + 6 Samosas.",
-            "• Combo C: Want a 3rd Chai → Willing to sacrifice only 2",
-            "Samosas. Total: 3 Chai + 4 Samosas.",
-            "• Combo D: Want a 4th Chai → Willing to sacrifice only 1",
-            "Samosa. Total: 4 Chai + 3 Samosas.",
-            "• Conclusion: You are willing to give up less and less of one good to get more of the other. This decreasing rate is why the curve is convex (bends inward).",
-            "Samosa",
-            "Chai"
+            "• Law of Diminishing Marginal Utility (DMU): Additional satisfaction (utility) from each extra unit gradually drops (other factors constant). Example: 1st Golgappa gives immense joy; by the 10th, marginal utility falls sharply.",
+            "• Indifference Curve (IC): Shows combinations of two goods giving EQUAL satisfaction (e.g., Point A: 1 food + 12 clothing vs Point B: 2 food + 6 clothing lie on the same IC).",
+            "• Graph Properties: Convex to origin (rectangular hyperbola) · Slope = MRS = Δ Sacrifice ÷ Δ Gain · Two ICs NEVER intersect."
+          ],
+          "tables": [
+            {
+              "caption": "“Chai & Samosa” Indifference Curve Schedule (Diminishing MRS)",
+              "headers": [
+                "Combo",
+                "Chai (cups)",
+                "Samosas",
+                "Samosas Sacrificed (MRS)"
+              ],
+              "rows": [
+                [
+                  "A",
+                  "1",
+                  "12",
+                  "— (Starting point)"
+                ],
+                [
+                  "B",
+                  "2",
+                  "6",
+                  "6 Samosas given up for 2nd Chai"
+                ],
+                [
+                  "C",
+                  "3",
+                  "4",
+                  "2 Samosas given up for 3rd Chai"
+                ],
+                [
+                  "D",
+                  "4",
+                  "3",
+                  "1 Samosa given up for 4th Chai"
+                ]
+              ]
+            }
+          ],
+          "diagrams": [
+            "pg_e13_indifference"
           ]
         },
         {
@@ -653,56 +735,101 @@
         {
           "p": 15,
           "lines": [
-            "Movement vs Shift in Demand Curve",
-            "1. Movement along the demand curve: Occurs when there is a change in the price of the product itself.",
-            "2. Shift in demand curve: Occurs when factors other than price change, such as income, preferences, or prices of related goods.",
-            "• Rightward Shift: Increase in demand.",
-            "• Leftward Shift: Decrease in demand.",
-            "Curve shift to the rightward",
-            "Occurs when demand increases",
-            "Curve shift to the leftward",
-            "Occurs when demand decreases",
-            "Exceptions to Law of Demand",
-            "• Giffen Goods: Low-income, non-luxury, and essential products (like rice or bread) that defy the standard law of demand. Demand rises as their price increases and falls when the price decreases.",
-            "• Veblen Goods: Luxury goods driven by status (Snob effect).",
-            "• Example: iPhone, Mercedes. Higher price makes them more desirable for show-off.",
-            "Ex Ante (Expected) Aggregate Demand:",
-            "• Intended expenditure on goods and services during a given period.",
-            "• AD= C(Intendedconsumption) + I(Intendedinvestment)",
-            "• AD= C + I",
-            "Equilibrium Condition",
-            "• Equilibrium is reached when Aggregate Demand equals Aggregate Supply (AD=AS).",
-            "• If AD>AS: Producers increase output to meet demand.",
-            "• If AD<AS: Inventory buildup occurs, so producers reduce output.",
-            "• The income effect and the substitution effect explain how a change in the price of a good alters the total quantity a consumer demands (Price Effect = Substitution Effect + Income",
-            "Effect).",
-            "• This framework was famously introduced in English-speaking economics by John Hicks and R. G. D. Allen in 1934, building on earlier utility theory"
+            "• Price Effect = Substitution Effect + Income Effect (introduced in English economics by John Hicks & R. G. D. Allen, 1934).",
+            "• Ex Ante (Expected) Aggregate Demand: Intended spending during a period → AD = C (intended consumption) + I (intended investment).",
+            "• Equilibrium Condition: AD = AS (if AD > AS → producers raise output; if AD < AS → inventory builds up, producers cut output)."
+          ],
+          "tables": [
+            {
+              "caption": "Movement Along vs Shift in Demand Curve",
+              "headers": [
+                "Type",
+                "Trigger",
+                "Direction / Meaning"
+              ],
+              "rows": [
+                [
+                  "Movement Along Curve",
+                  "Change in price of the product itself",
+                  "Extension (price ↓) or Contraction (price ↑)"
+                ],
+                [
+                  "Rightward Shift",
+                  "Non-price factors (income, tastes, related goods)",
+                  "Increase in demand at same price"
+                ],
+                [
+                  "Leftward Shift",
+                  "Non-price factors (income, tastes, related goods)",
+                  "Decrease in demand at same price"
+                ]
+              ]
+            },
+            {
+              "caption": "Exceptions to the Law of Demand",
+              "headers": [
+                "Type",
+                "Characteristics",
+                "Examples"
+              ],
+              "rows": [
+                [
+                  "Giffen Goods",
+                  "Low-income, non-luxury essentials — demand rises as price rises",
+                  "Coarse bread, rice / bajra (inferior staples)"
+                ],
+                [
+                  "Veblen Goods",
+                  "Luxury status goods (Snob effect) — higher price boosts appeal",
+                  "iPhone, Mercedes, designer luxury"
+                ]
+              ]
+            }
           ]
         },
         {
           "p": 16,
           "lines": [
-            "Supply",
-            "• Definition: The amount of a product or service that producers are willing and able to provide at a given price during a specific period.",
-            "• Supply Curve: A supply curve is a graphical representation of the relationship between the price of a good or service and the quantity that producers are willing and able to supply in a given period of time",
-            "• Price → supply (Producers want to maximize their profit)",
-            "→",
-            "→",
-            "Equilibrium",
-            "• Definition: The point where the Demand Curve intersects the Supply Curve.",
-            "• At Equilibrium: Quantity Demanded = Quantity Supplied",
-            "• Determines the Equilibrium Price (Market Clearing",
-            "Price) and Equilibrium Quantity.",
-            "• Effect of Shifts: Equilibrium shifts if external factors alter either Demand or Supply.",
-            "Price Elasticity",
-            "• Price elasticity of demand measures how much the quantity demanded of a good or service changes in response to a change in its price.",
-            "Perfectly Elastic Demand:",
-            "• In perfectly elastic demand, a small rise in price results in a fall in demand to zero, while a small fall in price causes an increase in demand to infinity. In such a case, the demand is perfectly elastic.",
-            "• E.g., luxury products such as gold and cars.",
-            "Example: A luxury sports car's price decreases by 5%, and the quantity demanded increases by 15%.",
-            "• Calculation: 15%",
-            "5%",
-            "= 3 (Elastic)."
+            "• Supply: Quantity producers are willing & able to sell at a given price in a period. Direct relation: Price ↑ → Supply ↑ (profit motive).",
+            "• Market Equilibrium: Point where Demand Curve intersects Supply Curve (Qd = Qs) — sets Equilibrium (Market Clearing) Price & Quantity.",
+            "• Price Elasticity of Demand (e_d): % change in quantity demanded ÷ % change in price.",
+            "• Worked Example: Luxury sports car price drops 5% and quantity demanded rises 15% → e_d = 15% ÷ 5% = 3 (Elastic, since e_d > 1).",
+            "• Perfectly Elastic Demand (e = ∞): Tiny price rise drops demand to 0; tiny price fall drives demand to ∞ (horizontal curve; textbook example: gold/perfect substitutes)."
+          ],
+          "tables": [
+            {
+              "caption": "Demand Elasticity & Supply Summary",
+              "headers": [
+                "Concept",
+                "Formula / Condition",
+                "Curve Shape"
+              ],
+              "rows": [
+                [
+                  "Supply Law",
+                  "Price ↑ → Supply ↑",
+                  "Positive / upward-sloping"
+                ],
+                [
+                  "Equilibrium",
+                  "Qd = Qs",
+                  "Intersection of D & S curves"
+                ],
+                [
+                  "Price Elasticity (e_d)",
+                  "%ΔQd ÷ %ΔP (15% ÷ 5% = 3)",
+                  "e_d > 1 = Elastic"
+                ],
+                [
+                  "Perfectly Elastic",
+                  "e = ∞",
+                  "Horizontal straight line"
+                ]
+              ]
+            }
+          ],
+          "diagrams": [
+            "pg_e16_curves"
           ]
         },
         {
@@ -857,52 +984,113 @@
         {
           "p": 21,
           "lines": [
-            "Substitute Goods",
-            "• They refer to those goods which can be used in place of one another to satisfy a particular want.",
-            "• They have a competitive demand.",
-            "• Price of one substitute good has positive relationship with quantity demanded of another substitute good.",
-            "• E.g. Tea and Coffee, Coke and Pepsi.",
-            "Complimentary Goods",
-            "• They refer to those goods which are used together to satisfy a particular want.",
-            "• They have a joint demand.",
-            "• Price of one complementary good has a negative relationship with the quantity demanded of another complimentary good.",
-            "• E.g. Tea and Sugar, Car and Petrol.",
-            "Cross-Price Elasticity of Demand",
-            "• Cross-price elasticity is an economic measure of how a change in the price of one good affects the demand for another good.",
-            "• E.g. If the price of Pepsi rises by 10% and Coke's demand increases by 5%.",
-            "Marginal Product (MP)",
-            "• The additional output produced by employing one more unit of a factor of production (usually labour).",
-            "Marginal Cost (MC)",
-            "• The change in total cost from producing one additional unit.",
-            "Marginal Revenue (MR)",
-            "• The additional income from selling one more unit.",
-            "MICROECONOMICS PART-2"
+            "MICROECONOMICS PART-2",
+            "• Cross-Price Elasticity of Demand: Measures how a price change in one good affects demand for another (e.g., if Pepsi price rises 10% and Coke demand rises 5%, cross-price elasticity = +0.5 → Substitutes)."
+          ],
+          "tables": [
+            {
+              "caption": "Substitute Goods vs Complementary Goods",
+              "headers": [
+                "Feature",
+                "Substitute Goods",
+                "Complementary Goods"
+              ],
+              "rows": [
+                [
+                  "Usage",
+                  "Used in place of one another",
+                  "Used together for one want"
+                ],
+                [
+                  "Demand Type",
+                  "Competitive demand",
+                  "Joint demand"
+                ],
+                [
+                  "Cross-Price Relation",
+                  "Positive (P of A ↑ → D of B ↑)",
+                  "Negative (P of A ↑ → D of B ↓)"
+                ],
+                [
+                  "Examples",
+                  "Tea & Coffee · Coke & Pepsi",
+                  "Tea & Sugar · Car & Petrol"
+                ]
+              ]
+            },
+            {
+              "caption": "Marginal Concepts (MP, MC & MR)",
+              "headers": [
+                "Term",
+                "Definition",
+                "Curve Shape"
+              ],
+              "rows": [
+                [
+                  "Marginal Product (MP)",
+                  "Extra output from 1 more unit of input (labour)",
+                  "Rises, peaks, then falls / turns negative"
+                ],
+                [
+                  "Marginal Cost (MC)",
+                  "Change in total cost from 1 extra unit of output",
+                  "U-shaped curve"
+                ],
+                [
+                  "Marginal Revenue (MR)",
+                  "Extra income from selling 1 additional unit",
+                  "Falls as output rises (imperfect market)"
+                ]
+              ]
+            }
+          ],
+          "diagrams": [
+            "pg_e21_cross_mp_mc"
           ]
         },
         {
           "p": 22,
           "lines": [
-            "Costs:",
-            "• Fixed Cost: Costs that remain constant regardless of production volume, such as rent, license costs, and registration costs.",
-            "• Variable Cost: Costs that fluctuate directly with output, such as raw materials and shipping.",
-            "• Explicit Cost: A direct payment made to others in the course of running a business, such as wages, rent, and materials.",
-            "• Sunk Cost: Costs incurred in the past that cannot be recovered in the future, such as advertising expenses, legal fees, and accounting fees.",
-            "• Break Even Point of a Firm: The point where total revenue equals total expenditure (total cost), representing \"no profit, no loss\".",
-            "• Production Function of a Firm: The relationship between the inputs used and the output produced.",
-            "Average variable cost (₹)",
-            "Average fixed cost (₹)",
-            "Average Fixed Cost and Average Variable Cost",
-            "Average Fixed Cost (AFC):",
-            "• Total fixed costs (e.g. Rent) divided by output, which continuously decreases as output increases because fixed costs remain constant.",
-            "• (Graph: Rectangular hyperbola asymptotic to both axes)",
-            "• Average Total Cost(ATC) = Average Variable Cost(AVC) + Average Fixed Cost(AFC)",
-            "Average Variable Cost (AVC):",
-            "• Shows the relationship between a firm's variable costs (e.g. raw materials) and its output level in the short run. It is generally U-shaped.",
-            "Avg. fixed cost =",
-            "Total fixed cost",
-            "No. of units",
-            "Avg. variable cost = Total variable cost",
-            "No. of units"
+            "• Production Function: Relationship between physical inputs used and output produced by a firm.",
+            "• Break-Even Point: Total Revenue = Total Cost (no profit, no loss).",
+            "• Average Fixed Cost (AFC): TFC ÷ No. of units — falls continuously as output rises (rectangular hyperbola, never reaches zero).",
+            "• Average Variable Cost (AVC): TVC ÷ No. of units — generally U-shaped in the short run.",
+            "• Average Total Cost Formula: ATC = AVC + AFC."
+          ],
+          "tables": [
+            {
+              "caption": "Key Types of Business Costs",
+              "headers": [
+                "Cost Type",
+                "Meaning",
+                "Examples"
+              ],
+              "rows": [
+                [
+                  "Fixed Cost",
+                  "Constant regardless of output volume",
+                  "Rent, licence & registration fees"
+                ],
+                [
+                  "Variable Cost",
+                  "Changes directly with output level",
+                  "Raw materials, shipping"
+                ],
+                [
+                  "Explicit Cost",
+                  "Direct cash payment to outsiders",
+                  "Wages, rent, materials"
+                ],
+                [
+                  "Sunk Cost",
+                  "Past cost that cannot be recovered",
+                  "Old advertising, legal & accounting fees"
+                ]
+              ]
+            }
+          ],
+          "diagrams": [
+            "pg_e22_afc_avc"
           ]
         },
         {
@@ -1078,36 +1266,60 @@
         {
           "p": 28,
           "lines": [
-            "• National income is the total value of all goods and services produced by a country's residents in a given year. It is a \"Macroeconomic\" concept.",
-            "• For the first time, the concept of National Income was given by Dadabhai Naoroji.",
-            "• PC Mahalanobis headed the National Income Committee (1949).",
-            "• V.K.R.V. Rao used a scientific approach to calculate National Income.",
-            "• He also gave the two-sector economy classification.",
-            "1. Agricultural sector 2. Corporate sector (Non-agricultural sector)",
-            "CIRCULAR FLOW OF INCOME",
-            "• The Circular Flow of Income is a model/concept often used to describe the continuous movement of goods, services, resources, and money in an economy.",
-            "• Households own land, labor, and capital. They provide these to firms in return for income (wages, rent, profits).",
-            "• Firms use these resources to produce goods and services and sell them to households.",
-            "• Households spend money to buy goods and services from firms (expenditure).",
-            "• Firms pay money to households for the resources they use (income).",
-            "• This cycle keeps the economy moving by maintaining a continuous flow.",
-            "NATIONAL INCOME",
-            "Factors of Production",
-            "• Land",
-            "• Labour",
-            "• Capital",
-            "• Entrepreneurs",
-            "Factors of Payment",
-            "• Rent",
-            "• Wages",
-            "• Interest",
-            "• Profit",
-            "LEAKAGE (MONEY LEAVING THE ECONOMY)",
-            "• Leakages are funds that exit the circular flow, reducing total spending and slowing economic growth.",
-            "Example:",
-            "• Savings: When households save instead of spending their income.",
-            "• Taxes: When people pay taxes to the government.",
-            "• Imports: When people spend money on foreign-produced goods and services."
+            "• National Income: Total value of goods & services produced by a country’s residents in a year (macroeconomic concept).",
+            "• Pioneers: First National Income concept — Dadabhai Naoroji · National Income Committee (1949) — P. C. Mahalanobis · Scientific method & 2-sector split (Agricultural + Corporate) — V. K. R. V. Rao.",
+            "• Circular Flow of Income: Households own factors & provide them to Firms for factor incomes, then spend those incomes buying Firms’ goods & services."
+          ],
+          "tables": [
+            {
+              "caption": "Factors of Production ↔ Factors of Payment",
+              "headers": [
+                "Factor of Production",
+                "Factor Payment (Income)"
+              ],
+              "rows": [
+                [
+                  "Land",
+                  "Rent"
+                ],
+                [
+                  "Labour",
+                  "Wages"
+                ],
+                [
+                  "Capital",
+                  "Interest"
+                ],
+                [
+                  "Entrepreneur",
+                  "Profit"
+                ]
+              ]
+            },
+            {
+              "caption": "Leakages (Money Leaving the Circular Flow)",
+              "headers": [
+                "Leakage",
+                "How It Reduces Spending"
+              ],
+              "rows": [
+                [
+                  "Savings",
+                  "Income saved instead of spent on goods/services"
+                ],
+                [
+                  "Taxes",
+                  "Income paid to the government"
+                ],
+                [
+                  "Imports",
+                  "Money spent on foreign-produced goods/services"
+                ]
+              ]
+            }
+          ],
+          "diagrams": [
+            "pg_e28_circular_flow"
           ]
         },
         {
@@ -1402,44 +1614,54 @@
         {
           "p": 38,
           "lines": [
-            "Market Price (MP)",
-            "• The market price is the final value of the product being sold, which includes indirect taxes.",
-            "Factor Cost (FC)",
-            "• Factor cost is the cost of factors of production, or total value of inputs, where indirect tax is not included.",
-            "• FC represent Factor Cost",
-            "• MP represent Market Price",
-            "• FC = MP - Indirect tax + Subsidy",
-            "• FC = MP - (Indirect tax - subsidy)",
-            "• FC = MP - Net Indirect Tax",
-            "• Basic price = FC + Net production tax",
-            "• Net production tax = (production tax - subsidy)",
-            "Subsidy",
-            "• A subsidy is financial aid, a grant, or a discount given by a government (or an organization) to an individual, business, or institution to lower the cost of a product, service, or activity.",
-            "To summarise:",
-            "• Gross से Net में जाना हो तो Depreciation subtract कर दो।",
-            "• Domestic से National में जाना हो तो NFIA add करो।",
-            "• MP से FC में जाना हो तो Net Indirect Tax को subtract करो।",
-            "Calculation of income",
-            "• Nation's Territory = GDP",
-            "• Nation's People = GNP",
-            "• Total Income = Total Expenditure = Total value of goods and services",
-            "NNP is called National Income",
-            "FC",
-            "Real GDP",
-            "• In this, a base year is taken as reference.",
-            "• It is calculated on constant prices.",
-            "• It is inflation adjusted.",
-            "Nominal GDP",
-            "• It is more than Real GDP due to Inflation.",
-            "• It is calculated on current prices.",
-            "• Inflation is not adjusted here.",
-            "Example of Real GDP & Nominal GDP",
-            "Imagine a simple economy that produces only one product: pizzas.",
-            "Base Year (Year 1):",
-            "• Quantity of pizzas produced: 50,000",
-            "• Price per pizza (Base price): $10",
-            "• Nominal GDP (Year 1): 50,000 × $10 = $500,000",
-            "• Real GDP (Year 1): 50,000 × $10 = $500,000 (Nominal & real GDP are always equal in the base year)"
+            "• Basic Price = Factor Cost (FC) + Net Production Tax (Production Tax − Production Subsidy).",
+            "• Subsidy: Financial aid, grant, or price discount given by a government or organisation.",
+            "• Aggregates: Nation’s Territory = GDP · Nation’s People = GNP · NNP_FC = National Income.",
+            "• Three Methods Equal: Total Income = Total Expenditure = Total Value of Goods & Services.",
+            "• Base-Year Pizza Example: 50,000 pizzas × $10 = $500,000 (Nominal GDP = Real GDP in the base year always!)."
+          ],
+          "tables": [
+            {
+              "caption": "National Income Conversion Cheat-Sheet",
+              "headers": [
+                "Conversion",
+                "Rule / Formula"
+              ],
+              "rows": [
+                [
+                  "Gross → Net",
+                  "Subtract Depreciation (Net = Gross − Depreciation)"
+                ],
+                [
+                  "Domestic → National",
+                  "Add NFIA (National = Domestic + Net Factor Income from Abroad)"
+                ],
+                [
+                  "Market Price (MP) → Factor Cost (FC)",
+                  "Subtract Net Indirect Tax (FC = MP − Indirect Tax + Subsidy)"
+                ]
+              ]
+            },
+            {
+              "caption": "Real GDP vs Nominal GDP",
+              "headers": [
+                "Feature",
+                "Real GDP",
+                "Nominal GDP"
+              ],
+              "rows": [
+                [
+                  "Price Basis",
+                  "Constant (Base-Year) prices",
+                  "Current-year market prices"
+                ],
+                [
+                  "Inflation Adjusted?",
+                  "YES — true volume growth",
+                  "NO — usually higher due to inflation"
+                ]
+              ]
+            }
           ]
         },
         {
@@ -2279,31 +2501,47 @@
         {
           "p": 61,
           "lines": [
-            "3. Stagflation",
-            "• Stagflation is a paradoxical situation characterized by high inflation and low economic growth",
-            "(stagnation).",
-            "• Stagflation = Stagnation + Inflation",
-            "• It leads to high unemployment as a direct consequence.",
-            "• Cause: When the production of goods and services in an economy slows down or declines. (Recessionary trend: GDP falls, Unemployment rises, Demand falls, while Inflation rises).",
-            "• Why it is unique: It defies the Phillips Curve (which suggests that high inflation usually comes with low unemployment). In stagflation, the economy is stagnant (not producing/growing), yet prices are still rising.",
-            "MEASUREMENT OF INFLATION",
-            "• Wholesale Price Index (WPI) and Consumer Price Index (CPI) are used to measure inflation.",
-            "• Inflation Rate Formula: To find the percentage rate of inflation between two years:",
-            "• Price Index Formula: To find the index value for a current year:",
-            "Wholesale Price Index (WPI)",
-            "• WPI measures the average change in the prices of goods at the wholesale level (before they reach the final consumer).",
-            "• Tracks prices of goods traded between corporations (bulk trading).",
-            "• Services: NOT included in WPI. It only tracks goods.",
-            "GDP Deflator = Nominal GDP",
-            "Real GDP",
-            "x 100"
+            "• Stagflation = Stagnation + Inflation: Paradoxical mix of high inflation, low growth, falling demand, and rising unemployment — defies the Phillips Curve.",
+            "• Measurement of Inflation: Tracked via Wholesale Price Index (WPI), Consumer Price Index (CPI), and GDP Deflator.",
+            "• WPI (Wholesale Price Index): Measures average wholesale price change of bulk-traded goods — Services are NOT included in WPI.",
+            "• GDP Deflator Formula: (Nominal GDP ÷ Real GDP) × 100."
+          ],
+          "tables": [
+            {
+              "caption": "Four Simultaneous Signals of Stagflation",
+              "headers": [
+                "Indicator",
+                "Direction"
+              ],
+              "rows": [
+                [
+                  "GDP / Output",
+                  "Falls (↓)"
+                ],
+                [
+                  "Aggregate Demand",
+                  "Falls (↓)"
+                ],
+                [
+                  "Unemployment",
+                  "Rises (↑)"
+                ],
+                [
+                  "Inflation (Prices)",
+                  "Rises (↑)"
+                ]
+              ]
+            }
+          ],
+          "diagrams": [
+            "pg_e61_phillips_stag"
           ]
         },
         {
           "p": 62,
           "lines": [
             "• WPI Formula: WPI = (Current-year basket cost ÷ Base-year basket cost) × 100 · Published monthly (14th) by OEA, Min. of Commerce & Industry · Base Year: 2022–23 (prev. 2011–12).",
-            "• CPI Formula: CPI = (Current-year basket cost ÷ Base-year basket cost) × 100 · Published monthly (12th) by NSO, MoSPI · Base Year: 2024 (calendar year 2024 = 100, released Feb 2026; replacing 2012 — correcting PDF misprint). RBI targets CPI (Combined).",
+            "• CPI Formula: CPI = (Current-year basket cost ÷ Base-year basket cost) × 100 · Published monthly (12th) by NSO, MoSPI · Base Year: 2024 (calendar year 2024 = 100, released Feb 2026; replacing 2012). RBI targets CPI (Combined).",
             "• Inflation Rate = [(Current Year Index − Previous Year Index) ÷ Previous Year Index] × 100."
           ],
           "tables": [
@@ -3638,29 +3876,71 @@
         {
           "p": 103,
           "lines": [
-            "• Special Drawing Rights (SDR): This is also called \"Paper Gold.\"",
-            "• Reserve Tranche Position (RTP) in the IMF: Every country is required to maintain a minimum quota subscription with the IMF. The higher the quota in the IMF, the greater the voting power.",
-            "• SDR Basket of currency Includes: US Dollar, Euro, Yen (Japan), Yuan (China), Pound (Britain)",
-            "Top Borrowers of IMF",
-            "• 1st: Argentina, 2nd: Egypt, 3rd: Ukraine, 4th: Pakistan, 5th: Ecuador.",
-            "• The Washington Consensus is a set of 10 free-market economic policy prescriptions developed in 1989 by economist John Williamson for crisis-prone developing nations, particularly in Latin America. Promoted by the IMF, World Bank, and U.S. Treasury, it advocates for privatization, deregulation, trade liberalization, and fiscal discipline to foster growth.",
-            "International Monetary Fund (IMF) and World Bank",
-            "• Headquarter: Washington D.C.",
-            "• The Bretton Woods Conference in 1944 (officially known as United Nations Monetary and Financial",
-            "Conference) was a gathering of 44 nations with 730 delegates which resulted in the creation of IMF and World Bank (Twin Organisations).",
-            "• Bretton Woods system collapsed in 1971 when the U.S. suspended gold convertibility.",
-            "• It also resulted in creation of International Bank for Reconstruction and Development (IBRD) which is now a part of World Bank.",
-            "• India ranks 8th in voting power.",
-            "IMF major reports",
-            "World Economic Outlook",
-            "Global Financial Stability Report",
-            "Fiscal Monitor",
-            "External Sector Report",
-            "NOSTRO and VOSTRO: A Nostro (\"our\") account refers to a bank account that a domestic bank holds in a foreign bank in foreign currency → \"Our account/money in your bank\". It is used for international transactions and trade.",
-            "Certain Terms to Understand Depreciation",
-            "A decrease in the value of the domestic currency due to market forces (supply and demand in the forex market). Exporters will benefit in case of depreciation.",
-            "Appreciation",
-            "An increase in the value of the domestic currency due to market forces. This happens when the demand for the domestic currency rises."
+            "• Special Drawing Rights (SDR): Called “Paper Gold” — reserve asset created by the IMF.",
+            "• Reserve Tranche Position (RTP): Minimum quota deposit each member holds with the IMF; higher quota = higher voting power.",
+            "• Bretton Woods Conference (1944): 44 nations, 730 delegates — created IMF & World Bank (IBRD, “Bretton Woods Twins”); HQ Washington D.C. System ended 1971 when US ended gold convertibility.",
+            "• India in IMF: 8th largest quota holder (2.75% quota · 2.63% voting share).",
+            "• Washington Consensus (1989, John Williamson): 10 free-market prescriptions (privatisation, deregulation, trade liberalisation, fiscal discipline)."
+          ],
+          "tables": [
+            {
+              "caption": "SDR Currency Basket & IMF Quick Facts",
+              "headers": [
+                "Item",
+                "Details"
+              ],
+              "rows": [
+                [
+                  "SDR Basket (5 Currencies)",
+                  "US Dollar · Euro · Japanese Yen · Chinese Yuan (Renminbi) · British Pound"
+                ],
+                [
+                  "Top 5 IMF Borrowers",
+                  "1. Argentina · 2. Egypt · 3. Ukraine · 4. Pakistan · 5. Ecuador"
+                ],
+                [
+                  "IMF Flagship Reports",
+                  "World Economic Outlook · Global Financial Stability Report · Fiscal Monitor · External Sector Report"
+                ]
+              ]
+            },
+            {
+              "caption": "Nostro vs Vostro Accounts",
+              "headers": [
+                "Account",
+                "Meaning & Perspective"
+              ],
+              "rows": [
+                [
+                  "Nostro (“Our”)",
+                  "Domestic bank’s account held in a foreign bank in foreign currency (“our money in your bank”)"
+                ],
+                [
+                  "Vostro (“Your”)",
+                  "Foreign bank’s account held in a domestic bank in domestic currency (“your money in our bank”)"
+                ]
+              ]
+            },
+            {
+              "caption": "Currency Depreciation vs Appreciation (Market Forces)",
+              "headers": [
+                "Term",
+                "Meaning",
+                "Trade Impact"
+              ],
+              "rows": [
+                [
+                  "Depreciation",
+                  "Domestic currency value falls (supply/demand)",
+                  "Exporters benefit (exports get cheaper)"
+                ],
+                [
+                  "Appreciation",
+                  "Domestic currency value rises (higher demand)",
+                  "Imports get cheaper; exporters face headwinds"
+                ]
+              ]
+            }
           ]
         },
         {
@@ -3748,11 +4028,35 @@
         {
           "p": 107,
           "lines": [
-            "Three Stages of Money Laundering",
-            "Financial Action Task Force (FATF) updates, countries are categorized into high-risk lists due to strategic deficiencies in anti-money laundering and counter-terrorist financing controls.",
-            "The FATF maintains distinct classifications for high-risk and monitored jurisdictions:",
-            "• Blacklisted (Call for Action): Includes North Korea, Iran, and Myanmar, which are subject to severe countermeasures.",
-            "• Grey-Listed (Increased Monitoring): Numerous jurisdictions actively work with the FATF to resolve strategic deficiencies; the complete and up-to-date roster of monitored countries can be verified directly via Extradition Solicitors."
+            "• FATF High-Risk & Monitored Jurisdictions (AML/CFT compliance):",
+            "• Blacklisted (Call for Action): North Korea, Iran & Myanmar — subject to severe countermeasures.",
+            "• Grey-Listed (Increased Monitoring): Countries working actively with FATF on strategic deficiencies (current roster published on fatf-gafi.org)."
+          ],
+          "tables": [
+            {
+              "caption": "Three Stages of Money Laundering",
+              "headers": [
+                "Stage",
+                "What Happens"
+              ],
+              "rows": [
+                [
+                  "1. Placement",
+                  "Introduces illegal cash/proceeds into the formal financial system"
+                ],
+                [
+                  "2. Layering",
+                  "Moves money through complex transactions to conceal origin & separate from source"
+                ],
+                [
+                  "3. Integration",
+                  "Re-enters the economy appearing completely legitimate"
+                ]
+              ]
+            }
+          ],
+          "diagrams": [
+            "pg_e107_laundering"
           ]
         }
       ],
@@ -3856,61 +4160,86 @@
         {
           "p": 109,
           "lines": [
-            "1",
-            "POVERTY",
-            "Lecture - 10"
-          ]
+            "POVERTY — Lecture 10"
+          ],
+          "tables": []
         },
         {
           "p": 110,
           "lines": [
-            "2",
-            "1. Absolute Poverty",
-            "A condition where individuals lack basic necessities like food, clean water, shelter, clothing, healthcare, and education.",
-            "2. Relative Poverty",
-            "A condition where individuals have significantly lower income or resources compared to the average income level of their society.",
-            "3. Subjective Poverty",
-            "A condition based on personal perceptions of economic well-being. Individuals feel poor, despite their income level, influenced by societal comparisons, personal expectations, and psychological factors.",
-            "Poverty is a state or condition in which an individual lacks the financial resources and essentials for a basic standard of living.",
-            "It is not just about money; it can have diverse environmental, legal, social, economic, and political causes and effects.",
-            "Types of Poverty",
-            "In India, poverty is measured by checking a person's income or consumption level. If their income or consumption is less than a set minimum amount, they are considered",
-            "Below the Poverty Line (BPL).",
-            "Poverty estimation in India is carried out by NITI Aayog’s task force through the calculation of the poverty line based on data captured by the National Sample Survey",
-            "Office (NSSO) under the Ministry of Statistics and Programme Implementation",
-            "(MoSPI).",
+            "FUNDAMENTALS OF POVERTY",
+            "• Poverty: Condition where an individual lacks financial resources and essentials for a basic standard of living (involves social, environmental, legal, economic & political factors).",
             "POVERTY ESTIMATION IN INDIA",
-            "FUNDAMENTALS OF POVERTY"
+            "• Below the Poverty Line (BPL): Income/consumption below a defined minimum threshold.",
+            "• Estimation Agency: NITI Aayog’s task force using consumption data collected by NSSO under MoSPI."
+          ],
+          "tables": [
+            {
+              "caption": "Three Types of Poverty",
+              "headers": [
+                "Type",
+                "Definition"
+              ],
+              "rows": [
+                [
+                  "1. Absolute Poverty",
+                  "Lacks basic necessities: food, clean water, shelter, clothing, healthcare & education"
+                ],
+                [
+                  "2. Relative Poverty",
+                  "Significantly lower income/resources compared to society’s average income level"
+                ],
+                [
+                  "3. Subjective Poverty",
+                  "Based on personal perception of well-being, social comparison & expectations"
+                ]
+              ]
+            }
           ]
         },
         {
           "p": 111,
           "lines": [
-            "3",
-            "Dadabhai Naoroji through his book, \"Poverty and Unbritish",
-            "Rule in India\" made the earliest estimation of poverty line (₹16 to ₹35 per capita per year).",
-            "He was the first person to give estimation of National Income of India.",
-            "He used the concept of a \"Prisoner's Menu\" (cost of living in jail-basic flour, rice, dal) to calculate subsistence costs.",
-            "NATIONAL PLANNING COMMITTEE (1938)",
-            "It was set up by Subash Chandra Bose under the chairmanship of JL Nehru.",
-            "The National Planning Committee (NPC) of 1938 estimated the poverty line at ₹15 to ₹20 per capita per month.",
-            "This estimate was based on a minimum standard of living which implicitly included nutritional requirements.",
-            "PRE-INDEPENDENCE ESTIMATION",
-            "THE BOMBAY PLAN (1944)",
-            "It was a set of proposals by influential business leaders in Bombay for the development of India.",
-            "Poverty line was suggested as: ₹75 per capita per year.",
-            "POST-INDEPENDENCE ESTIMATION",
-            "VM Dandekar and N Rath (1971)",
-            "It was the first systematic assessment of poverty in India, based on National Sample",
-            "Survey Office (NSSO) data.",
-            "It was an Expenditure based Poverty line estimation.",
-            "It is adequate to provide 2250 calories per day in rural and urban areas.",
-            "Alagh Committee (1979)",
-            "The Planning Committee constituted Alagh Committee under the chairmanship of YK",
-            "Alagh.",
-            "He constructed a poverty line for rural and urban areas on the basis of nutritional requirements and related consumption expenditure.",
-            "1. Rural: 2400 calories → Rs 49.09 per month",
-            "2. Urban: 2100 calories → Rs 56.64 per month"
+            "PRE-INDEPENDENCE POVERTY ESTIMATION",
+            "• Dadabhai Naoroji (“Poverty and Un-British Rule in India”): First National Income & poverty line estimate using the “Prisoner’s Menu” (basic flour, rice, dal cost in jail).",
+            "POST-INDEPENDENCE POVERTY ESTIMATION"
+          ],
+          "tables": [
+            {
+              "caption": "Pre- & Post-Independence Poverty Committees",
+              "headers": [
+                "Committee / Estimator",
+                "Year",
+                "Basis / Poverty Line Threshold"
+              ],
+              "rows": [
+                [
+                  "Dadabhai Naoroji",
+                  "Pre-1947",
+                  "₹16–₹35 per capita/year (“Prisoner’s Menu”)"
+                ],
+                [
+                  "National Planning Committee (Bose → Nehru chair)",
+                  "1938",
+                  "₹15–₹20 per capita/month (minimum living standard)"
+                ],
+                [
+                  "Bombay Plan (business leaders)",
+                  "1944",
+                  "₹75 per capita/year"
+                ],
+                [
+                  "V. M. Dandekar & N. Rath",
+                  "1971",
+                  "1st systematic NSSO expenditure study · 2,250 kcal/day (rural & urban)"
+                ],
+                [
+                  "Y. K. Alagh Committee",
+                  "1979",
+                  "Rural: 2,400 kcal (₹49.09/mo) · Urban: 2,100 kcal (₹56.64/mo)"
+                ]
+              ]
+            }
           ]
         },
         {
@@ -4005,33 +4334,98 @@
         {
           "p": 114,
           "lines": [
-            "6",
             "MULTIDIMENSIONAL POVERTY INDEX (MPI)",
-            "The MPI concept was introduced in 2010 by United Nations Development Programme",
-            "(UNDP) and Oxford Poverty and Human Development Initiative (OPHI).",
-            "It uses 10 Health indicators over 3 key dimensions, Education, Health and Standard of living to determine the incidence and intensity of poverty experienced by a population.",
-            "Structure of the Global Multidimensional Poverty Index",
-            "NITI AAYOG launched a report in November 2021 → National Multidimensional",
-            "Poverty Index (MPI), that measures poverty in India using 12 indicators.",
-            "Based on the National Family Health Survey (NFHS) data.",
-            "In recent scenario:",
-            "Multidimensional poverty in India has declined since 2005-2006 as measured by National MPI.",
-            "According to the NITI Aayog, 24.82 crore people have escaped multidimensional poverty in India in the last 9 years.",
-            "Uttar Pradesh: Largest number of people lifted out of poverty since 2005-2006.",
-            "Highest MPI (Most Poverty): Bihar.",
-            "Lowest MPI (Least Poverty): Kerala.",
-            "Publisher: NITI Aayog.",
-            "Structure: 4 Pillars.",
-            "EXPORT PREPAREDNESS INDEX (EPI)"
+            "• Introduced in 2010 by UNDP and Oxford Poverty & Human Development Initiative (OPHI).",
+            "• Global MPI uses 10 weighted indicators across 3 equally-weighted dimensions (⅓ each): Health, Education & Standard of Living — measures incidence (headcount) and intensity of poverty.",
+            "• National MPI (NITI Aayog, launched Nov 2021): Uses 12 indicators (adds Maternal Health & Bank Account) based on NFHS data."
+          ],
+          "tables": [
+            {
+              "caption": "Structure of Global MPI (3 Dimensions · 10 Indicators)",
+              "headers": [
+                "Dimension (Weight)",
+                "Indicators"
+              ],
+              "rows": [
+                [
+                  "Health (⅓)",
+                  "Nutrition · Child mortality"
+                ],
+                [
+                  "Education (⅓)",
+                  "Years of schooling · School attendance"
+                ],
+                [
+                  "Standard of Living (⅓)",
+                  "Cooking fuel · Sanitation · Drinking water · Electricity · Housing · Assets"
+                ]
+              ]
+            },
+            {
+              "caption": "India’s National MPI Highlights (NITI Aayog)",
+              "headers": [
+                "Metric",
+                "Finding"
+              ],
+              "rows": [
+                [
+                  "People Escaped Poverty",
+                  "24.82 crore lifted out over 9 years (since 2005–06 trend)"
+                ],
+                [
+                  "Largest Reduction (State)",
+                  "Uttar Pradesh"
+                ],
+                [
+                  "Highest / Lowest MPI",
+                  "Highest poverty: Bihar · Lowest poverty: Kerala"
+                ]
+              ]
+            }
           ]
         },
         {
           "p": 115,
           "lines": [
-            "7",
+            "EXPORT PREPAREDNESS INDEX (EPI) — NITI AAYOG",
+            "• Publisher: NITI Aayog · Structure: 4 Pillars totalling 100% weight across 10 sub-indicators.",
             "MULTIDIMENSIONAL VULNERABILITY INDEX (MVI)",
-            "Publisher: UNGA (United Nations General Assembly).",
-            "Focus: Measures structural vulnerability and lack of structural resilience across three dimensions: Economic, Environmental, and Social."
+            "• Publisher: UNGA (United Nations General Assembly) · Measures structural vulnerability and lack of structural resilience across 3 dimensions: Economic, Environmental & Social."
+          ],
+          "tables": [
+            {
+              "caption": "Export Preparedness Index (EPI) — 4 Pillars & Weights",
+              "headers": [
+                "Pillar",
+                "Weight",
+                "Sub-Indicators"
+              ],
+              "rows": [
+                [
+                  "Policy",
+                  "20%",
+                  "Export promotion policy (10%) · Institutional framework (10%)"
+                ],
+                [
+                  "Business Ecosystem",
+                  "40%",
+                  "Business environment (15%) · Infrastructure (10%) · Transport connectivity (15%)"
+                ],
+                [
+                  "Export Ecosystem",
+                  "20%",
+                  "Export infrastructure (5%) · Trade support (10%) · R&D infrastructure (5%)"
+                ],
+                [
+                  "Export Performance",
+                  "20%",
+                  "Growth & orientation (10%) · Export diversification (10%)"
+                ]
+              ]
+            }
+          ],
+          "diagrams": [
+            "pg_e115_epi_mvi"
           ]
         },
         {
@@ -4075,25 +4469,59 @@
         {
           "p": 118,
           "lines": [
-            "10",
-            "AUTONOMOUS EXPENDITURE",
-            "It is the spending that occurs regardless of the level of income in an economy.",
-            "It is independent of income.",
-            "Multiplier =",
-            "SPECIAL ECONOMIC ZONES (SEZ)",
-            "To promote exports, attract investment, generate employment, and earn foreign exchange.",
-            "Policy Announced: 2000.",
-            "SEZ Act Enacted: 2005.",
-            "Asia’s first Export Processing Zone (EPZ) was set up in Kandla, Gujarat in 1965.",
-            "Challenges:",
-            "MAT (Minimum Alternate Tax): Imposed on SEZ developers and units, reducing their attractiveness.",
-            "Sunset Clause: Tax holidays (Section 10AA of Income Tax Act) are only available for units that started operations before April 1, 2020. Units set up after this date do not get these direct tax benefits."
+            "AUTONOMOUS EXPENDITURE & MULTIPLIER",
+            "• Autonomous Expenditure: Spending occurring independently of the level of income in an economy.",
+            "SPECIAL ECONOMIC ZONES (SEZs)",
+            "• Objectives: Increase exports, attract investment, generate employment, earn forex & develop infrastructure."
+          ],
+          "tables": [
+            {
+              "caption": "Consumption Function, Savings & Multiplier Formulas",
+              "headers": [
+                "Formula",
+                "Meaning of Symbols"
+              ],
+              "rows": [
+                [
+                  "C = A + cY",
+                  "C = Total consumption · A = Autonomous (income-independent) · c = MPC · Y = Income"
+                ],
+                [
+                  "MPS = 1 − c",
+                  "Marginal Propensity to Save (= 1 − MPC)"
+                ],
+                [
+                  "Multiplier (k) = 1 ÷ (1 − c) = 1 ÷ MPS",
+                  "Higher MPC raises the spending multiplier"
+                ]
+              ]
+            },
+            {
+              "caption": "SEZ Key Milestones & Challenges",
+              "headers": [
+                "Aspect",
+                "Detail"
+              ],
+              "rows": [
+                [
+                  "Asia’s 1st EPZ",
+                  "Kandla, Gujarat (1965)"
+                ],
+                [
+                  "SEZ Policy / Act",
+                  "Policy announced: 2000 · SEZ Act enacted: 2005"
+                ],
+                [
+                  "MAT & Sunset Clause",
+                  "MAT applies to SEZ units; Sec. 10AA tax holiday sunset for units starting after 1 Apr 2020"
+                ]
+              ]
+            }
           ]
         },
         {
           "p": 119,
           "lines": [
-            "11",
             "NATIONAL INFRASTRUCTURE PIPELINE (NIP)",
             "A government initiative to provide world-class infrastructure and improve the quality of life.",
             "Duration: 2020-2025 (5-year plan).",
@@ -4103,17 +4531,15 @@
         {
           "p": 120,
           "lines": [
-            "12",
-            "Inequality Measurement: Lorenz Curve",
-            "A graphical representation of income inequality or wealth distribution.",
-            "Line of Equality: A 45° diagonal line representing perfect equality (where everyone has the same income).",
-            "The Lorenz curve lies below the line of equality. The farther the curve is from the diagonal line, the higher the inequality.",
-            "Gini Coefficient:",
-            "Derived from the Lorenz Curve to give a numerical value to inequality.",
-            "Formula: (Area between line of equality and Lorenz curve / Total area under line of equality).",
-            "Range: 0 (Perfect Equality) to 1 (Perfect Inequality).",
-            "A",
-            "A + B"
+            "INEQUALITY MEASUREMENT — LORENZ CURVE & GINI COEFFICIENT",
+            "• Lorenz Curve: Graphical plot of cumulative % of population vs cumulative % of income/wealth earned.",
+            "• Line of Perfect Equality: 45° diagonal line where everyone earns the exact same income.",
+            "• Distance Rule: The Lorenz Curve lies below the 45° line — farther from the diagonal = higher inequality.",
+            "• Gini Coefficient Formula: Gini = A ÷ (A + B) [Area between 45° line & Lorenz curve ÷ Total area under 45° line]. Range: 0 (Perfect Equality) to 1 (Perfect Inequality)."
+          ],
+          "tables": [],
+          "diagrams": [
+            "pg_e120_lorenz"
           ]
         }
       ],
@@ -4419,37 +4845,60 @@
         {
           "p": 131,
           "lines": [
-            "Important Macroeconomic Reforms",
-            "• Rupee Devaluation (1991) in two stages: 9% (July 1) + 11% (July 2)",
-            "• Fiscal Deficit (1990-91): ~10% of GDP",
-            "• Anti-Dumping Duty: Protects domestic industries",
-            "• HDFC Bank - First private sector bank after liberalisation",
-            "• Washington Consensus: John Williamson (1989) - set of economic principles (IMF & WB)",
-            "• Outcomes Increase in FDI inflows (major benefit of FDI for developing countries like India - Access to technology and employment).",
-            "Growth of private sector:",
-            "1. Rise in competition and efficiency.",
-            "2. India moved from Import Substitution Industrialization",
-            "(ISI) to Export-Oriented Industrialization (EOI).",
-            "3. Global economic integration.",
-            "4. Flow of capital, technology, and services.",
-            "5. Emergence of BPO (Business Process Outsourcing) sector.",
-            "6. India adopted Managed floating exchange rate.",
-            "Key Measures",
-            "1. End of License Raj (except few industries)",
-            "2. Disinvestment in PSUs",
-            "3. FDI liberalisation (automatic route)",
-            "4. Reduction in public sector monopoly",
-            "5. Greater role of market forces",
-            "Structural Changes in Economy",
-            "• India's service sector became the primary driver of GDP, with its share rising from around 39% in 1991-92 to over 55-60% in recent years.",
-            "• Share of agriculture in India's GDP has experienced a steady, long-term decline, dropping from nearly",
-            "30% in 1990-91 to around 15-18% in recent years.",
-            "• Manufacturing sector share in GDP has largely stagnated.",
-            "Joint Sector",
-            "• Joint Sector refers to a form of partnership between the public sector (government) and the private sector.",
-            "• Dutta Committee (1973) recommended the establishment of Joint Venture Sector in Indian Industry.",
-            "Liberalized Exchange Rate Management System",
-            "(LERMS) was a transitional dual exchange rate mechanism introduced in India in March 1992 (and unified in March 1993) to move the Indian Rupee from a fixed regime to a market- determined exchange rate."
+            "• LERMS (Liberalised Exchange Rate Management System): Transitional dual exchange rate system (March 1992; unified March 1993) moving the Rupee to a market-determined managed float.",
+            "• Joint Sector: Public–private partnership — recommended by the Dutta Committee (1973)."
+          ],
+          "tables": [
+            {
+              "caption": "1991 LPG Reforms — Key Measures & Macro Milestones",
+              "headers": [
+                "Category",
+                "Key Details"
+              ],
+              "rows": [
+                [
+                  "5 Key Measures",
+                  "1. End of License Raj · 2. PSU Disinvestment · 3. FDI liberalisation (automatic route) · 4. Cut public monopoly · 5. Greater market role"
+                ],
+                [
+                  "Macro Crisis (1990–91)",
+                  "Fiscal Deficit ~10% of GDP · 2-stage Rupee Devaluation: 9% (1 Jul 1991) + 11% (2 Jul 1991)"
+                ],
+                [
+                  "Institutions & Policy",
+                  "HDFC Bank = 1st private bank post-liberalisation · Anti-Dumping Duty protects domestic industry · Washington Consensus (1989)"
+                ],
+                [
+                  "Outcomes (6 Shifts)",
+                  "Competition ↑ · ISI → EOI (export-oriented) · Global integration · Capital/tech flows · BPO boom · Managed floating rate"
+                ]
+              ]
+            },
+            {
+              "caption": "Structural Changes in India’s GDP Share (Post-1991)",
+              "headers": [
+                "Sector",
+                "1990–91 / 1991–92",
+                "Recent Trend"
+              ],
+              "rows": [
+                [
+                  "Services Sector",
+                  "~39%",
+                  "55–60%+ (primary GDP driver)"
+                ],
+                [
+                  "Agriculture",
+                  "~30%",
+                  "15–18% (steady long-term decline)"
+                ],
+                [
+                  "Manufacturing",
+                  "—",
+                  "Largely stagnated share in GDP"
+                ]
+              ]
+            }
           ]
         }
       ],
@@ -4683,34 +5132,63 @@
         {
           "p": 138,
           "lines": [
-            "Establishment of Various Institutes:",
-            "• Unit Trust of India (UTI): 1963 (by an Act of Parliament), Established on 1st February 1964",
-            "• Industrial Development Bank of India (IDBI): 1st July 1964",
-            "• Commission for Agricultural Costs & Prices (CACP): 1st January 1965",
-            "• Food Corporation of India (FCI): 14th January 1965",
-            "• Duration: 1969-1974",
-            "• Presented by: PM Indira Gandhi",
-            "• Based on: Gadgil Formula / Rudra-Allen Model",
-            "• Target Growth Rate: 5.6%",
-            "• Achieved: 3.3% (Failure)",
-            "• Key Focus: Growth with stability and the move toward self-reliance.",
-            "Main Objectives:",
-            "• Family Planning Programme was introduced.",
-            "• 14 major banks were nationalised (1969).",
-            "• The Monopolies and Restrictive Trade Practices (MRTP) Act, 1969, was implemented.",
-            "• First Underground Nuclear Test conducted \"Smiling Buddha\" (1974). PM: Indira Gandhi, President: V. V. Giri",
-            "• Drought Prone Area Programme (1973-1974).",
-            "Fourth Five-Year Plan",
-            "Plan Holiday",
-            "• A pause in the Five-Year Plans: From 1966–1969, due to economic stress caused by war, severe drought, and other factors.",
-            "• India focused on the \"New Agricultural Strategy\" or \"Green Revolution,\" which involved the widespread distribution and adoption of HYV (High-Yielding Variety) seeds.",
-            "💡",
-            "1971: Bangladesh Liberation War",
-            "• The Green Revolution was carried out in 2 phases:",
-            "• First Phase (Mid-1960s to 1970s)",
-            "• Second Phase (Mid-1970s)",
-            "• India was the first country in the world to officially launch a National Family Planning Programme in the year 1952.",
-            "• To make this programme institutional and effective, a separate Department of Family Planning was established under the Ministry of Health in the year 1966."
+            "PLAN HOLIDAY (1966–1969)",
+            "• Pause in Five-Year Plans due to war stress, severe drought & resource crunch (three Annual Plans).",
+            "• New Agricultural Strategy / Green Revolution: HYV seeds rolled out in 2 phases — Phase I (mid-1960s to 1970s) & Phase II (mid-1970s).",
+            "• 1971: Bangladesh Liberation War.",
+            "• National Family Planning Programme: India was 1st country to launch it (1952); separate Dept. of Family Planning under Min. of Health created in 1966."
+          ],
+          "tables": [
+            {
+              "caption": "Key Institutes Established (1963–1965)",
+              "headers": [
+                "Institute",
+                "Date / Act"
+              ],
+              "rows": [
+                [
+                  "Unit Trust of India (UTI)",
+                  "Act: 1963 · Established: 1 Feb 1964"
+                ],
+                [
+                  "Industrial Development Bank of India (IDBI)",
+                  "1 Jul 1964"
+                ],
+                [
+                  "Commission for Agricultural Costs & Prices (CACP)",
+                  "1 Jan 1965"
+                ],
+                [
+                  "Food Corporation of India (FCI)",
+                  "14 Jan 1965"
+                ]
+              ]
+            },
+            {
+              "caption": "Fourth Five-Year Plan (1969–1974)",
+              "headers": [
+                "Parameter",
+                "Details"
+              ],
+              "rows": [
+                [
+                  "PM & Model",
+                  "PM Indira Gandhi · Gadgil Formula / Rudra–Allen Model"
+                ],
+                [
+                  "Target vs Achieved",
+                  "Target: 5.6% · Achieved: 3.3% (Failure)"
+                ],
+                [
+                  "Core Focus",
+                  "Growth with stability & move toward self-reliance"
+                ],
+                [
+                  "Major Events",
+                  "14 banks nationalised (1969) · MRTP Act (1969) · DPAP (1973–74) · “Smiling Buddha” nuclear test (1974; Pres. V. V. Giri)"
+                ]
+              ]
+            }
           ]
         },
         {
@@ -4905,50 +5383,78 @@
         {
           "p": 145,
           "lines": [
-            "Human Development Index (HDI)",
-            "• Created in 1990 by Mahbub ul Haq (Pakistani economist) and Amartya Sen (Indian economist).",
-            "• Gave the Capability Approach.",
-            "• According to the latest Human Development Report (HDR) 2025 (based on 2023 data) by the United Nations Development Programme (UNDP), India ranks 130th out of 193 countries and falls under the Medium Human Development category.",
-            "• India's HDI value is 0.685.",
-            "• Top and Bottom Countries: Iceland (HDI: 0.972) is in first place, while South Sudan (HDI: 0.388) is in 193rd (last) place.",
-            "• There are mainly four popular approaches to understanding and measuring human development:",
-            "Income approach, Welfare approach, Basic needs approach (originally proposed by the International",
-            "Labour Organization [ILO]), and Capability approach.",
-            "• Poverty Head Count Ratio (HCR) is the percentage of people living below the poverty line in the total population of a country or region. It is also known as the Poverty Ratio or Incidence of Poverty.",
-            "• Formula:",
-            "Poverty Head Count Ratio (HCR) = Population Below poverty line",
-            "Total Population",
-            "x 100"
+            "• Poverty Head Count Ratio (HCR): % of population below the poverty line = (Population Below Poverty Line ÷ Total Population) × 100.",
+            "• Human Development Index (HDI): Created in 1990 by Mahbub ul Haq (Pakistan) & Amartya Sen (India — Capability Approach).",
+            "• HDR 2025 (2023 data, UNDP): India ranked 130th / 193 (HDI 0.685, Medium Human Development). Top: Iceland (0.972) · Bottom: South Sudan (0.388, 193rd)."
+          ],
+          "tables": [
+            {
+              "caption": "Four Approaches to Human Development",
+              "headers": [
+                "Approach",
+                "Core Focus"
+              ],
+              "rows": [
+                [
+                  "Income Approach",
+                  "Higher income = higher freedom & development"
+                ],
+                [
+                  "Welfare Approach",
+                  "Government spending on health, education & social safety"
+                ],
+                [
+                  "Basic Needs Approach",
+                  "Proposed by ILO — essential minimum goods & services"
+                ],
+                [
+                  "Capability Approach",
+                  "Amartya Sen — expanding people’s choices & capabilities"
+                ]
+              ]
+            }
+          ],
+          "diagrams": [
+            "pg_e145_hdi"
           ]
         },
         {
           "p": 146,
           "lines": [
-            "Financial Inclusion Index (FI Index)",
-            "• 2022 Findings",
-            "• India's Financial Inclusion Index has improved from 53.9 in 2021 to 56.4 in 2022.",
-            "• Initiatives for Financial Inclusion",
-            "• Pradhan Mantri Jan Dhan Yojana",
-            "• Digital Identity (Aadhaar)",
-            "• National Centre for Financial Education (NCFE)",
-            "• Centre for Financial Literacy (CFL) Project",
-            "• What is Financial Inclusion?",
-            "• Ensuring access to essential financial products and services for vulnerable and disadvantaged groups by institutional bodies in a transparent manner and at an affordable cost.",
-            "• In India, this concept was first introduced in 2005 by the Reserve Bank of India (RBI).",
-            "• The World Bank considers financial inclusion a key means to reduce extreme poverty and promote shared prosperity.",
-            "• Scale: Between 0 and 100",
-            "• 0 (Zero): Complete Financial Exclusion.",
-            "• 100 (Hundred): Full Financial Inclusion.",
-            "Measurement of Inequality: Lorenz Curve",
-            "• A graphical representation of income inequality or distribution of wealth.",
-            "• Line of Equality: A 45 diagonal line representing perfect equality (where everyone has the exact same income).",
-            "• The Lorenz curve lies below the line of equality. The further this curve is from the diagonal line, the greater the inequality.",
-            "• Range (0–1):",
-            "• 0 (Perfect Equality): This means everyone has the exact same income.",
-            "• 1 (Perfect Inequality): This means only one person hold the entire income of the country.",
-            "• Gini Coefficient:",
-            "• It is derived from the Lorenz curve to give inequality a numerical value.",
-            "0"
+            "• Financial Inclusion (RBI, introduced in India 2005): Affordable, transparent access to essential financial services for vulnerable groups. Key initiatives: PMJDY, Aadhaar, NCFE, CFL Project.",
+            "• Scale (0–100): 0 = Complete Financial Exclusion · 100 = Full Financial Inclusion (no base year).",
+            "• RBI FI-Index Scores: Mar 2021: 53.9 → Mar 2022: 56.4 → Mar 2025: 67.0 → Mar 2026: 70.0.",
+            "• Lorenz Curve & Gini Coefficient: 45° line = Perfect Equality; Gini range 0 (equality) to 1 (inequality). Formula: Gini = A ÷ (A + B)."
+          ],
+          "tables": [
+            {
+              "caption": "RBI Financial Inclusion Index (FI-Index) — Framework",
+              "headers": [
+                "01 · Issuer / Release",
+                "02 · Sectors Included",
+                "03 · Parameters (Weights)"
+              ],
+              "rows": [
+                [
+                  "Reserve Bank of India (RBI)",
+                  "Banking & Investments",
+                  "Access — 35%"
+                ],
+                [
+                  "No “base year” · Scale 0–100",
+                  "Insurance sector",
+                  "Usage — 45%"
+                ],
+                [
+                  "Launched 2021 · Published every July",
+                  "Postal & Pension sector",
+                  "Quality — 20%"
+                ]
+              ]
+            }
+          ],
+          "diagrams": [
+            "pg_e120_lorenz"
           ]
         }
       ],
