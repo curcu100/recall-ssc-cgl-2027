@@ -1,7 +1,7 @@
-// Handcrafted, theme-aware SVG visual diagrams & schematic maps for Master Notes (v5.3.0 · 50 diagrams, 49/49 dedicated).
+// Handcrafted, theme-aware SVG visual diagrams & schematic maps for Master Notes (v5.4.0 · 59 diagrams, 49/49 dedicated + 9 Polity page visuals).
 // Adapts automatically to AMOLED Atlas Dark (#000000) and Warm Paper Atlas Light (#faf8f1).
 const STUDY_DIAGRAMS = {
-  // ===== POLITY (23 Diagrams) =====
+  // ===== POLITY (23 Chapter + 9 PDF Page Diagrams) =====
   polity_timeline_organs: {
     title: 'Making of the Constitution & Three Organs of Government',
     caption: 'Constitutional timeline (1946–1950) above the separation of powers across Legislature, Executive, and Judiciary.',
@@ -1755,7 +1755,7 @@ const STUDY_DIAGRAMS = {
       `).join('')}
 
       <rect x="24" y="262" width="632" height="46" rx="11" fill="var(--dg-card)" stroke="var(--dg-line-strong)"/>
-      <text x="40" y="281" class="dg-tiny-bold">High-Frequency Exam Trap (*Corrected vs PDF p.213):</text>
+      <text x="40" y="281" class="dg-tiny-bold">High-Frequency Exam Distinction (1909 vs 1919 vs 1935):</text>
       <text x="40" y="297" class="dg-micro">1909 = Separate electorate for Muslims (Minto)  ·  1919 = Extended to Sikhs, Christians, Anglo-Indians, Europeans  ·  1935 = Blueprint of Constitution.</text>
     </svg>`
   },
@@ -2189,6 +2189,303 @@ const STUDY_DIAGRAMS = {
 
       <rect x="24" y="268" width="632" height="34" rx="9" fill="var(--dg-card)" stroke="var(--dg-line-strong)"/>
       <text x="340" y="289" text-anchor="middle" class="dg-micro-dark">Parantaka I = “Maduraikonda” (corr. p.118!)  ·  Taxes: Vetti (forced labour) &amp; Kadamai (land revenue)  ·  Pala Univs: Odantapuri · Vikramashila · Somapura</text>
+    </svg>`
+  },
+
+  // ===== v5.4.0 POLITY IN-PAGE VISUAL DIAGRAMS (+9 → 59 total) =====
+
+  pg_p12_three_tier: {
+    title: 'Three-Tier Federal Government in India (PDF p.12)',
+    caption: 'Federalism with a unitary bias (borrowed from Canada): states and local bodies derive authority directly from the Constitution.',
+    svg: `<svg viewBox="0 0 680 182" class="dg-svg" role="img" aria-label="Three tier government structure in India">
+      <rect width="680" height="182" rx="16" fill="var(--dg-bg)"/>
+      <rect x="210" y="16" width="260" height="32" rx="16" fill="var(--dg-forest)"/>
+      <text x="340" y="37" text-anchor="middle" fill="#ffcf66" font-size="11" font-weight="800">THREE-TIER GOVERNMENT IN INDIA</text>
+      <path d="M340 48v18M124 66h432M124 66v16M340 66v16M556 66v16" stroke="var(--dg-line-strong)" stroke-width="2" fill="none"/>
+      <rect x="28" y="82" width="192" height="80" rx="12" fill="var(--dg-soft)" stroke="var(--dg-green)" stroke-width="1.4"/>
+      <text x="124" y="108" text-anchor="middle" class="dg-head-g">1. UNION / CENTRE</text>
+      <text x="124" y="128" text-anchor="middle" class="dg-tiny-bold">Parliament &amp; Union Exec.</text>
+      <text x="124" y="145" text-anchor="middle" class="dg-micro">Part V · Strong Centre (Canada)</text>
+      <rect x="244" y="82" width="192" height="80" rx="12" fill="var(--dg-cream)" stroke="var(--dg-gold)" stroke-width="1.4"/>
+      <text x="340" y="108" text-anchor="middle" class="dg-head-y">2. STATES (28)</text>
+      <text x="340" y="128" text-anchor="middle" class="dg-tiny-bold">State Legis. &amp; State Exec.</text>
+      <text x="340" y="145" text-anchor="middle" class="dg-micro">Part VI · Autonomous sphere</text>
+      <rect x="460" y="82" width="192" height="80" rx="12" fill="var(--dg-blue-soft)" stroke="var(--dg-blue)" stroke-width="1.4"/>
+      <text x="556" y="108" text-anchor="middle" class="dg-head-b">3. LOCAL BODIES</text>
+      <text x="556" y="128" text-anchor="middle" class="dg-tiny-bold">Panchayat &amp; Nagar Nigam</text>
+      <text x="556" y="145" text-anchor="middle" class="dg-micro">Parts IX &amp; IX-A (73rd / 74th)</text>
+    </svg>`
+  },
+
+  pg_p32_state_order: {
+    title: 'Chronological Order of State Formation (PDF p.32)',
+    caption: 'Trick: AAM GUNAH HAI MAIM TUSSI GAO AUR MOJ LO (1956–1987). Note: 1st November is Formation Day of 7 States (PB, HR, MP, CG, KA, KL, AP) & 2 UTs (Lakshadweep, Puducherry).',
+    svg: `<svg viewBox="0 0 680 302" class="dg-svg" role="img" aria-label="13 states chronological formation order mnemonic diagram">
+      <rect width="680" height="302" rx="16" fill="var(--dg-bg)"/>
+      <text x="340" y="25" text-anchor="middle" class="dg-kicker">TRICK: AAM GUNAH HAI MAIM TUSSI GAO AUR MOJ LO</text>
+      ${[
+        [20, 40, 102, '1 · Aa', 'Andhra Pr.', '1 Nov 1956', 'var(--dg-soft)', 'var(--dg-green)'],
+        [128, 40, 102, '2 · M', 'Maharashtra', '1 May 1960', 'var(--dg-cream)', 'var(--dg-gold)'],
+        [236, 40, 102, '3 · Gu', 'Gujarat', '1 May 1960', 'var(--dg-blue-soft)', 'var(--dg-blue)'],
+        [344, 40, 102, '4 · Na', 'Nagaland', '1963', 'var(--dg-pink)', 'var(--dg-bad)'],
+        [452, 40, 102, '5 · H', 'Haryana', '1966 (CHD UT)', 'var(--dg-soft)', 'var(--dg-green)'],
+        [560, 40, 100, '6 · Hai', 'Himachal Pr.', '1971', 'var(--dg-cream)', 'var(--dg-gold)'],
+        [20, 114, 86, '7 · Mai', 'Meghalaya', '21 Jan 1972', 'var(--dg-blue-soft)', 'var(--dg-blue)'],
+        [112, 114, 86, '8 · M', 'Manipur', '21 Jan 1972', 'var(--dg-soft)', 'var(--dg-green)'],
+        [204, 114, 86, '9 · Tu', 'Tripura', '21 Jan 1972', 'var(--dg-cream)', 'var(--dg-gold)'],
+        [296, 114, 86, '10 · SSi', 'Sikkim', '16 May 1975', 'var(--dg-pink)', 'var(--dg-bad)'],
+        [388, 114, 86, '11 · Gao', 'Goa (56th)', '30 May 1987', 'var(--dg-cream)', 'var(--dg-gold)'],
+        [480, 114, 88, '12 · Aur', 'Arunachal', '20 Feb 1987', 'var(--dg-blue-soft)', 'var(--dg-blue)'],
+        [574, 114, 86, '13 · Moj Lo', 'Mizoram', '20 Feb 1987', 'var(--dg-soft)', 'var(--dg-green)']
+      ].map(([x, y, w, cue, st, dt, bg, col]) => `
+        <rect x="${x}" y="${y}" width="${w}" height="62" rx="10" fill="${bg}" stroke="${col}" stroke-width="1.2"/>
+        <text x="${x + w / 2}" y="${y + 18}" text-anchor="middle" class="dg-micro-dark">${cue}</text>
+        <text x="${x + w / 2}" y="${y + 36}" text-anchor="middle" class="dg-tiny-bold">${st}</text>
+        <text x="${x + w / 2}" y="${y + 52}" text-anchor="middle" class="dg-micro">${dt}</text>
+      `).join('')}
+      <rect x="20" y="192" width="640" height="36" rx="10" fill="var(--dg-card)" stroke="var(--dg-line-strong)"/>
+      <text x="340" y="214" text-anchor="middle" class="dg-micro-dark">2000 Trio: Chhattisgarh (1 Nov) · Uttarakhand (9 Nov) · Jharkhand (15 Nov)   |   2014: Telangana (2 Jun 2014)</text>
+      <rect x="20" y="240" width="640" height="46" rx="11" fill="var(--dg-forest)"/>
+      <text x="340" y="260" text-anchor="middle" fill="#ffcf66" font-size="10.5" font-weight="800">1st NOVEMBER — FORMATION DAY OF 7 STATES &amp; 2 UTs</text>
+      <text x="340" y="276" text-anchor="middle" fill="#fffceb" font-size="9.5">1956: AP · KA · KL · MP · Lakshadweep   ·   1966: Haryana · Punjab   ·   2000: Chhattisgarh   ·   1954: Puducherry</text>
+    </svg>`
+  },
+
+  pg_p60_art26: {
+    title: 'Article 26 — Four Rights of Religious Denominations (PDF p.60)',
+    caption: 'Every religious denomination (or section thereof) holds four collective rights under Article 26, subject to public order, morality, and health.',
+    svg: `<svg viewBox="0 0 680 184" class="dg-svg" role="img" aria-label="Article 26 four clauses diagram">
+      <rect width="680" height="184" rx="16" fill="var(--dg-bg)"/>
+      <rect x="176" y="16" width="328" height="32" rx="16" fill="var(--dg-forest)"/>
+      <text x="340" y="37" text-anchor="middle" fill="#ffcf66" font-size="10.5" font-weight="800">ARTICLE 26 · MANAGE RELIGIOUS AFFAIRS</text>
+      <path d="M340 48v16M98 64h484M98 64v14M259 64v14M421 64v14M582 64v14" stroke="var(--dg-line-strong)" stroke-width="2" fill="none"/>
+      ${[
+        [24, '(a)', 'Establish &amp; maintain\nreligious &amp; charitable\ninstitutions', 'var(--dg-soft)', 'var(--dg-green)'],
+        [185, '(b)', 'Manage its own\naffairs in matters\nof religion (ERP)', 'var(--dg-cream)', 'var(--dg-gold)'],
+        [346, '(c)', 'Own &amp; acquire\nmovable and\nimmovable property', 'var(--dg-blue-soft)', 'var(--dg-blue)'],
+        [507, '(d)', 'Administer such\nproperty in accord\nwith law', 'var(--dg-pink)', 'var(--dg-bad)']
+      ].map(([x, code, txt, bg, col]) => `
+        <rect x="${x}" y="78" width="149" height="86" rx="12" fill="${bg}" stroke="${col}" stroke-width="1.3"/>
+        <text x="${x + 74}" y="100" text-anchor="middle" class="dg-label-bold">${code}</text>
+        ${txt.split('\n').map((ln, k) => `<text x="${x + 74}" y="${120 + k * 15}" text-anchor="middle" class="dg-micro">${ln}</text>`).join('')}
+      `).join('')}
+    </svg>`
+  },
+
+  pg_p163_pri_3tier: {
+    title: 'Three-Tier Panchayati Raj System (PDF p.163)',
+    caption: 'Balwant Rai Mehta 3-tier structure implemented by the 73rd Amendment Act (1992): Gram Panchayat → Panchayat Samiti → Zila Parishad.',
+    svg: `<svg viewBox="0 0 680 236" class="dg-svg" role="img" aria-label="Three tier Panchayati Raj flowchart">
+      <rect width="680" height="236" rx="16" fill="var(--dg-bg)"/>
+      <rect x="240" y="16" width="200" height="32" rx="16" fill="var(--dg-forest)"/>
+      <text x="340" y="37" text-anchor="middle" fill="#ffcf66" font-size="11" font-weight="800">3-TIER PANCHAYATI RAJ</text>
+      <path d="M340 48v16M134 64h412M134 64v16M340 64v16M546 64v16" stroke="var(--dg-line-strong)" stroke-width="2" fill="none"/>
+
+      <rect x="28" y="80" width="212" height="46" rx="11" fill="var(--dg-soft)" stroke="var(--dg-green)" stroke-width="1.4"/>
+      <text x="134" y="99" text-anchor="middle" class="dg-micro-dark">VILLAGE LEVEL</text>
+      <text x="134" y="116" text-anchor="middle" class="dg-tiny-bold">Gram Panchayat</text>
+
+      <rect x="256" y="80" width="168" height="46" rx="11" fill="var(--dg-cream)" stroke="var(--dg-gold)" stroke-width="1.4"/>
+      <text x="340" y="99" text-anchor="middle" class="dg-micro-dark">BLOCK (INTERMEDIATE)</text>
+      <text x="340" y="116" text-anchor="middle" class="dg-tiny-bold">Panchayat Samiti</text>
+
+      <rect x="440" y="80" width="212" height="46" rx="11" fill="var(--dg-blue-soft)" stroke="var(--dg-blue)" stroke-width="1.4"/>
+      <text x="546" y="99" text-anchor="middle" class="dg-micro-dark">DISTRICT LEVEL</text>
+      <text x="546" y="116" text-anchor="middle" class="dg-tiny-bold">Zila Parishad</text>
+
+      <path d="M134 126v18M68 144h184M68 144v14M160 144v14M252 144v14" stroke="var(--dg-green)" stroke-width="1.8" fill="none"/>
+      <rect x="24" y="158" width="88" height="40" rx="8" fill="var(--dg-card)" stroke="var(--dg-green)"/>
+      <text x="68" y="182" text-anchor="middle" class="dg-micro-dark">Gram Sabha</text>
+      <rect x="116" y="158" width="88" height="40" rx="8" fill="var(--dg-card)" stroke="var(--dg-green)"/>
+      <text x="160" y="176" text-anchor="middle" class="dg-micro-dark">Gram</text>
+      <text x="160" y="189" text-anchor="middle" class="dg-micro-dark">Panchayat</text>
+      <rect x="208" y="158" width="88" height="40" rx="8" fill="var(--dg-card)" stroke="var(--dg-green)"/>
+      <text x="252" y="176" text-anchor="middle" class="dg-micro-dark">Nyaya</text>
+      <text x="252" y="189" text-anchor="middle" class="dg-micro-dark">Panchayat</text>
+
+      <rect x="316" y="158" width="336" height="40" rx="8" fill="var(--dg-card)" stroke="var(--dg-line-strong)"/>
+      <text x="484" y="175" text-anchor="middle" class="dg-micro-dark">Chairpersons: Village = per State law · Block &amp; District = Indirect</text>
+      <text x="484" y="189" text-anchor="middle" class="dg-micro">Art 243D: SC/ST prop. to pop. · ≥ ⅓rd Women reservation</text>
+      <text x="340" y="220" text-anchor="middle" class="dg-micro">Note: Intermediate tier optional in states with population ≤ 20 lakh (Art 243B).</text>
+    </svg>`
+  },
+
+  pg_p164_243e_example: {
+    title: 'Article 243E — Premature Dissolution Rule Example (PDF p.164)',
+    caption: 'A Panchayat serves a 5-year term; if dissolved early by the State Government, election is mandatory within 6 months ONLY when >6 months remain.',
+    svg: `<svg viewBox="0 0 680 212" class="dg-svg" role="img" aria-label="Article 243E Panchayat premature dissolution 6-month timeline example">
+      <rect width="680" height="212" rx="16" fill="var(--dg-bg)"/>
+      <line x1="60" y1="36" x2="620" y2="36" stroke="var(--dg-green)" stroke-width="3"/>
+      <circle cx="60" cy="36" r="7" fill="var(--dg-gold)"/>
+      <circle cx="620" cy="36" r="7" fill="var(--dg-gold)"/>
+      <text x="60" y="22" text-anchor="middle" class="dg-tiny-bold">1 Jan 2020</text>
+      <text x="620" y="22" text-anchor="middle" class="dg-tiny-bold">1 Jan 2025 (5-yr end)</text>
+
+      <!-- Case 1: <6 months -->
+      <path d="M90 36v38h36" stroke="var(--dg-bad)" stroke-width="1.8" fill="none"/>
+      <rect x="128" y="54" width="164" height="40" rx="9" fill="var(--dg-pink)" stroke="var(--dg-bad)"/>
+      <text x="210" y="71" text-anchor="middle" class="dg-micro-dark">Dissolved: 20 Nov 2024</text>
+      <text x="210" y="85" text-anchor="middle" class="dg-micro">&lt; 6 months left</text>
+      <path d="M292 74h28m-5-4 5 4-5 4" stroke="var(--dg-bad)" stroke-width="1.6" fill="none"/>
+      <rect x="322" y="54" width="320" height="40" rx="9" fill="var(--dg-card)" stroke="var(--dg-bad)"/>
+      <text x="482" y="78" text-anchor="middle" class="dg-tiny-bold">Mid-term election NOT mandatory</text>
+
+      <!-- Case 2: >6 months -->
+      <path d="M90 74v58h36" stroke="var(--dg-green)" stroke-width="1.8" fill="none"/>
+      <rect x="128" y="112" width="164" height="42" rx="9" fill="var(--dg-soft)" stroke="var(--dg-green)"/>
+      <text x="210" y="129" text-anchor="middle" class="dg-micro-dark">Dissolved: 1 Jan 2024</text>
+      <text x="210" y="144" text-anchor="middle" class="dg-micro">&gt; 6 months left</text>
+      <path d="M292 133h28m-5-4 5 4-5 4" stroke="var(--dg-green)" stroke-width="1.6" fill="none"/>
+      <rect x="322" y="112" width="320" height="42" rx="9" fill="var(--dg-card)" stroke="var(--dg-green)"/>
+      <text x="482" y="129" text-anchor="middle" class="dg-tiny-bold">Election within 6 months</text>
+      <text x="482" y="144" text-anchor="middle" class="dg-micro">Serves REMAINDER of term only (1 yr here)</text>
+
+      <rect x="128" y="168" width="514" height="28" rx="8" fill="var(--dg-cream)" stroke="var(--dg-gold)"/>
+      <text x="385" y="186" text-anchor="middle" class="dg-micro-dark">Power to dissolve Panchayat: State Government   ·   Min. age to contest (Art 243F): 21 years</text>
+    </svg>`
+  },
+
+  pg_p171_centre_state: {
+    title: 'Three Pillars of Centre–State Relations (PDF p.171)',
+    caption: 'Parts XI & XII split Centre–State relations across Legislative (245–255), Administrative (256–263), and Financial (268–293) spheres.',
+    svg: `<svg viewBox="0 0 680 182" class="dg-svg" role="img" aria-label="Three pillars of Centre-State relations">
+      <rect width="680" height="182" rx="16" fill="var(--dg-bg)"/>
+      <rect x="176" y="16" width="328" height="32" rx="16" fill="var(--dg-forest)"/>
+      <text x="340" y="37" text-anchor="middle" fill="#ffcf66" font-size="10.5" font-weight="800">CENTRE–STATE RELATIONS (CANADA MODEL)</text>
+      <path d="M340 48v16M125 64h430M125 64v14M340 64v14M555 64v14" stroke="var(--dg-line-strong)" stroke-width="2" fill="none"/>
+      <rect x="24" y="78" width="202" height="86" rx="12" fill="var(--dg-soft)" stroke="var(--dg-green)" stroke-width="1.4"/>
+      <text x="125" y="99" text-anchor="middle" class="dg-micro-dark">PART XI</text>
+      <text x="125" y="117" text-anchor="middle" class="dg-head-g">Legislative (245–255)</text>
+      <text x="125" y="136" text-anchor="middle" class="dg-micro">3 Lists · 7th Schedule</text>
+      <text x="125" y="150" text-anchor="middle" class="dg-micro">Art 246A(2): Parl. Inter-state GST</text>
+      <rect x="239" y="78" width="202" height="86" rx="12" fill="var(--dg-blue-soft)" stroke="var(--dg-blue)" stroke-width="1.4"/>
+      <text x="340" y="99" text-anchor="middle" class="dg-micro-dark">PART XI</text>
+      <text x="340" y="117" text-anchor="middle" class="dg-head-b">Admin. (256–263)</text>
+      <text x="340" y="136" text-anchor="middle" class="dg-micro">Centre directions · Coordination</text>
+      <text x="340" y="150" text-anchor="middle" class="dg-micro">Art 263: Inter-State Council</text>
+      <rect x="454" y="78" width="202" height="86" rx="12" fill="var(--dg-cream)" stroke="var(--dg-gold)" stroke-width="1.4"/>
+      <text x="555" y="99" text-anchor="middle" class="dg-micro-dark">PART XII</text>
+      <text x="555" y="117" text-anchor="middle" class="dg-head-y">Financial (268–293)</text>
+      <text x="555" y="136" text-anchor="middle" class="dg-micro">Taxes · Grants-in-aid</text>
+      <text x="555" y="150" text-anchor="middle" class="dg-micro">Art 280: Finance Commission</text>
+    </svg>`
+  },
+
+  pg_p178_zonal_map: {
+    title: 'All 5 Zonal Councils + North Eastern Council Map (PDF p.178)',
+    caption: 'Statutory bodies under States Reorganisation Act 1956 (+ NEC Act 1971). Chairman: Union Home Minister; Vice-Chairman: CMs by 1-year rotation.',
+    svg: `<svg viewBox="0 0 680 318" class="dg-svg" role="img" aria-label="Schematic India map of 5 Zonal Councils and North Eastern Council">
+      <rect width="680" height="318" rx="16" fill="var(--dg-bg)"/>
+      <text x="340" y="25" text-anchor="middle" class="dg-kicker">STATUTORY ZONAL COUNCILS (1956 ACT) + NEC (1971 ACT)</text>
+      <!-- Stylized India Outline -->
+      <path d="M295 44 L340 52 L364 98 L412 126 L448 112 L462 134 L424 152 L386 196 L354 274 Q332 292 316 274 L286 206 L246 160 L264 120 L278 72 Z" fill="var(--dg-card)" stroke="var(--dg-line-strong)" stroke-width="1.7"/>
+      <!-- Zone Dots -->
+      <circle cx="308" cy="86" r="10" fill="var(--dg-blue)"/>
+      <text x="308" y="90" text-anchor="middle" fill="#fff" font-size="9.5" font-weight="800">1</text>
+      <circle cx="328" cy="240" r="10" fill="var(--dg-green)"/>
+      <text x="328" y="244" text-anchor="middle" fill="#fff" font-size="9.5" font-weight="800">2</text>
+      <circle cx="344" cy="134" r="10" fill="var(--dg-gold)"/>
+      <text x="344" y="138" text-anchor="middle" fill="#1a1200" font-size="9.5" font-weight="800">3</text>
+      <circle cx="394" cy="154" r="10" fill="var(--dg-bad)"/>
+      <text x="394" y="158" text-anchor="middle" fill="#fff" font-size="9.5" font-weight="800">4</text>
+      <circle cx="272" cy="176" r="10" fill="#8b63e8"/>
+      <text x="272" y="180" text-anchor="middle" fill="#fff" font-size="9.5" font-weight="800">5</text>
+      <circle cx="436" cy="130" r="10" fill="var(--dg-forest)" stroke="var(--dg-gold)" stroke-width="1.4"/>
+      <text x="436" y="134" text-anchor="middle" fill="#ffcf66" font-size="8.5" font-weight="800">NE</text>
+
+      <!-- Left Cards -->
+      <rect x="20" y="46" width="204" height="62" rx="11" fill="var(--dg-blue-soft)" stroke="var(--dg-blue)"/>
+      <text x="34" y="67" class="dg-label-bold">1. Northern Zone</text>
+      <text x="34" y="83" class="dg-micro-dark">HQ: New Delhi</text>
+      <text x="34" y="97" class="dg-micro">HR · HP · PB · RJ · CHD · DL · J&amp;K · LA</text>
+      <line x1="224" y1="77" x2="298" y2="86" stroke="var(--dg-blue)" stroke-width="1.5"/>
+
+      <rect x="20" y="136" width="204" height="62" rx="11" fill="var(--dg-card)" stroke="#8b63e8" stroke-width="1.3"/>
+      <text x="34" y="157" class="dg-label-bold">5. Western Zone</text>
+      <text x="34" y="173" class="dg-micro-dark">HQ: Mumbai</text>
+      <text x="34" y="187" class="dg-micro">Goa · Gujarat · MH · DNH &amp; DD</text>
+      <line x1="224" y1="168" x2="262" y2="176" stroke="#8b63e8" stroke-width="1.5"/>
+
+      <rect x="20" y="226" width="204" height="66" rx="11" fill="var(--dg-soft)" stroke="var(--dg-green)"/>
+      <text x="34" y="247" class="dg-label-bold">2. Southern Zone</text>
+      <text x="34" y="263" class="dg-micro-dark">HQ: Chennai</text>
+      <text x="34" y="277" class="dg-micro">AP · KA · KL · TN · TG · A&amp;N · LD · PY</text>
+      <line x1="224" y1="256" x2="318" y2="242" stroke="var(--dg-green)" stroke-width="1.5"/>
+
+      <!-- Right Cards -->
+      <rect x="464" y="46" width="196" height="62" rx="11" fill="var(--dg-cream)" stroke="var(--dg-gold)"/>
+      <text x="478" y="67" class="dg-label-bold">3. Central Zone</text>
+      <text x="478" y="83" class="dg-micro-dark">HQ: Prayagraj</text>
+      <text x="478" y="97" class="dg-micro">CG · MP · UP · Uttarakhand</text>
+      <line x1="464" y1="84" x2="354" y2="132" stroke="var(--dg-gold)" stroke-width="1.5"/>
+
+      <rect x="464" y="128" width="196" height="66" rx="11" fill="var(--dg-card)" stroke="var(--dg-forest)" stroke-width="1.4"/>
+      <text x="478" y="149" class="dg-label-bold">North Eastern Council</text>
+      <text x="478" y="165" class="dg-micro-dark">HQ: Shillong (1971 Act)</text>
+      <text x="478" y="179" class="dg-micro">7 Sisters + Sikkim (8 States)</text>
+      <line x1="464" y1="146" x2="444" y2="136" stroke="var(--dg-forest)" stroke-width="1.5"/>
+
+      <rect x="464" y="216" width="196" height="66" rx="11" fill="var(--dg-pink)" stroke="var(--dg-bad)"/>
+      <text x="478" y="237" class="dg-label-bold">4. Eastern Zone</text>
+      <text x="478" y="253" class="dg-micro-dark">HQ: Kolkata</text>
+      <text x="478" y="267" class="dg-micro">BR · JH · OD · WB (not Sikkim!)</text>
+      <line x1="464" y1="234" x2="402" y2="162" stroke="var(--dg-bad)" stroke-width="1.5"/>
+
+      <text x="340" y="305" text-anchor="middle" class="dg-micro">Note: Chairman = Union Home Minister  ·  Vice-Chairman = CMs by rotation (1 year each)</text>
+    </svg>`
+  },
+
+  pg_p186_fc_devolution: {
+    title: 'Finance Commission Tax Devolution Flow (Art 280–281)',
+    caption: 'Vertical Devolution divides the Divisible Tax Pool between Centre (59%) and States (41% in 15th & 16th FC), then Horizontal Devolution splits States’ share among the 28 states.',
+    svg: `<svg viewBox="0 0 680 184" class="dg-svg" role="img" aria-label="Finance Commission vertical and horizontal tax devolution diagram">
+      <rect width="680" height="184" rx="16" fill="var(--dg-bg)"/>
+      <rect x="24" y="54" width="144" height="72" rx="12" fill="var(--dg-forest)"/>
+      <text x="96" y="83" text-anchor="middle" fill="#ffcf66" font-size="11" font-weight="800">DIVISIBLE POOL</text>
+      <text x="96" y="100" text-anchor="middle" fill="#fffceb" font-size="9.5">Net Union Taxes</text>
+      <text x="96" y="114" text-anchor="middle" fill="#8ef5c0" font-size="9">100%</text>
+
+      <path d="M168 90h34m-5-4 5 4-5 4" stroke="var(--dg-green)" stroke-width="2" fill="none"/>
+      <rect x="204" y="30" width="194" height="122" rx="12" fill="var(--dg-card)" stroke="var(--dg-line-strong)"/>
+      <text x="301" y="52" text-anchor="middle" class="dg-micro-dark">VERTICAL DEVOLUTION</text>
+      <rect x="220" y="64" width="162" height="32" rx="7" fill="var(--dg-blue-soft)" stroke="var(--dg-blue)"/>
+      <text x="301" y="84" text-anchor="middle" class="dg-tiny-bold">Centre retains · 59%</text>
+      <rect x="220" y="104" width="162" height="34" rx="7" fill="var(--dg-soft)" stroke="var(--dg-green)" stroke-width="1.4"/>
+      <text x="301" y="125" text-anchor="middle" class="dg-tiny-bold">All 28 States · 41%*</text>
+
+      <path d="M398 121h36m-5-4 5 4-5 4" stroke="var(--dg-gold)" stroke-width="2" fill="none"/>
+      <rect x="436" y="30" width="220" height="122" rx="12" fill="var(--dg-cream)" stroke="var(--dg-gold)" stroke-width="1.4"/>
+      <text x="546" y="52" text-anchor="middle" class="dg-micro-dark">HORIZONTAL (16th FC · 2026–31)</text>
+      <text x="452" y="74" class="dg-micro">• Income Distance: 42.5%</text>
+      <text x="452" y="90" class="dg-micro">• Population (2011): 17.5%</text>
+      <text x="452" y="106" class="dg-micro">• Demog. Perf. · Area · Forest: 10% ea.</text>
+      <text x="452" y="122" class="dg-micro-dark">• GDP Contribution (NEW): 10%</text>
+      <text x="452" y="138" class="dg-micro">• Fiscal Effort: Removed</text>
+
+      <text x="340" y="172" text-anchor="middle" class="dg-micro">*Reduced from 42% (14th FC) to 41% (15th &amp; 16th FC) after J&amp;K &amp; Ladakh became UTs  ·  Report → President (Art 281, non-binding)</text>
+    </svg>`
+  },
+
+  pg_p213_dyarchy: {
+    title: 'GOI Act 1919 — Provincial Dyarchy Split (PDF p.213)',
+    caption: 'Provincial subjects split into Transferred (accountable to elected council) and Reserved (controlled solely by Governor & Executive Council).',
+    svg: `<svg viewBox="0 0 680 182" class="dg-svg" role="img" aria-label="GOI Act 1919 Transferred vs Reserved subjects diagram">
+      <rect width="680" height="182" rx="16" fill="var(--dg-bg)"/>
+      <rect x="190" y="16" width="300" height="30" rx="15" fill="var(--dg-forest)"/>
+      <text x="340" y="36" text-anchor="middle" fill="#ffcf66" font-size="10.5" font-weight="800">PROVINCIAL SUBJECTS (DYARCHY · 1919)</text>
+      <path d="M340 46v14M182 60h316M182 60v14M498 60v14" stroke="var(--dg-line-strong)" stroke-width="2" fill="none"/>
+
+      <rect x="24" y="74" width="304" height="90" rx="12" fill="var(--dg-soft)" stroke="var(--dg-green)" stroke-width="1.4"/>
+      <text x="176" y="96" text-anchor="middle" class="dg-head-g">TRANSFERRED SUBJECTS</text>
+      <text x="176" y="114" text-anchor="middle" class="dg-tiny-bold">Governor + Indian Ministers</text>
+      <text x="176" y="131" text-anchor="middle" class="dg-micro-g">ANSWERABLE to Provincial Legis. Council</text>
+      <text x="176" y="150" text-anchor="middle" class="dg-micro">Public health · Education · Local Self-Govt · Agri.</text>
+
+      <rect x="352" y="74" width="304" height="90" rx="12" fill="var(--dg-pink)" stroke="var(--dg-bad)" stroke-width="1.4"/>
+      <text x="504" y="96" text-anchor="middle" class="dg-head-r">RESERVED SUBJECTS</text>
+      <text x="504" y="114" text-anchor="middle" class="dg-tiny-bold">Governor + Executive Council</text>
+      <text x="504" y="131" text-anchor="middle" class="dg-micro-r">NOT answerable to Provincial Legis. Council</text>
+      <text x="504" y="150" text-anchor="middle" class="dg-micro">Police · Justice · Prison · Land Revenue · Finance</text>
     </svg>`
   }
 };

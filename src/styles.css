@@ -904,13 +904,14 @@ html[data-theme="light"] .opt.yes{color:#103d34;border-color:#36785a}
   background:var(--surface);border:1px solid var(--line-strong);
   box-shadow:var(--sheen),var(--card-shadow);
 }
-.dg-head{padding:13px 16px 10px;gap:8px;border-bottom:1px solid var(--line)}
+.dg-head{padding:13px 16px 10px;gap:8px;border-bottom:1px solid var(--line);align-items:center}
+.dg-head>.row{flex:1;min-width:0}
 .dg-head b{font-size:0.88rem;line-height:1.28;color:var(--ink)}
 .dg-badge{
   width:26px;height:26px;border-radius:8px;flex:none;
   display:grid;place-items:center;background:var(--soft);color:var(--green);
 }
-.dg-zoom{padding:4px 8px;min-height:32px;font-size:0.76rem;border-radius:99px;background:var(--surface-2);border:1px solid var(--line)}
+.dg-zoom{padding:4px 10px;min-height:30px;font-size:0.74rem;border-radius:99px;background:var(--surface-2);border:1px solid var(--line);flex-shrink:0;white-space:nowrap;display:inline-flex;align-items:center;gap:3px}
 .dg-frame{
   padding:10px;cursor:zoom-in;overflow-x:auto;-webkit-overflow-scrolling:touch;
   background:var(--dg-bg);
@@ -962,15 +963,17 @@ dialog.dg-dialog{width:min(880px,96vw);max-height:92dvh;padding:18px 18px 20px}
 .table-hint{display:none;font-size:0.7rem;color:var(--low);text-align:right;padding:6px 12px 8px;border-top:1px solid var(--line);background:var(--surface)}
 @media (max-width:640px){.table-hint{display:block}}
 .table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;background:var(--surface)}
-.note-table{width:100%;border-collapse:separate;border-spacing:0;font-size:0.82rem;min-width:460px}
+.note-table{width:100%;border-collapse:separate;border-spacing:0;font-size:0.82rem;min-width:460px;overflow-wrap:normal;word-break:normal}
 .note-table th{
   text-align:left;padding:9px 11px;font-weight:700;color:var(--ink);
   background:var(--surface-2);border-bottom:1px solid var(--line-strong);
   white-space:nowrap;text-wrap:balance;font-size:0.78rem;
+  overflow-wrap:normal;word-break:normal;
 }
 .note-table td{
   padding:9px 11px;border-bottom:1px solid var(--line);vertical-align:top;
   color:var(--ink-2);line-height:1.46;background:var(--surface);
+  overflow-wrap:normal;word-break:normal;
 }
 .note-table tbody tr:nth-child(even) td{background:color-mix(in oklab,var(--surface-2) 55%,var(--surface))}
 .note-table th:first-child,.note-table td:first-child{
@@ -982,18 +985,19 @@ dialog.dg-dialog{width:min(880px,96vw);max-height:92dvh;padding:18px 18px 20px}
 .note-table tr:last-child td{border-bottom:0}
 .tbl-card.cols-2 .table-hint{display:none}
 .note-table.cols-2{min-width:0;width:100%;table-layout:fixed}
-.note-table.cols-2 th,.note-table.cols-2 td{white-space:normal;overflow-wrap:anywhere;word-break:break-word;padding:8px 10px}
-.note-table.cols-2 th:first-child,.note-table.cols-2 td:first-child{position:static;width:38%;min-width:0;max-width:none}
+.note-table.cols-2 th,.note-table.cols-2 td{white-space:normal;overflow-wrap:break-word;word-break:normal;padding:8px 10px}
+.note-table.cols-2 th:first-child,.note-table.cols-2 td:first-child{position:static;width:36%;min-width:0;max-width:none}
 .note-table.cols-3{min-width:0;width:100%}
-.note-table.cols-3 th{white-space:normal;padding:8px 8px}
-.note-table.cols-3 td{padding:8px 8px;overflow-wrap:break-word;word-break:normal}
-.note-table.cols-3 th:first-child,.note-table.cols-3 td:first-child{min-width:56px;max-width:none}
-.note-table.has-idx{min-width:0;width:100%}
+.note-table.cols-3 th{white-space:normal;padding:8px 9px;overflow-wrap:normal;word-break:normal}
+.note-table.cols-3 td{padding:8px 9px;overflow-wrap:break-word;word-break:normal}
+.note-table.cols-3 th:first-child,.note-table.cols-3 td:first-child{min-width:56px;max-width:128px}
+.note-table.has-idx{min-width:480px;width:100%}
+.note-table.has-idx.cols-3{min-width:0}
 .note-table.has-idx th:first-child,.note-table.has-idx td:first-child{
-  width:42px;min-width:42px;max-width:52px;text-align:center;padding:8px 6px;white-space:nowrap;
+  width:42px;min-width:42px;max-width:54px;text-align:center;padding:8px 6px;white-space:nowrap;
 }
-.note-table.has-idx th{white-space:normal;padding:8px 8px}
-.note-table.has-idx td{padding:8px 8px}
+.note-table.has-idx th{white-space:nowrap;padding:8px 9px;overflow-wrap:normal}
+.note-table.has-idx td{padding:8px 9px;overflow-wrap:normal;word-break:normal}
 
 /* Reference Library clean key-value mini rows */
 .kv-row{
@@ -1026,7 +1030,7 @@ dialog.dg-dialog{width:min(880px,96vw);max-height:92dvh;padding:18px 18px 20px}
 .pdf-body .tbl-card{margin:10px 0 12px}
 .pdf-kv-card{margin:10px 0}
 .kv-table{width:100%;min-width:0;table-layout:fixed}
-.kv-table td{overflow-wrap:anywhere;word-break:break-word;font-size:0.81rem;padding:8px 10px}
+.kv-table td{overflow-wrap:break-word;word-break:normal;font-size:0.81rem;padding:8px 10px}
 .kv-table th:first-child,.kv-table td:first-child{
   position:static;width:35%;min-width:0;max-width:170px;
   border-right:1px solid var(--line);

@@ -810,13 +810,13 @@
           "lines": [
             "• Indian Constitution is the lengthiest written Constitution in the world.",
             "• Originally: 395 Articles, 22 Parts, 8 Schedules. Presently: 448+ Articles, 25 Parts, 12 Schedules.",
-            "• Mix of Rigidity & Flexibility: some parts use simple majority (flexible), others need special majority (rigid).",
-            "• Federalism (borrowed from Canada): three-tier government (Union/Centre · States · Local Bodies) — states derive authority from the Constitution, with a strong Centre (unitary bias).",
-            "• Note: Knesset is the unicameral parliament of Israel."
+            "• Mix of Rigidity & Flexibility: some parts amend by simple majority (flexible), others require special majority (rigid).",
+            "• Federalism (borrowed from Canada): states derive power directly from the Constitution, with a strong Centre (unitary bias).",
+            "• Knesset is the unicameral parliament of Israel."
           ],
           "tables": [
             {
-              "caption": "Written vs Unwritten Constitution (PDF p.12)",
+              "caption": "Written vs Unwritten Constitution",
               "headers": [
                 "Feature",
                 "Written (e.g., India)",
@@ -825,18 +825,23 @@
               "rows": [
                 [
                   "Structure",
-                  "Compiled systematically",
-                  "Not structured in one document"
+                  "Compiled systematically in one document",
+                  "Not codified in a single document"
                 ],
                 [
                   "Origin",
-                  "Formally constituted",
-                  "Evolved via customs & statutes"
+                  "Formally constituted by an Assembly",
+                  "Evolved via customs, conventions & statutes"
                 ],
                 [
                   "Amendment",
-                  "Rigid / not easy to amend",
-                  "Easy (ordinary law)"
+                  "Not easy to amend (rigid / mixed)",
+                  "Easy to amend (ordinary law)"
+                ],
+                [
+                  "Examples",
+                  "India, USA",
+                  "UK, Israel"
                 ]
               ]
             },
@@ -855,7 +860,7 @@
                 ],
                 [
                   "Part VII",
-                  "States in Part B of 1st Sch.",
+                  "States in Part B of 1st Schedule",
                   "Repealed · 7th Amend (1956)"
                 ],
                 [
@@ -875,6 +880,9 @@
                 ]
               ]
             }
+          ],
+          "diagrams": [
+            "pg_p12_three_tier"
           ]
         },
         {
@@ -950,30 +958,80 @@
         {
           "p": 14,
           "lines": [
-            "Schedule 1",
-            "• Names of States and UTs and their territorial jurisdiction",
-            "Schedule 2",
-            "• Provisions relating to emoluments, allowances and privileges: President, VP, Governor, Speaker + Deputy",
-            "Speaker (LS + LA), Chairman + Deputy Chairman (RS + LC), Judges (SC + HC), CAG.",
-            "Schedule 3",
-            "• Oaths and affirmations (Union + State): Ministers, MPs, MLAs, Judges, CAG.",
-            "Schedule 4",
-            "• Allocation of seats in Rajya Sabha.",
-            "Schedule 5",
-            "• Provisions relating to administration of scheduled areas and scheduled tribes.",
-            "• Tribal advisory council (up to 20 members- 3/4th members from ST MLAs) only advises the Governor of the respective state.",
-            "• The President has the authority to declare areas as \"Scheduled Areas\" under the 5th schedule under Art. 244(1).",
-            "• States: Andhra Pradesh, Chhattisgarh, Maharashtra, Jharkhand, Madhya Pradesh, Gujarat, Himachal Pradesh, Odisha, Rajasthan, Telangana.",
-            "SCHEDULES OF INDIAN CONSTITUTION",
-            "Schedule 6",
-            "• Provisions related to administration of tribal areas of Assam, Tripura, Meghalaya, Mizoram.",
-            "• States with Autonomous District Council (ADC) for 5 years by governor",
-            "• ADC's are vested with Legislative, Judicial, financial and Executive Powers including the authority to manage land, Forest and Village Administration.",
-            "Autonomous Districts: The tribal areas in these four states are constituted as autonomous districts.",
-            "The Governor can organize, reorganize, or alter the boundaries and names of these districts.",
-            "Autonomous Councils: It provides for the creation of District Councils and Regional Councils.",
-            "• Council has up to 30 members—26 elected by adult suffrage and up to 4 nominated by the Governor",
-            "• Exception: Bodo Territorial Council consists 46 members -40 elected and 6 nominated by the Governor Trick- ATM without Money (Manipur is not included)"
+            "• Schedule 5 (Art 244(1)): President declares “Scheduled Areas” · Tribal Advisory Council (TAC): up to 20 members (¾ ST MLAs), only advises the Governor.",
+            "• 10 Fifth Schedule States: Andhra Pradesh, Chhattisgarh, Gujarat, Himachal Pradesh, Jharkhand, Madhya Pradesh, Maharashtra, Odisha, Rajasthan & Telangana.",
+            "• Schedule 6 (Art 244(2)): Autonomous District Councils (ADCs) for 5 yrs (by Governor) — legislative, judicial, financial & executive powers over land, forest & village admin; Governor may organise, reorganise or alter district boundaries & names.",
+            "• ADC Strength: up to 30 members (26 elected by adult suffrage + up to 4 nominated by Governor). Exception: Bodoland Territorial Council (BTC) has 46 members (40 elected + 6 nominated by Governor)."
+          ],
+          "tables": [
+            {
+              "caption": "Schedules 1–6 — Core Provisions",
+              "headers": [
+                "Schedule",
+                "Subject & Key Exam Details"
+              ],
+              "rows": [
+                [
+                  "Schedule 1",
+                  "Names of States & UTs and their territorial jurisdiction"
+                ],
+                [
+                  "Schedule 2",
+                  "Emoluments, allowances & privileges: President, Governor, Speaker & Dy. Speaker (LS/LA), Chairman & Dy. Chairman (RS/LC · incl. VP as RS Chair), SC/HC Judges, CAG"
+                ],
+                [
+                  "Schedule 3",
+                  "Oaths & affirmations (Union + State): Ministers, MPs, MLAs, SC/HC Judges, CAG (excludes Pres. [60], VP [69], Gov. [159])"
+                ],
+                [
+                  "Schedule 4",
+                  "Allocation of seats in Rajya Sabha (States + Delhi, Puducherry, J&K)"
+                ],
+                [
+                  "Schedule 5",
+                  "Administration of Scheduled Areas & STs (10 States · TAC up to 20 members, ¾ ST MLAs)"
+                ],
+                [
+                  "Schedule 6",
+                  "Administration of tribal areas in 4 NE States via Autonomous District & Regional Councils (ADCs)"
+                ]
+              ]
+            },
+            {
+              "caption": "6th Schedule States Trick — “ATM without Money”",
+              "headers": [
+                "Cue",
+                "State",
+                "Status in 6th Schedule"
+              ],
+              "rows": [
+                [
+                  "A",
+                  "Assam",
+                  "Included (e.g., Bodoland TC, Karbi Anglong, Dima Hasao)"
+                ],
+                [
+                  "T",
+                  "Tripura",
+                  "Included (Tripura Tribal Areas ADC)"
+                ],
+                [
+                  "M",
+                  "Meghalaya",
+                  "Included (Khasi, Jaintia & Garo Hills ADCs)"
+                ],
+                [
+                  "M",
+                  "Mizoram",
+                  "Included (Chakma, Mara & Lai ADCs)"
+                ],
+                [
+                  "without Money",
+                  "Manipur",
+                  "NOT included (common SSC CGL trap!)"
+                ]
+              ]
+            }
           ]
         },
         {
@@ -1077,25 +1135,85 @@
             "• Provisions relating to Panchayat (Added through 73rd CA: 1992, 29 functional matters).",
             "Schedule 12",
             "• Provisions relating to Municipalities (Added through 74th CA: 1992, 18 functional matters).",
-            "Trick to learn Schdules “TEARS OF OLD PM”",
             "• I.R. Coelho Case (2007): The Supreme Court ruled that laws placed in the Ninth Schedule after April 24, 1973 (the Kesavananda Bharati judgment date), are open to judicial review if they violate the Basic Structure of the Constitution."
           ]
         },
         {
           "p": 18,
           "lines": [
-            "• T – 1st Schedule: Territories and States (Names of States and UTs)",
-            "• E – 2nd Schedule: Emoluments, salaries, and allowances of constitutional authorities (President, Governors, Judges, CAG)",
-            "• A – 3rd Schedule: Affirmations and Oaths forms for ministers, judges, and MPs",
-            "• R – 4th Schedule: Rajya Sabha seat allocation (for States and UTs)",
-            "• S – 5th Schedule: Scheduled Areas and Scheduled Tribes administration",
-            "• O – 6th Schedule: Other Tribal Areas administration in Assam, Meghalaya, Tripura, and Mizoram",
-            "• F – 7th Schedule: Federal Lists (Division of powers: Union List, State List, and Concurrent List)",
-            "• O – 8th Schedule: Official Languages (22 recognized languages)",
-            "• L – 9th Schedule: Land Reforms and validation of certain acts/laws (added by 1st Amendment)",
-            "• D – 10th Schedule: Defection (Anti-Defection Law, added by 52nd Amendment)",
-            "• P – 11th Schedule: Panchayats (Panchayati Raj, added by 73rd Amendment)",
-            "• M – 12th Schedule: Municipalities (Urban local bodies, added by 74th Amendment)"
+            "• Mnemonic covers all 12 Schedules (originally 8; 9th–12th added by Constitutional Amendments)."
+          ],
+          "tables": [
+            {
+              "caption": "All 12 Schedules Trick — “TEARS OF OLD PM”",
+              "headers": [
+                "Letter",
+                "Schedule",
+                "Provision & Key Exam Note"
+              ],
+              "rows": [
+                [
+                  "T",
+                  "1st Schedule",
+                  "Territories & States (names of 28 States & 8 UTs)"
+                ],
+                [
+                  "E",
+                  "2nd Schedule",
+                  "Emoluments, salaries & allowances (President, Governors, Judges, CAG)"
+                ],
+                [
+                  "A",
+                  "3rd Schedule",
+                  "Affirmations & Oaths (ministers, judges, MPs — excludes Pres., VP & Gov.)"
+                ],
+                [
+                  "R",
+                  "4th Schedule",
+                  "Rajya Sabha seat allocation (States + Delhi, Puducherry, J&K)"
+                ],
+                [
+                  "S",
+                  "5th Schedule",
+                  "Scheduled Areas & Scheduled Tribes administration (10 States)"
+                ],
+                [
+                  "O",
+                  "6th Schedule",
+                  "Other Tribal Areas (AMTM: Assam, Meghalaya, Tripura, Mizoram)"
+                ],
+                [
+                  "F",
+                  "7th Schedule",
+                  "Federal Lists (Union 100 [98] · State 61 [59] · Concurrent 52)"
+                ],
+                [
+                  "O",
+                  "8th Schedule",
+                  "Official Languages (22 recognised; originally 14; English NOT included)"
+                ],
+                [
+                  "L",
+                  "9th Schedule",
+                  "Land Reforms & protected Acts (1st Amend, 1951; post-1973 reviewable per IR Coelho 2007)"
+                ],
+                [
+                  "D",
+                  "10th Schedule",
+                  "Defection (Anti-Defection Law — 52nd Amend, 1985; 91st Amend, 2003)"
+                ],
+                [
+                  "P",
+                  "11th Schedule",
+                  "Panchayats / Panchayati Raj (73rd Amend, 1992 · 29 functional matters)"
+                ],
+                [
+                  "M",
+                  "12th Schedule",
+                  "Municipalities / Urban local bodies (74th Amend, 1992 · 18 functional matters)"
+                ]
+              ]
+            }
           ]
         }
       ],
@@ -1402,28 +1520,58 @@
         {
           "p": 25,
           "lines": [
-            "Is Preamble a Part of Constitution and is it Amendable?",
-            "Berubari Union Case: 1960",
-            "• Supreme Court held that:",
-            "i) The Preamble is not a part of the Constitution & cannot be amended.",
-            "ii) It is just a key to understanding the Constitution iii) It is not legally enforceable.",
-            "Kesavananda Bharati Case: 1973",
-            "• In this case, Supreme Court Overruled the Berubari view and held that i) The Preamble is a part of the Constitution and hence can be amended under Article 368.",
-            "ii) It reflects the basic structure of the Constitution (decided by the Supreme Court).",
-            "LIC of India Case: 1995",
-            "i) Reaffirmed the Kesavananda Bharati case ruling",
-            "• Preamble has been amended only once in 1976 through 42nd Constitutional Amendment.",
-            "• It added the terms: Integrity, Socialist, Secular (TRICK: ISS / SIS).",
-            "Enforceability of Preamble",
-            "• It is not enforceable in the Court of Law.",
-            "• It is neither a source of Power nor Restriction to the legislature, but it can be considered as an aid to the legal interpretation of the Constitution.",
-            "• In the case of 'Ashwini Kumar Upadhyay v. Union of India (Nov, 2024)' the Supreme Court rejected the petition challenging the insertion of \"Socialist\" and \"Secular\" into the preamble."
+            "• Enforceability: Preamble is NOT enforceable in court — neither a source of legislative power nor a restriction, but an aid to interpretation.",
+            "• Ashwini Kumar Upadhyay v. Union of India (Nov 2024): Supreme Court dismissed petitions challenging the insertion of “Socialist” and “Secular”."
+          ],
+          "tables": [
+            {
+              "caption": "Landmark Preamble Cases — Part of Constitution & Amendability",
+              "headers": [
+                "Case & Year",
+                "Supreme Court Ruling"
+              ],
+              "rows": [
+                [
+                  "Berubari Union Case (1960)",
+                  "NOT a part of the Constitution; cannot be amended; only a key to understanding"
+                ],
+                [
+                  "Kesavananda Bharati (1973)",
+                  "Overruled Berubari — IS a part of the Constitution; reflects Basic Structure (cannot be destroyed)"
+                ],
+                [
+                  "LIC of India Case (1995)",
+                  "Reaffirmed Kesavananda: Preamble is an integral part of the Constitution"
+                ]
+              ]
+            },
+            {
+              "caption": "42nd Amendment (1976) Words — Trick: ISS / SIS",
+              "headers": [
+                "Letter",
+                "Word Added (only amendment to Preamble)"
+              ],
+              "rows": [
+                [
+                  "I",
+                  "Integrity"
+                ],
+                [
+                  "S",
+                  "Socialist"
+                ],
+                [
+                  "S",
+                  "Secular"
+                ]
+              ]
+            }
           ]
         },
         {
           "p": 26,
           "lines": [
-            "• Corrected two source typos from PDF p.26: Part IXA is Articles 243P–243ZG (not 234P) and Part XXII mentions authoritative text in Hindi (not Hindu)."
+            "• Originally 22 Parts (395 Articles, 8 Schedules); presently 25 Parts (448+ Articles, 12 Schedules)."
           ],
           "tables": [
             {
@@ -1707,11 +1855,12 @@
         {
           "p": 30,
           "lines": [
-            "• 5th CA: empowered President to set a time limit for state legislatures to express views on Art 3 bills.",
-            "• Art 4(2): laws under Art 2 or 3 amending 1st/4th Schedules are NOT Art 368 amendments (simple majority: >50% present & voting).",
-            "• Ceding Indian territory requires an Art 368 amendment (Berubari Union 1960; 9th CA 1960).",
-            "• 100th CA (2015): India–Bangladesh Land Boundary Agreement (111 enclaves to Bangladesh, 51 to India).",
-            "• Note: An Art 3 bill requires prior Presidential recommendation and referral to the concerned state legislature."
+            "• Article 3 Bill Rule: Introduced only with prior recommendation of the President, who refers it to the concerned state legislature for views (non-binding).",
+            "• 5th Constitutional Amendment (1955): Empowered the President to set a time limit for state legislatures to express views on Art 3 bills.",
+            "• Article 4(2): Laws under Art 2 or Art 3 amending the 1st or 4th Schedule are NOT Art 368 amendments — passed by Simple Majority.",
+            "• Simple Majority Formula: More than 50% of members present and voting → (Total members present & voting ÷ 2) + 1.",
+            "• Ceding Indian territory to a foreign country DOES require an Art 368 amendment (Berubari Union, 1960 → 9th CA, 1960).",
+            "• 100th CA (2015): India–Bangladesh Land Boundary Agreement (111 enclaves transferred to Bangladesh; 51 to India)."
           ],
           "tables": [
             {
@@ -1735,7 +1884,7 @@
                 [
                   "Hyderabad",
                   "Sep 1948 · Operation Polo",
-                  "Integrated through police/military action"
+                  "Integrated via police / military action"
                 ]
               ]
             },
@@ -1792,11 +1941,102 @@
         {
           "p": 32,
           "lines": [
-            "CHRONOLOGICAL ORDER OF STATE FORMATION",
-            "TRICK: AAM GUNAH HAI MAIM TUSSI GAO AUR MOJ LO",
-            "• Bombay Reorganisation Act, 1960 bifurcated Bombay in two new states: Maharashtra and Gujarat.",
-            "They both commemorate their statehood on 1st May.",
-            "• Karnataka, Kerala, Andhra Pradesh, Chhattisgarh, Haryana and Madhya Pradesh celebrate their statehood on 1st November."
+            "• Bombay Reorganisation Act, 1960 bifurcated Bombay into Maharashtra and Gujarat (both celebrate Statehood Day on 1st May).",
+            "• 1st November is Formation Day for 7 States (Andhra Pradesh, Chhattisgarh, Haryana, Karnataka, Kerala, Madhya Pradesh, Punjab) and 2 UTs (Lakshadweep, Puducherry)."
+          ],
+          "tables": [
+            {
+              "caption": "State Formation Order Trick — “AAM GUNAH HAI MAIM TUSSI GAO AUR MOJ LO”",
+              "headers": [
+                "#",
+                "Cue",
+                "State",
+                "Formation Date & Amendment"
+              ],
+              "rows": [
+                [
+                  "1",
+                  "Aa",
+                  "Andhra Pradesh",
+                  "1 Nov 1956 (full-fledged state; 1st linguistic 1953)"
+                ],
+                [
+                  "2",
+                  "M",
+                  "Maharashtra",
+                  "1 May 1960 (Bombay Reorg. Act)"
+                ],
+                [
+                  "3",
+                  "Gu",
+                  "Gujarat",
+                  "1 May 1960 (Bombay Reorg. Act)"
+                ],
+                [
+                  "4",
+                  "Na",
+                  "Nagaland",
+                  "1 Dec 1963 (16th State)"
+                ],
+                [
+                  "5",
+                  "H",
+                  "Haryana",
+                  "1 Nov 1966 (Chandigarh became UT)"
+                ],
+                [
+                  "6",
+                  "Hai",
+                  "Himachal Pradesh",
+                  "25 Jan 1971"
+                ],
+                [
+                  "7",
+                  "Mai",
+                  "Meghalaya",
+                  "21 Jan 1972"
+                ],
+                [
+                  "8",
+                  "M",
+                  "Manipur",
+                  "21 Jan 1972"
+                ],
+                [
+                  "9",
+                  "Tu",
+                  "Tripura",
+                  "21 Jan 1972"
+                ],
+                [
+                  "10",
+                  "SSi",
+                  "Sikkim",
+                  "16 May 1975 (36th CA)"
+                ],
+                [
+                  "11",
+                  "Gao",
+                  "Goa",
+                  "30 May 1987 (25th State · 56th CA; UT since 1961)"
+                ],
+                [
+                  "12",
+                  "Aur",
+                  "Arunachal Pradesh",
+                  "20 Feb 1987 (55th CA, 1986)"
+                ],
+                [
+                  "13",
+                  "Moj lo",
+                  "Mizoram",
+                  "20 Feb 1987 (53rd CA, 1986)"
+                ]
+              ]
+            }
+          ],
+          "diagrams": [
+            "pg_p32_state_order"
           ]
         },
         {
@@ -1833,74 +2073,85 @@
         {
           "p": 34,
           "lines": [
-            "• 1966: Punjab Reorganisation Act → Haryana created & Chandigarh made UT (1 Nov 1966).",
+            "• 1966: Punjab Reorganisation Act created Haryana & Chandigarh UT (1 Nov 1966).",
             "• 1987: Daman & Diu became a separate UT after Goa attained statehood (merged with DNH on 26 Jan 2020).",
-            "• 31 Oct 2019: J&K reorganised into UTs of J&K (with Assembly) and Ladakh; J&K Legislative Council abolished; 24 seats kept vacant for PoK.",
-            "• Mnemonic for Art 371–371J (in order): N-A-M-A-A-S-M-A-G-K (excl. 371 MH/GJ)."
+            "• 31 Oct 2019: J&K reorganised into UTs of J&K (with Assembly) and Ladakh; Legislative Council abolished; 24 of 107 Assembly seats kept vacant for PoK."
           ],
           "tables": [
             {
-              "caption": "Special Provisions for States — Articles 371 to 371-J (PDF p.34)",
+              "caption": "Special Provisions for States (Art 371–371J) · Trick: N-A-M-A-A-S-M-A-G-K",
               "headers": [
+                "Trick",
                 "Article",
                 "State(s)",
                 "Key Special Provision"
               ],
               "rows": [
                 [
+                  "—",
                   "Art 371",
                   "Maharashtra & Gujarat",
-                  "Separate development boards (Vidarbha, Marathwada, Saurashtra, Kutch)"
+                  "Development boards for Vidarbha, Marathwada, Saurashtra & Kutch"
                 ],
                 [
+                  "N",
                   "Art 371-A",
                   "Nagaland",
-                  "Parliament acts on Naga customary law/land need Assembly consent"
+                  "Parliament acts on Naga customary law/land need Assembly approval"
                 ],
                 [
+                  "A",
                   "Art 371-B",
                   "Assam",
-                  "Special committee of tribal-area MLAs in Assembly"
+                  "Legislative committee of tribal-area MLAs"
                 ],
                 [
+                  "M",
                   "Art 371-C",
                   "Manipur",
-                  "Committee of Hill Areas MLAs in Assembly"
+                  "Legislative committee of Hill Areas MLAs"
                 ],
                 [
+                  "A",
                   "Art 371-D",
                   "Andhra Pradesh & Telangana",
-                  "Equitable opportunities in education & public employment"
+                  "Equitable local opportunities in education & public jobs"
                 ],
                 [
+                  "A",
                   "Art 371-E",
                   "Andhra Pradesh",
-                  "Central University in Andhra Pradesh"
+                  "Establishment of a Central University in Andhra Pradesh"
                 ],
                 [
+                  "S",
                   "Art 371-F",
                   "Sikkim",
                   "Minimum 30-seat Assembly & protection of old laws"
                 ],
                 [
+                  "M",
                   "Art 371-G",
                   "Mizoram",
-                  "Mizo customary law & land ownership protection"
+                  "Mizo customary law, religion & land ownership protection"
                 ],
                 [
+                  "A",
                   "Art 371-H",
                   "Arunachal Pradesh",
                   "Special Governor responsibility for law & order"
                 ],
                 [
+                  "G",
                   "Art 371-I",
                   "Goa",
-                  "Legislative Assembly shall have at least 30 members"
+                  "Legislative Assembly must have at least 30 members"
                 ],
                 [
+                  "K",
                   "Art 371-J",
                   "Karnataka",
-                  "Development board & quota for Hyderabad–Karnataka (Kalyana Karnataka)"
+                  "Development board & education/job quota for Kalyana-Karnataka"
                 ]
               ]
             }
@@ -2704,59 +2955,37 @@
         {
           "p": 60,
           "lines": [
-            "• Essential Religious Practice (ERP) Doctrine: developed by Supreme Court to distinguish core religious tenets from secular activities."
+            "• Essential Religious Practice (ERP) Doctrine: Primary test used by the Supreme Court to decide which religious practices qualify for protection under Article 25."
           ],
           "tables": [
             {
-              "caption": "Article 26 — Freedom to Manage Religious Affairs (4 Clauses)",
+              "caption": "Landmark Religious-Freedom Supreme Court Cases",
               "headers": [
-                "Clause",
-                "Right Guaranteed to Every Religious Denomination"
-              ],
-              "rows": [
-                [
-                  "26(a)",
-                  "Establish and maintain institutions for religious & charitable purposes"
-                ],
-                [
-                  "26(b)",
-                  "Manage its own affairs in matters of religion"
-                ],
-                [
-                  "26(c)",
-                  "Own and acquire movable and immovable property"
-                ],
-                [
-                  "26(d)",
-                  "Administer such property in accordance with law"
-                ]
-              ]
-            },
-            {
-              "caption": "Landmark Religious-Freedom Supreme Court Cases (PDF p.60)",
-              "headers": [
-                "Case & Year",
+                "Case & Date",
                 "Bench / Majority",
-                "Key Holding"
+                "Key Holding & Status"
               ],
               "rows": [
                 [
-                  "Shirur Mutt Case (1954)",
-                  "7-Judge Bench (16 Apr 1954)",
-                  "Defined & established Essential Religious Practice (ERP) doctrine"
+                  "Shirur Mutt Case (16 Apr 1954)",
+                  "Supreme Court",
+                  "Defined limits of state control over religious institutions; birthed the Essential Religious Practices (ERP) doctrine"
                 ],
                 [
-                  "Shayara Bano v. UOI (2017)",
-                  "5-Judge Bench (22 Aug 2017)",
-                  "Instant triple talaq (talaq-e-biddat) unconstitutional — manifestly arbitrary"
+                  "Shayara Bano v. UOI (22 Aug 2017)",
+                  "5-Judge Bench · 3:2 Majority",
+                  "Instant triple talaq (talaq-e-biddat) declared unconstitutional, illegal & void — “manifestly arbitrary”"
                 ],
                 [
-                  "Sabarimala Judgment (2018)",
-                  "4:1 Majority",
-                  "Struck down ban on women aged 10–50; Justice Indu Malhotra dissented; review pending before larger bench"
+                  "Sabarimala Temple Case (2018)",
+                  "5-Judge Bench · 4:1 Majority",
+                  "Struck down ban on women aged 10–50 (Art 14 & Art 25). Dissent: Justice Indu Malhotra. Review referred to 9-judge bench"
                 ]
               ]
             }
+          ],
+          "diagrams": [
+            "pg_p60_art26"
           ]
         },
         {
@@ -2990,29 +3219,53 @@
         {
           "p": 68,
           "lines": [
-            "The State should work to ensure:",
-            "L - (a) Livelihood for all citizens",
-            "D - (b) Fair distribution of resources for the common good",
-            "C - (c) Avoiding concentration of wealth and production",
-            "P - (d) Equal pay for equal work for men and women",
-            "H - (e) Protection of worker's Health and children from exploitation",
-            "C - (f) Proper development opportunities for Children (42nd Amendment, 1976)",
-            "Article 39A: Equal Justice and Free Legal Aid",
-            "• Directs the State to ensure equal Justice and provide free legal aid to the poor and weaker sections (42nd CA, 1976).",
-            "Oxfam's flagship report, Survival of the Richest:",
-            "• Extreme Wealth Concentration: The top 1% of the population owns more than 40.5% of the country’s total wealth, while the bottom 50% (roughly 700 million people) hold just 3%.",
-            "• This shows that in India unfair distribution of resources for the common good.",
-            "Article-39: Certain principles of policy to be followed by the State",
-            "TRICK- LDC goes to PHC",
-            "• Legal Services Authorities Act, 1987 (No. 39 of 1987) is an Act of the Indian Parliament enacted to provide free and competent legal services to weaker sections of society and to organize Lok",
-            "Adalats for the amicable settlement of disputes.",
-            "• Enacted on October 11, 1987, and came into force on November 9, 1995 (celebrated annually as National Legal Services Day). NALSA",
-            "Article 40: Establish Village Panchayats for Self Government",
-            "• Part IX and Part IX-A of the Indian Constitution establish the framework for local self-government in rural and urban areas, respectively.",
-            "Article 41: Right to Work, Education, and Public Assistance in certain cases",
-            "• The VB-G RAM G (Viksit Bharat – Guarantee for Rozgar & Ajeevika Mission (Gramin)) Act, 2025- replacing legislation, formally came into force on July 1, 2026, replacing the two-decade-old",
-            "MGNREGA (Mahatma Gandhi National Rural Employment Guarantee Act, 2005)",
-            "• MGNREGA: Provided at least 100 days and VB-G RAM G: Increases the statutory guarantee to 125 days per household annually."
+            "• Article 39A (42nd CA, 1976): Equal justice & free legal aid to the poor and weaker sections.",
+            "• Legal Services Authorities Act, 1987 (No. 39 of 1987): Enacted 11 Oct 1987, enforced 9 Nov 1995 (National Legal Services Day) — established Lok Adalats.",
+            "• Article 40: Organisation of Village Panchayats (basis for Parts IX & IX-A).",
+            "• Article 41: Right to work, education & public assistance. MGNREGA (2005, 100 days) replaced from 1 Jul 2026 by VB–G RAM G Act (125 days/year per rural household).",
+            "• Oxfam “Survival of the Richest”: Top 1% owns over 40.5% of wealth (illustrating Art 39(c) wealth-concentration concern)."
+          ],
+          "tables": [
+            {
+              "caption": "Article 39 Principles — Trick: “LDC goes to PHC”",
+              "headers": [
+                "Cue",
+                "Clause",
+                "Directive to the State"
+              ],
+              "rows": [
+                [
+                  "L",
+                  "39(a)",
+                  "Adequate means of Livelihood for all citizens"
+                ],
+                [
+                  "D",
+                  "39(b)",
+                  "Fair Distribution of material resources for common good"
+                ],
+                [
+                  "C",
+                  "39(c)",
+                  "Prevent Concentration of wealth & means of production"
+                ],
+                [
+                  "P",
+                  "39(d)",
+                  "Equal Pay for equal work for men and women"
+                ],
+                [
+                  "H",
+                  "39(e)",
+                  "Protect workers’ Health & children from exploitation"
+                ],
+                [
+                  "C",
+                  "39(f)",
+                  "Healthy development opportunities for Children (42nd Amend, 1976)"
+                ]
+              ]
+            }
           ]
         },
         {
@@ -3343,30 +3596,78 @@
         {
           "p": 78,
           "lines": [
-            "Protection of Civil Rights Act (1955)",
-            "• eliminates untouchability and promotes equality → Duty (e).",
-            "• Fundamental duties are confined exclusively to Indian Citizens. Foreign nationals or non-citizens visiting or residing in India are not legally bound by these constitutional duties",
-            "• According to H. R. Gokhale (then Law Minister), Fundamental Duties were added in 1976 to control anti-national and unconstitutional activities that increased before the 1975 Emergency.",
-            "• The Fundamental Duties partly resemble the Universal Declaration of Human Rights (UDHR).",
-            "• The Constitution Review Commission (2002) chaired by M. N. Venkatachaliah recommended measures for effective implementation of Fundamental Duties.",
-            "TRICK TO LEARN ALL FDs",
-            "(a): Anthem aur flag ki respect",
-            "(b): Bhagat Singh/Bapu ke ideals ko follow",
-            "(c): Means 3 (Sovereignty, unity, integrity)",
-            "(d): Defend the country",
-            "(e): Means 5 & E for equality, brotherhood, No derogatory practices to women's dignity",
-            "(f): Fort matlab heritage ki value & care karna",
-            "(g): Greenery – environment ka protection",
-            "(h): Humanism",
-            "(i): Eye (eye for an eye makes whole world blind), matlab Violence Nahi karna chahiye",
-            "(j): Jadeja ki tarah excellent performer in all spheres bano aur achievements karo",
-            "(k): K-12 (Kindergarten-12th) School education",
-            "Type of Majority",
-            "• The Indian Constitution and parliamentary procedures use four main types of majorities to pass laws, motions, and amendments:",
-            "1. Simple Majority",
-            "2. Absolute Majority",
-            "3. Effective Majority",
-            "4. Special Majority"
+            "• Fundamental Duties apply EXCLUSIVELY to Indian citizens (not foreigners).",
+            "• Protection of Civil Rights Act, 1955: eliminates untouchability & promotes equality (aligns with Duty (e)).",
+            "• H. R. Gokhale (then Law Minister): FDs added in 1976 to curb anti-national activities prior to the 1975 Emergency. Partially resemble the UDHR.",
+            "• Constitution Review Commission (2002, M. N. Venkatachaliah): recommended steps for effective implementation of FDs.",
+            "• Four parliamentary majorities: Simple · Absolute · Effective · Special (detailed on p.79)."
+          ],
+          "tables": [
+            {
+              "caption": "All 11 Fundamental Duties (Art 51A) — Memory Trick (a)–(k)",
+              "headers": [
+                "Clause",
+                "Memory Cue",
+                "Core Duty"
+              ],
+              "rows": [
+                [
+                  "(a)",
+                  "Anthem",
+                  "Respect Constitution, ideals, National Flag & National Anthem"
+                ],
+                [
+                  "(b)",
+                  "Bhagat Singh / Bapu",
+                  "Cherish & follow noble ideals of the freedom struggle"
+                ],
+                [
+                  "(c)",
+                  "“C = 3 words”",
+                  "Uphold Sovereignty, Unity & Integrity of India"
+                ],
+                [
+                  "(d)",
+                  "Defend",
+                  "Defend the country & render national service when called"
+                ],
+                [
+                  "(e)",
+                  "“E = Equality (5)”",
+                  "Harmony, brotherhood & renounce practices derogatory to women"
+                ],
+                [
+                  "(f)",
+                  "Fort",
+                  "Value & preserve rich heritage of composite culture"
+                ],
+                [
+                  "(g)",
+                  "Greenery",
+                  "Protect forests, lakes, rivers, wildlife & compassion for living beings"
+                ],
+                [
+                  "(h)",
+                  "Humanism",
+                  "Develop scientific temper, humanism & spirit of inquiry"
+                ],
+                [
+                  "(i)",
+                  "Eye (no violence)",
+                  "Safeguard public property & abjure violence"
+                ],
+                [
+                  "(j)",
+                  "Jadeja (excellence)",
+                  "Strive for excellence in all individual & collective spheres"
+                ],
+                [
+                  "(k)",
+                  "K–12 Education",
+                  "Provide education to child aged 6–14 yrs (86th Amend, 2002)"
+                ]
+              ]
+            }
           ]
         },
         {
@@ -3606,26 +3907,61 @@
         {
           "p": 85,
           "lines": [
-            "Article 55: Manner of Election",
-            "• Indirect Election (not directly by the people)",
-            "• Proportional Representation + Single Transferable Vote (STV)",
-            "• Voting done by Secret Ballot",
-            "Note: In the Presidential election, only the 'Elected MPs' of the Lok Sabha and Rajya Sabha and the 'Elected MLAs' of the State Legislative Assemblies vote.",
-            "• Nominated members of Parliament and members of Legislative Councils do not participate in the Presidential election",
-            "Electoral System",
-            "Direct Election (First-Past-the-Post System):",
-            "• In this electoral process, ordinary citizens of the country (who are 18 years of age or older) directly go to the polling station and vote for their preferred candidate or political party. In this system, the candidate who receives the highest number of votes is declared the winner.",
-            "Indirect Election (Proportional Representation):",
-            "• In this system, the general public does not vote directly. Instead, the representatives elected by the public in direct elections (such as MPs and MLAs) form an Electoral College or a special body, and those people further vote for candidates for higher positions.",
-            "Vote Value calculations",
-            "1. President Elections: 50 proposers + 50 Seconders",
-            "2. Value of vote of all MLAs =",
-            "3. Value of vote of an MP =",
-            "4. Electoral quota =",
-            "Total population of the state 1",
-            "Total number of Elected MLAs 1000",
-            "Total value of votes of all MLAs",
-            "Total number of Elected MPs (Total number of valid votes polled) (Vacancies + 1) + 1"
+            "• Article 55 (Manner of Presidential Election): Indirect election · Proportional Representation (PR) by Single Transferable Vote (STV) · Secret Ballot.",
+            "• Who votes: Elected MPs of LS & RS + Elected MLAs of States and UTs of Delhi, Puducherry & J&K (107th Amend, Dec 2026).",
+            "• Who does NOT vote: Nominated MPs/MLAs and members of State Legislative Councils (Vidhan Parishads)."
+          ],
+          "tables": [
+            {
+              "caption": "Direct Election (FPTP) vs Indirect Election (PR / STV)",
+              "headers": [
+                "Feature",
+                "Direct (First-Past-the-Post)",
+                "Indirect (Proportional Rep.)"
+              ],
+              "rows": [
+                [
+                  "Who Votes",
+                  "All citizens aged 18+ directly at polling booth",
+                  "Elected representatives (Electoral College: MPs & MLAs)"
+                ],
+                [
+                  "Winner Rule",
+                  "Candidate with highest number of votes wins",
+                  "Must reach Electoral Quota via transferable preferences"
+                ],
+                [
+                  "Used For",
+                  "Lok Sabha & Vidhan Sabha elections",
+                  "President, Vice-President & Rajya Sabha"
+                ]
+              ]
+            },
+            {
+              "caption": "Presidential Election — Nomination & Vote Value Formulas",
+              "headers": [
+                "Parameter",
+                "Exact Formula / Requirement"
+              ],
+              "rows": [
+                [
+                  "Nomination Support",
+                  "50 Proposers + 50 Seconders (from Electoral College)"
+                ],
+                [
+                  "Value of 1 MLA’s Vote",
+                  "(Total State Population ÷ Total Elected MLAs) × (1 ÷ 1000)"
+                ],
+                [
+                  "Value of 1 MP’s Vote",
+                  "(Total Value of All States’ Elected MLAs) ÷ (Total Elected MPs)"
+                ],
+                [
+                  "Electoral Quota",
+                  "[Total Valid Votes Polled ÷ (Vacancies + 1)] + 1"
+                ]
+              ]
+            }
           ]
         },
         {
@@ -3694,15 +4030,16 @@
         {
           "p": 88,
           "lines": [
-            "• Mnemonic for President Articles 52–62: “PrEEM TReQing pe chalna hai, so Come In Time”.",
-            "• Vice-President (Part V, Art 63–71): Post borrowed from USA (Art 63); ex-officio Chairman of Rajya Sabha (Art 64); 2nd highest constitutional office; acts as President for max 6 months."
+            "• Vice-President of India (Part V, Art 63–71): Post borrowed from the US Constitution (Art 63).",
+            "• Article 64: VP is the ex-officio Chairman of the Council of States (Rajya Sabha) — 2nd highest constitutional office.",
+            "• VP can act as President for a maximum period of 6 months."
           ],
           "tables": [
             {
-              "caption": "President Articles 52–62 Memory Table (PDF p.88)",
+              "caption": "Articles 52–62 Trick — “PrEEM TReQing pe chalna hai, so Come In Time”",
               "headers": [
                 "Article",
-                "Cue",
+                "Trick Cue",
                 "Subject"
               ],
               "rows": [
@@ -3714,7 +4051,7 @@
                 [
                   "Art 53",
                   "E",
-                  "Executive Power of Union"
+                  "Executive power of the Union"
                 ],
                 [
                   "Art 54",
@@ -3724,7 +4061,7 @@
                 [
                   "Art 55",
                   "M",
-                  "Manner of Election (STV / PR)"
+                  "Manner of Election (PR + STV)"
                 ],
                 [
                   "Art 56",
@@ -3749,7 +4086,7 @@
                 [
                   "Art 60",
                   "O",
-                  "Oath or Affirmation (by CJI)"
+                  "Oath or Affirmation (administered by CJI)"
                 ],
                 [
                   "Art 61",
@@ -3759,7 +4096,7 @@
                 [
                   "Art 62",
                   "Time",
-                  "Time to fill Vacancy (6 months)"
+                  "Time to fill Vacancy (within 6 months)"
                 ]
               ]
             }
@@ -3941,8 +4278,7 @@
         {
           "p": 92,
           "lines": [
-            "• Article 73: Extent of executive power of the Union (co-extensive with Parliament’s law-making powers and international treaties).",
-            "• Note: Corrected source typo “Voice President” → “Vice-President”."
+            "• Article 73: Extent of executive power of the Union (co-extensive with Parliament’s law-making powers and international treaties)."
           ],
           "tables": [
             {
@@ -5259,14 +5595,14 @@
           "p": 123,
           "lines": [
             "• All Money Bills are Financial Bills, but NOT all Financial Bills are Money Bills.",
-            "• Art 118: Rules of Procedure of each House · Art 119: Financial business procedure by law.",
-            "• Art 120: Language of Parliament — Hindi or English (Presiding officer may permit mother tongue).",
-            "• Art 121: No discussion in Parliament on the conduct of any SC or HC judge (except during removal motion).",
-            "• Mnemonic for 6 Budget Stages: PDS DAF."
+            "• Article 118 (Rules of Procedure): Each House regulates its own procedure & conduct of business.",
+            "• Article 119: Parliament regulates procedure for financial business by law.",
+            "• Article 120 (Language in Parliament): Hindi or English (Presiding officer may permit mother tongue).",
+            "• Article 121: No discussion in Parliament on the conduct of any SC or HC judge (except during removal motion)."
           ],
           "tables": [
             {
-              "caption": "6 Stages of Budget Enactment (Trick: PDS DAF)",
+              "caption": "6 Stages of Budget Enactment — Trick: “PDS DAF”",
               "headers": [
                 "Stage",
                 "Cue",
@@ -5291,7 +5627,7 @@
                 [
                   "4",
                   "D",
-                  "Voting on Demands for Grants (LS only)"
+                  "Voting on Demands for Grants (Lok Sabha only)"
                 ],
                 [
                   "5",
@@ -5306,17 +5642,17 @@
               ]
             },
             {
-              "caption": "Three Categories of Financial Bills (PDF p.123)",
+              "caption": "Three Categories of Financial Bills",
               "headers": [
                 "Category",
                 "Article",
-                "Scope"
+                "Scope & Procedure"
               ],
               "rows": [
                 [
                   "Money Bill",
                   "Art 110",
-                  "Exclusively money matters; LS only; RS 14 days"
+                  "Exclusively financial matters; LS only + Pres. rec.; RS 14 days"
                 ],
                 [
                   "Financial Bill (Cat. I)",
@@ -5390,15 +5726,39 @@
         {
           "p": 126,
           "lines": [
-            "The Ethics Committee:",
-            "• It is primarily responsible for examining cases of misconduct and unethical behavior by Members of Parliament (MPs) in India. Established in the Rajya Sabha (1997) and Lok Sabha (2000), it oversees the moral and ethical conduct of members.",
-            "Departmental Related Standing Committees",
-            "• Total: 24 (16 from Lok Sabha + 8 from Rajya Sabha).",
-            "• Strength: 31 members (21 from Lok Sabha + 10 from Rajya Sabha).",
-            "Note:",
-            "• The Speaker of the Lok Sabha serves as the chairman of the Business Advisory Committee, the Rules",
-            "Committee, and the General Purpose Committee.",
-            "• The Deputy Speaker has a special distinction where he automatically becomes the chairman of a committee of which he is a member (such as the Committee on Private Members' Bills)."
+            "• Ethics Committee: Examines cases of misconduct & unethical behaviour by MPs (set up in Rajya Sabha in 1997 and Lok Sabha in 2000)."
+          ],
+          "tables": [
+            {
+              "caption": "Parliamentary Standing Committees & Presiding Chairmen",
+              "headers": [
+                "Committee",
+                "Composition / Year",
+                "Key Role / Chair"
+              ],
+              "rows": [
+                [
+                  "Ethics Committee",
+                  "RS (1997) · LS (2000)",
+                  "Oversees moral & ethical conduct of MPs"
+                ],
+                [
+                  "Departmental Related Standing Committees (DRSCs)",
+                  "24 total (16 LS + 8 RS) · 31 members each (21 LS + 10 RS)",
+                  "Scrutinise ministries’ Demands for Grants & bills"
+                ],
+                [
+                  "Business Advisory, Rules & General Purpose Committees",
+                  "Lok Sabha Committees",
+                  "Chaired ex-officio by Speaker of the Lok Sabha"
+                ],
+                [
+                  "Committee on Private Members’ Bills & Resolutions",
+                  "Lok Sabha Committee",
+                  "Deputy Speaker automatically chairs any committee he joins"
+                ]
+              ]
+            }
           ]
         }
       ],
@@ -6057,34 +6417,84 @@
         {
           "p": 149,
           "lines": [
-            "Article 143 (Advisory Jurisdiction):",
-            "• President may refer 2 kinds of matters to the SC for advice:",
-            "(1) Pre-constitutional matters",
-            "(2) Matters of general importance.",
-            "Judicial Activism",
-            "• Is a powerful tool that enables the SC to go beyond strict laws to ensure fairness.",
-            "E.g. 1. Union Carbide Corporation vs Union of India case - 1989",
-            "2. Vishakha vs State of Rajasthan (1997) - Guidelines Dealing with sexual harassment of women at workplace",
-            "3. Ayodhya Verdict (2019) - Land allocation for complete Justice",
-            "• In pre-constitutional matters, the SC must give its advice;",
-            "in both cases, the advice is not binding on the President.",
-            "Article 144 : Civil and judicial authorities to act in aid of the Supreme Court.",
-            "Article 145 : SC can make its own procedural rules with President's approval as long as it does not conflict with the laws made by the Parliament.",
-            "Article 146 : Officers and servants of the Supreme Court appointed by the CJI; expenses paid from the Consolidated Fund of India.",
-            "Borrowed from Canadian constitution",
-            "Memory Trick for Articles 124–131:",
-            "Article 147 : Interpretation",
-            "• Constitution clarifies that when interpreting the constitution, any significant legal question should also be considered",
-            "• GoI Act, 1935, Indian Independence Act, 1947 and related orders and amendments to both of these Acts.",
-            "TRICK: SC ne SAARC countries ko SEAT OFFER Kari:",
-            "SC Art. 124 (Supreme Court)",
-            "S Art. 125 (Salaries)",
-            "A Art. 126 (Acting Chief Justice)",
-            "A Art. 127 (Ad Hoc judges)",
-            "R Art. 128 (Retired judges)",
-            "C Art. 129 (Court of record)",
-            "Seat Art. 130 (Delhi as a seat)",
-            "Offer Art. 131 (Original jurisdiction)"
+            "• Article 143 (Advisory Jurisdiction — borrowed from Canada): President may refer (1) pre-constitutional matters (SC MUST advise) or (2) matters of public importance (SC may advise). Advice is NOT binding in either case.",
+            "• Article 144: All civil & judicial authorities act in aid of the Supreme Court.",
+            "• Article 145: SC frames its own procedural rules (with President’s approval, consistent with Parliament laws).",
+            "• Article 146: SC officers & servants appointed by CJI; expenses charged on Consolidated Fund of India.",
+            "• Article 147 (Interpretation): Substantial constitutional law questions include GOI Act 1935, Indian Independence Act 1947 & their amendments."
+          ],
+          "tables": [
+            {
+              "caption": "Supreme Court Articles 124–131 Trick — “SC ne SAARC countries ko SEAT OFFER Kari”",
+              "headers": [
+                "Cue",
+                "Article",
+                "Provision"
+              ],
+              "rows": [
+                [
+                  "SC",
+                  "Art 124",
+                  "Establishment & Constitution of Supreme Court"
+                ],
+                [
+                  "S",
+                  "Art 125",
+                  "Salaries & allowances of Judges"
+                ],
+                [
+                  "A",
+                  "Art 126",
+                  "Appointment of Acting Chief Justice"
+                ],
+                [
+                  "A",
+                  "Art 127",
+                  "Appointment of Ad-hoc Judges"
+                ],
+                [
+                  "R",
+                  "Art 128",
+                  "Attendance of Retired Judges"
+                ],
+                [
+                  "C",
+                  "Art 129",
+                  "Supreme Court as a Court of Record"
+                ],
+                [
+                  "SEAT",
+                  "Art 130",
+                  "Seat of Supreme Court (Delhi)"
+                ],
+                [
+                  "OFFER",
+                  "Art 131",
+                  "Original Jurisdiction of Supreme Court"
+                ]
+              ]
+            },
+            {
+              "caption": "Landmark Examples of Judicial Activism",
+              "headers": [
+                "Case & Year",
+                "Significance"
+              ],
+              "rows": [
+                [
+                  "Union Carbide v. Union of India (1989)",
+                  "Bhopal Gas Tragedy settlement & complete justice"
+                ],
+                [
+                  "Vishakha v. State of Rajasthan (1997)",
+                  "Workplace sexual harassment guidelines (before POSH Act)"
+                ],
+                [
+                  "Ayodhya Verdict (2019)",
+                  "Land allocation invoking Art 142 complete justice"
+                ]
+              ]
+            }
           ]
         }
       ],
@@ -6265,66 +6675,95 @@
         {
           "p": 155,
           "lines": [
-            "• Art 232: Transfer of cases to Federal Court (repealed by 7th CA, 1956).",
-            "• Art 233(1): District Judges appointed by Governor in consultation with High Court.",
-            "• Art 233(2): Direct recruit needs 7+ years as advocate/pleader + HC recommendation.",
-            "• Art 233(3): Highest judicial authority in a district (original + appellate civil jurisdiction).",
-            "• Art 233A (20th CA, 1966): validates irregular District Judge appointments/judgments.",
-            "• Art 234: Recruitment below District Judge by Governor (with SPSC + HC)."
+            "• Article 232 (Repealed): Transfer of cases to Federal Court — repealed by 7th Constitutional Amendment Act, 1956."
           ],
           "tables": [
             {
-              "caption": "High Court Articles 214–222 Trick (“NHRC AAO REST karo”)",
+              "caption": "High Court Articles 214–222 Trick — “NHRC AAO REST karo”",
               "headers": [
-                "Article",
                 "Cue",
+                "Article",
                 "Provision"
               ],
               "rows": [
                 [
-                  "Art 214",
+                  "N",
+                  "—",
+                  "Filler letter (no article)"
+                ],
+                [
                   "H",
+                  "Art 214",
                   "High Court for each State"
                 ],
                 [
-                  "Art 215",
                   "R",
-                  "High Court as Court of Record"
+                  "Art 215",
+                  "High Court as a Court of Record"
                 ],
                 [
-                  "Art 216",
                   "C",
+                  "Art 216",
                   "Constitution of High Courts"
                 ],
                 [
-                  "Art 217",
                   "A",
+                  "Art 217",
                   "Appointment & conditions of HC Judges"
                 ],
                 [
-                  "Art 218",
                   "A",
+                  "Art 218",
                   "Application of certain SC provisions to HCs"
                 ],
                 [
-                  "Art 219",
                   "O",
+                  "Art 219",
                   "Oath or Affirmation by HC Judges"
                 ],
                 [
-                  "Art 220",
                   "R",
-                  "Restrictions on practice after retirement"
+                  "Art 220",
+                  "Restrictions on practice after permanent judgeship"
                 ],
                 [
-                  "Art 221",
                   "S",
-                  "Salaries of Judges"
+                  "Art 221",
+                  "Salaries & allowances of Judges"
                 ],
                 [
-                  "Art 222",
                   "T",
+                  "Art 222",
                   "Transfer of a Judge from one HC to another"
+                ]
+              ]
+            },
+            {
+              "caption": "Subordinate Courts Articles (Art 233–234)",
+              "headers": [
+                "Article",
+                "Provision"
+              ],
+              "rows": [
+                [
+                  "Art 233(1)",
+                  "District Judge appointed by Governor in consultation with High Court"
+                ],
+                [
+                  "Art 233(2)",
+                  "Direct recruit needs ≥ 7 years as advocate/pleader + HC recommendation (judicial review by HC)"
+                ],
+                [
+                  "Art 233(3)",
+                  "District Judge is highest judicial authority in a district (original + appellate civil jurisdiction)"
+                ],
+                [
+                  "Art 233A",
+                  "Added by 20th CA (1966) to validate irregular District Judge appointments & judgments"
+                ],
+                [
+                  "Art 234",
+                  "Recruitment below District Judge by Governor (with SPSC & High Court)"
                 ]
               ]
             }
@@ -6621,26 +7060,27 @@
                 ]
               ]
             }
+          ],
+          "diagrams": [
+            "pg_p163_pri_3tier"
           ]
         },
         {
           "p": 164,
           "lines": [
-            "• Article 243E (Duration of Panchayats):",
-            "❶ Duration: A term of 5 years, provided it is not dissolved earlier by applicable laws.",
-            "❷ Timing of Elections:",
-            "i. Before the expiry of its 5-year term.",
-            "ii. Dissolution: If a Panchayat is dissolved before the expiry of its term, elections must be conducted within 6 months from the date of dissolution (if the remaining period is less than 6 months, holding an election is not mandatory).",
-            "❸ Tenure of Reconstitution: A Panchayat constituted after a premature dissolution shall continue to function only for the remainder of the original term (Power of dissolution: State Government).",
-            "Example :",
-            "• Article 243F (Disqualifications of Membership):",
-            "• Disqualification can occur under a law made by the State Legislature:",
-            "(a) A person convicted of any offense or declared insolvent (bankrupt) can be disqualified;",
-            "• If a person is 21 years of age or older, they cannot be disqualified on the ground of age, because the minimum required age is 21 years.",
-            "(b) The decision regarding disqualification is made by an authority determined by the State",
-            "Legislature.",
-            "• Article 243G (Power, Authority, and Responsibilities of Panchayats):",
-            "• State legislature, by law, endows the Panchayat with such powers and authority that may be necessary to enable them to function as institutions of self-government."
+            "Article 243E (Duration of Panchayats):",
+            "1. Duration: 5-year term from first meeting, unless dissolved earlier.",
+            "2. Timing of Elections: (i) Before expiry of 5-year term; (ii) On premature dissolution, within 6 months (NOT mandatory if <6 months remain).",
+            "3. Reconstitution: A reconstituted Panchayat serves ONLY the remainder of the original term (dissolving power: State Government).",
+            "Article 243F (Disqualifications of Membership):",
+            "• Convicted or insolvent persons may be disqualified under State law; anyone aged 21+ cannot be disqualified on grounds of age (minimum age = 21 yrs).",
+            "• Disqualification disputes decided by the authority prescribed by the State Legislature.",
+            "Article 243G (Powers & Responsibilities):",
+            "• State Legislature endows Panchayats with powers necessary to function as institutions of self-government (11th Schedule: 29 matters)."
+          ],
+          "tables": [],
+          "diagrams": [
+            "pg_p164_243e_example"
           ]
         },
         {
@@ -6674,8 +7114,8 @@
         {
           "p": 166,
           "lines": [
-            "• Mandatory provisions: SC/ST reservations, ≥⅓ seats for women. Voluntary: OBC reservation.",
-            "• Source mnemonic: A=Assembly, B=Banana (constitute), C=Composition, D=Dalit (reservation), E=5th letter (5 yrs), F=Fail, G=Power, H=House tax, I=Income, J=Jaanch (audit), K=Kiske elections, L=LG in UTs, M=Modifications, N=Continuance, O=Bar."
+            "• Mandatory provisions: SC/ST reservations, ≥⅓rd seats for women, Gram Sabha, 5-year term, SFC & SEC.",
+            "• Voluntary provisions: Reservation for OBCs, giving voting rights to MPs/MLAs in Panchayats, financial powers."
           ],
           "tables": [
             {
@@ -6918,30 +7358,46 @@
         {
           "p": 171,
           "lines": [
-            "CENTRE-STATE RELATIONS",
-            "• India's quasi-federal structure is characterized by a well-defined framework of Centre-State relations, designed to maintain a balance between a strong central authority and autonomous state governments.",
-            "• Note: The federal system with a strong center is borrowed from the Constitution of Canada.",
-            "Articles related to centre state relation",
-            "Legislative Relations (245–255)",
-            "Division of legislative powers between Parliament and State legislatures; procedures for passing joint legislation.",
-            "Administrative Relations (256–263)",
-            "Coordination between Parliament and State legislatures in the implementation of laws and policies.",
-            "Financial Relations (268–293)",
-            "Distribution of financial",
-            "resources between the Centre and States; mechanisms for intergovernmental transfers.",
-            "Part XII",
-            "Part XI",
-            "Part XI",
-            "Article 245: Extent of laws made by Parliament and State Legislatures.",
-            "• Article 245(1) – [Legislative Extent]: According to this provision, the Indian Parliament can make laws for the whole or any part of the territory of India. Conversely, the Legislature of a State has the power to make laws only for its respective state or any part thereof.",
-            "• Article 245(2) – [Extra-territorial Power]: This clause grants special 'Extra-territorial Power' to the Indian Parliament. According to this, no law made by Parliament shall be deemed invalid or void solely on the ground that its operation or enforcement extends to Indian citizens or properties located outside the geographical boundaries of India (abroad).",
-            "• \"An excellent example of this extensive legislative power of Parliament is the 'Fugitive Economic",
-            "Offenders Act, 2018' introduced by the Central Government, which legally applies even to criminals who have fled abroad with the country's money.\"",
-            "Article 246: Subject matter of laws (Seventh Schedule - Union, State, Concurrent Lists)",
-            "• Article 246A: Allows states to legislate on inter-state supply of goods & services.",
-            "• According to the provisions of the Indian Constitution, both the Parliament and State Legislatures have the power to make laws regarding 'Goods and Services Tax' (GST).\"",
-            "Article 247: Power of parliament to provide for the establishment of certain additional courts.",
-            "1. Legislative Relations (Part XI, Articles 245–255)"
+            "• India’s quasi-federal structure balances a strong Centre with autonomous States (federalism with strong Centre borrowed from Canada).",
+            "• Article 245(1) [Territorial Extent]: Parliament makes laws for all/any part of India; State Legislature only for its own State.",
+            "• Article 245(2) [Extra-Territorial Power]: Parliamentary laws remain valid for Indian citizens & property abroad (e.g., Fugitive Economic Offenders Act, 2018).",
+            "• Article 246: Distribution of legislative subjects via 7th Schedule (Union, State & Concurrent Lists).",
+            "• Article 246A (GST — 101st Amend, 2016): Both Parliament & State Legislatures may legislate on intra-state GST [246A(1)], while Parliament has EXCLUSIVE power over inter-state supply of goods & services [246A(2)].",
+            "• Article 247: Parliament may establish additional courts for better administration of Union laws."
+          ],
+          "tables": [
+            {
+              "caption": "Three Pillars of Centre–State Relations",
+              "headers": [
+                "Pillar",
+                "Constitution Part",
+                "Articles",
+                "Scope"
+              ],
+              "rows": [
+                [
+                  "Legislative Relations",
+                  "Part XI",
+                  "Art 245–255",
+                  "Territorial extent & 7th Schedule law-making powers"
+                ],
+                [
+                  "Administrative Relations",
+                  "Part XI",
+                  "Art 256–263",
+                  "Executive coordination & Inter-State Council (Art 263)"
+                ],
+                [
+                  "Financial Relations",
+                  "Part XII",
+                  "Art 268–293",
+                  "Tax distribution, grants-in-aid & Finance Commission (Art 280)"
+                ]
+              ]
+            }
+          ],
+          "diagrams": [
+            "pg_p171_centre_state"
           ]
         },
         {
@@ -7090,22 +7546,54 @@
         {
           "p": 178,
           "lines": [
-            "• \"intercourse\" is used in a strictly legal and commercial sense. It refers to the free movement, communication, and transit of goods, people, and services across state borders within the country.",
-            "Zonal Councils",
-            "• Zonal Councils are the statutory (and not the constitutional) bodies.",
-            "• They are established by an Act of the Parliament: States Reorganisation Act of 1956.",
-            "Composition of the Zonal Council",
-            "• Chairman: Union Home Minister",
-            "• Vice Chairman: Chief Ministers of the States included in each zone act as Vice-Chairman for that zone by rotation, each holding office for a period of one year at a time.",
-            "• The North Eastern Council was constituted in 1971 by an Act of Parliament.",
-            "1. Northern Zonal Council (HQ: New Delhi): Haryana, Himachal Pradesh, Punjab, Rajasthan, Chandigarh, Delhi, Jammu and Kashmir, and Ladakh.",
-            "2. Southern Zonal Council (HQ: Chennai): Andhra Pradesh, Karnataka, Kerala, Tamil Nadu, Telangana, and UTs like Andaman and Nicobar Islands, Lakshadweep, and Puducherry.",
-            "3. Central Zonal Council (HQ: Prayagraj): Chhattisgarh, Madhya Pradesh, Uttar Pradesh, and Uttarakhand.",
-            "4. Eastern Zonal Council (HQ: Kolkata): Bihar, Jharkhand, Odisha, and West Bengal (Sikkim is under the North Eastern Council).",
-            "5. Western Zonal Council (HQ: Mumbai): Goa, Gujarat, Maharashtra, and Dadra and Nagar Haveli and Daman and Diu.",
-            "The act divided the country into five zones and provided a zonal council for each zone:",
-            "DC",
-            "North Eastern Council (HQ: Shillong): Arunachal Pradesh, Assam, Manipur, Meghalaya, Mizoram, Nagaland, Sikkim, and Tripura (governed under the North Eastern Council Act, 1971)"
+            "• Intercourse (Art 301): Legal/commercial meaning — free movement, communication & transit of goods, people and services across state borders.",
+            "• Zonal Councils are STATUTORY (NOT constitutional) bodies under the States Reorganisation Act, 1956 (+ North Eastern Council Act, 1971).",
+            "• Composition: Chairman = Union Home Minister · Vice-Chairman = Chief Ministers of member states by rotation (1 year each)."
+          ],
+          "tables": [
+            {
+              "caption": "All 5 Zonal Councils + North Eastern Council (HQ & Members)",
+              "headers": [
+                "Council",
+                "Headquarters",
+                "Member States & UTs"
+              ],
+              "rows": [
+                [
+                  "1. Northern Zonal Council",
+                  "New Delhi",
+                  "HR, HP, PB, RJ, Chandigarh, Delhi, J&K, Ladakh"
+                ],
+                [
+                  "2. Southern Zonal Council",
+                  "Chennai",
+                  "AP, KA, KL, TN, TG, Andaman & Nicobar, Lakshadweep, Puducherry"
+                ],
+                [
+                  "3. Central Zonal Council",
+                  "Prayagraj",
+                  "Chhattisgarh, MP, UP, Uttarakhand"
+                ],
+                [
+                  "4. Eastern Zonal Council",
+                  "Kolkata",
+                  "Bihar, Jharkhand, Odisha, West Bengal (Sikkim is in NEC)"
+                ],
+                [
+                  "5. Western Zonal Council",
+                  "Mumbai",
+                  "Goa, Gujarat, Maharashtra, DNH & Daman and Diu"
+                ],
+                [
+                  "North Eastern Council (1971)",
+                  "Shillong",
+                  "Arunachal, Assam, Manipur, Meghalaya, Mizoram, Nagaland, Sikkim, Tripura"
+                ]
+              ]
+            }
+          ],
+          "diagrams": [
+            "pg_p178_zonal_map"
           ]
         }
       ],
@@ -7352,46 +7840,78 @@
         {
           "p": 185,
           "lines": [
-            "Article-322: Expenses of Public Service Commissions.",
-            "Article-323: Reports of Public Service Commissions.",
-            "• The Union Public Service Commission (UPSC) submits its annual report of its work directly to the President, who causes it to be laid before both Houses of Parliament. Similarly, the State Public",
-            "Service Commission (SPSC) submits its annual report to the Governor of the respective state, who causes it to be laid before the State Legislature.",
-            "State Public Service Commission (SPSC)",
-            "• Articles 315–323 (Part XIV); Structure is similar to UPSC.",
-            "Recruitment",
-            "• State Services",
-            "Appointment",
-            "• Governor of the State",
-            "Term of Office",
-            "• Up to 6 years or 62 years of age.",
-            "Qualifications",
-            "• 1/2 of the members must have held a government office for 10 years.",
-            "Removal from Office",
-            "• Similar to the Union Public Service Commission (UPSC) (by the President).",
-            "• Although UPSC and SPSC are constitutional bodies, the Joint Public Service Commission (JPSC) is statutory in nature.",
-            "• Example: The 'Punjab Reorganisation Act' of 1966, under which a joint commission was formed for Punjab and Haryana. The term of office for the Chairman and members of the Joint Public Service",
-            "Commission (JPSC) is fixed at 6 years or up to the age of 62 years (whichever is earlier), and the authority for their removal lies solely with the President of India. Although their appointment and removal are done by the President, the JPSC submits its annual report not to the President, but to the Governors of the respective states, who then get it presented before their respective legislatures.",
-            "Finance Commission",
-            "• Article-280: Defines the Finance Commission; a Quasi-judicial body.",
-            "• Composition: Chairman + 4 members (constituted by the President every 5 years).",
-            "• The Constitution has given the Parliament the authority to determine the qualifications of the members of the Finance Commission.",
-            "• Known as the \"Balancing Wheel of Fiscal Federalism\"."
+            "• Article 322: Expenses of UPSC / SPSC are charged on Consolidated Fund of India / State respectively.",
+            "• Finance Commission (Article 280): Quasi-judicial constitutional body — Chairman + 4 members appointed by the President every 5 years (Parliament sets qualifications). Known as the “Balancing Wheel of Fiscal Federalism”."
+          ],
+          "tables": [
+            {
+              "caption": "UPSC vs SPSC vs JPSC — Complete Comparison (Art 315–323)",
+              "headers": [
+                "Feature",
+                "UPSC",
+                "SPSC",
+                "JPSC (e.g., PB–HR 1966)"
+              ],
+              "rows": [
+                [
+                  "Nature",
+                  "Constitutional (Part XIV)",
+                  "Constitutional (Part XIV)",
+                  "Statutory (Act of Parliament)"
+                ],
+                [
+                  "Recruitment",
+                  "All India & Central Services",
+                  "State Services",
+                  "Joint State Services"
+                ],
+                [
+                  "Appointment",
+                  "President of India",
+                  "Governor of the State",
+                  "President of India"
+                ],
+                [
+                  "Term / Max Age",
+                  "6 yrs or 65 yrs",
+                  "6 yrs or 62 yrs",
+                  "6 yrs or 62 yrs"
+                ],
+                [
+                  "Qualification",
+                  "½ members: 10 yrs govt office",
+                  "½ members: 10 yrs govt office",
+                  "½ members: 10 yrs govt office"
+                ],
+                [
+                  "Removal",
+                  "President of India",
+                  "President of India (NOT Gov.!)",
+                  "President of India"
+                ],
+                [
+                  "Annual Report (Art 323)",
+                  "To President → Parliament",
+                  "To Governor → State Legis.",
+                  "To Governors → State Legislatures"
+                ]
+              ]
+            }
           ]
         },
         {
           "p": 186,
           "lines": [
-            "• Finance Commission Qualifications: Chairman experienced in public affairs; 4 Members (HC judge/qualified · govt finance & accounts · financial admin · economics). Eligible for re-appointment.",
-            "• 16th FC Members: Ajay Narayan Jha, Annie George Mathew, Manoj Panda, Soumya Kanti Ghosh (part-time).",
-            "• Art 281: Central FC submits report to President (laid before Parliament); State FC (Art 243-I & 243-Y) submits to Governor (laid before State Legislature).",
-            "• Recommendations are advisory (non-binding). Vertical Devolution = Centre ↔ States (41% in 15th & 16th FC, down from 42% in 14th due to J&K/Ladakh UTs). Horizontal Devolution = among States."
+            "• Article 281: Central FC submits report to President (laid before both Houses of Parliament with explanatory memorandum). Recommendations are advisory (non-binding).",
+            "• State Finance Commission (Art 243-I & 243-Y, 73rd/74th CA): Submits recommendations to the Governor → laid before State Legislature.",
+            "• Vertical Devolution = Centre vs States (41% in 15th & 16th FC, down from 42% in 14th due to J&K/Ladakh becoming UTs). Horizontal Devolution = distribution among states."
           ],
           "tables": [
             {
-              "caption": "Key Finance Commissions & Chairpersons (PDF p.186)",
+              "caption": "Key Finance Commissions & Chairpersons",
               "headers": [
                 "Finance Commission",
-                "Period / Year",
+                "Period",
                 "Chairperson"
               ],
               "rows": [
@@ -7416,7 +7936,35 @@
                   "Arvind Panagariya"
                 ]
               ]
+            },
+            {
+              "caption": "16th Finance Commission Members & Qualifications",
+              "headers": [
+                "Role / Category",
+                "Details"
+              ],
+              "rows": [
+                [
+                  "Chairman Qualification",
+                  "Person with experience in public affairs"
+                ],
+                [
+                  "4 Member Qualifications",
+                  "HC judge/qualified · Govt finance & accounts · Financial admin · Economics (eligible for re-appointment)"
+                ],
+                [
+                  "16th FC Full-Time Members",
+                  "Annie George Mathew · Dr. Manoj Panda (Ajay Narayan Jha resigned, 2025)"
+                ],
+                [
+                  "16th FC Part-Time Members",
+                  "Dr. Soumya Kanti Ghosh · T. Rabi Sankar (RBI Dy. Governor, appt. Jun 2025)"
+                ]
+              ]
             }
+          ],
+          "diagrams": [
+            "pg_p186_fc_devolution"
           ]
         },
         {
@@ -7558,32 +8106,60 @@
         {
           "p": 193,
           "lines": [
-            "National Commission for Women (NCW)",
-            "• Established on 31 January 1992 under the National Commission for Women Act, 1990.",
-            "• Current Chairperson: Vijaya Kishor Rahatkar (9th Chairperson).",
-            "University Grants Commission (UGC)",
-            "• A statutory body established in 1956 under the Ministry of Education.",
-            "• Headquartered in New Delhi along with 6 regional centers; it determines and coordinates the standards of higher education and provides grants to universities.",
-            "National Investigation Agency (NIA)",
-            "• Established in 2008 under the NIA Act, 2008 following the Mumbai terrorist attacks.",
-            "• Functions under the Ministry of Home Affairs.",
-            "• Director General (DG) is the head of the agency.",
-            "• Investigates offenses related to terrorism, nuclear matters, aircraft hijacking, counterfeit currency smuggling, etc.; can also investigate outside India on the directions of the Central Government.",
-            "• Special Courts (Sessions Courts) hear the cases; transfer of cases within states is handled by the High Court (HC) and across states by the Supreme Court (SC); appeals are heard by the High Court.",
-            "Transfer of Cases:",
-            "• Within a State -> High Court",
-            "• Between States -> Supreme Court",
-            "👉",
-            "Appeals against the decisions of the Special Court are made in the High Court.",
-            "Non-Statutory / Executive Bodies",
-            "• CVC (Central Vigilance Commission): This is a supervisory institution. It does not investigate cases itself;",
-            "instead, it advises government departments to prevent corruption and monitors the vigilance administration.",
-            "• It does not possess police powers (such as registering an FIR or making an arrest).",
-            "• CBI (Central Bureau of Investigation): This is an investigating agency. It investigates corruption, economic offenses, and serious criminal cases referred to it by the Supreme Court/High Court at the ground level.",
-            "• Established in 1963 by an executive resolution on the recommendation of the Santhanam Committee.",
-            "• Derives its powers from the Delhi Special Police Establishment Act, 1946; it is an executive body.",
-            "• It possesses full police powers (search, seizure, interrogation, and arrest).",
-            "• The 2008 'Aarushi-Hemraj Murder Case' (Noida Double Murder Case) is an extremely complex and highly publicized case in India's criminal history and CBI's investigative methodology."
+            "• NIA Special Courts (Sessions Courts) hear cases: Transfer within a State → High Court · Transfer between States → Supreme Court · Appeals from Special Court → High Court.",
+            "• Note: The 2008 Aarushi–Hemraj case highlighted CBI’s investigative role and complexities."
+          ],
+          "tables": [
+            {
+              "caption": "Key Statutory Bodies — NCW, UGC & NIA",
+              "headers": [
+                "Body",
+                "Year & Act",
+                "Ministry / Head & Role"
+              ],
+              "rows": [
+                [
+                  "NCW (Women)",
+                  "31 Jan 1992 · NCW Act 1990",
+                  "9th Chairperson: Vijaya Kishor Rahatkar"
+                ],
+                [
+                  "UGC (Higher Edu.)",
+                  "1956 · UGC Act",
+                  "Min. of Education · HQ New Delhi (+6 regional centres) · Standards & grants"
+                ],
+                [
+                  "NIA (Counter-Terror)",
+                  "2008 · NIA Act 2008 (post-26/11)",
+                  "Min. of Home Affairs · Head: DG · Terror, nuclear, hijacking, FICN (can probe abroad)"
+                ]
+              ]
+            },
+            {
+              "caption": "CVC vs CBI — Supervisory vs Investigative",
+              "headers": [
+                "Feature",
+                "CVC (Central Vigilance Comm.)",
+                "CBI (Central Bureau of Investigation)"
+              ],
+              "rows": [
+                [
+                  "Nature / Origin",
+                  "Supervisory institution (monitors vigilance)",
+                  "Executive body (1963 res., Santhanam Comm.) · DSPE Act 1946"
+                ],
+                [
+                  "Police Powers",
+                  "NO police powers (cannot file FIR or arrest)",
+                  "FULL police powers (search, seizure, arrest, interrogation)"
+                ],
+                [
+                  "Core Function",
+                  "Advises dept. to prevent corruption",
+                  "Investigates corruption, economic & SC/HC-referred crimes"
+                ]
+              ]
+            }
           ]
         },
         {
@@ -7731,27 +8307,37 @@
         {
           "p": 198,
           "lines": [
-            "Emergency",
-            "• Emergency provisions are mentioned in Part XVIII of the Constitution from Articles 352–360.",
-            "• These have been taken from the Weimar Constitution of Germany (Suspension of Fundamental Rights during Emergency) + Government of India Act 1935 (Emergency Provisions).",
-            "There are three types of Emergencies",
-            "• National Emergency • State Emergency (President's Rule) • Financial Emergency",
-            "Grounds of Proclamation:",
-            "• War",
-            "• External Aggression",
-            "• Armed Rebellion: This word was added by the 44th Amendment Act, 1978. Prior to this, it was known as 'Internal Disturbance'.",
-            "National Emergency Proclamations so far:",
-            "• 1962: India-China War (October 1962 – 1968) (Then Prime Minister: Jawaharlal Nehru).",
-            "• 1971: India-Pakistan War (Then Prime Minister: Indira Gandhi).",
-            "• 1975: Internal Disturbance (1975–1977) (Then Prime Minister: Indira Gandhi; President: Fakhruddin Ali Ahmed).",
-            "➡",
-            "Note: 25 June — Samvidhan Hatya Diwas (Constitution Murder Day)",
-            "• In 1965, Pakistan attacked India with the objective of capturing Kashmir. Pakistan sent its soldiers.",
-            "disguised as infiltrators into Kashmir under the secret code name 'Operation Gibraltar', to instigate an internal rebellion against India.",
-            "• When this plan failed and the Pakistani army launched a direct attack, the Indian army—on the orders of then Prime Minister Lal Bahadur Shastri—crossed the international border and launched a massive counter-attack directly towards Lahore on the western front. This war, which lasted for about 22 days, ended on September 23, 1965, with a ceasefire declared by the United Nations (UN).",
-            "Immediately after, the 'Tashkent Agreement' was signed in January 1966 to restore peace.",
-            "• Mediation by the Soviet Union: This historic agreement was mediated by the then Soviet Prime",
-            "Minister Alexei Kosygin. It was signed by Prime Minister Lal Bahadur Shastri on behalf of India and President Ayub Khan on behalf of Pakistan."
+            "• Part XVIII (Articles 352–360): Suspension of FRs during Emergency borrowed from Weimar Constitution (Germany).",
+            "• Three Types: National Emergency (Art 352) · State Emergency / President’s Rule (Art 356) · Financial Emergency (Art 360).",
+            "• Three Grounds (Art 352): War · External Aggression · Armed Rebellion (replaced “Internal Disturbance” via 44th CA, 1978).",
+            "• 1965 India–Pakistan War (Operation Gibraltar): Followed by the Tashkent Agreement (Jan 1966), mediated by Soviet PM Alexei Kosygin; signed by PM Lal Bahadur Shastri & President Ayub Khan."
+          ],
+          "tables": [
+            {
+              "caption": "Three National Emergency Proclamations in India (Art 352)",
+              "headers": [
+                "Year & Span",
+                "Ground",
+                "Prime Minister / Key Note"
+              ],
+              "rows": [
+                [
+                  "1962 (26 Oct 1962–10 Jan 1968)",
+                  "India–China War (External Aggression)",
+                  "PM Jawaharlal Nehru"
+                ],
+                [
+                  "1971",
+                  "India–Pakistan War (External Aggression)",
+                  "PM Indira Gandhi"
+                ],
+                [
+                  "1975 (1975–1977)",
+                  "Internal Disturbance (term later removed)",
+                  "PM Indira Gandhi · Pres. Fakhruddin Ali Ahmed · 25 June = Samvidhan Hatya Diwas"
+                ]
+              ]
+            }
           ]
         },
         {
@@ -8138,25 +8724,14 @@
         {
           "p": 211,
           "lines": [
-            "Government of India Act, 1858",
-            "• The Government of India Act, 1858 is also known as the \"Queen's Proclamation\" and the \"Act for the Good Government of India.\"",
-            "• The East India Company was abolished, and the powers of government, territories, and revenues were transferred to the British Crown.",
-            "• It changed the designation of the Governor-General of India to the Viceroy of India; Lord Canning became the first Viceroy of India.",
-            "• It ended the system of dual government by abolishing the Board of Control and the Court of Directors.",
-            "• It created a new post of the Secretary of State for India, who was assisted by a 15-member Council, and was given absolute authority and control over the Indian administration.",
-            "• Out of the 6 legislative members of the Governor-General’s Council, 4 members were appointed by the local governments of Madras, Bombay, Bengal, and Agra.",
-            "👉",
-            "Satyendranath Tagore was the first Indian to successfully pass the Indian Civil Service (ICS) examination. He achieved this historic milestone in the year 1863.",
-            "Peel Commission 1858",
-            "• Following the historic Revolt of 1857, the British Government formed this commission under the chairmanship of 'Jonathan Peel' for the reorganization of the Indian Army. To prevent any future military mutiny, the main recommendation of this commission was to reduce the proportion of Indian soldiers in the army.",
-            "• The British Government accepted the recommendations and reorganized the Indian Army.",
-            "Indian Council Act, 1861",
-            "• Associated Indians with law making process. In 1862, Viceroy Lord Canning nominated three Indians to the legislative council. (Raja of Benaras, Maharaja of Patiala and Sir Dinkar Rao.)",
-            "• It initiated the process of decentralisation by restoring the legislative powers to the Bombay and Madras Presidencies.",
-            "• It also provided for the establishment of new legislative councils for: Bengal, North-Western Provinces and Punjab.",
-            "• Recognition to the 'portfolio' system, introduced by Lord Canning in 1859.",
-            "BRITISH CROWN RULE"
-          ]
+            "• Out of 6 legislative members of the Governor-General’s Council, 4 were appointed by local govts of Madras, Bombay, Bengal & Agra.",
+            "• Milestone: Satyendranath Tagore became the first Indian to pass the Indian Civil Service (ICS) exam in 1863.",
+            "British Crown Rule — Key Acts & Commissions:",
+            "• GOI Act, 1858 (“Queen’s Proclamation” / “Act for the Good Government of India”): Abolished East India Company; transferred rule to British Crown; Governor-General became Viceroy (1st: Lord Canning); abolished Board of Control & Court of Directors (ended dual govt); created Secretary of State for India + 15-member Council.",
+            "• Peel Commission (1858, Chair: Jonathan Peel): Formed post-1857 Revolt to reorganise the Indian Army and reduce the proportion of Indian soldiers.",
+            "• Indian Councils Act, 1861: Associated Indians with law-making (1862: Canning nominated Raja of Benaras, Maharaja of Patiala & Sir Dinkar Rao); began decentralisation (restored Bombay/Madras legislative powers); new councils for Bengal, NW Provinces & Punjab; recognised Canning’s 1859 Portfolio System."
+          ],
+          "tables": []
         },
         {
           "p": 212,
@@ -8186,13 +8761,17 @@
         {
           "p": 213,
           "lines": [
-            "Government of India Act, 1919 (Montagu–Chelmsford Reforms — Montagu: Secretary of State; Chelmsford: Viceroy):",
-            "• Introduced Bicameralism & direct elections for the first time (Council of State + Legislative Assembly).",
-            "• Required 3 of 6 members of Viceroy’s Executive Council (excl. C-in-C) to be Indians.",
-            "• Created High Commissioner for India in London; Secretary of State’s salary paid by British Exchequer.",
-            "• Central Public Service Commission set up in 1926 (1st Chairman: Sir Ross Barker).",
-            "• Separated Provincial budget from Central budget; extended Separate Electorate to Sikhs, Indian Christians, Anglo-Indians & Europeans.",
-            "• [CORRECTED PDF MISPRINT]: Original p.213 mixed two 1909 Morley–Minto Act bullets here — Separate Electorate for Muslims (Lord Minto: Father of Communal Electorate) and Satyendra Prasad Sinha as 1st Indian in Viceroy’s Executive Council belong to the Indian Councils Act, 1909, NOT 1919."
+            "Indian Councils Act, 1909 (Morley–Minto Reforms — contd. from p.212):",
+            "• Official majority in Central Legislative Council; non-official majority in Provincial Legislative Councils.",
+            "• Associated Indians with Viceroy’s & Governors’ Executive Councils (Satyendra Prasad Sinha — 1st Indian to join, as Law Member).",
+            "• Introduced Separate Electorate for Muslims (communal representation; Lord Minto = “Father of Communal Electorate”).",
+            "• Members allowed to ask supplementary questions, move resolutions on budget, and separate representation for presidency corps, chambers, universities & zamindars.",
+            "Government of India Act, 1919 (Montagu–Chelmsford Reforms):",
+            "• Key Offices: Edwin Montagu (Secretary of State for India) · Lord Chelmsford (Viceroy of India).",
+            "• Introduced Provincial Dyarchy, Bicameralism & direct elections for the 1st time (Council of State + Legislative Assembly).",
+            "• Required 3 of 6 members of Viceroy’s Executive Council (excl. C-in-C) to be Indian; Sec. of State paid by British Exchequer.",
+            "• Created High Commissioner for India in London; Central Public Service Commission established in 1926 (1st Chairman: Sir Ross Barker).",
+            "• Separated Provincial budget from Central budget; extended Separate Electorate to Sikhs, Indian Christians, Anglo-Indians & Europeans."
           ],
           "tables": [
             {
@@ -8200,21 +8779,24 @@
               "headers": [
                 "Subject Type",
                 "Administered By",
-                "Accountability"
+                "Accountability & Examples"
               ],
               "rows": [
                 [
-                  "Reserved Subjects",
-                  "Governor + Executive Council",
-                  "NOT answerable to Provincial Legislative Council"
-                ],
-                [
                   "Transferred Subjects",
                   "Governor + Indian Ministers",
-                  "Answerable to Provincial Legislative Council"
+                  "Answerable to Provincial Legis. Council · Public health, Education, Local Self-govt, Agriculture"
+                ],
+                [
+                  "Reserved Subjects",
+                  "Governor + Executive Council",
+                  "NOT answerable to Provincial Legis. Council · Police, Justice, Prison, Land revenue, Finance"
                 ]
               ]
             }
+          ],
+          "diagrams": [
+            "pg_p213_dyarchy"
           ]
         },
         {

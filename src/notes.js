@@ -25,7 +25,7 @@ function notePromoCard(pack, compact = false) {
   const sIdx = Number.isInteger(pack.subjectIndex) ? pack.subjectIndex : 2;
   const pages = pack.chapters.reduce((n, ch) => n + (ch.fullPages?.length || 0), 0);
   const tblCount = pack.chapters.reduce((n, ch) => n + (ch.tables?.length || 0) + (ch.fullPages || []).reduce((m, pg) => m + (pg.tables?.length || 0), 0), 0);
-  const dgCount = new Set(pack.chapters.flatMap(ch => ch.diagrams || [])).size;
+  const dgCount = new Set(pack.chapters.flatMap(ch => [...(ch.diagrams || []), ...(ch.fullPages || []).flatMap(pg => pg.diagrams || [])])).size;
   const shortTitle = isCompact ? pack.title.replace(/\s*·\s*Complete Master Notes$/i, '') : pack.title;
   const subLabel = isCompact
     ? (total + ' lectures' + (tblCount ? ' · ' + tblCount + ' tables' : '') + (dgCount ? ' · ' + dgCount + ' visuals' : ''))
@@ -58,7 +58,7 @@ function notesView(slug) {
   const doneCount = pack.chapters.filter(ch => st.noteRead?.[pack.id + ':' + ch.id]).length;
   const totalPages = pack.chapters.reduce((n, ch) => n + (ch.fullPages?.length || 0), 0);
   const totalTables = pack.chapters.reduce((n, ch) => n + (ch.tables?.length || 0) + (ch.fullPages || []).reduce((m, pg) => m + (pg.tables?.length || 0), 0), 0);
-  const totalDiagrams = new Set(pack.chapters.flatMap(ch => ch.diagrams || [])).size;
+  const totalDiagrams = new Set(pack.chapters.flatMap(ch => [...(ch.diagrams || []), ...(ch.fullPages || []).flatMap(pg => pg.diagrams || [])])).size;
   const pdfNotice = pack.pdfIntegrated
     ? '<div class="tip pack-callout space" data-sub="' + sIdx + '"><div class="eyebrow">' + I('tick', 14) + esc(pack.badge || 'PDF Integrated') + '</div><p class="fine" style="color:var(--ink-2);margin-top:6px">' + esc(pack.note || 'All chapters from the source PDF are built in for offline reading.') + '</p></div>'
     : '<div class="notice warm space"><div class="eyebrow" style="color:var(--gold-ink)">' + I('alert', 14) + 'Ready for PDF</div><p class="fine" style="margin-top:4px">' + esc(pack.note || '') + '</p></div>';
@@ -81,11 +81,12 @@ function notesView(slug) {
     pack.chapters.map((ch, idx) => {
       const read = !!st.noteRead?.[pack.id + ':' + ch.id];
       const chTbl = (ch.tables?.length || 0) + (ch.fullPages || []).reduce((m, pg) => m + (pg.tables?.length || 0), 0);
+      const chDg = (ch.diagrams?.length || 0) + (ch.fullPages || []).reduce((m, pg) => m + (pg.diagrams?.length || 0), 0);
       return '<button class="action ' + (read ? '' : idx === 0 ? 'current' : '') + '" type="button" data-do="go:note/' + esc(pack.id) + '/' + esc(ch.id) + '">' +
         '<span class="badge ' + (read ? 'done' : '') + '">' + (read ? I('tick', 17) : esc(ch.num || pad(idx + 1))) + '</span>' +
         '<span class="grow"><b>' + esc(ch.title) + '</b><small>' + esc(ch.pdfRange ? ch.pdfRange + ' · ' : '') +
           (chTbl ? chTbl + ' table' + (chTbl > 1 ? 's' : '') : esc(ch.tag || 'Chapter')) +
-          (ch.diagrams?.length ? ' · ' + ch.diagrams.length + ' visual' + (ch.diagrams.length > 1 ? 's' : '') : '') +
+          (chDg ? ' · ' + chDg + ' visual' + (chDg > 1 ? 's' : '') : '') +
           (ch.checks?.length ? ' · ' + ch.checks.length + ' MCQ' + (ch.checks.length > 1 ? 's' : '') : '') +
           (read ? ' · Read' : '') + '</small></span>' + I('right', 17) + '</button>';
     }).join('') +
@@ -119,11 +120,23 @@ function renderNoteTable(tbl, q = '') {
 function parseKvLine(line) {
   const clean = line.replace(/^[•▸◦◆\-–*]\s*/, '').trim();
   if (!clean || clean.length < 5 || /^https?:/i.test(clean)) return null;
-  const m = clean.match(/^([A-Za-z0-9()\/.,&'’\-\s°₹%]{2,44}?)\s*(?::|—|–|:-)\s+(.{2,})$/);
-  if (!m) return null;
-  const key = m[1].trim();
-  const val = m[2].trim();
-  if (/^https?$/i.test(key) || key.split(/\s+/).length > 7 || !/[A-Za-z0-9]/.test(key)) return null;
+  let depth = 0;
+  let splitIdx = -1, sepLen = 0;
+  for (let i = 0; i < Math.min(clean.length, 64); i++) {
+    const ch = clean[i];
+    if (ch === '(') depth++;
+    else if (ch === ')') depth = Math.max(0, depth - 1);
+    else if (depth === 0 && i >= 2) {
+      const rest = clean.slice(i);
+      const sm = rest.match(/^\s*(?::-|:|—|–)\s+/);
+      if (sm) { splitIdx = i; sepLen = sm[0].length; break; }
+    }
+  }
+  if (splitIdx < 2) return null;
+  const key = clean.slice(0, splitIdx).trim();
+  const val = clean.slice(splitIdx + sepLen).trim();
+  if (!key || val.length < 2 || key.length > 60 || /^https?$/i.test(key) || key.split(/\s+/).length > 8 || !/[A-Za-z0-9]/.test(key)) return null;
+  if (!/^[A-Za-z0-9()\/.,&'’\-\s°₹%—–:]+$/.test(key)) return null;
   return [key, val];
 }
 
@@ -187,7 +200,7 @@ function filterPageItems(pages, q) {
       (t.headers || []).some(h => String(h).toLowerCase().includes(ql)) ||
       (t.rows || []).some(r => r.some(c => String(c).toLowerCase().includes(ql)))
     );
-    return (lines.length || tables.length) ? { p: pg.p, lines, tables } : null;
+    return (lines.length || tables.length || (pg.diagrams && pg.diagrams.length && !ql)) ? { p: pg.p, lines, tables, diagrams: ql ? [] : (pg.diagrams || []) } : null;
   }).filter(Boolean);
 }
 
@@ -195,18 +208,23 @@ function renderPageCardsHtml(filtered, q) {
   if (!filtered.length) return '<div class="box"><p class="muted fine">No lines or tables match “' + esc(q) + '” in this lecture.</p></div>';
   return filtered.map((pg, idx) => {
     const tCount = pg.tables?.length || 0;
-    const isOpen = noteExpandAll || !!q || idx === 0 || tCount > 0;
+    const dCount = pg.diagrams?.length || 0;
+    const isOpen = noteExpandAll || !!q || idx === 0 || tCount > 0 || dCount > 0;
     const autoKv = !tCount && (pg.lines || []).filter(l => !!parseKvLine(l)).length >= 2;
-    const badge = tCount
+    const tblBadge = tCount
       ? ' · <span class="pg-tbl-pill">' + tCount + ' table' + (tCount > 1 ? 's' : '') + '</span>'
       : (autoKv ? ' · <span class="pg-tbl-pill subtle">table</span>' : '');
+    const dgBadge = dCount ? ' · <span class="pg-tbl-pill">diagram</span>' : '';
+    const dgsHtml = (pg.diagrams || []).length && typeof renderDiagram === 'function'
+      ? pg.diagrams.map(renderDiagram).join('')
+      : '';
     const tablesHtml = (pg.tables || []).map(t => renderNoteTable(t, q)).join('');
     const linesHtml = (pg.lines || []).length ? formatPdfLinesStructured(pg.lines, q) : '';
     const lnLen = pg.lines?.length || 0;
     const lnLabel = lnLen ? ' <small>· ' + lnLen + ' line' + (lnLen === 1 ? '' : 's') + '</small>' : '';
     return '<details class="pdf-page-card" ' + (isOpen ? 'open' : '') + '>' +
-      '<summary><span>PDF Page ' + pg.p + lnLabel + badge + '</span>' + I('right', 15) + '</summary>' +
-      '<div class="pdf-body">' + tablesHtml + linesHtml + '</div></details>';
+      '<summary><span>PDF Page ' + pg.p + lnLabel + tblBadge + dgBadge + '</span>' + I('right', 15) + '</summary>' +
+      '<div class="pdf-body">' + dgsHtml + tablesHtml + linesHtml + '</div></details>';
   }).join('');
 }
 
