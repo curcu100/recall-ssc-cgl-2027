@@ -1,4 +1,4 @@
-// Handcrafted, theme-aware SVG visual diagrams & schematic maps for Master Notes (v6.2.0 · 69 diagrams, 49/49 dedicated + 9 Polity + 10 Economics page visuals).
+// Handcrafted, theme-aware SVG visual diagrams & schematic maps for Master Notes (v6.3.0 · 84 diagrams, 49/49 dedicated + 9 Polity + 25 Economics page visuals).
 // Adapts automatically to AMOLED Atlas Dark (#000000) and Warm Paper Atlas Light (#faf8f1).
 const STUDY_DIAGRAMS = {
   // ===== POLITY (23 Chapter + 9 PDF Page Diagrams) =====
@@ -2489,7 +2489,470 @@ const STUDY_DIAGRAMS = {
     </svg>`
   },
 
-  // ===== v6.2.0 ECONOMICS IN-PAGE VISUAL DIAGRAMS (+10 → 69 total) =====
+  // ===== v6.2.0–v6.3.0 ECONOMICS IN-PAGE VISUAL DIAGRAMS (+25 → 84 total) =====
+
+  pg_e11_ppc: {
+    title: 'Production Possibility Curve (PPC / PPF) & MRT (PDF p.11)',
+    caption: 'Points A, B, C on the curve are efficient; X (inside) is inefficient/underutilized; Y (outside) is unattainable with current resources & technology.',
+    svg: `<svg viewBox="0 0 680 218" class="dg-svg" role="img" aria-label="Production Possibility Curve showing A B C efficient, X inefficient, Y unattainable, outward shift, and MRT formula">
+      <rect width="680" height="218" rx="16" fill="var(--dg-bg)"/>
+      <text x="190" y="24" text-anchor="middle" class="dg-kicker">PPC / PPF · SHOES VS JEANS (₹6,000)</text>
+      <line x1="78" y1="36" x2="78" y2="180" stroke="var(--dg-line-strong)" stroke-width="1.8"/>
+      <line x1="78" y1="180" x2="300" y2="180" stroke="var(--dg-line-strong)" stroke-width="1.8"/>
+      <path d="M78 44 Q248 48 286 180" fill="none" stroke="var(--dg-gold)" stroke-width="1.8" stroke-dasharray="5 3"/>
+      <path d="M78 66 Q216 70 256 180" fill="var(--dg-soft)" fill-opacity="0.45" stroke="var(--dg-green)" stroke-width="2.5"/>
+      <line x1="142" y1="75" x2="142" y2="180" stroke="var(--dg-line)" stroke-dasharray="3 3"/>
+      <line x1="78" y1="75" x2="142" y2="75" stroke="var(--dg-line)" stroke-dasharray="3 3"/>
+      <line x1="192" y1="96" x2="192" y2="180" stroke="var(--dg-line)" stroke-dasharray="3 3"/>
+      <line x1="230" y1="131" x2="230" y2="180" stroke="var(--dg-line)" stroke-dasharray="3 3"/>
+      <line x1="78" y1="131" x2="230" y2="131" stroke="var(--dg-line)" stroke-dasharray="3 3"/>
+      <circle cx="142" cy="75" r="4.5" fill="var(--dg-green)"/>
+      <text x="142" y="65" text-anchor="middle" class="dg-micro-b">A</text>
+      <circle cx="192" cy="96" r="4.5" fill="var(--dg-green)"/>
+      <text x="200" y="92" class="dg-micro-b">B</text>
+      <circle cx="230" cy="131" r="4.5" fill="var(--dg-green)"/>
+      <text x="242" y="131" class="dg-micro-b">C</text>
+      <circle cx="142" cy="138" r="5" fill="var(--dg-blue)"/>
+      <text x="128" y="142" text-anchor="end" class="dg-micro-b">X</text>
+      <circle cx="234" cy="72" r="5" fill="var(--dg-bad)"/>
+      <text x="245" y="75" class="dg-micro-b">Y</text>
+      <path d="M126 53 l10-12" stroke="var(--dg-gold)" stroke-width="1.5"/>
+      <text x="142" y="42" class="dg-micro-y">Shift outward</text>
+      <text x="188" y="199" text-anchor="middle" class="dg-micro">Product B: Jeans</text>
+      <text x="58" y="110" text-anchor="middle" class="dg-micro" transform="rotate(-90 58 110)">Product A: Shoes</text>
+      <rect x="330" y="34" width="328" height="154" rx="12" fill="var(--dg-card)" stroke="var(--dg-line-strong)"/>
+      <text x="494" y="56" text-anchor="middle" class="dg-head-g">MARGINAL RATE OF TRANSFORMATION</text>
+      <rect x="348" y="66" width="292" height="44" rx="9" fill="var(--dg-soft)" stroke="var(--dg-green)" stroke-width="1.3"/>
+      <text x="494" y="84" text-anchor="middle" class="dg-micro-b">MRT = Δ Units Sacrificed (Good Y)</text>
+      <line x1="398" y1="90" x2="590" y2="90" stroke="var(--dg-green)" stroke-width="1.3"/>
+      <text x="494" y="103" text-anchor="middle" class="dg-micro-b">Δ Unit Gained (Good X)</text>
+      <text x="350" y="130" class="dg-micro">• A, B, C (on PPC) — Full &amp; efficient use</text>
+      <text x="350" y="147" class="dg-micro">• X (inside) — Inefficient / idle resources</text>
+      <text x="350" y="164" class="dg-micro">• Y (outside) — Unattainable right now</text>
+      <text x="350" y="180" class="dg-micro">• Dashed curve — Tech / resource growth</text>
+    </svg>`
+  },
+
+  pg_e14_iso_budget_demand: {
+    title: 'Isoquant, Budget Line & Law of Demand Curves (PDF p.14)',
+    caption: 'Isoquant slope = MRTS (same output); Budget Line P–V = fixed-income limit; Demand Curve slopes downward (inverse P–Q, ceteris paribus).',
+    svg: `<svg viewBox="0 0 680 212" class="dg-svg" role="img" aria-label="Isoquant curves, budget line P to V, and downward sloping demand curve">
+      <rect width="680" height="212" rx="16" fill="var(--dg-bg)"/>
+      <rect x="16" y="20" width="208" height="174" rx="12" fill="var(--dg-card)" stroke="var(--dg-line-strong)"/>
+      <text x="120" y="40" text-anchor="middle" class="dg-kicker">ISOQUANT (MRTS)</text>
+      <line x1="48" y1="54" x2="48" y2="152" stroke="var(--dg-line-strong)" stroke-width="1.6"/>
+      <line x1="48" y1="152" x2="196" y2="152" stroke="var(--dg-line-strong)" stroke-width="1.6"/>
+      <path d="M58 76 Q88 134 148 140" fill="none" stroke="var(--dg-bad)" stroke-width="2"/>
+      <path d="M72 64 Q102 122 172 128" fill="none" stroke="var(--dg-green)" stroke-width="2"/>
+      <path d="M88 54 Q118 110 184 114" fill="none" stroke="var(--dg-blue)" stroke-width="2"/>
+      <text x="150" y="144" class="dg-micro">q=275</text>
+      <text x="173" y="131" class="dg-micro">q=375</text>
+      <text x="184" y="110" text-anchor="end" class="dg-micro">q=450</text>
+      <text x="122" y="169" text-anchor="middle" class="dg-micro">Labor per year</text>
+      <text x="33" y="103" text-anchor="middle" class="dg-micro" transform="rotate(-90 33 103)">Capital</text>
+      <text x="120" y="185" text-anchor="middle" class="dg-micro-b">iso = same · quant = qty</text>
+
+      <rect x="236" y="20" width="208" height="174" rx="12" fill="var(--dg-card)" stroke="var(--dg-line-strong)"/>
+      <text x="340" y="40" text-anchor="middle" class="dg-kicker">BUDGET LINE (P → V)</text>
+      <line x1="270" y1="54" x2="270" y2="152" stroke="var(--dg-line-strong)" stroke-width="1.6"/>
+      <line x1="270" y1="152" x2="416" y2="152" stroke="var(--dg-line-strong)" stroke-width="1.6"/>
+      <line x1="270" y1="62" x2="404" y2="152" stroke="var(--dg-bad)" stroke-width="2.2"/>
+      ${[[270,62],[292,77],[315,92],[337,107],[359,122],[382,137],[404,152]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="3" fill="var(--dg-ink)"/>`).join('')}
+      <text x="278" y="61" class="dg-micro-b">P (0,12)</text>
+      <text x="342" y="99" class="dg-micro">R, S, T</text>
+      <text x="372" y="148" text-anchor="end" class="dg-micro-b">V (6,0)</text>
+      <text x="343" y="169" text-anchor="middle" class="dg-micro">Commodity B (0–6)</text>
+      <text x="255" y="103" text-anchor="middle" class="dg-micro" transform="rotate(-90 255 103)">Good A (0–12)</text>
+      <text x="340" y="185" text-anchor="middle" class="dg-micro-b">Fixed income constraint</text>
+
+      <rect x="456" y="20" width="208" height="174" rx="12" fill="var(--dg-card)" stroke="var(--dg-line-strong)"/>
+      <text x="560" y="40" text-anchor="middle" class="dg-kicker">LAW OF DEMAND (D₀)</text>
+      <line x1="490" y1="54" x2="490" y2="152" stroke="var(--dg-line-strong)" stroke-width="1.6"/>
+      <line x1="490" y1="152" x2="638" y2="152" stroke="var(--dg-line-strong)" stroke-width="1.6"/>
+      <line x1="510" y1="62" x2="622" y2="144" stroke="var(--dg-green)" stroke-width="2.3"/>
+      <line x1="490" y1="81" x2="536" y2="81" stroke="var(--dg-line)" stroke-dasharray="3 3"/>
+      <line x1="536" y1="81" x2="536" y2="152" stroke="var(--dg-line)" stroke-dasharray="3 3"/>
+      <line x1="490" y1="125" x2="596" y2="125" stroke="var(--dg-line)" stroke-dasharray="3 3"/>
+      <line x1="596" y1="125" x2="596" y2="152" stroke="var(--dg-line)" stroke-dasharray="3 3"/>
+      <circle cx="536" cy="81" r="4" fill="var(--dg-gold)"/>
+      <text x="544" y="79" class="dg-micro-b">A ($20, 100)</text>
+      <circle cx="596" cy="125" r="4" fill="var(--dg-gold)"/>
+      <text x="602" y="110" text-anchor="middle" class="dg-micro-b">B ($10, 200)</text>
+      <text x="628" y="148" class="dg-micro-b">D₀</text>
+      <text x="564" y="169" text-anchor="middle" class="dg-micro">Quantity Demanded</text>
+      <text x="475" y="103" text-anchor="middle" class="dg-micro" transform="rotate(-90 475 103)">Price ($)</text>
+      <text x="560" y="185" text-anchor="middle" class="dg-micro-b">Ceteris paribus (inverse)</text>
+    </svg>`
+  },
+
+  pg_e17_elasticity: {
+    title: 'Four Price Elasticity of Demand Curves (PDF p.17)',
+    caption: 'Flatter curve = more elastic (e_d > 1); steeper = inelastic (e_d < 1); vertical = perfectly inelastic (e_d = 0); rectangular hyperbola = unitary (e_d = 1, max TR).',
+    svg: `<svg viewBox="0 0 680 288" class="dg-svg" role="img" aria-label="Four price elasticity of demand curves: elastic, inelastic, perfectly inelastic, and unitary">
+      <rect width="680" height="288" rx="16" fill="var(--dg-bg)"/>
+      <text x="340" y="22" text-anchor="middle" class="dg-kicker">PRICE ELASTICITY OF DEMAND (e_d = %ΔQ ÷ %ΔP)</text>
+
+      <rect x="20" y="34" width="310" height="116" rx="12" fill="var(--dg-card)" stroke="var(--dg-green)" stroke-width="1.4"/>
+      <line x1="56" y1="50" x2="56" y2="128" stroke="var(--dg-line-strong)" stroke-width="1.5"/>
+      <line x1="56" y1="128" x2="188" y2="128" stroke="var(--dg-line-strong)" stroke-width="1.5"/>
+      <line x1="66" y1="68" x2="180" y2="108" stroke="var(--dg-green)" stroke-width="2.4"/>
+      <rect x="56" y="79" width="44" height="49" fill="none" stroke="var(--dg-line)" stroke-dasharray="3 2"/>
+      <rect x="56" y="96" width="91" height="32" fill="none" stroke="var(--dg-line)" stroke-dasharray="3 2"/>
+      <text x="122" y="143" text-anchor="middle" class="dg-micro">Qty (big ΔQ)</text>
+      <text x="202" y="64" class="dg-head-g">e_d &gt; 1</text>
+      <text x="202" y="83" class="dg-micro-b">Relatively Elastic</text>
+      <text x="202" y="100" class="dg-micro">Small ΔP → large ΔQ</text>
+      <text x="202" y="116" class="dg-micro">Flatter demand curve</text>
+
+      <rect x="350" y="34" width="310" height="116" rx="12" fill="var(--dg-card)" stroke="var(--dg-gold)" stroke-width="1.4"/>
+      <line x1="386" y1="50" x2="386" y2="128" stroke="var(--dg-line-strong)" stroke-width="1.5"/>
+      <line x1="386" y1="128" x2="518" y2="128" stroke="var(--dg-line-strong)" stroke-width="1.5"/>
+      <line x1="406" y1="54" x2="466" y2="124" stroke="var(--dg-gold)" stroke-width="2.4"/>
+      <rect x="386" y="68" width="32" height="60" fill="none" stroke="var(--dg-line)" stroke-dasharray="3 2"/>
+      <rect x="386" y="101" width="60" height="27" fill="none" stroke="var(--dg-line)" stroke-dasharray="3 2"/>
+      <text x="452" y="143" text-anchor="middle" class="dg-micro">Qty (small ΔQ)</text>
+      <text x="530" y="64" class="dg-head-y">e_d &lt; 1</text>
+      <text x="530" y="83" class="dg-micro-b">Relatively Inelastic</text>
+      <text x="530" y="100" class="dg-micro">Big ΔP → small ΔQ</text>
+      <text x="530" y="116" class="dg-micro">Steeper demand curve</text>
+
+      <rect x="20" y="160" width="310" height="116" rx="12" fill="var(--dg-card)" stroke="var(--dg-bad)" stroke-width="1.4"/>
+      <line x1="56" y1="176" x2="56" y2="254" stroke="var(--dg-line-strong)" stroke-width="1.5"/>
+      <line x1="56" y1="254" x2="188" y2="254" stroke="var(--dg-line-strong)" stroke-width="1.5"/>
+      <line x1="112" y1="182" x2="112" y2="254" stroke="var(--dg-bad)" stroke-width="2.6"/>
+      <text x="122" y="269" text-anchor="middle" class="dg-micro">Fixed Qty (Q)</text>
+      <text x="202" y="190" class="dg-head-r">e_d = 0</text>
+      <text x="202" y="209" class="dg-micro-b">Perfectly Inelastic</text>
+      <text x="202" y="226" class="dg-micro">Vertical line (ΔQ = 0)</text>
+      <text x="202" y="242" class="dg-micro">Water, insulin, salt</text>
+
+      <rect x="350" y="160" width="310" height="116" rx="12" fill="var(--dg-card)" stroke="var(--dg-blue)" stroke-width="1.4"/>
+      <line x1="386" y1="176" x2="386" y2="254" stroke="var(--dg-line-strong)" stroke-width="1.5"/>
+      <line x1="386" y1="254" x2="518" y2="254" stroke="var(--dg-line-strong)" stroke-width="1.5"/>
+      <path d="M402 182 Q420 236 510 246" fill="none" stroke="var(--dg-blue)" stroke-width="2.5"/>
+      <text x="452" y="269" text-anchor="middle" class="dg-micro">Rectangular hyperbola</text>
+      <text x="530" y="190" class="dg-head-b">e_d = 1</text>
+      <text x="530" y="209" class="dg-micro-b">Unitary Elastic</text>
+      <text x="530" y="226" class="dg-micro">%ΔQ = %ΔP</text>
+      <text x="530" y="242" class="dg-micro">Total Revenue = max</text>
+    </svg>`
+  },
+
+  pg_e18_income_cross: {
+    title: 'Income Elasticity & Cross-Price Elasticity Curves (PDF p.18)',
+    caption: 'Income Elasticity = %ΔQd ÷ %ΔY. Luxury (e_Y > 1), Necessity (0 < e_Y < 1), Inferior (e_Y < 0). Cross-price < 0 = complements, > 0 = substitutes.',
+    svg: `<svg viewBox="0 0 680 194" class="dg-svg" role="img" aria-label="Three income elasticity curves and one cross-price elasticity curve">
+      <rect width="680" height="194" rx="16" fill="var(--dg-bg)"/>
+      <text x="340" y="22" text-anchor="middle" class="dg-kicker">INCOME ELASTICITY (%ΔQd ÷ %ΔY) &amp; CROSS-PRICE CURVE</text>
+
+      <rect x="14" y="34" width="154" height="146" rx="11" fill="var(--dg-card)" stroke="var(--dg-green)" stroke-width="1.3"/>
+      <line x1="34" y1="54" x2="34" y2="136" stroke="var(--dg-line-strong)" stroke-width="1.4"/>
+      <line x1="34" y1="136" x2="150" y2="136" stroke="var(--dg-line-strong)" stroke-width="1.4"/>
+      <path d="M36 134 Q108 128 144 58" fill="none" stroke="var(--dg-green)" stroke-width="2.4"/>
+      <text x="91" y="154" text-anchor="middle" class="dg-micro-b">Income Elastic</text>
+      <text x="91" y="169" text-anchor="middle" class="dg-micro">Luxury (e_Y &gt; 1)</text>
+
+      <rect x="180" y="34" width="154" height="146" rx="11" fill="var(--dg-card)" stroke="var(--dg-blue)" stroke-width="1.3"/>
+      <line x1="200" y1="54" x2="200" y2="136" stroke="var(--dg-line-strong)" stroke-width="1.4"/>
+      <line x1="200" y1="136" x2="316" y2="136" stroke="var(--dg-line-strong)" stroke-width="1.4"/>
+      <path d="M202 134 Q226 68 310 60" fill="none" stroke="var(--dg-blue)" stroke-width="2.4"/>
+      <text x="257" y="154" text-anchor="middle" class="dg-micro-b">Income Inelastic</text>
+      <text x="257" y="169" text-anchor="middle" class="dg-micro">Necessity (0–1)</text>
+
+      <rect x="346" y="34" width="154" height="146" rx="11" fill="var(--dg-card)" stroke="var(--dg-gold)" stroke-width="1.3"/>
+      <line x1="366" y1="54" x2="366" y2="136" stroke="var(--dg-line-strong)" stroke-width="1.4"/>
+      <line x1="366" y1="136" x2="482" y2="136" stroke="var(--dg-line-strong)" stroke-width="1.4"/>
+      <path d="M368 134 Q422 44 476 112" fill="none" stroke="var(--dg-gold)" stroke-width="2.4"/>
+      <line x1="422" y1="68" x2="422" y2="136" stroke="var(--dg-line)" stroke-dasharray="3 2"/>
+      <text x="398" y="128" text-anchor="middle" class="dg-micro">+ve</text>
+      <text x="448" y="128" text-anchor="middle" class="dg-micro">−ve</text>
+      <text x="423" y="154" text-anchor="middle" class="dg-micro-b">Normal → Inferior</text>
+      <text x="423" y="169" text-anchor="middle" class="dg-micro">Falls if e_Y &lt; 0</text>
+
+      <rect x="512" y="34" width="154" height="146" rx="11" fill="var(--dg-card)" stroke="var(--dg-bad)" stroke-width="1.3"/>
+      <line x1="532" y1="54" x2="532" y2="136" stroke="var(--dg-line-strong)" stroke-width="1.4"/>
+      <line x1="532" y1="136" x2="648" y2="136" stroke="var(--dg-line-strong)" stroke-width="1.4"/>
+      <line x1="544" y1="66" x2="638" y2="128" stroke="var(--dg-blue)" stroke-width="2.2"/>
+      <line x1="544" y1="128" x2="638" y2="66" stroke="var(--dg-bad)" stroke-width="2.2"/>
+      <text x="590" y="154" text-anchor="middle" class="dg-micro-b">Cross-Price (P_Y vs Q_X)</text>
+      <text x="590" y="169" text-anchor="middle" class="dg-micro">Red: Sub. · Blue: Comp.</text>
+    </svg>`
+  },
+
+  pg_e23_returns: {
+    title: 'Diminishing Returns (Short Run) & Returns to Scale (Long Run) (PDF p.23)',
+    caption: 'Short run: Total Output peaks after diminishing returns set in. Long run: Marginal Product rises (0–3), holds constant (3–6), then falls (6–10).',
+    svg: `<svg viewBox="0 0 680 214" class="dg-svg" role="img" aria-label="Law of Diminishing Returns and Returns to Scale curves side by side">
+      <rect width="680" height="214" rx="16" fill="var(--dg-bg)"/>
+      <rect x="18" y="18" width="314" height="178" rx="12" fill="var(--dg-card)" stroke="var(--dg-line-strong)"/>
+      <text x="175" y="38" text-anchor="middle" class="dg-kicker">LAW OF DIMINISHING RETURNS (SHORT RUN)</text>
+      <line x1="52" y1="56" x2="52" y2="162" stroke="var(--dg-line-strong)" stroke-width="1.6"/>
+      <line x1="52" y1="162" x2="310" y2="162" stroke="var(--dg-line-strong)" stroke-width="1.6"/>
+      <rect x="52" y="132" width="84" height="30" fill="var(--dg-soft)"/>
+      <rect x="136" y="132" width="84" height="30" fill="var(--dg-cream)"/>
+      <rect x="220" y="132" width="82" height="30" fill="var(--dg-pink)"/>
+      <path d="M52 162 Q100 100 136 86 Q180 68 220 72 Q264 76 298 110" fill="none" stroke="var(--dg-blue)" stroke-width="2.5"/>
+      <line x1="136" y1="86" x2="136" y2="162" stroke="var(--dg-line-strong)" stroke-dasharray="3 2"/>
+      <line x1="220" y1="72" x2="220" y2="162" stroke="var(--dg-line-strong)" stroke-dasharray="3 2"/>
+      <circle cx="136" cy="86" r="4" fill="var(--dg-bad)"/>
+      <circle cx="220" cy="72" r="4" fill="var(--dg-bad)"/>
+      <text x="136" y="62" text-anchor="middle" class="dg-micro">Pt. of Dim.</text>
+      <text x="136" y="73" text-anchor="middle" class="dg-micro">Returns</text>
+      <text x="220" y="59" text-anchor="middle" class="dg-micro-b">Max Yield</text>
+      <text x="94" y="151" text-anchor="middle" class="dg-micro">Most Prod.</text>
+      <text x="178" y="151" text-anchor="middle" class="dg-micro">Diminishing</text>
+      <text x="261" y="151" text-anchor="middle" class="dg-micro">Negative</text>
+      <text x="180" y="182" text-anchor="middle" class="dg-micro">Total Input (1+ factor fixed)</text>
+      <text x="36" y="110" text-anchor="middle" class="dg-micro" transform="rotate(-90 36 110)">Total Output</text>
+
+      <rect x="348" y="18" width="314" height="178" rx="12" fill="var(--dg-card)" stroke="var(--dg-line-strong)"/>
+      <text x="505" y="38" text-anchor="middle" class="dg-kicker">RETURNS TO SCALE (LONG RUN)</text>
+      <line x1="382" y1="56" x2="382" y2="162" stroke="var(--dg-line-strong)" stroke-width="1.6"/>
+      <line x1="382" y1="162" x2="640" y2="162" stroke="var(--dg-line-strong)" stroke-width="1.6"/>
+      <line x1="398" y1="152" x2="462" y2="78" stroke="var(--dg-blue)" stroke-width="2.5"/>
+      <line x1="462" y1="78" x2="542" y2="78" stroke="var(--dg-gold)" stroke-width="2.8"/>
+      <line x1="542" y1="78" x2="626" y2="146" stroke="var(--dg-green)" stroke-width="2.5"/>
+      <line x1="462" y1="78" x2="462" y2="162" stroke="var(--dg-line-strong)" stroke-dasharray="3 2"/>
+      <line x1="542" y1="78" x2="542" y2="162" stroke="var(--dg-line-strong)" stroke-dasharray="3 2"/>
+      <text x="415" y="102" text-anchor="middle" class="dg-micro-b" transform="rotate(-48 415 102)">Increasing</text>
+      <text x="502" y="69" text-anchor="middle" class="dg-micro-b">Constant</text>
+      <text x="594" y="100" text-anchor="middle" class="dg-micro-b" transform="rotate(38 594 100)">Diminishing</text>
+      <text x="398" y="174" text-anchor="middle" class="dg-micro">0</text>
+      <text x="462" y="174" text-anchor="middle" class="dg-micro">3</text>
+      <text x="542" y="174" text-anchor="middle" class="dg-micro">6</text>
+      <text x="626" y="174" text-anchor="middle" class="dg-micro">10</text>
+      <text x="510" y="187" text-anchor="middle" class="dg-micro">Scale of Inputs (all factors variable)</text>
+      <text x="366" y="110" text-anchor="middle" class="dg-micro" transform="rotate(-90 366 110)">Marginal Prod.</text>
+    </svg>`
+  },
+
+  pg_e48_laffer: {
+    title: 'Laffer Curve: Tax Rate vs Tax Revenue (PDF p.48)',
+    caption: 'Bell-shaped curve: at 0% and 100% tax rates, tax revenue is zero. Revenue peaks at optimal tax rate t*.',
+    svg: `<svg viewBox="0 0 680 176" class="dg-svg" role="img" aria-label="Bell-shaped Laffer Curve showing tax rate versus tax revenue peaking at t star">
+      <rect width="680" height="176" rx="16" fill="var(--dg-bg)"/>
+      <line x1="88" y1="26" x2="88" y2="146" stroke="var(--dg-line-strong)" stroke-width="1.8"/>
+      <line x1="88" y1="146" x2="318" y2="146" stroke="var(--dg-line-strong)" stroke-width="1.8"/>
+      <path d="M92 146 Q202 -20 312 146" fill="var(--dg-blue-soft)" stroke="var(--dg-blue)" stroke-width="2.6"/>
+      <line x1="202" y1="63" x2="202" y2="146" stroke="var(--dg-bad)" stroke-width="1.8" stroke-dasharray="4 3"/>
+      <circle cx="202" cy="63" r="5" fill="var(--dg-bad)"/>
+      <text x="202" y="51" text-anchor="middle" class="dg-micro-b">Max Revenue</text>
+      <text x="202" y="162" text-anchor="middle" class="dg-micro-b">t* (Optimal)</text>
+      <text x="92" y="162" text-anchor="middle" class="dg-micro">0%</text>
+      <text x="312" y="162" text-anchor="middle" class="dg-micro">100%</text>
+      <text x="66" y="88" text-anchor="middle" class="dg-micro" transform="rotate(-90 66 88)">Tax Revenue</text>
+      <rect x="356" y="30" width="302" height="118" rx="12" fill="var(--dg-card)" stroke="var(--dg-line-strong)"/>
+      <text x="507" y="54" text-anchor="middle" class="dg-head-b">LAFFER CURVE INSIGHT</text>
+      <text x="374" y="79" class="dg-micro">• 0% rate → ₹0 revenue (no tax collected)</text>
+      <text x="374" y="98" class="dg-micro">• 100% rate → ₹0 (zero incentive to work)</text>
+      <text x="374" y="117" class="dg-micro">• Optimal t* maximizes government revenue</text>
+      <text x="374" y="135" class="dg-micro">• Above t*: tax cuts can boost revenue</text>
+    </svg>`
+  },
+
+  pg_e49_rupee_in: {
+    title: 'Rupee Comes From — Union Budget 2026–27 (PDF p.49)',
+    caption: 'Sources of every ₹1 received by the Union Government (BE 2026–27): Borrowings (24%), Income Tax (21%), Corp Tax (18%), GST (15%).',
+    svg: `<svg viewBox="0 0 680 212" class="dg-svg" role="img" aria-label="Union Budget 2026-27 Rupee Comes From donut chart summing to 100 percent">
+      <rect width="680" height="212" rx="16" fill="var(--dg-bg)"/>
+      <text x="340" y="24" text-anchor="middle" class="dg-kicker">UNION BUDGET 2026–27 · RUPEE COMES FROM (100%)</text><path d="M 126.0 40.0 A 74 74 0 0 1 199.9 109.4 L 165.9 111.5 A 40 40 0 0 0 126.0 74.0 Z" fill="#4ec494" stroke="var(--dg-bg)" stroke-width="1.6"/><path d="M 199.9 109.4 A 74 74 0 0 1 148.9 184.4 L 138.4 152.0 A 40 40 0 0 0 165.9 111.5 Z" fill="#ffcf66" stroke="var(--dg-bg)" stroke-width="1.6"/><path d="M 148.9 184.4 A 74 74 0 0 1 72.1 164.7 L 96.8 141.4 A 40 40 0 0 0 138.4 152.0 Z" fill="#7cb4f5" stroke="var(--dg-bg)" stroke-width="1.6"/><path d="M 72.1 164.7 A 74 74 0 0 1 53.3 100.1 L 86.7 106.5 A 40 40 0 0 0 96.8 141.4 Z" fill="#f4886b" stroke="var(--dg-bg)" stroke-width="1.6"/><path d="M 53.3 100.1 A 74 74 0 0 1 75.3 60.1 L 98.6 84.8 A 40 40 0 0 0 86.7 106.5 Z" fill="#3a9b78" stroke="var(--dg-bg)" stroke-width="1.6"/><path d="M 75.3 60.1 A 74 74 0 0 1 98.8 45.2 L 111.3 76.8 A 40 40 0 0 0 98.6 84.8 Z" fill="#d49726" stroke="var(--dg-bg)" stroke-width="1.6"/><path d="M 98.8 45.2 A 74 74 0 0 1 116.7 40.6 L 121.0 74.3 A 40 40 0 0 0 111.3 76.8 Z" fill="#5b82b8" stroke="var(--dg-bg)" stroke-width="1.6"/><path d="M 116.7 40.6 A 74 74 0 0 1 126.0 40.0 L 126.0 74.0 A 40 40 0 0 0 121.0 74.3 Z" fill="#9b7ec8" stroke="var(--dg-bg)" stroke-width="1.6"/><circle cx="126" cy="114" r="38" fill="var(--dg-card)"/><text x="126" y="123" text-anchor="middle" font-size="26" font-weight="800" fill="var(--dg-ink)">₹</text><text x="126" y="134" text-anchor="middle" font-size="8.2" fill="var(--dg-muted)">BE 2026–27</text><rect x="236" y="47" width="11" height="11" rx="3" fill="#4ec494"/><text x="253" y="56" class="dg-micro-b">Borrowings & Liab.</text><text x="434" y="56" text-anchor="end" class="dg-tiny-bold">24%</text><rect x="448" y="47" width="11" height="11" rx="3" fill="#ffcf66"/><text x="465" y="56" class="dg-micro-b">Income Tax</text><text x="646" y="56" text-anchor="end" class="dg-tiny-bold">21%</text><rect x="236" y="79" width="11" height="11" rx="3" fill="#7cb4f5"/><text x="253" y="88" class="dg-micro-b">Corporation Tax</text><text x="434" y="88" text-anchor="end" class="dg-tiny-bold">18%</text><rect x="448" y="79" width="11" height="11" rx="3" fill="#f4886b"/><text x="465" y="88" class="dg-micro-b">GST & Other Taxes</text><text x="646" y="88" text-anchor="end" class="dg-tiny-bold">15%</text><rect x="236" y="111" width="11" height="11" rx="3" fill="#3a9b78"/><text x="253" y="120" class="dg-micro-b">Non-Tax Revenue</text><text x="434" y="120" text-anchor="end" class="dg-tiny-bold">10%</text><rect x="448" y="111" width="11" height="11" rx="3" fill="#d49726"/><text x="465" y="120" class="dg-micro-b">Union Excise Duties</text><text x="646" y="120" text-anchor="end" class="dg-tiny-bold">6%</text><rect x="236" y="143" width="11" height="11" rx="3" fill="#5b82b8"/><text x="253" y="152" class="dg-micro-b">Customs</text><text x="434" y="152" text-anchor="end" class="dg-tiny-bold">4%</text><rect x="448" y="143" width="11" height="11" rx="3" fill="#9b7ec8"/><text x="465" y="152" class="dg-micro-b">Non-Debt Cap. Rcpt.</text><text x="646" y="152" text-anchor="end" class="dg-tiny-bold">2%</text>
+    </svg>`
+  },
+
+  pg_e50_rupee_out: {
+    title: 'Rupee Goes To — Union Budget 2026–27 (PDF p.50)',
+    caption: 'Allocation of every ₹1 spent by the Union Government (BE 2026–27): States Share (22%), Interest (20%), Central Sector (17%), Defence (11%).',
+    svg: `<svg viewBox="0 0 680 220" class="dg-svg" role="img" aria-label="Union Budget 2026-27 Rupee Goes To donut chart summing to 100 percent">
+      <rect width="680" height="220" rx="16" fill="var(--dg-bg)"/>
+      <text x="340" y="24" text-anchor="middle" class="dg-kicker">UNION BUDGET 2026–27 · RUPEE GOES TO (100%)</text><path d="M 126.0 40.0 A 74 74 0 0 1 198.7 100.1 L 165.3 106.5 A 40 40 0 0 0 126.0 74.0 Z" fill="#4ec494" stroke="var(--dg-bg)" stroke-width="1.6"/><path d="M 198.7 100.1 A 74 74 0 0 1 161.6 178.8 L 145.3 149.1 A 40 40 0 0 0 165.3 106.5 Z" fill="#f4886b" stroke="var(--dg-bg)" stroke-width="1.6"/><path d="M 161.6 178.8 A 74 74 0 0 1 86.3 176.5 L 104.6 147.8 A 40 40 0 0 0 145.3 149.1 Z" fill="#ffcf66" stroke="var(--dg-bg)" stroke-width="1.6"/><path d="M 86.3 176.5 A 74 74 0 0 1 55.6 136.9 L 88.0 126.4 A 40 40 0 0 0 104.6 147.8 Z" fill="#7cb4f5" stroke="var(--dg-bg)" stroke-width="1.6"/><path d="M 55.6 136.9 A 74 74 0 0 1 53.3 100.1 L 86.7 106.5 A 40 40 0 0 0 88.0 126.4 Z" fill="#3a9b78" stroke="var(--dg-bg)" stroke-width="1.6"/><path d="M 53.3 100.1 A 74 74 0 0 1 66.1 70.5 L 93.6 90.5 A 40 40 0 0 0 86.7 106.5 Z" fill="#d49726" stroke="var(--dg-bg)" stroke-width="1.6"/><path d="M 66.1 70.5 A 74 74 0 0 1 90.4 49.2 L 106.7 78.9 A 40 40 0 0 0 93.6 90.5 Z" fill="#9b7ec8" stroke="var(--dg-bg)" stroke-width="1.6"/><path d="M 90.4 49.2 A 74 74 0 0 1 116.7 40.6 L 121.0 74.3 A 40 40 0 0 0 106.7 78.9 Z" fill="#5b82b8" stroke="var(--dg-bg)" stroke-width="1.6"/><path d="M 116.7 40.6 A 74 74 0 0 1 126.0 40.0 L 126.0 74.0 A 40 40 0 0 0 121.0 74.3 Z" fill="#8aa195" stroke="var(--dg-bg)" stroke-width="1.6"/><circle cx="126" cy="114" r="38" fill="var(--dg-card)"/><text x="126" y="123" text-anchor="middle" font-size="26" font-weight="800" fill="var(--dg-ink)">₹</text><text x="126" y="134" text-anchor="middle" font-size="8.2" fill="var(--dg-muted)">BE 2026–27</text><rect x="236" y="47" width="11" height="11" rx="3" fill="#4ec494"/><text x="253" y="56" class="dg-micro-b">States Share (Taxes)</text><text x="434" y="56" text-anchor="end" class="dg-tiny-bold">22%</text><rect x="448" y="47" width="11" height="11" rx="3" fill="#f4886b"/><text x="465" y="56" class="dg-micro-b">Interest Payments</text><text x="646" y="56" text-anchor="end" class="dg-tiny-bold">20%</text><rect x="236" y="79" width="11" height="11" rx="3" fill="#ffcf66"/><text x="253" y="88" class="dg-micro-b">Central Sector Sch.</text><text x="434" y="88" text-anchor="end" class="dg-tiny-bold">17%</text><rect x="448" y="79" width="11" height="11" rx="3" fill="#7cb4f5"/><text x="465" y="88" class="dg-micro-b">Defence</text><text x="646" y="88" text-anchor="end" class="dg-tiny-bold">11%</text><rect x="236" y="111" width="11" height="11" rx="3" fill="#3a9b78"/><text x="253" y="120" class="dg-micro-b">CSS Schemes</text><text x="434" y="120" text-anchor="end" class="dg-tiny-bold">8%</text><rect x="448" y="111" width="11" height="11" rx="3" fill="#d49726"/><text x="465" y="120" class="dg-micro-b">FC & Other Transf.</text><text x="646" y="120" text-anchor="end" class="dg-tiny-bold">7%</text><rect x="236" y="143" width="11" height="11" rx="3" fill="#9b7ec8"/><text x="253" y="152" class="dg-micro-b">Other Expenditure</text><text x="434" y="152" text-anchor="end" class="dg-tiny-bold">7%</text><rect x="448" y="143" width="11" height="11" rx="3" fill="#5b82b8"/><text x="465" y="152" class="dg-micro-b">Major Subsidies</text><text x="646" y="152" text-anchor="end" class="dg-tiny-bold">6%</text><rect x="236" y="175" width="11" height="11" rx="3" fill="#8aa195"/><text x="253" y="184" class="dg-micro-b">Civil Pensions</text><text x="434" y="184" text-anchor="end" class="dg-tiny-bold">2%</text>
+    </svg>`
+  },
+
+  pg_e59_shrinkflation: {
+    title: 'Shrinkflation Visual Example (PDF p.59)',
+    caption: 'Sticker price stays identical ($5) while package size shrinks (2.0 L → 1.75 L), raising effective cost per litre by ~14%.',
+    svg: `<svg viewBox="0 0 680 156" class="dg-svg" role="img" aria-label="Shrinkflation showing 2 litre bottle for 5 dollars shrinking to 1.75 litre bottle for 5 dollars">
+      <rect width="680" height="156" rx="16" fill="var(--dg-bg)"/>
+      <text x="340" y="22" text-anchor="middle" class="dg-kicker">SHRINKFLATION · HIDDEN PER-UNIT PRICE HIKE</text>
+      <rect x="132" y="34" width="110" height="106" rx="12" fill="var(--dg-soft)" stroke="var(--dg-green)" stroke-width="1.4"/>
+      <path d="M179 44 h16 v12 l10 14 v46 h-36 v-46 l10-14 z" fill="var(--dg-green)" fill-opacity="0.8"/>
+      <text x="187" y="97" text-anchor="middle" fill="#fffceb" font-size="11" font-weight="800">2.0 L</text>
+      <text x="187" y="132" text-anchor="middle" class="dg-micro-b">$5 · $2.50 / L</text>
+
+      <path d="M262 84 h140" stroke="var(--dg-gold)" stroke-width="3"/>
+      <path d="M394 76 l14 8 -14 8" fill="none" stroke="var(--dg-gold)" stroke-width="3"/>
+      <text x="334" y="72" text-anchor="middle" class="dg-micro-b">Same Price ($5)</text>
+      <text x="334" y="102" text-anchor="middle" class="dg-micro">−12.5% quantity (+14.3% / L)</text>
+
+      <rect x="430" y="34" width="110" height="106" rx="12" fill="var(--dg-pink)" stroke="var(--dg-bad)" stroke-width="1.4"/>
+      <path d="M477 56 h16 v10 l8 12 v38 h-32 v-38 l8-12 z" fill="var(--dg-bad)" fill-opacity="0.85"/>
+      <text x="485" y="101" text-anchor="middle" fill="#fffceb" font-size="10.5" font-weight="800">1.75 L</text>
+      <text x="485" y="132" text-anchor="middle" class="dg-micro-b">$5 · $2.86 / L</text>
+    </svg>`
+  },
+
+  pg_e60_disinflation: {
+    title: 'Disinflation: Slowing Inflation Rate Over Years (PDF p.60)',
+    caption: 'In disinflation, inflation stays positive (prices still rise), just slower each year (10% → 8% → 7% → 5%). Deflation begins only below 0%.',
+    svg: `<svg viewBox="0 0 680 166" class="dg-svg" role="img" aria-label="Disinflation curve falling from 10 percent to 8 percent to 7 percent to 5 percent above zero">
+      <rect width="680" height="166" rx="16" fill="var(--dg-bg)"/>
+      <text x="340" y="22" text-anchor="middle" class="dg-kicker">DISINFLATION VS DEFLATION</text>
+      <line x1="78" y1="118" x2="430" y2="118" stroke="var(--dg-bad)" stroke-width="1.5" stroke-dasharray="5 3"/>
+      <text x="438" y="122" class="dg-micro">0% (below = Deflation)</text>
+      <line x1="78" y1="36" x2="78" y2="146" stroke="var(--dg-line-strong)" stroke-width="1.6"/>
+      <path d="M116 48 Q166 72 216 64 Q266 86 316 74 Q366 96 408 86" fill="none" stroke="var(--dg-green)" stroke-width="2.6"/>
+      ${[[116,48,'10%','Yr 1'],[216,64,'8%','Yr 2'],[316,74,'7%','Yr 3'],[408,86,'5%','Yr 4']].map(([x,y,p,yr])=>`
+        <circle cx="${x}" cy="${y}" r="5" fill="var(--dg-gold)"/>
+        <text x="${x}" y="${y-10}" text-anchor="middle" class="dg-tiny-bold">${p}</text>
+        <text x="${x}" y="138" text-anchor="middle" class="dg-micro">${yr}</text>
+      `).join('')}
+      <rect x="448" y="38" width="212" height="68" rx="10" fill="var(--dg-soft)" stroke="var(--dg-green)" stroke-width="1.3"/>
+      <text x="554" y="60" text-anchor="middle" class="dg-micro-b">Still Positive (+)</text>
+      <text x="554" y="77" text-anchor="middle" class="dg-micro">Prices rise, pace slows</text>
+      <text x="554" y="93" text-anchor="middle" class="dg-micro">Tight monetary policy</text>
+      <text x="254" y="156" text-anchor="middle" class="dg-micro">Deflation zone (&lt; 0%): prices actually fall</text>
+    </svg>`
+  },
+
+  pg_e70_rbi_board: {
+    title: 'RBI Central Board of Directors — 21 Members (PDF p.70)',
+    caption: 'Constituted under the RBI Act, 1934 (appointed by GOI for 4-year terms): 1 Governor + 4 Deputy Governors + 10 Non-Official + 2 MoF + 4 Local Board Directors.',
+    svg: `<svg viewBox="0 0 680 164" class="dg-svg" role="img" aria-label="RBI Central Board of Directors 21 members breakdown">
+      <rect width="680" height="164" rx="16" fill="var(--dg-bg)"/>
+      <rect x="170" y="14" width="340" height="32" rx="16" fill="var(--dg-forest)"/>
+      <text x="340" y="34" text-anchor="middle" fill="#fffceb" font-size="11.5" font-weight="700">RBI CENTRAL BOARD · 21 MEMBERS TOTAL</text>
+      <path d="M340 46v14M82 60h516M82 60v12M211 60v12M340 60v12M469 60v12M598 60v12" stroke="var(--dg-line-strong)" stroke-width="1.8" fill="none"/>
+      ${[
+        [22, '1', 'Governor', 'Chairperson', 'var(--dg-cream)', 'var(--dg-gold)'],
+        [151, '4', 'Deputy Govs', 'Full-time', 'var(--dg-blue-soft)', 'var(--dg-blue)'],
+        [280, '10', 'Non-Official', 'Various fields', 'var(--dg-soft)', 'var(--dg-green)'],
+        [409, '2', 'Govt. Officials', 'Min. of Finance', 'var(--dg-card)', 'var(--dg-line-strong)'],
+        [538, '4', 'Local Boards', '4 regional zones', 'var(--dg-pink)', 'var(--dg-bad)']
+      ].map(([x, n, t1, t2, bg, br]) => `
+        <rect x="${x}" y="72" width="120" height="76" rx="11" fill="${bg}" stroke="${br}" stroke-width="1.5"/>
+        <text x="${x+60}" y="102" text-anchor="middle" font-size="22" font-weight="800" fill="var(--dg-ink)">${n}</text>
+        <text x="${x+60}" y="121" text-anchor="middle" class="dg-micro-b">${t1}</text>
+        <text x="${x+60}" y="136" text-anchor="middle" class="dg-micro">${t2}</text>
+      `).join('')}
+    </svg>`
+  },
+
+  pg_e76_banking_tree: {
+    title: 'Indian Banking System Classification (RBI Act, 1934) (PDF p.76)',
+    caption: 'Second Schedule banks are Scheduled Banks (Commercial: profit-making; Cooperative: non-profit, depositors are owners). India currently has 12 PSBs.',
+    svg: `<svg viewBox="0 0 680 218" class="dg-svg" role="img" aria-label="RBI Act 1934 banking system hierarchy">
+      <rect width="680" height="218" rx="16" fill="var(--dg-bg)"/>
+      <rect x="200" y="12" width="280" height="30" rx="15" fill="var(--dg-forest)"/>
+      <text x="340" y="31" text-anchor="middle" fill="#fffceb" font-size="11.5" font-weight="700">RBI ACT, 1934 · BANKING SYSTEM</text>
+      <path d="M340 42v12M200 54h280M200 54v12M480 54v12" stroke="var(--dg-line-strong)" stroke-width="1.8" fill="none"/>
+      <rect x="96" y="66" width="208" height="28" rx="8" fill="var(--dg-cream)" stroke="var(--dg-gold)" stroke-width="1.5"/>
+      <text x="200" y="84" text-anchor="middle" class="dg-micro-b">Scheduled Banks (2nd Sch.)</text>
+      <rect x="376" y="66" width="208" height="28" rx="8" fill="var(--dg-blue-soft)" stroke="var(--dg-blue)" stroke-width="1.5"/>
+      <text x="480" y="84" text-anchor="middle" class="dg-micro-b">Non-Scheduled Banks</text>
+
+      <path d="M200 94v12M480 94v12" stroke="var(--dg-line-strong)" stroke-width="1.6"/>
+      <rect x="108" y="106" width="184" height="26" rx="8" fill="var(--dg-card)" stroke="var(--dg-line-strong)"/>
+      <text x="200" y="123" text-anchor="middle" class="dg-micro-b">Commercial Banks · Profit</text>
+      <rect x="388" y="106" width="184" height="26" rx="8" fill="var(--dg-card)" stroke="var(--dg-line-strong)"/>
+      <text x="480" y="123" text-anchor="middle" class="dg-micro-b">Cooperative Banks · Non-Profit</text>
+
+      <path d="M200 132v14M100 146h210M100 146v12M205 146v12M310 146v12M480 132v26" stroke="var(--dg-line-strong)" stroke-width="1.6" fill="none"/>
+      <rect x="28" y="158" width="136" height="48" rx="10" fill="var(--dg-soft)" stroke="var(--dg-green)" stroke-width="1.4"/>
+      <text x="96" y="177" text-anchor="middle" class="dg-micro-b">Public Sector</text>
+      <text x="96" y="194" text-anchor="middle" class="dg-micro">12 Nationalised PSBs</text>
+
+      <rect x="172" y="158" width="96" height="48" rx="10" fill="var(--dg-blue-soft)" stroke="var(--dg-blue)" stroke-width="1.4"/>
+      <text x="220" y="177" text-anchor="middle" class="dg-micro-b">Private (IN)</text>
+      <text x="220" y="194" text-anchor="middle" class="dg-micro">HDFC, Kotak</text>
+
+      <rect x="276" y="158" width="96" height="48" rx="10" fill="var(--dg-pink)" stroke="var(--dg-bad)" stroke-width="1.4"/>
+      <text x="324" y="177" text-anchor="middle" class="dg-micro-b">Foreign</text>
+      <text x="324" y="194" text-anchor="middle" class="dg-micro">Citi, HSBC</text>
+
+      <rect x="394" y="158" width="172" height="48" rx="10" fill="var(--dg-cream)" stroke="var(--dg-gold)" stroke-width="1.4"/>
+      <text x="480" y="177" text-anchor="middle" class="dg-micro-b">Depositors = Owners</text>
+      <text x="480" y="194" text-anchor="middle" class="dg-micro">Urban (UCB) · Rural Coop</text>
+    </svg>`
+  },
+
+  pg_e85_liquidity_trap: {
+    title: 'Keynesian Liquidity Trap Curve (PDF p.85)',
+    caption: 'At very low interest rate (r_min), the speculative money demand curve turns horizontal (infinite elasticity) — extra cash is hoarded, making monetary policy ineffective.',
+    svg: `<svg viewBox="0 0 680 186" class="dg-svg" role="img" aria-label="Liquidity preference curve flattening horizontally at r min showing liquidity trap">
+      <rect width="680" height="186" rx="16" fill="var(--dg-bg)"/>
+      <line x1="88" y1="24" x2="88" y2="152" stroke="var(--dg-line-strong)" stroke-width="1.8"/>
+      <line x1="88" y1="152" x2="328" y2="152" stroke="var(--dg-line-strong)" stroke-width="1.8"/>
+      <line x1="88" y1="126" x2="322" y2="126" stroke="var(--dg-line-strong)" stroke-dasharray="4 3"/>
+      <path d="M98 38 Q126 122 214 126 L316 126" fill="none" stroke="var(--dg-bad)" stroke-width="2.6"/>
+      <text x="80" y="42" text-anchor="end" class="dg-micro-b">r_max</text>
+      <text x="80" y="130" text-anchor="end" class="dg-micro-b">r_min</text>
+      <text x="262" y="116" text-anchor="middle" class="dg-micro-b">Liquidity Trap</text>
+      <text x="262" y="141" text-anchor="middle" class="dg-micro">Horizontal (∞ elastic)</text>
+      <text x="208" y="170" text-anchor="middle" class="dg-micro">Speculative Demand for Money (M_s)</text>
+      <text x="48" y="88" text-anchor="middle" class="dg-micro" transform="rotate(-90 48 88)">Interest Rate (r)</text>
+
+      <rect x="358" y="28" width="302" height="128" rx="12" fill="var(--dg-card)" stroke="var(--dg-line-strong)"/>
+      <text x="509" y="52" text-anchor="middle" class="dg-head-r">KEYNESIAN FORMULA</text>
+      <rect x="380" y="62" width="258" height="36" rx="8" fill="var(--dg-pink)" stroke="var(--dg-bad)" stroke-width="1.3"/>
+      <text x="509" y="84" text-anchor="middle" class="dg-tiny-bold">M_s = (r_max − r) ÷ (r − r_min)</text>
+      <text x="376" y="116" class="dg-micro">• As r → r_min, M_s → ∞ (cash hoarding)</text>
+      <text x="376" y="133" class="dg-micro">• Monetary policy becomes ineffective</text>
+      <text x="376" y="149" class="dg-micro">• Fiscal stimulus needed to lift demand</text>
+    </svg>`
+  },
+
+  pg_e99_bop: {
+    title: 'Balance of Payments (BoP) Structure (PDF p.99)',
+    caption: 'BoP records every economic transaction between a country and the rest of the world via the Current Account and Capital Account.',
+    svg: `<svg viewBox="0 0 680 188" class="dg-svg" role="img" aria-label="Balance of Payments tree split into Current Account and Capital Account">
+      <rect width="680" height="188" rx="16" fill="var(--dg-bg)"/>
+      <rect x="210" y="12" width="260" height="32" rx="16" fill="var(--dg-forest)"/>
+      <text x="340" y="32" text-anchor="middle" fill="#fffceb" font-size="11.5" font-weight="700">BALANCE OF PAYMENTS (BoP)</text>
+      <path d="M340 44v14M176 58h328M176 58v12M504 58v12" stroke="var(--dg-line-strong)" stroke-width="1.8" fill="none"/>
+
+      <rect x="26" y="70" width="300" height="104" rx="12" fill="var(--dg-pink)" stroke="var(--dg-bad)" stroke-width="1.5"/>
+      <text x="176" y="92" text-anchor="middle" class="dg-head-r">CURRENT ACCOUNT</text>
+      <text x="46" y="115" class="dg-micro-b">1. Trade in Goods (Visible / Merchandise)</text>
+      <text x="46" y="136" class="dg-micro-b">2. Trade in Services (Invisible + Income)</text>
+      <text x="46" y="157" class="dg-micro-b">3. Transfers (Remittances, Grants, Gifts)</text>
+
+      <rect x="354" y="70" width="300" height="104" rx="12" fill="var(--dg-blue-soft)" stroke="var(--dg-blue)" stroke-width="1.5"/>
+      <text x="504" y="92" text-anchor="middle" class="dg-head-b">CAPITAL ACCOUNT</text>
+      <text x="374" y="115" class="dg-micro-b">1. Foreign Investment (FDI &amp; FPI / FII)</text>
+      <text x="374" y="136" class="dg-micro-b">2. External Assistance, ECB &amp; NRI Deposits</text>
+      <text x="374" y="157" class="dg-micro-b">3. Other Capital Flows &amp; Forex Reserves</text>
+    </svg>`
+  },
+
+  pg_e119_nip: {
+    title: 'National Infrastructure Pipeline (NIP 2020–25 · ₹111 Lakh Cr) (PDF p.119)',
+    caption: 'Funding share: Centre 39%, States 39%, Private Sector 22%. Energy (₹25L Cr) and Roads (₹20L Cr) lead sectoral allocations.',
+    svg: `<svg viewBox="0 0 680 226" class="dg-svg" role="img" aria-label="NIP 2020-25 funding share bar and sectoral investment bars in lakh crore rupees">
+      <rect width="680" height="226" rx="16" fill="var(--dg-bg)"/>
+      <text x="340" y="22" text-anchor="middle" class="dg-kicker">NIP FUNDING SHARE (2020–25 · ₹111 LAKH CR)</text>
+      <rect x="44" y="32" width="231" height="24" rx="6" fill="var(--dg-bad)"/>
+      <text x="159" y="48" text-anchor="middle" fill="#fffceb" font-size="11" font-weight="700">Centre · 39%</text>
+      <rect x="279" y="32" width="231" height="24" rx="6" fill="var(--dg-blue)"/>
+      <text x="394" y="48" text-anchor="middle" fill="#fffceb" font-size="11" font-weight="700">State · 39%</text>
+      <rect x="514" y="32" width="122" height="24" rx="6" fill="var(--dg-green)"/>
+      <text x="575" y="48" text-anchor="middle" fill="#fffceb" font-size="11" font-weight="700">Private · 22%</text>
+
+      <text x="340" y="76" text-anchor="middle" class="dg-kicker">MAJOR SECTORS (₹ LAKH CRORE)</text>
+      ${[
+        ['Energy', 25, 'var(--dg-gold)'],
+        ['Roads', 20, 'var(--dg-green)'],
+        ['Irrigation / Rural / Agri', 16, 'var(--dg-blue)'],
+        ['Mobility (Urban)', 16, 'var(--dg-blue)'],
+        ['Railways', 14, 'var(--dg-bad)'],
+        ['Digital Infrastructure', 3.2, 'var(--dg-green)'],
+        ['Ports & Airports', 2.5, 'var(--dg-gold)']
+      ].map(([lbl, val, col], i) => `
+        <text x="200" y="${98 + i * 18}" text-anchor="end" class="dg-micro-b">${lbl}</text>
+        <rect x="210" y="${88 + i * 18}" width="${Math.max(12, Math.round(val * 15.2))}" height="12" rx="4" fill="${col}"/>
+        <text x="${216 + Math.max(12, Math.round(val * 15.2))}" y="${98 + i * 18}" class="dg-micro-b">₹${val} L Cr</text>
+      `).join('')}
+    </svg>`
+  },
 
   pg_e13_indifference: {
     title: 'Indifference Curve — Chai & Samosa (PDF p.13)',
@@ -2612,7 +3075,7 @@ const STUDY_DIAGRAMS = {
     caption: 'Households supply factors (Land, Labour, Capital, Entrepreneur) to Firms for payments (Rent, Wages, Interest, Profit), then spend it back on goods & services.',
     svg: `<svg viewBox="0 0 680 182" class="dg-svg" role="img" aria-label="Circular flow of income between Households and Firms">
       <text x="340" y="24" text-anchor="middle" class="dg-kicker">PRODUCT METHOD · EXPENDITURE METHOD · INCOME METHOD</text>
-      <rect x="44" y="64" width="160" height="62" rx="12" fill="var(--dg-green-soft)" stroke="var(--dg-green)" stroke-width="1.7"/>
+      <rect x="44" y="64" width="160" height="62" rx="12" fill="var(--dg-soft)" stroke="var(--dg-green)" stroke-width="1.7"/>
       <text x="124" y="92" text-anchor="middle" class="dg-head-g">HOUSEHOLDS</text>
       <text x="124" y="109" text-anchor="middle" class="dg-micro">Own factors · Consume goods</text>
       <rect x="476" y="64" width="160" height="62" rx="12" fill="var(--dg-blue-soft)" stroke="var(--dg-blue)" stroke-width="1.7"/>
@@ -2667,7 +3130,7 @@ const STUDY_DIAGRAMS = {
       <text x="118" y="81" text-anchor="middle" class="dg-micro">Illegal cash enters</text>
       <text x="118" y="96" text-anchor="middle" class="dg-micro">the financial system</text>
       <path d="M214 76h28m-6-5 6 5-6 5" stroke="var(--dg-gold)" stroke-width="2.2" fill="none"/>
-      <rect x="248" y="34" width="184" height="84" rx="14" fill="var(--dg-gold-soft)" stroke="var(--dg-gold)" stroke-width="1.6"/>
+      <rect x="248" y="34" width="184" height="84" rx="14" fill="var(--dg-cream)" stroke="var(--dg-gold)" stroke-width="1.6"/>
       <text x="340" y="60" text-anchor="middle" class="dg-head-y">2. LAYERING</text>
       <text x="340" y="81" text-anchor="middle" class="dg-micro">Complex transfers hide</text>
       <text x="340" y="96" text-anchor="middle" class="dg-micro">origin from source</text>
@@ -2685,8 +3148,8 @@ const STUDY_DIAGRAMS = {
     svg: `<svg viewBox="0 0 680 184" class="dg-svg" role="img" aria-label="Export Preparedness Index 4 pillars with weights and UNGA MVI dimensions">
       <text x="340" y="24" text-anchor="middle" class="dg-kicker">NITI AAYOG · EXPORT PREPAREDNESS INDEX (EPI — 100%)</text>
       ${[
-        [20, 'POLICY (20%)', 'Export Promo. (10%)', 'Institutional (10%)', '—', 'var(--dg-green-soft)', 'var(--dg-green)'],
-        [182, 'BUSINESS ECO. (40%)', 'Business Env. (15%)', 'Infrastructure (10%)', 'Transport Conn. (15%)', 'var(--dg-gold-soft)', 'var(--dg-gold)'],
+        [20, 'POLICY (20%)', 'Export Promo. (10%)', 'Institutional (10%)', '—', 'var(--dg-soft)', 'var(--dg-green)'],
+        [182, 'BUSINESS ECO. (40%)', 'Business Env. (15%)', 'Infrastructure (10%)', 'Transport Conn. (15%)', 'var(--dg-cream)', 'var(--dg-gold)'],
         [344, 'EXPORT ECO. (20%)', 'Export Infra. (5%)', 'Trade Support (10%)', 'R&D Infra. (5%)', 'var(--dg-blue-soft)', 'var(--dg-blue)'],
         [506, 'PERFORMANCE (20%)', 'Growth & Orient. (10%)', 'Diversification (10%)', '—', 'var(--dg-pink)', 'var(--dg-bad)']
       ].map(([x, h, a, b, c, bg, br]) => `
@@ -2729,9 +3192,9 @@ const STUDY_DIAGRAMS = {
     caption: 'UNDP HDI (created 1990 by Mahbub ul Haq & Amartya Sen) combines 3 equal dimensions. HDR 2025: India ranked 130/193 (HDI 0.685).',
     svg: `<svg viewBox="0 0 680 182" class="dg-svg" role="img" aria-label="HDI framework with 3 dimensions feeding into HDI score">
       ${[
-        [24, '1. LONG & HEALTHY LIFE', 'Life expectancy at birth', 'Life Expectancy Index', 'var(--dg-green-soft)', 'var(--dg-green)'],
+        [24, '1. LONG & HEALTHY LIFE', 'Life expectancy at birth', 'Life Expectancy Index', 'var(--dg-soft)', 'var(--dg-green)'],
         [78, '2. KNOWLEDGE', 'Expected + Mean yrs schooling', 'Education Index', 'var(--dg-blue-soft)', 'var(--dg-blue)'],
-        [132, '3. STANDARD OF LIVING', 'GNI per capita (PPP $)', 'GNI Index', 'var(--dg-gold-soft)', 'var(--dg-gold)']
+        [132, '3. STANDARD OF LIVING', 'GNI per capita (PPP $)', 'GNI Index', 'var(--dg-cream)', 'var(--dg-gold)']
       ].map(([y, d, ind, ix, bg, br]) => `
         <rect x="26" y="${y}" width="188" height="40" rx="10" fill="${bg}" stroke="${br}" stroke-width="1.5"/>
         <text x="120" y="${y + 24}" text-anchor="middle" class="dg-micro-b">${d}</text>
@@ -2743,7 +3206,7 @@ const STUDY_DIAGRAMS = {
       `).join('')}
       <line x1="462" y1="44" x2="462" y2="152" stroke="var(--dg-gold)" stroke-width="2"/>
       <path d="M462 98h26m-5-5 5 5-5 5" stroke="var(--dg-gold)" stroke-width="2" fill="none"/>
-      <rect x="492" y="48" width="162" height="100" rx="14" fill="var(--dg-green-soft)" stroke="var(--dg-green)" stroke-width="1.8"/>
+      <rect x="492" y="48" width="162" height="100" rx="14" fill="var(--dg-soft)" stroke="var(--dg-green)" stroke-width="1.8"/>
       <text x="573" y="79" text-anchor="middle" class="dg-head-g">HDI SCORE</text>
       <text x="573" y="101" text-anchor="middle" class="dg-tiny-bold">India: 0.685 (130/193)</text>
       <text x="573" y="118" text-anchor="middle" class="dg-micro">Top: Iceland (0.972)</text>
