@@ -11,7 +11,7 @@ const mindMaps = (() => {
       const {subject, items} = chapterMaps[p];
       chapters.forEach(([title], j) => index.push({
         title, subject, group: (book ? 'Notes' : 'Theory') + ' · ' + part,
-        kind: 'chapter', path: 'chapter/' + p + '-' + j, refs: items[j], source: 'chapters/' + p
+        kind: 'chapter', path: 'chapter/' + p + '-' + j, ...items[j], source: 'chapters/' + p
       }));
     });
     for (const pack of Object.values(deepNotes)) {
@@ -24,33 +24,75 @@ const mindMaps = (() => {
     subjectIds.forEach((items, subject) => items.forEach(i => {
       const path = 'lesson/' + i;
       index.push({title: L[i].t, subject, group: L[i].g, kind: 'lesson', path, source: path,
-        refs: packs[i], lesson: L[i]});
+        refs: [...packs[i], ...(lessonConcepts[i] || [])], lesson: L[i], lessonId: i});
     }));
     return index;
   }
 
+  function comparison(table, page) {
+    // A mnemonic letter can occur several times. Quiz the actual article,
+    // state or schedule, and keep the letter beside its explanation.
+    const h = table.headers;
+    const mnemonic = ['Cue', 'Letter', 'Trick'].includes(h[0]);
+    const original = h.map((_, i) => i);
+    const order = [...original];
+    if (mnemonic) [order[0], order[1]] = [1, 0];
+    const grouped = h.length > 2 && (h[0] === 'Index' || h[1] === 'Rank');
+    return {
+      title: table.caption, page,
+      context: h.length === 2 ? order.map(i => h[i]).join(' → ') : '',
+      facts: table.rows.map(row => {
+        const cols = mnemonic && row[1] === '—' ? original : order;
+        const fields = grouped ? 2 : 1;
+        const keys = cols.slice(0, fields);
+        return {
+          term: keys.map(i => row[i]).join(' · '),
+          prompt: keys.map(i => h[i]).join(' · '),
+          lines: cols.slice(fields).map(i => [h.length > 2 ? h[i] : '', row[i]])
+        };
+      })
+    };
+  }
+
+  function branch(ref) {
+    if (Array.isArray(ref)) return {term: ref[0], lines: [['', ref[1]]]};
+    const {a, c, e, i} = all[ref];
+    // Keep the reference year with a dated answer outside the original prompt.
+    const qualifier = ({384: '2024–25', 552: '2022'})[i] || '';
+    return {term: a, lines: [[qualifier, c]], extra: e, key: ref, lessonId: i};
+  }
+
+  function lessonSheet(id, refs, title) {
+    const lesson = L[id];
+    return {title, facts: refs.map(branch), intro: lesson.intro, hint: lesson.hint,
+      example: examples[id], context: [lesson.given, lesson.q].filter(Boolean).join(' ')};
+  }
+
   function resolve(entry) {
     if (entry.ch) {
-      // Keep column labels with every value, including side-by-side comparisons.
-      const sheets = entry.ch.tables.map(table => ({
-        title: table.caption,
-        context: table.headers.length === 2 ? table.headers.join(' → ') : '',
-        facts: table.rows.map(([term, ...values]) => ({
-          term, prompt: table.headers[0],
-          lines: values.map((value, i) => [values.length > 1 ? table.headers[i + 1] : '', value])
-        }))
-      }));
+      // The original lecture tables stay first so saved topic links keep working.
+      const {tables, fullPages, summary, traps, mnemonic} = entry.ch;
+      const sheets = tables.map(t => comparison(t));
+      for (const page of fullPages)
+        for (const table of page.tables || []) sheets.push(comparison(table, page.p));
+      Object.assign(sheets[0], {intro: summary, traps, hint: mnemonic});
       return {...entry, sheets};
     }
-    const facts = entry.refs.map(ref => {
-      if (Array.isArray(ref)) return {term: ref[0], lines: [['', ref[1]]]};
-      const {a, c, e, i} = all[ref];
-      // Some prompts specify the reference year, which matters outside the lesson.
-      const qualifier = entry.lesson ? '' : ({384: '2024–25', 552: '2022'})[i] || '';
-      return {term: a, lines: [[qualifier, c]], extra: e, key: ref, lessonId: i};
-    });
-    const context = entry.lesson ? [entry.lesson.given, entry.lesson.q].filter(Boolean).join(' ') : '';
-    return {...entry, sheets: [{facts, context}]};
+    if (entry.lesson) return {...entry, sheets: [lessonSheet(entry.lessonId, entry.refs)]};
+    const sheets = [{facts: entry.refs.map(branch)}];
+    for (const {title, refs} of entry.topics) {
+      if (title) {
+        sheets.push({title, facts: refs.map(branch)});
+        continue;
+      }
+      const id = all[refs[0]].i;
+      sheets.push(lessonSheet(id, refs, L[id].t));
+    }
+    return {...entry, sheets};
+  }
+
+  function topicName(sheet) {
+    return sheet.title || 'Overview';
   }
 
   function banner(subject) {
@@ -110,11 +152,16 @@ const mindMaps = (() => {
       let detail = '', suffix = '';
       if (q && ![e.title, e.group, subjects[e.subject]].some(s => s.toLowerCase().includes(q))) {
         const sheets = resolve(e).sheets;
-        const matches = f => [f.term, ...f.lines.flat()].join(' ').toLowerCase().includes(q);
-        const n = sheets.findIndex(s => s.title?.toLowerCase().includes(q) || s.facts.some(matches));
+        const matches = f => [f.term, ...f.lines.flat(), f.extra].join(' ').toLowerCase().includes(q);
+        const n = sheets.findIndex(s => [s.title, s.context, s.intro, s.hint, ...(s.traps || []),
+          ...(s.example || [])].join(' ').toLowerCase().includes(q) || s.facts.some(matches));
         if (n < 0) continue;
         if (n) suffix = '/' + n;
-        detail = sheets[n].facts.find(matches)?.term || sheets[n].title;
+        detail = sheets[n].facts.find(matches)?.term || sheets[n].title || 'Study notes';
+      } else if (e.topics?.length) {
+        const total = e.refs.length + e.topics.reduce((n, topic) => n + topic.refs.length, 0);
+        detail = 'Overview + ' + e.topics.length + (e.topics.length === 1 ? ' topic' : ' topics') +
+          ' · ' + total + ' branches';
       }
       count++;
       const key = (q ? types[e.kind] + ' · ' : '') + e.group;
@@ -135,7 +182,7 @@ const mindMaps = (() => {
 
   function reader(path) {
     const parts = path.split('/');
-    const tab = parts[0] === 'note' && parts.length === 4 ? Number(parts.pop()) : 0;
+    const tab = parts.length === (parts[0] === 'note' ? 4 : 3) ? Number(parts.pop()) : 0;
     const base = parts.join('/');
     const entry = catalogue().find(e => e.path === base);
     if (!entry) return library();
@@ -155,17 +202,44 @@ const mindMaps = (() => {
         ['topics', 'study', 'recall'].map(k => '<button type="button" data-do="mm-mode:' + k +
           '" aria-pressed="' + (mode === k) + '">' + k[0].toUpperCase() + k.slice(1) + '</button>').join('') +
       '</div>' + btn('.vmind', 'mm-save', 'download', 'link') + '</div>' +
-      (entry.ch ? '<label class="mm-sheet">Topic<select id="mm-sheet">' + sheets.map((s,i) =>
-        '<option value="' + i + '"' + (sheetIndex === i ? ' selected' : '') + '>' + (i+1) + ' / ' + sheets.length + ' · ' + esc(s.title) + '</option>').join('') +
-        '</select></label>' : '') +
+      (sheets.length > 1 ? '<div class="mm-sheet">' + icon('back', 'mm-step:-1', 'Previous topic') +
+        '<select id="mm-sheet" aria-label="Choose a topic">' + sheets.map((s,i) =>
+        '<option value="' + i + '"' + (sheetIndex === i ? ' selected' : '') + '>' + (i+1) + ' / ' + sheets.length + ' · ' +
+          esc(topicName(s)) + '</option>').join('') + '</select>' + icon('arrow', 'mm-step:1', 'Next topic') + '</div>' : '') +
       '<div id="mm-board">' + board() + '</div>' +
       '<div class="between wrap space">' + btn(sourceLabel, 'go:' + source, 'book', 'secondary') +
-      (entry.refs ? btn('Practise facts', 'mm-quiz', 'practice') : '') + '</div>' +
+      '<div id="mm-practice">' + practise() + '</div></div>' +
+      '<div id="mm-related">' + relatedTopics() + '</div>' +
       '<p class="fine muted space">' + esc(group) + ' · ' + esc(subjects[subject]) +
       (subject === 7 ? ' · Dated course material, not live updates.' : '') + '</p>' +
-      (entry.lesson?.hint || entry.ch?.mnemonic ? '<div class="memo"><span class="eyebrow">Memory cue</span><p>' +
-        esc(entry.lesson?.hint || entry.ch.mnemonic) + '</p></div>' : '') +
       '</article>';
+  }
+
+  function practise() {
+    const sheet = current.sheets[sheetIndex];
+    if (sheet.facts.some(f => f.key)) return btn('Practise facts', 'mm-quiz', 'practice');
+    return mode === 'recall' ? '' : btn('Recall topic', 'mm-recall', 'practice');
+  }
+
+  function studyNotes(sheet) {
+    if (mode !== 'study') return '';
+    const info = sheet.intro ? '<details class="mm-info"><summary>Key idea' +
+      (sheet.traps?.length ? ' and exam traps' : '') + '</summary><p>' + esc(sheet.intro) + '</p>' +
+      (sheet.traps?.length ? '<ul>' + sheet.traps.map(t => '<li>' + esc(t) + '</li>').join('') + '</ul>' : '') +
+      '</details>' : '';
+    const worked = sheet.example ? '<div class="mm-info"><span class="eyebrow">Worked example</span><p>' +
+      esc(sheet.example[0]) + '</p><details><summary>Show solution</summary><p>' + esc(sheet.example[1]) +
+      '</p></details></div>' : '';
+    return info + worked + (sheet.hint ? '<div class="memo"><span class="eyebrow">Memory cue</span><p>' +
+      esc(sheet.hint) + '</p></div>' : '');
+  }
+
+  function relatedTopics() {
+    if (current.sheets.length < 2 || mode === 'recall') return '';
+    return '<h3 class="subhead">Explore this map</h3><div class="stack mm-list">' +
+      current.sheets.map((s,i) => i === sheetIndex ? '' :
+        row(esc(topicName(s)), s.facts.length + (s.facts.length === 1 ? ' branch' : ' branches') +
+          (s.page ? ' · p. ' + s.page : ''), 'mm-jump:' + i, 'mind')).join('') + '</div>';
   }
 
   function board() {
@@ -185,7 +259,7 @@ const mindMaps = (() => {
           '<span class="mm-term"' + (recall ? ' hidden' : '') + '>' + esc(f.term) + '</span>' +
           (recall ? '<span class="mm-mask">' + I('plus', 14) + esc(f.prompt || 'Reveal') + '</span>' : '') +
           '<span class="mm-meaning"' + (mode === 'topics' ? ' hidden' : '') + '>' + lines(f) + '</span></button>').join('') +
-      '</section>';
+      '</section>' + studyNotes(sheet);
   }
 
   function openNode(el, i) {
@@ -204,7 +278,8 @@ const mindMaps = (() => {
     const f = current.sheets[sheetIndex].facts[i];
     const lesson = L[f.lessonId];
     const from = lesson ? row(esc(lesson.t), 'Source lesson', 'go:lesson/' + f.lessonId, 'book') :
-      current.ch ? row(esc(current.title), 'Master Notes · ' + esc(current.ch.pdfRange), 'go:' + current.source, 'layers') :
+      current.ch ? row(esc(current.title), 'Master Notes · ' + esc(current.sheets[sheetIndex].page ?
+        'p. ' + current.sheets[sheetIndex].page : current.ch.pdfRange), 'go:' + current.source, 'layers') :
       '<p class="muted fine">Supplementary fact · ' + esc(current.title) + '</p>';
     modal(esc(f.term), '<div class="stack">' +
       (lesson ? '<div class="between">' + esc(lesson.q) + bookmark(f.key) + '</div>' : '') +
@@ -248,18 +323,42 @@ const mindMaps = (() => {
 
   function refresh() {
     $('mm-board').innerHTML = board();
-    main.querySelector('.memo')?.toggleAttribute('hidden', mode === 'recall');
+    $('mm-practice').innerHTML = practise();
+    $('mm-related').innerHTML = relatedTopics();
     connect();
   }
 
+  function chooseTopic(i) {
+    if (!current.sheets[i]) return;
+    sheetIndex = i;
+    $('mm-sheet').selectedIndex = i;
+    const suffix = i ? '/' + i : '';
+    history.replaceState(null, '', '#map/' + current.path + suffix);
+    refresh();
+  }
+
   function action(el, command, value) {
+    const n = current.sheets.length;
+    if (command === 'mm-step') chooseTopic((sheetIndex + Number(value) + n) % n);
+    if (command === 'mm-jump') {
+      chooseTopic(+value);
+      $('mm-sheet').focus({preventScroll: true});
+      main.querySelector('.mm-reader').scrollIntoView({block:'start'});
+    }
     if (command === 'mm-mode') {
       mode = value;
       el.parentNode.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b === el)));
       refresh();
     }
+    if (command === 'mm-recall') {
+      main.querySelector('[data-do="mm-mode:recall"]').click();
+      main.querySelector('.mm-reader').scrollIntoView({block:'start'});
+    }
     if (command === 'mm-node') openNode(el, +value);
-    if (command === 'mm-quiz') run(shuffle(current.refs.filter(r => typeof r === 'string')), current.title);
+    if (command === 'mm-quiz') {
+      const sheet = current.sheets[sheetIndex];
+      run(shuffle(sheet.facts.map(f => f.key).filter(Boolean)), sheet.title || current.title);
+    }
     if (command === 'mm-save') {
       const link = document.createElement('a');
       link.href = URL.createObjectURL(exportVMind(current));
@@ -271,11 +370,7 @@ const mindMaps = (() => {
   }
 
   document.addEventListener('change', ev => {
-    if (ev.target.id !== 'mm-sheet') return;
-    sheetIndex = ev.target.selectedIndex;
-    const suffix = sheetIndex ? '/' + sheetIndex : '';
-    history.replaceState(null, '', '#map/' + current.path + suffix);
-    refresh();
+    if (ev.target.id === 'mm-sheet') chooseTopic(ev.target.selectedIndex);
   });
   document.addEventListener('input', ev => {
     if (ev.target.id !== 'mm-search') return;

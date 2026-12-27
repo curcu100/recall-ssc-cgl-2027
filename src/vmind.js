@@ -20,6 +20,10 @@ function exportVMind(map) {
       return node(f.term, detail);
     });
     if (sheet.context) branches.unshift(node(sheet.context));
+    if (sheet.intro) branches.push(node('Key idea', [node(sheet.intro)]));
+    if (sheet.traps?.length) branches.push(node('Exam traps', sheet.traps.map(t => node(t))));
+    if (sheet.example) branches.push(node(sheet.example[0], [node(sheet.example[1])]));
+    if (sheet.hint) branches.push(node('Memory cue', [node(sheet.hint)]));
     return {
       title: sheet.title || map.title, android_layout: 8, android_style: 194,
       isFreeLayout: false, isTierSameWidth: false, freeNodes: [], relationShips: [],

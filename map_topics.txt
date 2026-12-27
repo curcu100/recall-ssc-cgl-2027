@@ -1,462 +1,462 @@
-# Chapter | lesson ID (optional colon and zero-based fact indices) | optional term = clue
+# Chapter | core lesson IDs[:zero-based fact indices] | term = clue | + extra lesson IDs or topic title | term = clue | …
 
 # 0 · Theory · Static GK
-Classical and Folk Dances | 125:0,1,2,4,5,7 126:0,1,2,4
-Artists and performers | 309:0,1,2,4,5 559:0,1,3,4
-Arts Awards | 315
-Festivals | 129:0,1,2,3,4,5 130:0,3,4,6
-Fairs | 131
-Musical Instruments | 127
-Folk Music | 128:4,5,6,7,8
-Folk Paintings | 132
-Tribes (India / World) | 318
-Languages of India and World | 491:0,1,2,3 319:0,5,6,7
-Traditional Dishes of Indian States | 320
-Traditional Dresses of Indian States | 320:2,3,4,5,6,7,9 492:3,8,11
-Temple Architecture in India | 133 322:0,3
-Forts of India | 323:0,1,2,3,4,5,6,7
-Caves in India | 135:1,2,3,4 322:9
-Samadhi Sthal | 324:0,1,2,3,4,5,6
-Tombs and Monuments | 190:0,1,2,3,4,5,6 134:7,8
-Famous Stupas | 325:0,1,2 135:0
-Famous Statues | 324:7,8,9
-Famous Monastery | 325:3,4,5
-Sports (Outdoor/Indoor) | 137:0,1,2,3,4,6,7,8
-Traditional Games of India | 330
-Sports Terminologies | 137:5,9 329:4,5,6,7
-Sports Personalities (India/World) | 139
-Sports Rules and Dimensions | 328
-Sports Stadiums | 327
-Sports Cups and Trophies | 136
-Sports Awards | 140:6,7,8 552:0,3,4
-Olympic, Asian and Commonwealth Games | 332
-Books and Authors | 141:0,1,2,3,4 142:0,2,4,7,8
-Famous Personalities | 334:4,5,6,7,8,9 338:0,4
-Important Days and Years | 144
-States G.K. | 355:0,1,2,3,4,5,6,7
-World G.K. | 357:0,1,2,3,4,5,6,7,8,9
-Organisations | 143
-First in India and World | 338:1,2,3,4,6 339:0,1,3,4,6
-Awards (National / International) | 140:0,1,2,3,4,5 334:0,4,7
-Religious Places | 325:6,7,8,9,10
-Famous Places in India | 356
-Superlatives (India/World) | 358:0,1,2,3,4,5,6,7,9,10
-Roadways | 245:0,1,2 | Golden Quadrilateral = Highway network linking Delhi, Mumbai, Chennai and Kolkata
-Railways | 245:3,4,5 453:0,1,2,3
-Airports | 245:6,7,8
-Waterways | 74:6,7 245:9 635:3
-Wildlife Projects | 371
-UNESCO World Heritage Sites | 363
-Ramsar Wetland Sites | 370
-Gardens | 361:0,1,2,3,4
-Hill Stations of India | 361:5,6,7,8,9,10
-Ports of India / World | 74:0,1,2,3,4,5 360:4,5,6,7
-National Parks | 152
-Wildlife Sanctuaries | 368
-Biosphere Reserves | 369
-Beaches, Stepwells and Waterfalls | 362:0,1,2 323:8,9,10 240:0,1,2,4
-Lakes of India/World | 69:0,1,2,3,4,5 241:0,1,2,3,4
-Valleys of India / World | 237:7,8 456:10 232:2
-Plateaus of India / World | 237:2,3,4 456:7,8
-Passes of India / World | 383
-Straits of India / World | 76:0,1,2,3,4,5,8 455:0,3,4
-Power Projects in India | 244:0,1,2,3,4,5 240:7,8,9
-Geographical Indication (GI) Tags | 321
-Indian States Area and Boundaries | 354
-Neighbouring countries of India | 78
-Inventions | 347
-Films | 340
-Government Schemes | 147
-Military Exercises | 349
-Indian Forces | 350
-Space Missions | 145
-Research Institutes | 348
-Census | 246:0,1,2,3,4,5,6,8,9
+Classical and Folk Dances | 125:0,1,2,4,5,7 126:0,1,2,4 | Classical and folk pairing = Odissi and Ghumura are both associated with Odisha, but only the former is one of the eight classical dance forms | + 125 126 309 312 310 478 480 481
+Artists and performers | 309:0,1,2,4,5 559:0,1,3,4 | Guru and style = Kelucharan Mohapatra helped revive Odissi, while Birju Maharaj represented the Lucknow school of Kathak | + 309 127 314 479 484 485 549 623
+Arts Awards | 315 | Awarding institution = The Madras Music Academy confers the Sangita Kalanidhi, distinct from the national Sangeet Natak Akademi awards | + 550 559 644
+Festivals | 129:0,1,2,3,4,5 130:0,3,4,6 | Harvest pairing = The Assamese harvest season links Magh Bihu to the same part of the year as Pongal in Tamil Nadu | + 316 129 130 487 488 489 548 574
+Fairs | 131 | River clues = The Shipra points to Ujjain and the Godavari to Nashik when identifying a Kumbh location | + 317 488 490
+Musical Instruments | 127 | Vibrating element = The skin of a tabla, the air column in a flute and the strings of a sitar produce sound in different ways | + 313 483 484
+Folk Music | 128:4,5,6,7,8 | Lavani = Marathi song and dance accompanied by the dholki | Bihu geet = Songs associated with the spring festival of Assam | Alha = Heroic ballad tradition of Bundelkhand | + Songs and their settings | Sohar = Celebrates childbirth in parts of north India | Kajri = Evokes the rainy season in eastern Uttar Pradesh and Bihar | Chaiti = Sung in the month of Chaitra in the Bhojpuri belt | Panihari = Rajasthani songs about women fetching water
+Folk Paintings | 132 | Material clue = Warli artists traditionally apply white rice paste to an earthen background | + 406
+Tribes (India / World) | 318 | Seasonal migration = The pastoral movement of Gujjars and Bakarwals between high and low grazing grounds illustrates transhumance | + Communities and landscapes | Changpa = Pastoralists of high-altitude Ladakh linked to pashmina goats | Kadar = Forest communities of the southern Western Ghats | Nicobarese = Island communities traditionally associated with coconut cultivation | Sami = Indigenous people of northern Europe, some of whom practise reindeer herding
+Languages of India and World | 491:0,1,2,3 319:0,5,6,7 | Script versus language = Hindi and Marathi share Devanagari while belonging to distinct speech communities | + 319 491
+Traditional Dishes of Indian States | 320 | Fermentation = Microorganisms help rice and lentil batter rise in dishes such as idli | + 492
+Traditional Dresses of Indian States | 320:2,3,4,5,6,7,9 492:3,8,11 | Weaving versus embroidery = Ikat patterns depend on dyed yarn before weaving, whereas phulkari adds stitches to cloth | + 492
+Temple Architecture in India | 133 322:0,3 | Tower position = A gopuram stands over an entrance while a vimana rises over the shrine in a Dravida temple | + 322 493
+Forts of India | 323:0,1,2,3,4,5,6,7 | Fort and landscape = Jaisalmer illustrates desert defence, while Gagron combines hill and river protection | + Recognise the hill forts of Rajasthan | Amber = Palace fort above Maota Lake near Jaipur | Ranthambore = Fort overlooking the forests of a tiger reserve near Sawai Madhopur | Gagron = Water fort near the meeting of the Ahu and Kali Sindh rivers | Jaisalmer = Inhabited sandstone fort on Trikuta Hill
+Caves in India | 135:1,2,3,4 322:9 | Chaitya = Rock-cut worship hall often ending in a stupa | Vihara = Monastic residence commonly arranged around a hall with cells | Karla = Large rock-cut Buddhist prayer hall in Maharashtra | + Patronage and inscriptions | Lomas Rishi = Barabar cave with a carved arch imitating a wooden entrance | Sudama cave = Ashoka’s inscription records a dedication to the Ajivikas | Udayagiri near Vidisha = Gupta-period relief of Vishnu as Varaha rescuing the Earth | Hathigumpha = Inscription of Kharavela at Udayagiri near Bhubaneswar
+Samadhi Sthal | 324:0,1,2,3,4,5,6 | Rajiv Gandhi Memorial = Sriperumbudur marks the assassination site, while Veer Bhumi is the Delhi memorial | + Match the memorial and city | Samta Sthal = Memorial to Jagjivan Ram in Delhi | Ekta Sthal = Memorial to President Giani Zail Singh in Delhi | Abhay Ghat = Memorial to Morarji Desai in Ahmedabad, Gujarat
+Tombs and Monuments | 190:0,1,2,3,4,5,6 134:7,8 | Function test = A mausoleum contains a burial while a cenotaph commemorates someone buried elsewhere | + 134 494 591
+Famous Stupas | 325:0,1,2 135:0 | Anda = Hemispherical mound forming the main body of a stupa | Harmika = Square railing placed above the dome | Chhatra = Umbrella form mounted on the central axis | Pradakshina = Devotees walk clockwise around the monument | + Read the plan of Sanchi | Torana = A gateway with sculpted crossbars, one at each cardinal direction of the Great Stupa | Vedika = Stone railing defining the sacred enclosure | Medhi = Raised circular terrace with an upper path for circumambulation | Aniconic scenes = Footprints, an empty throne or a tree can evoke the Buddha without a human figure
+Famous Statues | 324:7,8,9 | Statue of Equality = Monument to Ramanuja at Muchintal near Hyderabad | Statue of Peace = Monument to Jain teacher Vijay Vallabh Surishwar at Pali in Rajasthan | Gandhi statue at Parliament = Ram V. Sutar sculpted the seated figure of Gandhi in meditation | Adiyogi = Large bust of Shiva at the foothills of the Velliangiri Mountains near Coimbatore | Great Buddha Statue = Seated Buddha at Bodh Gaya in Bihar | + Sculpture and material | Sarnath Lion Capital = Polished sandstone sculpture that inspired India’s State Emblem | Chola Nataraja = Bronze figure made by the lost-wax process | Dancing Girl of Mohenjo-daro = Bronze figurine showing early metal casting | Rampurva bull = Polished sandstone capital associated with Ashoka
+Famous Monastery | 325:3,4,5 | Hemis = Drukpa monastery in Ladakh known for its masked festival dances | Thiksey = Hilltop monastery overlooking the Indus valley in Ladakh | Tabo = Spiti monastery known for early Buddhist murals | Enchey = Buddhist monastery in Gangtok, Sikkim | Namdroling = Monastery at Bylakuppe in Karnataka associated with the Golden Temple | + Monastic centres of early India | Nalanda = Mahavihara in Bihar visited by Xuanzang and Yijing | Vikramashila = Pala centre of learning associated with Dharmapala | Somapura = Large monastic complex at Paharpur in present-day Bangladesh | Valabhi = Centre of learning in western India under Maitraka patrons
+Sports (Outdoor/Indoor) | 137:0,1,2,3,4,6,7,8 | Court surfaces = The French Open uses clay while Wimbledon uses grass | + 138 329 331 530
+Traditional Games of India | 330 | Regional names = Hu-tu-tu and ha-du-du are regional names associated with kabaddi | + Match the game to the equipment | Pallankuzhi = Counters such as seeds or shells are distributed among pits on a board | Gilli-danda = A long stick strikes a shorter tapered peg | Lagori = Players try to rebuild a pile of flat stones while avoiding the opposing team’s ball | Pachisi = A cross-shaped board and cowrie shells are traditional features
+Sports Terminologies | 137:5,9 329:4,5,6,7 | Fault and let = A service fault counts against the server, while a let may require the point to be replayed | Checkmate = The king is under attack with no legal escape, unlike stalemate where it is not in check | + 137 331 497 530 551 604
+Sports Personalities (India/World) | 139 | Athlete and event = Anju Bobby George won a World Athletics Championships medal in long jump, distinct from P. T. Usha’s hurdles event | + 333 499 500 529 553 594
+Sports Rules and Dimensions | 328 | Boundary rule = A shuttle landing on the relevant boundary line is in during badminton | + 498 530 551 588 604
+Sports Stadiums | 327 | Twin venues = Eden Gardens is associated with cricket while Salt Lake Stadium is associated with football in Kolkata | + 646
+Sports Cups and Trophies | 136 | Team distinctions = The Thomas and Uber Cups are separate team competitions, while Sudirman is mixed | + 326 496
+Sports Awards | 140:6,7,8 552:0,3,4 | First Khel Ratna = Chess player Viswanathan Anand received the inaugural award | Maulana Abul Kalam Azad Trophy = Award associated with university sports performance | + 499 502 552
+Olympic, Asian and Commonwealth Games | 332 | Olympiad versus Games = An Olympiad is the four-year period, while the Games are the sporting event | + 139 500 501 529 553 562
+Books and Authors | 141:0,1,2,3,4 142:0,2,4,7,8 | Author and translator = Geetanjali Shree wrote the Hindi novel Ret Samadhi and Daisy Rockwell translated it as Tomb of Sand | + 141 142 335 336 337 503 504 505 561 593
+Famous Personalities | 334:4,5,6,7,8,9 338:0,4 | Pen name = The writer Dhanpat Rai is better known by the name Premchand | + 338 339 334
+Important Days and Years | 144 | Science observances = India marks the Raman effect in February and Pokhran-II through National Technology Day in May | + 344 345 407 508
+States G.K. | 355:0,1,2,3,4,5,6,7 | Capital distinction = Chandigarh is a Union territory serving as capital of both Punjab and Haryana | + 354 355 356
+World G.K. | 357:0,1,2,3,4,5,6,7,8,9 | Seat of government = Amsterdam is the Dutch capital but the national government sits in The Hague | + 357 358 506 507
+Organisations | 143 | UN distinction = The General Assembly has all member states while the Security Council has fifteen members | + 341 342 343 501 506 507
+First in India and World | 338:1,2,3,4,6 339:0,1,3,4,6 | Space distinction = Rakesh Sharma was the first Indian citizen in space, while Kalpana Chawla was the first woman of Indian origin in space | + 338 339
+Awards (National / International) | 140:0,1,2,3,4,5 334:0,4,7 | Gallantry distinction = Param Vir Chakra recognises valour in the face of the enemy and Ashoka Chakra covers valour away from the enemy | + 140 334 315 399 502 550
+Religious Places | 325:6,7,8,9,10 | Bodh Gaya = Mahabodhi Temple marks the place of the Buddha’s enlightenment | Palitana = Jain temple complex on Shatrunjaya Hill in Gujarat | Velankanni = Marian pilgrimage centre on the Tamil Nadu coast | + 493
+Famous Places in India | 356 | Pink and blue = Jaipur’s painted old city contrasts with Jodhpur’s blue houses below Mehrangarh | + 134 494
+Superlatives (India/World) | 358:0,1,2,3,4,5,6,7,9,10 | Largest desert = Antarctica qualifies by low precipitation, while the Sahara is the largest hot desert | + 358 354
+Roadways | 245:0,1,2 | Golden Quadrilateral = Highway network linking Delhi, Mumbai, Chennai and Kolkata | East–West Corridor = The national corridor links Silchar with Porbandar | North–South Corridor = Srinagar and Kanyakumari mark its northern and southern ends | Border Roads Organisation = Builds strategic roads in difficult frontier terrain | Access control = An expressway restricts entry and exit to designated points | + 614
+Railways | 245:3,4,5 453:0,1,2,3 | Mountain railways = Darjeeling Himalayan, Nilgiri Mountain and Kalka–Shimla railways form one UNESCO property | + 453:4,5,6,7,8
+Airports | 245:6,7,8 | Cochin International = Kerala airport known for pioneering full solar power operation | Dabolim = Goa airport sharing facilities with the naval air station INS Hansa | Bagdogra = West Bengal gateway to Darjeeling and Sikkim | Lokpriya Gopinath Bordoloi = Airport serving Guwahati in Assam | Biju Patnaik = Airport serving Bhubaneswar in Odisha | + Airport codes and cities | DEL = Indira Gandhi International Airport serves Delhi | BOM = Mumbai’s code preserves the older name Bombay | MAA = Chennai’s code derives from Madras | CCU = Kolkata’s code derives from Calcutta
+Waterways | 74:6,7 245:9 635:3 | Fairway = Navigable part of the river channel with enough depth for vessels | Multimodal terminal = Facility connecting river cargo with road or rail, as at Varanasi on NW-1 | NW-4 = Includes the Kakinada–Puducherry canal system and stretches of the Krishna and Godavari | NW-5 = Includes the Brahmani and adjoining waterways on the east coast | + 453:9,10,11
+Wildlife Projects | 371 | Species and habitat = Protecting a dugong also requires conserving the seagrass meadows where it feeds | + 153 587
+UNESCO World Heritage Sites | 363 | Mixed property = Khangchendzonga is recognised for both cultural importance and natural value | + 495 591
+Ramsar Wetland Sites | 370 | Montreux Record = Identifies Ramsar sites where ecological character has changed or is likely to change | + Wetland types and hydrology | Ashtamudi = Tidal estuary and backwater system in Kerala | Deepor Beel = Freshwater lake in an old channel of the Brahmaputra near Guwahati | Lonar = Saline, alkaline lake in a meteorite impact crater in Maharashtra | Point Calimere = Tamil Nadu coastal wetland with mudflats and salt marshes
+Gardens | 361:0,1,2,3,4 | Pinjore Gardens = Terraced Yadavindra Gardens in Haryana | Mughal Gardens of Kashmir = Chashme Shahi is associated with a natural spring in Srinagar | Lodhi Garden = Delhi park containing Sayyid and Lodi tombs | + Read a Mughal garden | Charbagh = Paths or channels divide a garden into four principal quarters | Shalimar Bagh = Jahangir’s terraced garden in Srinagar | Nishat Bagh = Garden overlooking Dal Lake built by Asaf Khan | Humayun’s Tomb = Delhi example of a garden tomb organised around intersecting axes
+Hill Stations of India | 361:5,6,7,8,9,10 | Shimla = Himachal Pradesh hill station connected to Kalka by heritage railway | Mount Abu = Aravalli hill station in Rajasthan near the Dilwara temples | + Connect the hill station to its range | Mussoorie = Garhwal Himalaya in Uttarakhand | Shillong = Khasi Hills in Meghalaya | Yercaud = Shevaroy Hills in the Eastern Ghats | Lonavala = Sahyadri section of the Western Ghats in Maharashtra
+Ports of India / World | 74:0,1,2,3,4,5 360:4,5,6,7 | Hinterland = Inland area whose imports and exports pass through a port | + 360 523
+National Parks | 152 | Habitat cue = Floating phumdis at Loktak support the sangai, while tall grasslands at Kaziranga shelter rhinos | + 367 457
+Wildlife Sanctuaries | 368 | Conservation rules = Some rights can continue under regulation in a sanctuary, while national park protection is generally stricter | + 457
+Biosphere Reserves | 369 | Multiple designations = A biosphere reserve can contain several protected areas, as Nilgiri includes both Bandipur and Mudumalai | + 153:2,3,4
+Beaches, Stepwells and Waterfalls | 362:0,1,2 323:8,9,10 240:0,1,2,4 240:3 | Waterfall process = Faster erosion of soft underlying rock undercuts resistant rock and helps a waterfall retreat | + 362
+Lakes of India/World | 69:0,1,2,3,4,5 241:0,1,2,3,4 | Lagoon versus oxbow = A coastal barrier can isolate sea water, while a cut-off river bend forms an oxbow lake | + 450 370
+Valleys of India / World | 237:7,8 456:10 232:2 | V-shaped valley = River downcutting produces a narrow floor with sloping sides | U-shaped valley = Glacial erosion widens and deepens an existing valley | Narmada valley = Rift between the Vindhya and Satpura ranges | Hanging valley = A smaller tributary glacier erodes less deeply than the main glacier, leaving a high outlet | + 232
+Plateaus of India / World | 237:2,3,4 456:7,8 | Deccan Plateau = Peninsular upland with extensive basalt flows in its northwest | Colorado Plateau = Uplifted region incised by the Colorado River at the Grand Canyon | Patagonian Plateau = South American upland east of the Andes | + How plateaus form | Lava plateau = Successive widespread basalt flows build up layers, as in the Deccan Traps | Intermontane plateau = High ground between mountain ranges, as in Tibet | Dissected plateau = Rivers cut into an upland surface, leaving valleys and flat-topped remnants | Escarpment = A steep slope marking an abrupt change in elevation at a plateau edge
+Passes of India / World | 383 | Pass versus tunnel = Rohtang is a mountain pass while Atal Tunnel provides a road route beneath it | + 64
+Straits of India / World | 76:0,1,2,3,4,5,8 455:0,3,4 | Strait versus canal = Gibraltar is a natural sea passage while Suez was excavated to link two seas | + 455 359:0,1,2,3,4,5
+Power Projects in India | 244:0,1,2,3,4,5 240:7,8,9 | Pumped storage = Surplus power lifts water to an upper reservoir for release during peak demand | + 68 449 537
+Geographical Indication (GI) Tags | 321 | Collective origin = A GI links a product’s characteristics or reputation to a place and can be used by authorised producers | + 492
+Indian States Area and Boundaries | 354 | Area versus population = Rajasthan leads by state area and Uttar Pradesh by population in Census 2011 | + 236:4,5,6,7
+Neighbouring countries of India | 78 | Strait and gulf = The Palk Strait and Gulf of Mannar lie between India and Sri Lanka | + 354 579
+Inventions | 347 | Improvement versus invention = Watt’s separate condenser improved steam engine efficiency after earlier engines already existed | + 280 291
+Films | 340 | Silent versus sound = Raja Harishchandra was silent, while Alam Ara introduced the full-length Indian talkie | + Parallel cinema and literary adaptations | Pather Panchali = Satyajit Ray adapted Bibhutibhushan Bandyopadhyay’s novel | Shatranj Ke Khilari = Ray’s film based on a story by Premchand | Garam Hava = M. S. Sathyu’s film on a family facing the consequences of Partition | Ankur = Shyam Benegal’s feature debut exploring rural inequality
+Government Schemes | 147 | Benefit delivery = Direct benefit transfer routes eligible payments to beneficiaries’ accounts, reducing intermediaries | + 351 352 353 510 511 536 564 581
+Military Exercises | 349 | Service distinction = Shakti, Varuna and Garuda link India and France through army, navy and air exercises respectively | + 606
+Indian Forces | 350 | Command geography = The Andaman and Nicobar Command integrates services at a strategic point near Indian Ocean shipping routes | + 531
+Space Missions | 145 | Vehicle versus payload = LVM3 provided launch thrust for Chandrayaan-3, while Vikram and Pragyan operated on the Moon | + 346 509 603 625 654
+Research Institutes | 348 | Institute pairing = Vikram Sarabhai Space Centre develops launch vehicles while Satish Dhawan Space Centre provides launch facilities | + 343 509
+Census | 246:0,1,2,3,4,5,6,8,9 | Reference population = Literacy uses the population aged seven and above, while the child sex ratio uses ages zero to six | + 75 247 454 541 557 607
 
 # 1 · Theory · Ancient History
-Prehistoric Age | 21:0,1,2,3 22:0,1 166:0,1
-Indus Valley Civilisation | 23 167:1,6,7
-Vedic Age | 24:0,1,2,3 25:2,3 169:5,7
-Mahajanapadas | 26 411
-Magadha Empire | 171
-Jainism | 173:0,1,2,3,4,7,8 28:6,7 412:8
-Buddhism | 27:0,1,2,3 28:0,1 174:1,2,6
-Mauryan Empire | 29:0,1,2,3,4,5 175:4 176:0,2
-Sunga Dynasty | 513:0 177:0,1 513:2
-Kanva Dynasty | 177:1 513:2 177:3
-Satavahana Dynasty | 177:4,5 30:3 513:4,5,6
-Indo Greeks | 177:6 30:0,1 513:3
-Kushana Dynasty | 177:7 30:2 572:1,2 643:3
-Gupta Dynasty | 178:0,1,2,3,4,5 542:1,3 31:4
-Vakataka Dynasty | 513:7,8 178:6,7
-Vardhana Dynasty or Pushyabhuti Dynasty | 31:5 608:0,1,2,3,5,6
-Sangam Age | 32:0,1,2 179:0,1,2,5
-Chola Dynasty | 34:4,5,6 184:0,1,2,3,4,5,6
-Pallava Dynasty | 32:3 179:7,6 322:4
-Chalukya Dynasty | 32:4 179:8 181:4 322:5
-Pala Dynasty | 34:0,1 514:0,1 414:3
-Pratihara Dynasty | 183:1 514:0 34:2 622:5,6
-Rashtrakuta Dynasty | 34:3 183:2 514:0 322:9 134:2
-Other Dynasties of Ancient India | 183:3,4,5,6,7
-Philosophies & Philosophers of Ancient India | 180 512:4,5,8
-School of Art and Architecture | 135:0,1,5,6,7 322:3,9
-Foreign Invasion in Ancient India | 172
-Ancient Scripts & sculptures in India | 175:7,8 181:0,1,2,3,4
-Poets, Books and Authors of Ancient India | 33:0,1,4,5,7,8 391:1,2,4
-Arab Religious, social, and political leader | 182:0,1,2,3,4
-Famous Towns of Ancient India | 181:5,6,7 572:0,2 414:0
+Prehistoric Age | 21:0,1,2,3 22:0,1 166:0,1 | Food production = Farming and herding made settled villages more viable in the Neolithic | Relative dating = In undisturbed strata the lower layer was deposited earlier | + 22 166 408 679
+Indus Valley Civilisation | 23 167:1,6,7 | Town planning = Covered drains connected many houses to street drains | Undeciphered script = Seals show signs but cannot yet tell us the names of rulers | + 167 168 409 680
+Vedic Age | 24:0,1,2,3 25:2,3 169:5,7 | Pasture to plough = Later Vedic settlement spread eastwards as agriculture expanded | Lineage to territory = Political identity shifted from the people of a jana towards the land of a janapada | + 24 25 169 170 410 512 681
+Mahajanapadas | 26 411 | Gana-sangha = Power was shared by a group of chiefs, as in the Vajji confederacy | Anguttara Nikaya = Buddhist text listing sixteen major states | + Why states grew in the Ganga valley | Agricultural surplus = More productive cultivation helped support officials and full-time soldiers | Fortified capitals = Ramparts and moats protected centres where resources were concentrated | Punch-marked coins = Early metallic currency facilitated exchange between towns | Bhaga = Share of agricultural produce collected by rulers
+Magadha Empire | 171 | Strategic advantage = River transport, elephants and fertile alluvium helped Magadha sustain armies | Pataliputra = Its position near river junctions helped control trade and troop movements | + Track Magadha’s expansion | Anga annexation = Bimbisara gained access to Champa and eastern trade routes | War with Vajji = Ajatashatru fought the confederacy north of the Ganga | Rivalry with Avanti = Shishunaga is traditionally credited with ending Pradyota rule | Mauryan transition = Chandragupta Maurya displaced the Nandas
+Jainism | 173:0,1,2,3,4,7,8 28:6,7 412:8 | Sallekhana = Jain religious practice of a voluntary gradual fast at the end of life | Kevala jnana = Complete knowledge attained when the karmas that obscure knowledge are removed | + 173
+Buddhism | 27:0,1,2,3 28:0,1 174:1,2,6 | Dependent origination = Events arise when their conditions are present, so ending craving can break the chain of suffering | + 27 174 28:2,3,4 412:0,1,2,3,4,5
+Mauryan Empire | 29:0,1,2,3,4,5 175:4 176:0,2 | Kalinga and dhamma = Rock Edict XIII connects the suffering of war with Ashoka’s preference for moral conquest | + 29 175 176 413 683
+Sunga Dynasty | 513:0 177:0,1 513:2 | Pataliputra = Eastern centre inherited from the Mauryas | Vidisha = Central Indian court associated with Agnimitra | Ashvamedha = Royal horse sacrifice attributed to Pushyamitra in the Ayodhya inscription | Bharhut = Its carved stone railings belong broadly to the Shunga period | + Evidence for Shunga history | Malavikagnimitra = Kalidasa’s play depicts Agnimitra at Vidisha | Ayodhya inscription of Dhanadeva = Refers to two horse sacrifices by Pushyamitra | Besnagar pillar = Names Bhagabhadra and the Greek envoy Heliodorus
+Kanva Dynasty | 177:1 513:2 177:3 | Dynastic sequence = Mauryas → Shungas → Kanvas in the Magadhan succession | Bhumimitra = Second Kanva ruler in the traditional king lists | Narayana = Succeeded Bhumimitra and preceded Susharman | Magadha = Eastern Indian region linked to Kanva rule | Puranic tradition = Four rulers are assigned a combined reign of 45 years | + Place the Kanvas in the post-Mauryan world | Shunga succession = A minister taking power ended the preceding royal line | Puranic lists = Genealogies give a succession order, while absolute dates remain debated | Regional overlap = A change in Magadha’s rulers did not imply simultaneous control of the Deccan and northwest
+Satavahana Dynasty | 177:4,5 30:3 513:4,5,6 | Matronymics = Names such as Gautamiputra identify the mother without proving matrilineal succession | Dakshinapatha = Trade routes connected the Deccan interior with western ports | + Trade, inscriptions and language | Pratishthana = Important royal centre identified with Paithan on the Godavari | Naneghat inscription = Records sacrifices and gifts associated with Queen Naganika | Gaha Sattasai = Anthology in Maharashtri Prakrit traditionally attributed to Hala | Overstruck coins = Gautamiputra’s marks over Nahapana’s silver coins indicate a shift in political control
+Indo Greeks | 177:6 30:0,1 513:3 | Sagala = Menander’s capital, generally identified with Sialkot | Milindapanha = Records a dialogue in question-and-answer form on Buddhist ideas | Bilingual coinage = Coins paired Greek legends with Prakrit inscriptions commonly written in Kharoshthi | Bactria = Region north of the Hindu Kush from which Greek power expanded into India | + Decode the Heliodorus pillar | Besnagar = Site near Vidisha in Madhya Pradesh | Antialcidas = Indo-Greek ruler who sent the envoy to Bhagabhadra’s court | Garuda standard = The pillar was dedicated to Vasudeva | Bhagavata = The envoy’s self-description provides evidence of religious exchange
+Kushana Dynasty | 177:7 30:2 572:1,2 643:3 | Silk Routes = Control of Central Asian and north Indian routes linked distant markets | Gold dinars = Royal portraits and deities reveal a mix of cultural traditions | Gandhara = Northwestern centre of Buddhist sculpture under Kushana patronage | + Gandhara and Mathura compared | Grey schist = Stone frequently used for Gandhara images with deeply carved drapery | Mottled red sandstone = Characteristic material of Mathura sculpture | Buddha images = Both centres produced human representations of the Buddha during the Kushana period | Rabatak inscription = Bactrian record illuminating Kanishka’s royal genealogy
+Gupta Dynasty | 178:0,1,2,3,4,5 542:1,3 31:4 | Prayaga Prashasti = The inscription distinguishes annexed northern kingdoms from southern rulers reinstated after submission | + 31:0,1,2,3,4 542:0,1,2,3,4 685
+Vakataka Dynasty | 513:7,8 178:6,7 | Deccan = The dynasty connected Vidarbha with parts of central India | Nandivardhana = Centre of the branch associated with Prabhavatigupta | Vatsagulma = Branch based at present-day Washim in Maharashtra | Ajanta = Later cave excavations flourished under Harishena and his feudatories | + Dynastic links and the arts | Pravarasena I = Early ruler associated with major Vedic sacrifices and imperial expansion | Gupta marriage alliance = Chandragupta II’s daughter married the Vakataka ruler Rudrasena II | Poona copper plates = Record a land grant by Prabhavatigupta as regent | Varahadeva = Minister of Harishena associated with Cave 16 at Ajanta
+Vardhana Dynasty or Pushyabhuti Dynasty | 31:5 608:0,1,2,3,5,6 | Thanesar to Kannauj = Harsha’s political centre shifted eastwards into the Ganga plain | Two perspectives = Banabhatta wrote court biography while Xuanzang recorded a traveller’s observations | + Texts linked to Harsha | Harshacharita = Bana’s Sanskrit prose biography of the ruler | Ratnavali = Play attributed to Harsha involving King Udayana | Nagananda = Play attributed to Harsha about Jimutavahana’s self-sacrifice | Priyadarsika = Another court drama traditionally attributed to Harsha
+Sangam Age | 32:0,1,2 179:0,1,2,5 | Akam = Interior world of love and personal relationships in Tamil poetry | Puram = Public themes such as warfare, generosity and kingship | + 179:0,1,2,3,4,5 686
+Chola Dynasty | 34:4,5,6 184:0,1,2,3,4,5,6 | Uttaramerur = Inscriptions record qualifications and exclusions for committee membership | Maritime power = Rajendra’s campaign against Srivijaya shows the reach of Chola fleets | + 415:0,1,2,3,4,5
+Pallava Dynasty | 32:3 179:7,6 322:4 | Kanchipuram = Royal capital and centre of Sanskrit learning | Pancha Rathas = Monolithic shrines at Mamallapuram carved from single rock masses | Rajasimha = Pallava ruler associated with the structural Kailasanatha temple | Rock to masonry = Cutting shrines into rock preceded building temples with dressed blocks | + Recognise Pallava sites | Mandagapattu = Inscription celebrates construction without brick, timber, metal or mortar | Descent of the Ganges = Open-air relief at Mamallapuram also interpreted as Arjuna’s penance | Mamalla = Title of Narasimhavarman I linked to the name Mamallapuram | Vatapikonda = Title celebrating capture of the Chalukya capital
+Chalukya Dynasty | 32:4 179:8 181:4 322:5 | Vatapi = Early Chalukya capital, now called Badami | Ravikirti = Composed the Aihole prashasti of Pulakeshin II | Virupaksha temple = Lokamahadevi commissioned this Pattadakal monument to celebrate victory over the Pallavas | Kalyani = Capital associated with the later Western Chalukyas | + Distinguish Chalukya branches | Eastern Chalukyas = Ruled Vengi in the Godavari–Krishna region | Kubja Vishnuvardhana = Brother of Pulakeshin II associated with the foundation of the Vengi line | Tailapa II = Established later Western Chalukya power after displacing the Rashtrakutas | Vikramaditya VI = Later Western Chalukya ruler whose court included the poet Bilhana
+Pala Dynasty | 34:0,1 514:0,1 414:3 | Matsyanyaya = The Khalimpur plate links Gopala’s selection to ending political disorder | Somapura = Monastery at Paharpur associated with Dharmapala | Devapala = Supported a monastery at Nalanda linked to a ruler of Suvarnadvipa | + Pala art and knowledge networks | Palm-leaf manuscripts = Buddhist texts illustrated with miniature paintings | Black stone sculpture = Finely carved dark stone images characteristic of eastern Indian workshops | Kurkihar = Bihar site known for a large hoard of Buddhist bronzes | Atisha = Buddhist scholar associated with Vikramashila and the transmission of teachings to Tibet
+Pratihara Dynasty | 183:1 514:0 34:2 622:5,6 | Nagabhata I = Early ruler associated with resisting Arab expansion in western India | Nagabhata II = Captured Kannauj from Chakrayudha | Adivaraha = Title and boar motif associated with Mihira Bhoja’s coins | + The three-way struggle | Ganga–Yamuna doab = Fertile and strategically placed territory that made Kannauj valuable | Vatsaraja = Pratihara ruler who competed with Dharmapala for northern supremacy | Dhruva = Rashtrakuta ruler whose northern campaign challenged both rivals | Gwalior inscription = Prashasti of Mihira Bhoja used to reconstruct Pratihara genealogy
+Rashtrakuta Dynasty | 34:3 183:2 514:0 322:9 134:2 | Manyakheta = Royal centre developed by Amoghavarsha I in the Deccan | Govinda III = Led northern campaigns during the contest for Kannauj | Krishna III = Defeated the Cholas at Takkolam in 949 CE | + Literature and patronage | Kavirajamarga = Early Kannada work on poetics associated with Amoghavarsha I | Jinasena = Jain scholar linked to the Rashtrakuta court and the Adipurana | Mahaviracharya = Mathematician who composed the Ganita Sara Sangraha | Sanjan plates = Copper-plate record that helps reconstruct Rashtrakuta political history
+Other Dynasties of Ancient India | 183:3,4,5,6,7 | Kalinga = Kharavela’s achievements are recorded in the Hathigumpha inscription | Kadambas = Early Karnataka dynasty based at Banavasi | Western Gangas = Southern Karnataka rulers associated with Talakad and Jain patronage | + 183
+Philosophies & Philosophers of Ancient India | 180 512:4,5,8 | Orthodox schools = The six classical systems recognise Vedic authority despite disagreements about God | + 512
+School of Art and Architecture | 135:0,1,5,6,7 322:3,9 | Iconography = Attributes such as a wheel or lotus help identify the figure or episode depicted | + 135 322 687
+Foreign Invasion in Ancient India | 172 | 326 BCE = Alexander crossed the Indus and fought Porus at the Hydaspes | Northwest satrapies = Governors administered conquered territory on behalf of a distant ruler | + After Alexander’s campaign | Nearchus = Led a fleet from the Indus region towards the Persian Gulf | Gedrosia = Arid region traversed by Alexander’s returning army | Chandragupta’s settlement = Agreement with Seleucus involved territory and war elephants | Megasthenes = Greek envoy associated with Chandragupta’s court and the work Indica
+Ancient Scripts & sculptures in India | 175:7,8 181:0,1,2,3,4 | Reading direction = Kharoshthi usually reads right to left and Brahmi left to right | Epigraphy = Study of inscriptions on durable materials such as stone or metal | + 175 413
+Poets, Books and Authors of Ancient India | 33:0,1,4,5,7,8 391:1,2,4 | Prashasti = A court eulogy celebrates its patron and needs comparison with independent evidence | + 33 391
+Arab Religious, social, and political leader | 182:0,1,2,3,4 | Prophet Muhammad = Preached monotheism in Mecca before leading the community in Medina | 622 CE = Migration to Medina marks the epoch of the Islamic calendar | Ummah = Community of believers that transcended tribal affiliation | + Places and practices in early Islam | Kaaba = Sanctuary in Mecca towards which Muslims face in prayer | Yathrib = Earlier name of Medina, the destination of the migration | Hajj = Pilgrimage to Mecca during the prescribed month | Zakat = Obligatory almsgiving for Muslims who meet the relevant conditions
+Famous Towns of Ancient India | 181:5,6,7 572:0,2 414:0 | Vaishali = Centre of the Licchavis in the Vajji confederacy | Urban revival = Trade, metal coinage and surplus crops supported the second urbanisation | + 181 26
 
 # 2 · Theory · Medieval History
-Foreign Invasions | 185
-Rajput Dynasty | 183:3,4,5 514:4,8 185:1,2,3
-Kingdom of Mewar | 514:8 187:2,3,4,5,6
-Slave dynasty (Mamluk Dynasty) | 35:0 416:0,1 36:1,2 543:5,6 643:2
-Khalji (Khilji) Dynasty | 378:2 36:3 187:1 186:5,6
-Tughlaq Dynasty | 35:2 416:4,5,6
-Sayyid Dynasty | 35:3 378:4,5,6
-Lodi Dynasty | 35:4 378:7,8,9
-Administration and Architecture of Delhi Sultanate | 186:0,1,2,3,5,6 134:3,4
-Bhakti Movement | 41:0,1,2,3,4,5,8 194:4,6 418:7
-Sufi Movement | 418:0,1,2,3,4,5,6
-Vijayanagara Empire | 37:0,1,2,3 195:4,5
-Bahmani Sultanate | 37:4,5 188
-Babur | 38:0 379:0,1,2 417:0,1
-Humayun and Sher Shah Suri | 39:1,2 379:3,4 190:0,1
-Akbar | 39:3 379:5,6 189:0,4,5,6,7 380:1,2
-Jahangir | 380:5,6 417:4 190:4
-Shah Jahan | 39:5 190:5,7 417:3 380:7,8
-Aurangzeb and later Mughals | 39:6 379:8,9 417:5,6,7,8,9 39:7
-Mughal Administration | 515:0,1,2,3,4,5,6,8,9,10
-Mughal Architecture | 190:0,2,3,4,5,6 591:2,3,4
-Sikh Gurus | 381
-Sikh Empire | 192:0 197:6,7 44:5
-Jat Kingdom | 192:1 | Bharatpur = Centre of Jat power in eastern Rajasthan | Badan Singh = Established the Bharatpur ruling house before Suraj Mal | Lohagarh = Fort at Bharatpur whose name means iron fort
-Mysore Kingdom | 192:2,3 197:1,2,3 44:3
-Maratha Empire | 191:0,7,8,9 40:5,6,7
-Ahom Dynasty | 192:4,5 | Brahmaputra valley = Heartland of the Ahom kingdom in Assam | Paik system = Households supplied labour and military service to the Ahom state
-Vaghela Dynasty | 192:6 | Anahilavada = Vaghela capital at present-day Patan in Gujarat | Delhi Sultanate = Expansion under Alauddin Khalji ended Vaghela rule
-Suryavamsi Gajapati Dynasty | 192:7 | Odisha = Core region of the Gajapati kingdom | Purushottama Deva = Successor of Kapilendra Deva | Prataparudra Deva = Gajapati ruler who fought Krishnadevaraya of Vijayanagara
-Kakatiya Dynasty | 192:8 382:2 | Ganapati Deva = Kakatiya king succeeded by his daughter Rudramadevi | Prataparudra = Last Kakatiya ruler of Warangal before the Tughlaq conquest
-Nawabs and Begums of Bhopal | 193:0,1 | Sikandar Begum = Daughter of Qudsia Begum who ruled Bhopal | Shah Jahan Begum = Mother of Sultan Jahan Begum in the line of women rulers
-Nizams of Hyderabad | 193:2 | Asaf Jahi = Dynasty of the Nizams in the Deccan | Subsidiary alliance = Agreement with the East India Company in 1798 | Operation Polo = Indian military action in Hyderabad in 1948
-Nawabs of Awadh | 193:3,4 420:3 44:6
-Nawabs of Bengal | 193:5,6 420:0,1,2 44:0,1
-Manikya Dynasty | 193:7 | Tripura = Northeastern state ruled by the Manikya dynasty | Rajmala = Chronicle of the Tripura kings
-Other Dynasties | 183:3,4,6,7 193:8
-Books and Authors of Medieval India | 195:2,3 417:0,1,2,3,4
-Poets | 195:2 392:0,1,2,4,5,9,10
-Foreign Travelers | 195:0,1,4,5,9
-Famous towns of Medieval Period | 382
+Foreign Invasions | 185 | Raids and consolidation = Ghazni repeatedly raided north India while Ghor’s victories established a base for lasting rule | + Identify a battle by its opponents | Tarain = Muhammad Ghori and Prithviraj Chauhan met twice, with the result reversed in the second battle | Chandawar = Muhammad Ghori defeated Jayachandra of the Gahadavala dynasty | Karnal = Nadir Shah defeated the Mughal emperor Muhammad Shah | Third Panipat = Ahmad Shah Abdali defeated the Marathas
+Rajput Dynasty | 183:3,4,5 514:4,8 185:1,2,3 | Chahamanas and Gahadavalas = Tarain is linked with Prithviraj and Chandawar with Jayachandra | + 514
+Kingdom of Mewar | 514:8 187:2,3,4,5,6 | Chittor and Udaipur = Udai Singh II founded Udaipur before Akbar took Chittor | Haldighati = Man Singh of Amber led the Mughal army against Maharana Pratap in 1576 | + Place the monuments of Mewar | Vijay Stambha = Tower at Chittorgarh associated with Rana Kumbha’s victory over Malwa | Kirti Stambha = Older Jain tower at Chittorgarh dedicated to Adinatha | Kumbhalgarh = Hill fortress associated with Rana Kumbha and the birthplace of Maharana Pratap | Chavand = Later capital established by Maharana Pratap
+Slave dynasty (Mamluk Dynasty) | 35:0 416:0,1 36:1,2 543:5,6 643:2 | Chahalgani = Powerful corps of Turkish nobles associated with Iltutmish | Tanka and jital = Silver and copper coins respectively associated with Iltutmish | + How the early Sultanate governed | Iqta = Assignment of revenue from a territory in return for service | Muqti = Officer responsible for collecting revenue and maintaining troops in an assignment | Khalisa = Territory whose revenue went directly to the crown | Diwan-i-Arz = Military department responsible for organising and inspecting troops
+Khalji (Khilji) Dynasty | 378:2 36:3 187:1 186:5,6 | Siri = Alauddin’s fortified city in Delhi helped resist Mongol incursions | Price controls = Regulated grain and other prices helped maintain a large standing army | Diwan-i-Riyasat = Office supervising market regulation under Alauddin | + How market regulation worked | Shahna-i-mandi = Official supervising the market | Barids = Reporters who supplied information to the ruler | Grain stores = Reserves helped maintain supply during scarcity | Standing army = Low prices helped soldiers meet living costs on fixed cash pay
+Tughlaq Dynasty | 35:2 416:4,5,6 | Daulatabad = Muhammad bin Tughlaq tried to shift the capital to the Deccan | Token currency = Imitations undermined the experiment with base-metal coins | Doab = Higher revenue demands during distress fuelled discontent between the Ganga and Yamuna | Canal irrigation = Firoz Shah promoted canals to expand cultivation | + Identify a policy by its ruler | Diwan-i-Kohi = Muhammad bin Tughlaq’s department for agricultural development | Diwan-i-Khairat = Charitable department associated with Firoz Shah | Diwan-i-Bandagan = Firoz Shah’s department for enslaved persons | Firoz Shah Kotla = Delhi citadel to which an Ashokan pillar was moved from Topra
+Sayyid Dynasty | 35:3 378:4,5,6 | Timurid connection = Khizr Khan governed in the name of Timur’s successors | Muhammad Shah Sayyid = Third ruler, between Mubarak Shah and Alam Shah | Tarikh-i-Mubarak Shahi = Yahya bin Ahmad Sirhindi dedicated this history to Mubarak Shah | 1451 = Transfer of Delhi to Bahlul began Afghan Lodi rule | + Delhi after Timur | Multan = Khizr Khan’s northwestern power base before taking Delhi | Mubarakabad = Town founded by Mubarak Shah on the Yamuna | Badaun = Place to which the final Sayyid ruler withdrew | Muhammad Shah’s tomb = Octagonal Sayyid monument in Delhi’s Lodhi Garden
+Lodi Dynasty | 35:4 378:7,8,9 | Agra = Sikandar established a new administrative centre on the Yamuna | Gaz-i-Sikandari = Measure associated with Sikandar Lodi’s land assessment | First Panipat = Babur defeated Ibrahim Lodi in 1526 | Garden tombs = The tomb of Sikandar Lodi in Delhi predates Mughal imperial garden tombs | + From Sultanate to Mughal power | Afghan nobles = Bahlul cultivated support by treating powerful chiefs as partners | Centralisation = Ibrahim’s efforts to assert authority intensified conflict with nobles | Daulat Khan Lodi = Governor of Punjab who sought Babur’s intervention | Alam Khan = Ibrahim’s uncle and rival claimant who also sought outside support
+Administration and Architecture of Delhi Sultanate | 186:0,1,2,3,5,6 134:3,4 | Revenue assignment = The holder collected revenue to pay troops without acquiring permanent ownership of the land | + 186
+Bhakti Movement | 41:0,1,2,3,4,5,8 194:4,6 418:7 | Saguna and nirguna = Devotion could focus on a deity with attributes or on a formless divine | + 194 392
+Sufi Movement | 418:0,1,2,3,4,5,6 | Khanqah = Hospice where a Sufi teacher received disciples and visitors | Silsila = Spiritual lineage linking a disciple to successive teachers | Sama = Devotional listening associated especially with the Chishtis | + Identify Sufi terms | Pir or murshid = Spiritual guide in a Sufi order | Murid = Disciple who accepts the guidance of a master | Dargah = Shrine centred on a revered saint’s tomb | Urs = Annual observance of a Sufi saint’s death anniversary
+Vijayanagara Empire | 37:0,1,2,3 195:4,5 | Amara-nayaka system = Military chiefs collected assigned revenues in exchange for troops and service | Raichur Doab = Fertile tract between the Krishna and Tungabhadra contested by Deccan powers | + Vijayanagara ruling houses in order | Sangama = Founding house of Harihara and Bukka | Saluva = House established by Saluva Narasimha | Tuluva = Line that included Krishnadevaraya and Achyuta Deva Raya | Aravidu = Dynasty associated with Tirumala and the post-Talikota shift to Penukonda
+Bahmani Sultanate | 37:4,5 188 | Gulbarga to Bidar = The Bahmani capital shifted under Ahmad Shah I | Tarafs = Provinces governed by officers known as tarafdars | + Court, learning and rivalry | Deccanis = Established groups in the Deccan elite | Afaqis = Newcomers from overseas, especially the Persian-speaking world | Bidar madrasa = College founded by Mahmud Gawan, known for coloured tilework | Raichur frontier = Contest with Vijayanagara centred on land between the Krishna and Tungabhadra
+Babur | 38:0 379:0,1,2 417:0,1 | Timurid lineage = Babur traced his paternal ancestry to Timur and maternal ancestry to Chinggis Khan | Field artillery = Guns and linked carts helped neutralise Ibrahim Lodi’s larger army at Panipat | + Trace Babur’s route and tactics | Fergana = Central Asian principality inherited by Babur | Kabul = Base for campaigns across the northwest frontier into India | Araba = Carts linked to provide cover for matchlock men and artillery | Tulughma = Flanking detachments manoeuvred to attack the enemy from the sides and rear
+Humayun and Sher Shah Suri | 39:1,2 379:3,4 190:0,1 | Persian exile = Safavid support helped Humayun recover a base in Afghanistan | Rupiya = Sher Shah standardised a silver coin that influenced later Mughal currency | 1555 = Humayun recovered Delhi after the weakening of Sur authority | + Sher Shah’s administration | Patta = Document specifying land and the revenue assessed on it | Qabuliyat = Cultivator’s written undertaking to pay the assessed revenue | Sarais = Rest houses on highways that also supported the postal network | Sarkar and pargana = Territorial division and its smaller administrative unit
+Akbar | 39:3 379:5,6 189:0,4,5,6,7 380:1,2 | Rajput alliances = Matrimonial diplomacy and mansabs drew many regional rulers into imperial service | + 189
+Jahangir | 380:5,6 417:4 190:4 | Prince Salim = Personal name of Akbar’s son who took the throne in 1605 | Chain of justice = Symbolised a petitioner’s direct appeal to the emperor | Sir Thomas Roe = English ambassador who sought trading privileges at Jahangir’s court | Natural history = Detailed animal and bird studies became a hallmark of court painting | + Sources for Jahangir’s reign | Tuzuk-i-Jahangiri = Emperor’s memoirs with observations on court life and nature | William Hawkins = English representative who visited the Mughal court before Roe | Mutamad Khan = Author of the court chronicle Iqbalnama-i-Jahangiri | Abu’l Hasan = Painter awarded the title Nadir-uz-Zaman
+Shah Jahan | 39:5 190:5,7 417:3 380:7,8 | Shahjahanabad = Imperial city containing the Red Fort and Jama Masjid in Delhi | Pietra dura = Coloured stones were inlaid into marble to form floral patterns | + Delhi and Agra landmarks | Diwan-i-Am = Hall of public audience where subjects could present petitions | Diwan-i-Khas = Hall for private audiences with nobles and envoys | Nahr-i-Bihisht = Water channel linking palace pavilions in Delhi’s Red Fort | Moti Masjid at Agra = Shah Jahan’s marble mosque, distinct from Aurangzeb’s at Delhi’s Red Fort
+Aurangzeb and later Mughals | 39:6 379:8,9 417:5,6,7,8,9 39:7 | Deccan campaigns = Long wars increased pressure on revenue and the supply of productive jagirs | Jizya = The tax on non-Muslim subjects was reimposed in 1679 | + Central power and regional states | Bengal = Murshid Quli Khan built an autonomous provincial administration | Awadh = Saadat Khan established a durable ruling house in the middle Ganga plain | Hyderabad = Asaf Jah consolidated power in the Deccan | Formal allegiance = Regional rulers could acknowledge Mughal sovereignty while controlling revenue and appointments
+Mughal Administration | 515:0,1,2,3,4,5,6,8,9,10 | Rank and pay = Mansab specified rank and obligations while a jagir was a way of financing pay | + 189
+Mughal Architecture | 190:0,2,3,4,5,6 591:2,3,4 | Buland Darwaza = Gateway at Fatehpur Sikri commemorating Akbar’s Gujarat victory | + 591
+Sikh Gurus | 381 | 1604 and 1699 = Compilation of the Adi Granth under Arjan preceded the founding of the Khalsa under Gobind Singh | + 42
+Sikh Empire | 192:0 197:6,7 44:5 | Misls = Autonomous Sikh warrior confederacies formed before centralisation | 1799 = Ranjit Singh captured Lahore two years before assuming the royal title | Fauj-i-Khas = Elite force trained along European lines | Second Anglo-Sikh War = Defeat at Gujrat preceded British annexation of Punjab in 1849 | + Identify the treaty | Amritsar in 1809 = British agreement with Ranjit Singh concerning the Cis-Sutlej states | Lahore in 1846 = Ended the First Anglo-Sikh War and imposed territorial and financial terms | Amritsar in 1846 = Separate agreement by which Gulab Singh obtained Kashmir under British supremacy | Bhairowal = Installed a council of regency under British supervision during Duleep Singh’s minority
+Jat Kingdom | 192:1 | Bharatpur = Centre of Jat power in eastern Rajasthan | Badan Singh = Established the Bharatpur ruling house before Suraj Mal | Lohagarh = Fort at Bharatpur whose name means iron fort | Churaman = Early Jat leader who organised resistance around Thun | Deeg = Fortified palace centre associated with the Bharatpur rulers | Agra Fort = Suraj Mal captured it in 1761 | Jawahar Singh = Succeeded Suraj Mal as ruler of Bharatpur | + Jat power in the Braj region | Gokula = Associated with resistance around Mathura during Aurangzeb’s reign | Rajaram of Sinsini = Jat leader who challenged Mughal authority in the late seventeenth century | Kumher = Fortress defended by Suraj Mal against a Maratha siege | Bharatpur siege = Lord Lake’s forces failed to capture the fort in 1805
+Mysore Kingdom | 192:2,3 197:1,2,3 44:3 | Dindigul = Haider Ali built up his military resources here before coming to power | Wadiyar restoration = After Tipu’s defeat the British restored a Wadiyar ruler under subsidiary alliance | + Mysore’s wars and technology | Pollilur = Major defeat of Company forces during the Second Anglo-Mysore War | Iron-cased rockets = Strong metal chambers allowed Mysorean rockets to withstand greater pressure | Cornwallis = Governor-General who led the campaign ending the Third Anglo-Mysore War | Wellesley = Governor-General during the final war and fall of Seringapatam
+Maratha Empire | 191:0,7,8,9 40:5,6,7 | Chhatrapati = Royal title assumed by Shivaji at Raigad in 1674 | Confederacy = Scindia, Holkar, Gaekwad and Bhonsle houses gained regional power under the Peshwas | + 191
+Ahom Dynasty | 192:4,5 | Brahmaputra valley = Heartland of the Ahom kingdom in Assam | Paik system = Households supplied labour and military service to the Ahom state | Charaideo = Early Ahom capital and site of royal burial mounds | Buranjis = Historical chronicles maintained in the Ahom court tradition | Saraighat = River fighting helped the Ahoms repel a Mughal advance in 1671 | Yandabo = The 1826 treaty ended the First Anglo-Burmese War and marked British ascendancy in Assam | + Ahom power centres and offices | Garhgaon = Capital established under Suklenmung | Rangpur = Royal centre near Sivasagar associated with the Rang Ghar pavilion | Borphukan = High officer responsible for the western region, based at Guwahati | Borbarua = Senior official who supervised administration and military duties in the core region
+Vaghela Dynasty | 192:6 | Anahilavada = Vaghela capital at present-day Patan in Gujarat | Delhi Sultanate = Expansion under Alauddin Khalji ended Vaghela rule | Chaulukya connection = The Vaghelas rose from service under the Chaulukyas of Gujarat | Visaladeva = Early independent Vaghela ruler of Gujarat | Vastupala and Tejapala = Minister brothers remembered for Jain temple patronage | Luna Vasahi = Mount Abu temple dedicated to Neminatha under the minister brothers | Ulugh Khan and Nusrat Khan = Commanders sent into Gujarat by Alauddin Khalji | + Geography of the Vaghela realm | Patan = Present-day name of the royal centre in northern Gujarat | Khambhat = Gulf port linking Gujarat to Indian Ocean commerce | Dholka = Early power centre of the Vaghela chiefs | Mount Abu = Rajasthan hill site where ministers patronised Jain temple architecture
+Suryavamsi Gajapati Dynasty | 192:7 | Odisha = Core region of the Gajapati kingdom | Purushottama Deva = Successor of Kapilendra Deva | Prataparudra Deva = Gajapati ruler who fought Krishnadevaraya of Vijayanagara | Cuttack = Political centre of the Gajapati kingdom | Jagannath of Puri = Royal service to the deity reinforced the ruler’s religious authority | Udayagiri = Fort taken from the Gajapatis by Krishnadevaraya | Eastern Gangas = Preceded Kapilendra’s ruling house in Odisha | + The Gajapatis and their southern frontier | Kalinga = Historical coastal region extending from Odisha towards northern Andhra | Kondavidu = Fort in Andhra contested by the Gajapatis and Vijayanagara | Krishnadevaraya = Vijayanagara ruler whose eastern campaigns checked Gajapati expansion | Chaitanya = Vaishnava teacher who lived in Puri during Prataparudra’s reign
+Kakatiya Dynasty | 192:8 382:2 | Ganapati Deva = Kakatiya king succeeded by his daughter Rudramadevi | Prataparudra = Last Kakatiya ruler of Warangal before the Tughlaq conquest | Orugallu = Earlier name of Warangal | Thousand Pillar Temple = Hanamkonda monument associated with Rudra Deva | Ramappa Temple = Kakatiya-era temple at Palampet in Telangana | Tank irrigation = Reservoirs supported agriculture in the semi-arid Deccan | + Kakatiya engineering and ornament | Palampet = Site of the Rudreshwara temple, widely called Ramappa | Recharla Rudra = General under Ganapati Deva who commissioned the Palampet temple | Lightweight bricks = Porous bricks reduced the load of the temple’s upper structure | Kala Toranam = Monumental stone gateway associated with Warangal Fort
+Nawabs and Begums of Bhopal | 193:0,1 | Sikandar Begum = Daughter of Qudsia Begum who ruled Bhopal | Shah Jahan Begum = Mother of Sultan Jahan Begum in the line of women rulers | Central India = Bhopal developed around lakes in present-day Madhya Pradesh | Sultan Jahan Begum = Promoted education and public health in Bhopal | Shaukat Mahal = Palace in the old city illustrating Bhopal’s court architecture | Sanchi = Ruling Begums helped preserve monuments at the nearby Buddhist site | + Bhopal’s built and educational heritage | Taj-ul-Masajid = Large mosque begun under Shah Jahan Begum | Taj Mahal Palace of Bhopal = Royal residence associated with Shah Jahan Begum, distinct from the Agra mausoleum | Aligarh Muslim University = Sultan Jahan Begum served as its first chancellor | Nawab Hamidullah Khan = Succeeded Sultan Jahan Begum after her abdication
+Nizams of Hyderabad | 193:2 | Asaf Jahi = Dynasty of the Nizams in the Deccan | Subsidiary alliance = Agreement with the East India Company in 1798 | Operation Polo = Indian military action in Hyderabad in 1948 | Mughal origins = The founder served as viceroy of the Deccan before securing autonomy | Mubariz Khan = Defeated at Shakar Kheda in 1724 | Salar Jung I = Minister remembered for administrative reforms in Hyderabad | Mir Osman Ali Khan = Last ruling Nizam of Hyderabad | + Deccan landmarks and their patrons | Charminar = Built by Muhammad Quli Qutb Shah before the Asaf Jahi dynasty | Chowmahalla Palace = Seat of the Asaf Jahi court in Hyderabad | Osmania University = Founded under the last Nizam and known for early use of Urdu as a teaching medium | Osman Sagar = Reservoir on the Musi built after a devastating flood
+Nawabs of Awadh | 193:3,4 420:3 44:6 | Faizabad = Preceded Lucknow as the principal Nawabi seat | Buxar = Shuja-ud-Daula fought the Company alongside Mir Qasim and Shah Alam II | Wajid Ali Shah = Last king removed when the Company annexed Awadh | Begum Hazrat Mahal = Resisted British rule in Lucknow on behalf of her son Birjis Qadr in 1857 | + Awadh from alliance to annexation | Treaty of Allahabad = Restored most of Awadh to Shuja-ud-Daula after Buxar | Territorial cession of 1801 = Saadat Ali Khan surrendered extensive territory in return for Company military protection | Ground for annexation = The Company alleged misgovernment despite the existence of an heir | Birjis Qadr = Proclaimed ruler in Lucknow during the uprising of 1857
+Nawabs of Bengal | 193:5,6 420:0,1,2 44:0,1 | Diwani grant = In 1765 the Company acquired revenue rights in Bengal, Bihar and Orissa | + From trade privileges to revenue power | Dastaks = Passes whose misuse by Company servants harmed the Nawab’s customs revenue | Munger = Mir Qasim shifted his capital here from Murshidabad | Internal duties = Mir Qasim removed duties to put Indian traders on equal terms with Company traders | Dual government = Company control over revenue coexisted with the Nawab’s nominal administrative responsibility
+Manikya Dynasty | 193:7 | Tripura = Northeastern state ruled by the Manikya dynasty | Rajmala = Chronicle of the Tripura kings | Udaipur = Former Tripura capital also called Rangamati | Agartala = Later royal centre in western Tripura | Ujjayanta Palace = Agartala palace built under Radha Kishore Manikya | Neermahal = Lake palace at Rudrasagar commissioned by Bir Bikram Kishore Manikya | Kirit Bikram = Last Maharaja, a minor at the time of accession | + Tripura’s places and patrons | Tripura Sundari Temple = Shrine at Udaipur associated with Dhanya Manikya | Rudrasagar Lake = Lake surrounding the summer palace built by Bir Bikram Kishore Manikya | Radha Kishore Manikya = Ruler who commissioned Ujjayanta Palace | Kanchan Prava Devi = Regent who signed the merger agreement on behalf of the minor ruler
+Other Dynasties | 183:3,4,6,7 193:8 | Koch kingdom = Nara Narayan ruled in the northeast with military support from Chilarai | Gondwana = Rani Durgavati defended Garha-Katanga against Mughal forces | Malwa = Mandu served as a fortified capital under the sultans of Malwa | + Capitals, rulers and monuments | Bhoja of Malwa = Paramara ruler associated with Dhar and the temple at Bhojpur | Dhanga = Chandela ruler associated with the Vishvanatha temple at Khajuraho | Bhaskaravarman = Kamarupa king allied with Harsha and visited by Xuanzang | Lakshmana Sena = Bengal ruler whose centre at Nabadwip was attacked by Bakhtiyar Khalji
+Books and Authors of Medieval India | 195:2,3 417:0,1,2,3,4 | Ain-i-Akbari = Administrative survey forming the third part of Abul Fazl’s Akbarnama | + 543
+Poets | 195:2 392:0,1,2,4,5,9,10 | Padmavat = Awadhi Sufi poem composed by Malik Muhammad Jayasi | + 392
+Foreign Travelers | 195:0,1,4,5,9 | Niccolò de’ Conti = Italian visitor to Vijayanagara in the fifteenth century | Jean-Baptiste Tavernier = French merchant whose accounts describe Indian diamond trading | Marco Polo = Venetian traveller who described trade on the southern coast of India | + Match accounts to their authors | Kitab-ul-Hind = Al-Biruni’s Arabic study drawing on Sanskrit learning | Rihla = Account of Ibn Battuta’s travels including Delhi under Muhammad bin Tughlaq | Matla-us-Sadain = Persian chronicle by Abdur Razzaq containing his account of Vijayanagara | Travels in the Mughal Empire = Bernier’s account comparing conditions in India and Europe
+Famous towns of Medieval Period | 382 | Entrepôt = A port such as Surat prospered by collecting and redistributing goods from a wide hinterland | + Ports and trading networks | Cambay = Gujarat port also known as Khambhat, linked to textile and bead exports | Calicut = Malabar port ruled by the Zamorin and associated with the spice trade | Pulicat = Coromandel port that became a major Dutch trading base | Hooghly = Bengal river port associated with Portuguese trade before the Mughal siege
 
 # 3 · Theory · Modern History
-Advent of Europeans | 43 196:0,1,5
-The Revolt of 1857 | 48:0,1,2,3,4 201:0,1,2
-Socio Religious Reforms | 49 202:0,7
-Organisations before Indian National Congress | 204:0,1,2,3
-Indian National Congress and Muslim League | 51:0,1,2,3,7 204:5,7 423:8
-Partition of Bengal and Swadeshi movements | 52:0 633:0 206:1 52:3
-World Wars | 207
-Gandhian Era | 53 208:1,4,7
-Revolutionaries | 424
-Struggle for Independence | 54 393:3,5
-Princely States | 55:5 209:1,2,3,7
-Wars and tribal Revolts before Independence | 44:0,1,3 50:0,1,2,3,4
-British acts and Policies | 45:0,1,2,3,5 46:0,1,2,4
-Governor Generals and Viceroys | 198
-Kisan Sabha | 203:0,1,2 560:2,3
-Committees and Commissions before Independence | 199:5,6,7,8
-Educational institutions | 199:0,1,2,3,4 422:3,7
-Books, Newspapers & Magazines before Independence | 205:0,1,2,3,4,5,6 141:0,7
-Indian Industries during British Rule | 200:0,3,4,5,6,7
-Other Important Organisations | 202:0,2,3,4,5 204:1
-Nicknames and Slogans of Freedom Fighters | 205:2,7,8,9 633:4
-Events after Independence | 55:5,6 209:0,3,4,5,6,7
+Advent of Europeans | 43 196:0,1,5 | Factory = In early Company records this means a trading post staffed by factors | + 196 419
+The Revolt of 1857 | 48:0,1,2,3,4 201:0,1,2 | Immediate trigger = Rumours about greased rifle cartridges intensified older military and religious grievances | + 201 421
+Socio Religious Reforms | 49 202:0,7 | Law and mobilisation = Vidyasagar’s campaign helped secure legal recognition of Hindu widow remarriage in 1856 | + 202 422
+Organisations before Indian National Congress | 204:0,1,2,3 | Bangabhasha Prakasika Sabha = Early Calcutta association debating public issues from 1836 | British Indian Association = Formed in Bengal in 1851 by merging two older associations | Bombay Presidency Association = Founded in 1885 by leaders including Mehta, Tyabji and Telang | Shared method = Regional associations used petitions and meetings to build an all-India political network | + Connect organisations to leaders | Dadabhai Naoroji = Founded the East India Association in London | Surendranath Banerjea and Anandamohan Bose = Founded the Indian Association in Calcutta | Pherozeshah Mehta, K. T. Telang and Badruddin Tyabji = Founders of the Bombay Presidency Association | M. G. Ranade = Key early figure in the Poona Sarvajanik Sabha
+Indian National Congress and Muslim League | 51:0,1,2,3,7 204:5,7 423:8 | Separate electorates = The 1909 reforms introduced separate Muslim electorates before the 1916 Lucknow Pact | + 51 423
+Partition of Bengal and Swadeshi movements | 52:0 633:0 206:1 52:3 | 16 October 1905 = Partition took effect and provoked protest across Bengal | Boycott = Refusal to buy imported goods put pressure on colonial trade | National education = Alternative institutions sought greater control over curricula | 1911 = Annulment of Bengal’s partition was announced at the Delhi Durbar | + Cultural and economic mobilisation | Raksha Bandhan = Tagore promoted the tying of threads as a sign of unity | Amar Sonar Bangla = Tagore’s song written in the partition period later became Bangladesh’s national anthem | Bengal National College = Aurobindo Ghose served as its first principal | Surat split = Differences over leadership and methods divided the Congress in 1907
+World Wars | 207 | War finance = Extra taxes, borrowing and price rises affected households far from the battlefield | + Compare Indian political responses | Home Rule Leagues = Tilak and Annie Besant organised separate campaigns during the First World War | Montagu Declaration = Wartime promise of gradual development of responsible government in India | Congress ministries = Resigned after India was drawn into the Second World War without consultation | Cripps Mission = Wartime offer of a post-war constitutional settlement rejected in 1942
+Gandhian Era | 53 208:1,4,7 | Satyagraha = Nonviolent resistance sought change through truth and willingness to bear consequences | + 208
+Revolutionaries | 424 | HRA to HSRA = The 1928 reorganisation made a socialist objective explicit | + 206 633
+Struggle for Independence | 54 393:3,5 | Negotiation and protest = The 1931 pact suspended civil disobedience to enable talks at the Second Round Table Conference | + 393 425
+Princely States | 55:5 209:1,2,3,7 | Paramountcy = British oversight of princely states lapsed with independence | V. P. Menon = Worked with Patel in the States Department on integration | Accession versus merger = Accepting Union powers over specified subjects differed from full administrative integration | + Different paths to integration | Standstill agreement = Maintained existing administrative arrangements during the transition | Defence, external affairs and communications = The three main subjects in the standard Instrument of Accession | Junagadh plebiscite = Voters favoured joining India in 1948 | Rajasthan unions = Several princely states came together in stages to form a larger unit
+Wars and tribal Revolts before Independence | 44:0,1,3 50:0,1,2,3,4 | Dikus = Outsiders such as moneylenders and landlords were targets of several tribal movements | + 50 197 420 421
+British acts and Policies | 45:0,1,2,3,5 46:0,1,2,4 | Dual control = Pitt’s Act kept commercial management with the Company and gave political oversight to the Board of Control | + 45 516 590
+Governor Generals and Viceroys | 198 | Change of title = Canning served as Governor-General under Company rule and first Viceroy under the Crown | + 517
+Kisan Sabha | 203:0,1,2 560:2,3 | Lucknow session = The All India Kisan Sabha was founded here in 1936 | Tenant demands = Rent reduction and security of tenure linked many regional struggles | Bakasht movement = Peasant resistance in Bihar against eviction from land claimed by landlords | + Compare regional peasant demands | Oudh Kisan Sabha = Organised opposition to high rents, forced labour and arbitrary eviction | Eka movement = Peasants in parts of Uttar Pradesh pledged to pay only recorded rents | Tebhaga = Bengal sharecroppers sought two-thirds of the harvest | Telangana struggle = Challenged landlord domination and forced labour in the Hyderabad state
+Committees and Commissions before Independence | 199:5,6,7,8 | Simon Commission = Appointed to review the working of the 1919 constitutional reforms | Butler Committee = Examined relations between the Crown and princely states | Famine Commission of 1880 = Richard Strachey’s commission recommended systematic famine relief | Raleigh Commission = Its university inquiry preceded the Indian Universities Act of 1904 | + Finance, services and labour inquiries | Aitchison Commission = Public services and their classification | Welby Commission = Indian expenditure and financial burdens | Lee Commission = Recruitment to superior civil services | Whitley Commission = Labour conditions in British India
+Educational institutions | 199:0,1,2,3,4 422:3,7 | Presidency universities = Calcutta, Bombay and Madras received universities in 1857 | + 422
+Books, Newspapers & Magazines before Independence | 205:0,1,2,3,4,5,6 141:0,7 | Vernacular Press Act = The 1878 law targeted Indian-language newspapers and exempted English publications | + 141 503 561
+Indian Industries during British Rule | 200:0,3,4,5,6,7 | Railway demand = Expansion of tracks created demand for iron, steel and engineering products | Tariff policy = Import duties affected the price advantage of British factory goods over local output | + Why modern industries clustered | Cotton mills in Bombay = Access to cotton-growing districts, port facilities and merchant capital | Jute along the Hooghly = Nearby delta cultivation, water transport and access to Calcutta port | Coal in Raniganj = Eastern coalfields supplied steam engines and factories | Steel in the Chota Nagpur region = Proximity to iron ore, coal and water reduced the cost of moving bulky inputs
+Other Important Organisations | 202:0,2,3,4,5 204:1 | Home Rule Leagues = Tilak and Annie Besant launched separate leagues in 1916 | Indian National Conference = Organised in Calcutta in 1883 under the leadership of Surendranath Banerjea and Anandamohan Bose | + 204 202
+Nicknames and Slogans of Freedom Fighters | 205:2,7,8,9 633:4 | Do or Die = Gandhi’s call at the launch of Quit India in 1942 | Punjab Kesari = Popular epithet of Lala Lajpat Rai | Deshbandhu = Name associated with Chittaranjan Das and the Swaraj Party | + Distinguish authors and popularisers | Inquilab Zindabad = Associated with Hasrat Mohani and popularised by Bhagat Singh and his comrades | Vande Mataram = Bankim Chandra Chattopadhyay’s song included in Anandamath | Sarfaroshi Ki Tamanna = Written by Bismil Azimabadi and popularised by revolutionaries including Ram Prasad Bismil | Jai Jawan Jai Kisan = Lal Bahadur Shastri’s appeal connecting national defence and food security
+Events after Independence | 55:5,6 209:0,3,4,5,6,7 | Linguistic reorganisation = Formation of Andhra State in 1953 preceded the wider reorganisation of 1956 | + Early republic milestones | Election Commission = Established before the Constitution came fully into force | First general election = Conducted over 1951–52 on the basis of universal adult suffrage | First Five-Year Plan = Emphasised agriculture and irrigation | Bandung Conference = Afro-Asian meeting of 1955 that preceded the first Non-Aligned summit
 
 # 4 · Theory · Polity
-Basics of Constitution | 400:0,2,4,8,9 401:6 4:0,2
-Constituent Assembly | 0:0,2,3,5 1:0,1,2,3 210:0,4
-Preamble and Objective Resolution | 0:1 2 545:0,1,2
-Sources of Indian Constitution | 3
-Formation of States and Union Territories | 212
-Citizenship | 211
-Fundamental Rights | 7:0,3,5 8:1,2,3,4,6,7 11:0
-Directive Principles of State Policy (DPSP) | 11:1 10
-Fundamental Duties | 214
-President | 12:0,1,2,5,8 556:0,1 616:6
-Vice President | 12:3,4 215:1 216:1 580:5
-Governors | 15:0,1,4 215:3
-Parliament | 13:0,1,2,3,4,5,6 218:0,4,8
-State Legislature | 518
-Prime Minister and Chief Minister | 215:2,4 12:7 15:2
-Council of Ministers | 215:5,6,7 12:6,7 15:2
-Emergency Provisions | 18 226:0,1,2
-Supreme Court | 223:0,1,2,3,4,5,6 519:4 616:3
-High Courts and Other Courts | 223:7,8,9 519:2,3 374:0,1,2
-Lokpal & Lokayuktas | 224:3,4 | Union composition = A chairperson and up to eight members, half of whom are judicial members
-Panchayats & Municipalities | 432
-Committees and Commissions | 222
-Election Commission | 17:6 376:5,6 433:5
-Comptroller and Auditor General of India | 17:1 649:1,2 376:2,3
-Attorney General and Advocate General | 17:0,2 376:0,1 617:1
-National Commission for Backward Classes | 17:9 224:1 227:8
-Union Public Service Commission | 17:5 556:6,7 376:7,8
-National Human Rights Commission | 224:5 225:2 377:3
-Government Bodies | 224:0,1,2,3,5,6,7,8
-Parts of Indian Constitution | 4 390:0,1,8,10
-Amendments | 19
-Schedules | 5 6
-Important Acts | 225
-Landmark Judgements | 375
-Indian Penal Code | 20:3,0,4,1,5,2 578:6
-Important Articles | 12:0,5,8 13:0,7 17:1,6 402:5,9
+Basics of Constitution | 400:0,2,4,8,9 401:6 4:0,2 | Constitutional supremacy = A legislature exercises powers granted by the Constitution and courts can review laws for validity | + 4 400 401
+Constituent Assembly | 0:0,2,3,5 1:0,1,2,3 210:0,4 | Cabinet Mission Plan = The 1946 plan provided the framework for forming the Assembly | Indirect election = Provincial assembly members chose representatives by proportional representation using the single transferable vote | + 0 1 210 426 669
+Preamble and Objective Resolution | 0:1 2 545:0,1,2 | 22 January 1947 = Assembly adopted the Objectives Resolution that inspired the Preamble | 42nd Amendment = Added socialist, secular and integrity in 1976 | + How courts use the Preamble | Berubari opinion of 1960 = The Court took the earlier view that the Preamble was outside the Constitution | Kesavananda Bharati in 1973 = The Supreme Court recognised it as part of the Constitution | Interpretive role = Its objectives help clarify ambiguous provisions, but it grants no independent legislative power | Basic structure limit = Parliament’s amending power cannot destroy the Constitution’s basic structure
+Sources of Indian Constitution | 3 | Weimar Constitution = German emergency provisions influenced the suspension of rights enforcement during emergencies | + Identify the source of a specific feature | Concurrent List = Australian influence on subjects for both Union and state legislation | Residuary powers at the Centre = Canadian influence on the allocation of unlisted subjects | Procedure established by law = Japanese influence on the wording of Article 21 | Election of Rajya Sabha members = South African influence on indirect election through state legislatures
+Formation of States and Union Territories | 212 | Article 3 = The President seeks the affected state legislature’s views, but Parliament need not obtain its consent | + Follow a state reorganisation bill | Article 2 = Parliament may admit or establish new states on terms it considers fit | Presidential recommendation = Required before introducing a bill under Article 3 | State legislature’s views = For an affected state the President must seek its views within a specified period, but Parliament need not accept them | Article 4 = Consequential changes to the First and Fourth Schedules follow ordinary legislation under Articles 2 and 3
+Citizenship | 211 | Single citizenship = Moving across state boundaries does not require acquiring a new state citizenship | + Constitutional provisions at commencement | Article 5 = Domicile in India plus the specified birth, parentage or residence condition | Article 6 = Addresses persons who migrated to India from Pakistan | Article 8 = Covers certain persons of Indian origin residing outside India | Article 11 = Preserves Parliament’s power to legislate on citizenship
+Fundamental Rights | 7:0,3,5 8:1,2,3,4,6,7 11:0 | Citizens and persons = Article 19 protects citizens while Articles 14 and 21 extend to persons | + 7 8 9 213 427 428 670
+Directive Principles of State Policy (DPSP) | 11:1 10 | Minerva Mills = The Court treated harmony between fundamental rights and directive principles as part of the basic structure | + 429
+Fundamental Duties | 214 | 86th Amendment = Added the educational duty of parents and guardians alongside Article 21A | + Rights, duties and state policy | Swaran Singh Committee = Recommended including duties during the 1970s | Part IVA = Inserted by the 42nd Amendment with ten original duties | Environment pair = Article 48A directs the State, while Article 51A(g) addresses citizens | Education link = Article 21A recognises a right, while Article 51A(k) places a duty on parents or guardians
+President | 12:0,1,2,5,8 556:0,1 616:6 | Election method = Weighted votes and a single transferable vote balance representation of the Union and states | + 556:0,1,2,3,4
+Vice President | 12:3,4 215:1 216:1 580:5 | Electoral college = Nominated MPs can vote for Vice-President but state legislators cannot | Article 67 = Removal starts in Rajya Sabha and needs Lok Sabha’s agreement | Acting President = While acting as President, the Vice-President does not perform the Chairman’s duties | + Vice-President and President compared | Nominated MPs = Participate in the Vice-Presidential election and are excluded from the Presidential election | State MLAs = Elected MLAs participate in the Presidential election only | Removal motion = Originates in Rajya Sabha and requires a majority of all its then members plus Lok Sabha’s agreement | Vacancy = If the President’s office falls vacant, the Vice-President acts until the successor takes office
+Governors | 15:0,1,4 215:3 | Article 155 = President appoints the Governor by warrant | Article 156 = The five-year term is subject to the President’s pleasure | Article 157 = Indian citizenship and a minimum age of 35 are required | Article 200 = Governor may reserve a state bill for the President’s consideration | + Governor and President compared | Oath of office = Normally administered by the Chief Justice of the relevant High Court for a Governor | One person, multiple states = The Seventh Amendment expressly enabled a common Governor for two or more states | Ordinance conditions = In specified cases a Governor needs instructions from the President before promulgating an ordinance | Reserved bill = Article 201 deals with the President’s consideration of a state bill reserved by the Governor
+Parliament | 13:0,1,2,3,4,5,6 218:0,4,8 | Two exceptions = No joint sitting is available for a Money Bill or a constitutional amendment bill | + 217 218 219 220 389 431 664
+State Legislature | 518 | Article 168 = State legislature consists of the Governor and either one or two Houses | + Who elects a Legislative Council | Local authorities = As nearly as possible one-third are elected by members of specified local bodies | Graduates and teachers = Each electorate returns approximately one-twelfth of the membership | Assembly members = Elect approximately one-third from persons outside the Assembly | Governor’s nominees = Remaining seats draw on expertise such as literature, science, art, cooperation and social service
+Prime Minister and Chief Minister | 215:2,4 12:7 15:2 | Article 78 = Prime Minister communicates decisions of the Union Council of Ministers to the President | Article 167 = Chief Minister communicates decisions of the State Council of Ministers to the Governor | Floor test = Support is tested in the elected lower House | Six-month rule = A minister outside the legislature must become a member within six consecutive months to continue | + 546
+Council of Ministers | 215:5,6,7 12:6,7 15:2 | Cabinet and council = Cabinet comprises the senior ministers within the larger Council | Collective responsibility = Loss of confidence in the lower House requires the ministry to resign | + Rules for appointment and tenure | House membership = A Union minister may belong to either House of Parliament, but the Council answers collectively to Lok Sabha | Union ceiling = The total including the Prime Minister cannot exceed 15% of Lok Sabha membership | State rule = The corresponding limit uses Assembly strength, with a constitutional minimum of twelve including the Chief Minister | Oaths = Office and secrecy are separate forms in the Third Schedule
+Emergency Provisions | 18 226:0,1,2 | Article 359 safeguard = Even during an emergency the right to move courts for Articles 20 and 21 cannot be suspended under this power | + 226
+Supreme Court | 223:0,1,2,3,4,5,6 519:4 616:3 | Article 142 = Supreme Court can pass orders needed for complete justice in a matter before it | + 16
+High Courts and Other Courts | 223:7,8,9 519:2,3 374:0,1,2 | Wider writ power = High Courts can issue writs for other legal rights as well as fundamental rights | + 374 9 668
+Lokpal & Lokayuktas | 224:3,4 | Union composition = A chairperson and up to eight members, half of whom are judicial members | Statutory origin = Parliament created the Union ombudsman by ordinary law | Appointment = President appoints the chairperson and members on a selection committee’s recommendation | Judicial eligibility = A former Chief Justice of India or Supreme Court judge can chair the Lokpal | Social representation = At least half of the members must come from the specified groups including women and minorities | State legislation = State laws determine the structure and powers of individual Lokayuktas | + Trace a Lokpal complaint | Preliminary inquiry = Examines whether there is a prima facie case for investigation | Investigation = An agency such as the CBI may investigate a case referred by the Lokpal | Prosecution Wing = Handles prosecution in cases directed by the Lokpal | Special Court = Judicial forum for trial of corruption offences under the statutory framework
+Panchayats & Municipalities | 432 | Five-year term = Renewal before expiry maintains elected local government in rural and urban areas | + 221:0,1,2,3,4,5,6
+Committees and Commissions | 222 | Commission pairing = Sarkaria and Punchhi examined Centre–State relations, while Mandal examined backward classes | + 433
+Election Commission | 17:6 376:5,6 433:5 | Article 325 = Each territorial constituency has one general electoral roll for the relevant election | Article 326 = Adult suffrage governs elections to Lok Sabha and state assemblies | Article 329 = An election is challenged through an election petition under the relevant law | Local polls = Articles 243K and 243ZA assign local elections to State Election Commissions | + Election law and remedies | Representation of the People Act 1950 = Deals with matters including seat allocation and electoral rolls | Representation of the People Act 1951 = Governs election conduct, disqualifications and election disputes | Election petition = A parliamentary or state legislative election can be challenged before the High Court | Article 71 = The Supreme Court decides disputes concerning election of the President or Vice-President
+Comptroller and Auditor General of India | 17:1 649:1,2 376:2,3 | Article 151 = Union reports go to the President and state reports to the Governor for legislative scrutiny | Removal safeguard = Removal follows the same manner and grounds as a Supreme Court judge | After retirement = The former CAG cannot hold further office under a Union or state government | + Types of public audit | Financial audit = Examines whether financial statements fairly present the accounts | Compliance audit = Tests whether spending and receipts follow the applicable laws and rules | Performance audit = Examines economy, efficiency and effectiveness of public programmes | Legislative scrutiny = Audit reports assist committees in holding the executive accountable for public funds
+Attorney General and Advocate General | 17:0,2 376:0,1 617:1 | Article 88 = Attorney General may speak in Parliament without acquiring a vote | Article 177 = Advocate General has a similar right in the state legislature | Qualification test = Match Union counsel to Supreme Court judge qualifications and state counsel to High Court qualifications | + Compare law officers and prosecutors | Union law officer = The President appoints the Attorney General, who holds office during the President’s pleasure | State law officer = The Governor appoints the Advocate General, who holds office during the Governor’s pleasure | Right of audience = Article 76 expressly gives the Attorney General audience in all courts in India while performing duties | Public prosecutor = Conducts criminal prosecutions for the State under procedural law
+National Commission for Backward Classes | 17:9 224:1 227:8 | 1993 statute = The earlier statutory commission preceded constitutional status | Article 342A = Provides for specification of socially and educationally backward classes | 105th Amendment = Restored state and Union territory powers to identify backward classes for their own purposes | Safeguards = The Commission investigates protections and inquires into complaints of deprivation of rights | Reporting = Reports go to the President for placement before Parliament | + Distinguish constitutional commissions | Article 338 = National Commission for Scheduled Castes | Article 338A = National Commission for Scheduled Tribes | Civil court powers = Summoning witnesses and requiring documents are available during specified inquiries | Central and state lists = The Central List serves Union purposes, while states and Union territories may maintain their own lists for their purposes
+Union Public Service Commission | 17:5 556:6,7 376:7,8 | Six-year term = UPSC members leave at six years or age 65, whichever comes first | Article 317 = President orders removal, with a Supreme Court inquiry required for misbehaviour | Article 323 = Annual report goes to the President for laying before Parliament | + Joint and state commissions | Joint commission = Parliament can create one by law after resolutions by the participating state legislatures | Appointment distinction = The President appoints members of a Joint Commission and the Governor appoints those of a State Commission | Removal distinction = The President is the constitutional removal authority even for State Commission members | Advisory role = Recommendations on recruitment or discipline leave the ultimate administrative decision with the government
+National Human Rights Commission | 224:5 225:2 377:3 | Suo motu inquiry = The Commission can initiate an inquiry without waiting for a petition | Civil court powers = During inquiries it may summon witnesses and require documents | Remedies = It can recommend compensation or prosecution to the competent authority | State commissions = The same Act provides for human rights commissions at state level | Human Rights Courts = Designated Courts of Session provide for speedy trials of human rights offences | + Which institution handles the issue | National Commission for Women = Statutory body reviewing safeguards for women | National Commission for Minorities = Statutory body concerned with safeguards for notified minorities | National Commission for Protection of Child Rights = Examines protections and complaints concerning children | Constitutional writ jurisdiction = High Courts under Article 226 can issue enforceable writs for rights violations
+Government Bodies | 224:0,1,2,3,5,6,7,8 | Origin test = Check whether the body comes from a constitutional article, an Act or an executive resolution | + 376 377 433
+Parts of Indian Constitution | 4 390:0,1,8,10 | Parts versus schedules = Parts organise substantive articles while schedules supply lists and supporting details | + 390
+Amendments | 19 | Article 368 = Each House must separately pass the special majority required for amendment under this article | + 227 434
+Schedules | 5 6 | Fifth versus Sixth = The Sixth Schedule provides autonomous councils for specified tribal areas in four northeastern states | + 431 666
+Important Acts | 225 | Enactment and commencement = A law may be passed on one date and brought into force later by notification | + Pair a statute with its institution | National Green Tribunal Act 2010 = Created a specialist forum for specified environmental disputes | Central Vigilance Commission Act 2003 = Gave statutory status to the central vigilance body | National Investigation Agency Act 2008 = Established a national agency to investigate scheduled offences | Lokpal and Lokayuktas Act 2013 = Provides for an anti-corruption ombudsman at Union level
+Landmark Judgements | 375 | Ratio decidendi = The legal principle needed to decide a case is its binding element | + 16 401
+Indian Penal Code | 20:3,0,4,1,5,2 578:6 | Substance versus procedure = The offence and punishment belong to substantive law while arrest and trial follow procedural law | + 228 229 520
+Important Articles | 12:0,5,8 13:0,7 17:1,6 402:5,9 | Article 248 = Residuary lawmaking power belongs to Parliament subject to the special GST provision | + 12 13 17 402 576 577
 
 # 5 · Theory · Geography
-Universe and Solar System | 230:0,1 56
-Earth and Its Composition | 538:0 444:0,1 58:0,1,2,3 444:4
-Distribution of Continents and Oceans | 77:0,1,2,3 358:0,1,4,2,3
-Volcano, Earthquake, Tsunami | 58:4,5,6,7 231:3,4,5,6,8
-Longitudes and latitudes | 63 236:0,1,3
-Atmosphere | 61 538:6,7,8,9
-Oceans and Ocean Currents | 62:4,5,6,7 394:8,9,10 234:9
-Sea | 359:2,3,4,5,6,7,8 234:6
-Tides | 234:0,1 | New and full moon = Solar and lunar tidal effects reinforce each other | First and third quarter = The Sun and Moon pull at right angles to Earth, reducing the tidal range
-River drainage system | 238:0,1,2,3,4 60:0,1,2 445:1,2
-Indus river | 66:7,5,6 239:0,1,2
-Ganga river | 66:0,1 395:4,5,6,7,8 447:4
-Brahmaputra river | 447:0,1,2,3 66:4 239:3
-Peninsular rivers | 67 239:5,6,8
-Major Rivers of the world | 248:0,1,2,3,4,5,6,7
-Soils | 71
-Vegetation | 151 365:0,1
-Agriculture | 540:0,1 72:0,1,3,4,5,6 243:8,9
-Rocks | 59
-Mineral and Energy resources | 73 244:0,1
-Climate | 565:0,1,2 70:2,3,4,5,6
-Mountains | 64:0,1,2 237:0,1,9 446:4,6,7,8
-Monsoon | 70:0,1 242:0,1,2,3,4,5,7
-Clouds | 233:0,1,2,3,4
-Rainfall | 233:5,6,8 70:3,4 242:2
-Winds | 62:0,1,2,3 394:0,1,2,3,4
-Islands | 69:6,7,8 450:8,9,10
-Deserts | 241:5 456:0,1,2,3,4,5,6
-Glaciers | 232
-Demography | 247:0,1,2,3,4,5,6 557:0,1,2
-Miscellaneous | 236:4,5,6 383:0,5,9 584:0,2,5
+Universe and Solar System | 230:0,1 56 | Seasonal cycle = Axial tilt changes day length and the angle of sunlight as Earth orbits the Sun | + 230 443 461
+Earth and Its Composition | 538:0 444:0,1 58:0,1,2,3 444:4 | Seismic shadow = Absence of direct S waves beyond the core supports a liquid outer core | + 58 444
+Distribution of Continents and Oceans | 77:0,1,2,3 358:0,1,4,2,3 | Land distribution = Most continental land is in the Northern Hemisphere, while oceans dominate the south | + 234:2,3,4,5
+Volcano, Earthquake, Tsunami | 58:4,5,6,7 231:3,4,5,6,8 | Tsunami shoaling = As water shallows, wave speed and wavelength decrease and wave height can increase | + 231 444
+Longitudes and latitudes | 63 236:0,1,3 | Time conversion = Earth turns 360° in 24 hours, so 1° of longitude represents four minutes of local solar time | + Use a longitude difference | Earth’s rotation = 360° in a mean solar day gives 15° per hour | East of the reference meridian = Add four minutes of local mean solar time per degree | Worked conversion = If it is noon at 75° E, local mean solar time at 90° E is 1 pm | Standard clock time = Places using Indian Standard Time display the same clock time despite different solar times
+Atmosphere | 61 538:6,7,8,9 | Temperature reversal = Ozone absorption warms the stratosphere with height, unlike the general cooling in the troposphere | + 521
+Oceans and Ocean Currents | 62:4,5,6,7 394:8,9,10 234:9 | Fishing grounds = Upwelling lifts nutrients into sunlight, supporting plankton and fish | + 394:5,6,7
+Sea | 359:2,3,4,5,6,7,8 234:6 | Salinity balance = Strong evaporation concentrates salts, while river inflow and precipitation dilute them | + 455
+Tides | 234:0,1 | New and full moon = Solar and lunar tidal effects reinforce each other | First and third quarter = The Sun and Moon pull at right angles to Earth, reducing the tidal range | Tidal range = Vertical difference between successive high and low water levels | Tidal bore = An incoming tide can form a steep moving front in a narrowing estuary | Flood tide = Rising water produces an incoming tidal flow | Ebb tide = Falling water produces an outgoing tidal flow | + Why tide timing varies | Lunar day = About 24 hours 50 minutes because Earth turns farther to face the moving Moon again | Semidiurnal tide = Two approximately equal high waters and two low waters per lunar day | Diurnal tide = One high water and one low water per lunar day | Funnel-shaped bay = Narrowing and shallowing can amplify tidal range, as in the Bay of Fundy
+River drainage system | 238:0,1,2,3,4 60:0,1,2 445:1,2 | Watershed = A ridge separates water flowing to neighbouring drainage basins | + Read a drainage basin | Confluence = Point where two streams meet | Tributary = Stream that contributes water to a larger river | Distributary = Channel that branches away from the main river, common on deltas | River capture = Headward erosion diverts part of one river’s drainage into another basin
+Indus river | 66:7,5,6 239:0,1,2 | Panjnad = Combined waters of the five Punjab rivers meet the Indus near Mithankot | Arabian Sea = The Indus reaches this sea through its delta in Sindh | + 539:0,1,2,3,4,5
+Ganga river | 66:0,1 395:4,5,6,7,8 447:4 | Left and right banks = Face downstream to place the Gandak on the left and the Son on the right | + 395 238:5,6,7,8
+Brahmaputra river | 447:0,1,2,3 66:4 239:3 | Great bend = The river turns around Namcha Barwa before entering Arunachal Pradesh | Braided channel = Heavy sediment loads and variable discharge form splitting channels and shifting bars | + Tributaries by bank in Assam | Bank convention = Face downstream to decide left and right | Subansiri = Himalayan tributary entering from the north on the right bank | Manas = Right-bank tributary flowing from Bhutan into Assam | Dhansiri South = Left-bank tributary draining parts of Nagaland and Assam
+Peninsular rivers | 67 239:5,6,8 | Rift valleys = The westward Narmada and Tapi occupy structural troughs and enter the Arabian Sea | + 448:0,1,2,3,4,5
+Major Rivers of the world | 248:0,1,2,3,4,5,6,7 | Endorheic drainage = The Volga ends in the landlocked Caspian Sea rather than the ocean | + Rivers and their outlets | Rhine = Reaches the North Sea through a delta in the Netherlands | Amu Darya and Syr Darya = Historically supplied the Aral Sea basin in Central Asia | Niger = Forms a delta on the Gulf of Guinea | Murray–Darling = Drains southeastern Australia towards Lake Alexandrina and the Southern Ocean
+Soils | 71 | Khadar and bhangar = New floodplain deposits contrast with older alluvial terraces | Leaching = Heavy rain removes soluble minerals and contributes to laterite formation | + Read a soil profile | O horizon = Surface organic litter in profiles where it develops | A horizon = Mineral topsoil commonly mixed with humus | B horizon = Subsoil where clay and iron compounds may accumulate | C horizon = Partly weathered parent material beneath developed soil layers
+Vegetation | 151 365:0,1 | Altitudinal zonation = As elevation rises, falling temperature can replace broadleaf forests with conifers and then alpine vegetation | + Vegetation and water stress | Drip tips = Pointed leaves help shed excess water in humid tropical forests | Seasonal leaf fall = Reduces water loss during a dry season | Reduced leaves = Spines and small leaves limit exposed surface in arid habitats | Pneumatophores = Above-ground roots aid gas exchange in waterlogged mangrove soils
+Agriculture | 540:0,1 72:0,1,3,4,5,6 243:8,9 | Cropping intensity = Gross cropped area divided by net sown area, multiplied by 100 | + 72 243 451 522 540 558
+Rocks | 59 | Rock cycle = Cooling forms igneous rock, sediment compaction forms sedimentary rock and heat or pressure produces metamorphic rock | + 538:3,4,5
+Mineral and Energy resources | 73 244:0,1 | Thermal power siting = Proximity to bulky coal reduces transport costs, but plants also need cooling water | + 244 452 537 618:2,3,4
+Climate | 565:0,1,2 70:2,3,4,5,6 | Maritime moderation = Water heats and cools slowly, reducing seasonal temperature extremes near coasts | + 70 242 521
+Mountains | 64:0,1,2 237:0,1,9 446:4,6,7,8 | Fold mountains = Compression during plate convergence buckles and uplifts rock layers | + 64 237 446
+Monsoon | 70:0,1 242:0,1,2,3,4,5,7 | Wind reversal = Seasonal pressure changes and migration of the convergence zone help reverse prevailing winds | + 70
+Clouds | 233:0,1,2,3,4 | Orographic cloud = Moist air forced uphill expands, cools and condenses | Fog = Tiny droplets form a cloud at ground level | Condensation nuclei = Particles such as dust and salt help water vapour form droplets | + Decode cloud names | Cirrostratus = High thin sheet of ice crystals that can produce a halo around the Sun or Moon | Altocumulus = Middle-level patches of rounded cloud elements | Altostratus = Middle-level sheet through which the Sun may appear dim | Stratocumulus = Low layer of rounded or rolling cloud masses
+Rainfall | 233:5,6,8 70:3,4 242:2 | Retreating monsoon = Moisture from the Bay of Bengal brings important autumn rain to the Tamil Nadu coast | Rain gauge = Collects precipitation to measure its depth in millimetres | + From rising air to rain | Expansion = Rising air encounters lower pressure and expands | Adiabatic cooling = Expansion lowers temperature without requiring heat exchange | Dew point = Cooling to saturation permits condensation on small particles | Droplet growth = Collisions or ice-crystal growth produce particles heavy enough to fall
+Winds | 62:0,1,2,3 394:0,1,2,3,4 | Pressure gradient = A larger pressure difference over a short distance generally drives stronger winds | + 235 394:5,6,7
+Islands | 69:6,7,8 450:8,9,10 | Atoll = Ring-shaped coral reef enclosing a lagoon, common in Lakshadweep | Ten Degree Channel = Separates the Andaman and Nicobar island groups | + Channels and neighbouring islands | Nine Degree Channel = Separates Minicoy from the main Lakshadweep group | Eight Degree Channel = Separates Minicoy and the Maldives | Duncan Passage = Lies between South Andaman and Little Andaman | Great Channel = Separates Great Nicobar from the region of Sumatra
+Deserts | 241:5 456:0,1,2,3,4,5,6 | Cold coastal currents = Cooling near the surface suppresses rising air and rain along the Atacama and Namib coasts | + Landforms made by wind | Deflation hollow = Depression formed as wind removes loose sediment | Mushroom rock = Wind-blown sand abrades the lower part more strongly | Barchan = Crescent-shaped dune whose horns point downwind | Loess = Blanket of fine wind-deposited silt
+Glaciers | 232 | Mass balance = A glacier gains mass when accumulation exceeds losses during the same period | + Follow material carried by ice | Lateral moraine = Debris along the side of a valley glacier | Medial moraine = Debris band formed when the inner lateral moraines of joining glaciers meet | Terminal moraine = Ridge marking a former limit of glacial advance | Outwash plain = Sorted sediment spread by meltwater beyond the ice front
+Demography | 247:0,1,2,3,4,5,6 557:0,1,2 | Population balance = Change in population equals births minus deaths plus net migration | + 75 246 454 541 557 607
+Miscellaneous | 236:4,5,6 383:0,5,9 584:0,2,5 | Slope failure = Water can increase pore pressure and reduce friction between grains on a slope | + 63 236 383 584
 
 # 6 · Theory · Economics
-Basics of Economics | 79 249:0,2,3
-Money | 250
-Cost, Production, Consumption and market | 252:4,5,6,7,8 82:0,1,2,3
-Demand and Supply | 81 435:8,9
-National Income | 83:2,3,4,5,6,7,8 436:5,6
-Inflation | 84:0,1,2,3,4,5 255:0,1,3
-Budget and economic survey | 256:0,2 85:0,1,2,3,4,5,6
-Taxation system of India | 86 396:2,4
-Reserve Bank of India | 438:1,2,3 257:7,8 87:0,1,2,3
-Banks | 257:0,1,2,3,4,5 403:2,3,4,5
-Banking Committees | 259:0,1,2,3,4,5,6 439:0,1
-Fiscal Policy and Monetary Policy | 85:7,5,6 87:0,1,3,4,5
-Financial Institutions | 88
-External Sectors | 91:4,5,6,7,8 264:6,7 525:2,7
-Policies of Government | 91:0,1,2,3 263:0,1,7,8
-List of Maharatna, Navratna, Miniratna PSUs | 263:3,4,5,6 384:0,2,3,6,7
-Stocks, Debentures and Foreign trade | 89:0,1,4,5 260:0,1,2 525:0,1
-Finance Commission | 256:3,4,5 17:4
-Niti Ayog/Planning Commission and Five-year plans | 261:6 90
-Unemployment | 84:6,7,8,9
-Poverty | 92:1,2,3,4,5 266:6,7
-Agriculture and Food Processing | 93 267:5,7
-Economic Acts | 256:8 267:4,5 264:8,9 403:9
-Economic Terminologies | 79:0,1,2 80 404:4
-Economic Curves | 266:0,1,2,3,4,5
-Banking Full Forms | 258
-Industries | 583:0,1,2,3,4 263:2,3,7,8
+Basics of Economics | 79 249:0,2,3 | Marginal choice = Compare the extra benefit of one more unit with its extra cost | + 249 524 80
+Money | 250 | Double coincidence = Money removes the need for both traders to want exactly what the other offers | + 533
+Cost, Production, Consumption and market | 252:4,5,6,7,8 82:0,1,2,3 | Break-even point = Total revenue equals total cost, leaving zero economic profit if all opportunity costs are counted | + 251 252 82 435 676
+Demand and Supply | 81 435:8,9 | Movement versus shift = A good’s own price changes quantity demanded, while an income change can shift the whole curve | + 253 435 655:0,1,2
+National Income | 83:2,3,4,5,6,7,8 436:5,6 | Domestic versus national = Production location determines GDP while residents’ net primary income from abroad connects GDP to GNI | + 254 436 532
+Inflation | 84:0,1,2,3,4,5 255:0,1,3 | Purchasing power = If prices rise faster than nominal wages, the same pay buys fewer goods | + Work through a price index | Base period = A basket costing ₹500 initially has index value 100 | Index of 110 = The same basket at ₹550 gives 550 ÷ 500 × 100 | Index of 114.4 = The basket now costs ₹572 against a base cost of ₹500 | 4% inflation in period two = Divide the 4.4-point increase by 110 and multiply by 100. Prices are 14.4% above the base
+Budget and economic survey | 256:0,2 85:0,1,2,3,4,5,6 | Borrowing need = Subtract non-debt receipts from expenditure to isolate the fiscal deficit | + 385 437
+Taxation system of India | 86 396:2,4 | Tax burden = The less price-responsive side of a market generally bears more of a tax | + 396 576 437:5,6,7,8,9
+Reserve Bank of India | 438:1,2,3 257:7,8 87:0,1,2,3 | Liquidity channel = When the RBI buys securities from banks it credits their reserves, increasing liquidity | + 87 438
+Banks | 257:0,1,2,3,4,5 403:2,3,4,5 | Maturity transformation = Banks fund longer loans partly with shorter deposits, creating liquidity risk | + 257 258 403 404 438 563 675
+Banking Committees | 259:0,1,2,3,4,5,6 439:0,1 | Reform sequence = Narasimham I addressed the financial system in 1991 and Narasimham II bank reforms in 1998 | + Committees on access to banking | C. Rangarajan = Financial inclusion and access to services for excluded households | R. V. Gupta = Agricultural credit through commercial banks | A. M. Khusro = Review of agricultural credit and the role of regional rural banks | M. Damodaran = Review of customer service in banks
+Fiscal Policy and Monetary Policy | 85:7,5,6 87:0,1,3,4,5 | Demand management = Higher public spending can raise demand while higher policy rates can restrain credit growth | + 85 87 385
+Financial Institutions | 88 | Regulator versus operator = RBI oversees payment systems while NPCI operates retail platforms such as UPI | + 563
+External Sectors | 91:4,5,6,7,8 264:6,7 525:2,7 | Currency effects = Rupee depreciation raises the rupee cost of a fixed dollar import bill | + 525 264
+Policies of Government | 91:0,1,2,3 263:0,1,7,8 | Public goods = Non-excludability can cause free riding and underprovision by private markets | + 91 263 581 599
+List of Maharatna, Navratna, Miniratna PSUs | 263:3,4,5,6 384:0,2,3,6,7 | Delegated powers = Ratna status gives qualifying public enterprises greater autonomy for specified investment decisions | + 384
+Stocks, Debentures and Foreign trade | 89:0,1,4,5 260:0,1,2 525:0,1 | Ownership versus lending = Shareholders own equity while debenture holders are creditors with a contractual claim | + 89 260 440 525
+Finance Commission | 256:3,4,5 17:4 | Five-year cycle = President constitutes the commission every fifth year or earlier if needed | Composition = One chairperson and four other members | Grants-in-aid = Commission recommends principles governing grants from the Consolidated Fund of India | Local bodies = Commission recommends measures to augment state funds for local governments | + Work through a hypothetical tax split | Divisible pool = Suppose ₹1,000 is available for sharing after exclusions | Union–state split = An illustrative 40% share gives states together ₹400 | Share among states = A state receiving 5% of that ₹400 gets ₹20 | Denominator check = This is 2% of the original pool, since 0.40 × 0.05 = 0.02
+Niti Ayog/Planning Commission and Five-year plans | 261:6 90 | Planning transition = The Twelfth Plan ended in 2017 even though NITI Aayog replaced the Planning Commission in 2015 | + 261 262 441 599
+Unemployment | 84:6,7,8,9 | Cyclical unemployment = A downturn reduces demand and employers cut jobs | Labour force = Employed people plus those unemployed under the survey definition | Unemployment rate = Unemployed people divided by the labour force, multiplied by 100 | Underemployment = Workers may have jobs but want and be available for more hours | + Three ratios from one survey | Reference group = Among 100 working-age people, 54 work, 6 seek and are available for work, and 40 are outside the labour force | Labour force participation rate = 60 participants divided by 100 people gives 60% | Worker population ratio = 54 employed people divided by 100 gives 54% | Unemployment calculation = 6 unemployed people divided by 60 participants gives 10%
+Poverty | 92:1,2,3,4,5 266:6,7 | Absolute versus relative = A fixed minimum standard differs from a threshold tied to typical income | + 534 439:4,5,6
+Agriculture and Food Processing | 93 267:5,7 | Cold chain = Refrigerated storage and transport slow spoilage and reduce post-harvest loss | + 267 442 522 540 558
+Economic Acts | 256:8 267:4,5 264:8,9 403:9 | Competition Act 2002 = Targets anti-competitive agreements and abuse of dominant position | SEBI Act 1992 = Gave statutory status to the securities regulator | + Match the regulator to its statute | RBI Act 1934 = Statutory foundation of India’s central bank | Banking Regulation Act 1949 = Provides for licensing and supervision of banking companies | IRDA Act 1999 = Established the statutory insurance regulator | PFRDA Act 2013 = Provided statutory status to the pension sector regulator
+Economic Terminologies | 79:0,1,2 80 404:4 | Stock versus flow = Wealth is measured at a point in time while income is measured over an interval | + 250 403 404 524
+Economic Curves | 266:0,1,2,3,4,5 | Beveridge curve = Relates job vacancies to unemployment | Engel’s law = The share of spending devoted to food typically falls as household income rises | + Read a graph before picking the curve | Line of equality = Straight diagonal when cumulative income share equals cumulative population share | Gini coefficient = Area between the Lorenz curve and equality line divided by total area below the equality line | Movement along a demand curve = Change in quantity demanded when only the good’s own price changes | Shift of demand = A change in preferences or income can alter quantity demanded at the same price
+Banking Full Forms | 258 | CASA = Current account and savings account deposits | + 440
+Industries | 583:0,1,2,3,4 263:2,3,7,8 | Agglomeration = Firms cluster to share suppliers, skilled workers and infrastructure | + 263 452 583
 
 # 7 · Theory · Physics
-Units and Measurements | 94
-Speed and Laws of motion | 95:0,1,2,3,4,5 96:0,1,2
-Force and Pressure | 96:1,2,4,5 273:0,1,3 460:3,5
-Work and Energy | 97:0,1,2,3 94:1,2
-Sound | 98 462:2,8
-Gravitation | 96:3 272:2,3,4,6 461:0,1,2
-Electric Current | 101:0,1,2,3,4,5,6 464:4,6,7
-Magnetic Field | 279:0,1,2,3,4,5,6 459:3,4
-Heat and thermodynamics | 97:4,5,6,7 274:0,3 275:0,1,2
-Fluid Mechanics | 273
-Waves | 276 462:0,1,6
-Light and Optics | 99:0,1,2,3,4 100:0,1,2,3
-Nuclear Physics | 102 397:7,8
-Discoveries | 280
+Units and Measurements | 94 | Dimensional check = Pressure has dimensions M L⁻¹ T⁻² because force is divided by area | Least count = Smallest change that an instrument scale can resolve | + 269 270 459
+Speed and Laws of motion | 95:0,1,2,3,4,5 96:0,1,2 | Round trip = Returning to the starting point makes average velocity zero even when average speed is positive | Constant acceleration = For straight-line motion use v = u + at and s = ut + ½at² | + 271 460
+Force and Pressure | 96:1,2,4,5 273:0,1,3 460:3,5 | Same force, smaller area = A sharp needle produces higher pressure because P = F/A | Newton pair = Action and reaction cannot cancel on one object because they act on different bodies | + 273 460
+Work and Energy | 97:0,1,2,3 94:1,2 | Work–energy theorem = Net work equals the change in kinetic energy | Speed squared = Doubling speed at fixed mass multiplies kinetic energy by four | Perpendicular force = Uniform circular motion involves a centripetal force that does zero work | + 271
+Sound | 98 462:2,8 | Vacuum = Sound needs a material medium, so it cannot cross empty space | Echo distance = Multiply sound speed by the round-trip time and divide by two | + 462
+Gravitation | 96:3 272:2,3,4,6 461:0,1,2 | Mass versus weight = Moving to the Moon changes mg but leaves the mass unchanged | + 272 461 585
+Electric Current | 101:0,1,2,3,4,5,6 464:4,6,7 | Power at fixed voltage = Using P = V²/R, doubling resistance halves the power | Kilowatt-hour conversion = 1,000 watts for 3,600 seconds transfers 3.6 million joules | + 278 464 547:0,1
+Magnetic Field | 279:0,1,2,3,4,5,6 459:3,4 | Motor versus generator = A current in a field produces motion, while a changing magnetic flux induces an emf | + 570
+Heat and thermodynamics | 97:4,5,6,7 274:0,3 275:0,1,2 | Heating curve = Use Q = mcΔT for a temperature change and Q = mL for a phase change at fixed temperature | + 274 275
+Fluid Mechanics | 273 | Continuity = In a steady incompressible stream a narrower section requires a higher mean speed | Floating condition = A floating object displaces fluid whose weight equals its own | + Pressure and flow calculations | Depth example = In water of density 1,000 kg/m³ at 2 m depth with g = 10 m/s², gauge pressure is 20,000 Pa | Absolute pressure = Add surrounding atmospheric pressure to the gauge pressure | Pipe example = For steady incompressible flow, halving the cross-sectional area doubles average speed | Bernoulli’s principle = Along a streamline in steady, ideal horizontal flow, higher speed corresponds to lower static pressure
+Waves | 276 462:0,1,6 | Wave speed = Speed equals frequency times wavelength, so doubling frequency at fixed speed halves wavelength | + 462
+Light and Optics | 99:0,1,2,3,4 100:0,1,2,3 | Refraction boundary = Frequency stays constant when light changes medium, but speed and wavelength change | Lens power = Take the reciprocal of focal length in metres, keeping the sign, to get dioptres | + 99 100 277 463
+Nuclear Physics | 102 397:7,8 | Mass defect = Lost rest mass appears as binding energy according to E = Δmc² | + 397
+Discoveries | 280 | Name collision = Becquerel discovered spontaneous radioactivity while Röntgen discovered X-rays | + 570:0,1,2,3
 
 # 8 · Theory · Chemistry
-Structure of Atom | 281:0,1,2 103:0,1,2,3,4,5,6
-Acid, Base and Salts | 568:0,1,3,4,5 283:0,1,2 619:2
-Types of Chemical Reactions | 107
-Chemical formulas and common names | 106
-Chemical Properties | 288:0,1,2,3,4,6,7,8
-Oxidation & Reduction | 107:5,6 285:4,5,6,7
-States of Matter | 108:0,1,2,3 547:4,7
-Ideal Gas Law and molar mass | 286:0,1,2,3,4,5,8
-Solutions | 386
-Periodic table | 282:2,3,4,5 104:0,1,6,7
-Metals, Non - metals and alloys | 110 288:0,1
-Ores and Minerals | 469
-Metallurgy | 287
-Thermodynamics | 275 601:3,5
-Organic chemistry | 111:0,1,2,3,4 289:5,6 647:2,4
-Chemical tests | 283
-Radioactivity | 397
-Fuels | 290
-Polymers | 470
-Discoveries | 291
-Chemistry in Everyday life | 284:0,1,2,3,4 106:0,1,6,7 467:2
+Structure of Atom | 281:0,1,2 103:0,1,2,3,4,5,6 | Counting particles = Subtract atomic number from mass number to get neutrons | Ion formation = Changing electron count changes charge without changing the element | + 281 465:4,5,6
+Acid, Base and Salts | 568:0,1,3,4,5 283:0,1,2 619:2 | Logarithmic pH = Changing pH from 5 to 3 increases hydrogen ion activity a hundredfold | Neutralisation = Hydrochloric acid and sodium hydroxide yield sodium chloride and water | + 105 283 467
+Types of Chemical Reactions | 107 | Balancing rule = Alter coefficients to conserve atoms because altering subscripts changes the chemical species | + 285 569:0,1
+Chemical formulas and common names | 106 | Water of crystallisation = Heating blue copper sulphate crystals drives off bound water to leave a white solid | + 284 468
+Chemical Properties | 288:0,1,2,3,4,6,7,8 | Reactivity series = Zinc displaces copper from copper sulphate, but copper cannot displace zinc from zinc sulphate | + 466
+Oxidation & Reduction | 107:5,6 285:4,5,6,7 | Electron bookkeeping = In Zn + Cu²⁺ → Zn²⁺ + Cu the zinc loses two electrons and the copper ion gains them | Agent reversal = The oxidising agent accepts electrons and is itself reduced | + Track electrons in a displacement reaction | Overall change = Zn + Cu²⁺ → Zn²⁺ + Cu | Anode half-reaction = Zn → Zn²⁺ + 2e⁻ describes oxidation | Cathode half-reaction = Cu²⁺ + 2e⁻ → Cu describes reduction | Balance check = Both half-reactions transfer two electrons, so one zinc atom reduces one copper ion
+States of Matter | 108:0,1,2,3 547:4,7 | Deposition = Water vapour forming frost directly on a cold surface skips the liquid state | Plasma = Ionised gas contains free electrons and ions, as in lightning | + Particle model of a phase change | Melting = Energy helps overcome attractions while a pure solid melts at fixed pressure | Latent heat = Energy for a phase change at constant temperature follows Q = mL | Boiling point = Liquid vapour pressure equals the external pressure | Mountain cooking = Lower atmospheric pressure makes water boil at a lower temperature
+Ideal Gas Law and molar mass | 286:0,1,2,3,4,5,8 | Kelvin scale = Gas law ratios require absolute temperature, so 27°C is about 300 K | Mass to moles = Divide mass in grams by molar mass in grams per mole | + 601:0,1,2,3,4,5
+Solutions | 386 | Dilution = When solute amount stays fixed, initial concentration times volume equals final concentration times volume | + 286:6,7
+Periodic table | 282:2,3,4,5 104:0,1,6,7 | Atomic radius = Across a period increasing effective nuclear attraction usually makes atoms smaller | + 104 282 465:0,1,2,3
+Metals, Non - metals and alloys | 110 288:0,1 | Conductivity exception = Delocalised electrons make graphite conductive despite carbon being a non-metal | + 288 466
+Ores and Minerals | 469 | Ore test = A mineral qualifies as an ore when extraction is economically feasible | + 109
+Metallurgy | 287 | Sulphide versus carbonate = Roasting converts many sulphides to oxides in air, while calcination decomposes carbonates on heating | + 469
+Thermodynamics | 275 601:3,5 | Enthalpy sign = At constant pressure an exothermic reaction releases heat and has negative ΔH | + Apply the first law | Sign convention = For work W done by the system and heat Q received, ΔU = Q − W | Expansion example = Absorbing 100 J while doing 40 J of work increases internal energy by 60 J | Rigid closed vessel = With only pressure–volume work possible, fixed volume gives W = 0 | Cyclic process = Returning to the initial state gives ΔU = 0, so net heat received equals net work done
+Organic chemistry | 111:0,1,2,3,4 289:5,6 647:2,4 | Homologous series = Successive members differ by CH₂ and approximately 14 g/mol in molar mass | + 289 470 647
+Chemical tests | 283 | Gas tests = Hydrogen pops with a flame, oxygen relights a glowing splint and carbon dioxide turns limewater milky | + 619:0,1,2,3
+Radioactivity | 397 | Repeated halving = After n half-lives the undecayed fraction is (½)ⁿ | Penetration and ionisation = Alpha particles ionise strongly but travel a shorter distance than gamma rays | + 102
+Fuels | 290 | Calorific value = Heat released per unit mass on complete combustion is commonly expressed in kJ/kg | + Comparing energy from fuels | Heat released = Multiply fuel mass by calorific value for complete combustion | Worked example = 2 kg of fuel at 40 MJ/kg releases 80 MJ | Useful energy = At 30% efficiency, 24 MJ of that energy does useful work | Energy loss = The remaining 56 MJ goes to the surroundings or other unwanted outputs
+Polymers | 470 | Addition versus condensation = Ethene units join directly in polythene, while nylon-6,6 formation releases small molecules | + 289:7,8,9
+Discoveries | 291 | Conservation versus proportions = Lavoisier compared total mass before and after reaction while Proust compared element mass ratios in compounds | + 465:0,1,2,3 647
+Chemistry in Everyday life | 284:0,1,2,3,4 106:0,1,6,7 467:2 | Hard water = Calcium and magnesium ions form insoluble scum with ordinary soap | + 284 106 467 468 596
 
 # 9 · Theory · Biology
-Cell · Basic unit of life | 112
-Inheritance | 113:0,1,2,3,4,6 621:0,1
-Nutrition in Plants | 114 295:7,8
-Nutrition in Animals | 475:0,1,2,3 300:0,1,2,3,6
-Food and its Varieties | 296
-Vitamins | 115
-Deficiency and Diseases | 296:7,8,9 473:0,1,9,10 116:0,2,4
-Phobias | 307:10,11,12
-Taxonomy | 474:0,1,2 117:0,5,8 299:0,1,5
-Plant Kingdom | 294 555:2,3,4
-Animal Kingdom | 117
-Microorganisms | 297
-Digestive system | 118 475:7
-Respiratory system | 119:0 301:0,1,2,3,4,5 600:5
-Nervous system | 121:0,1,2,3,4 528:0,1,2,3
-Circulatory System | 119:2,3,4,5,6,7,8 527:0,1,2
-Sensory Organs | 303
-Excretory system | 120:4 387:0,1,2,3,4,5,6,7,8
-Skeleton System | 306:0,1,2,3,4 124:0,1,2 477:9,10
-Endocrine/Exocrine glands | 304:0,1,2,3,4,5,6 476:1,2 | Exocrine glands = Release secretions through ducts, as in the salivary glands
-Enzymes and Hormones | 300:0,1,2,3,4,5 122:0,1,2,3
-Reproduction in Plants | 123 305:3
-Reproduction in Animals | 124:5,6,7 305:4,5,6,7,8
-Vaccines | 298
-Scientific Studies | 307:0,1,2,3,4,5,6,7,8,9
-Scientific names and Botanical names | 299
-Medical/Scientific Terms | 600:0,1,2,3,4,5 611:0,1
-Scientists and their famous works | 308
+Cell · Basic unit of life | 112 | Protein secretion = Rough ER → transport vesicle → Golgi → secretory vesicle → cell membrane | + 292 471 526
+Inheritance | 113:0,1,2,3,4,6 621:0,1 | Test cross = Cross a dominant-phenotype individual with a homozygous recessive to investigate its unknown genotype | + 293 471
+Nutrition in Plants | 114 295:7,8 | Limiting factor = Extra light stops increasing photosynthesis when carbon dioxide or another requirement becomes limiting | + 295 472
+Nutrition in Animals | 475:0,1,2,3 300:0,1,2,3,6 | Ruminants = Microbes in the rumen help break down cellulose before food is chewed again as cud | + 118 300 475
+Food and its Varieties | 296 | Energy density = A gram of fat provides about 9 kcal compared with about 4 kcal for carbohydrate or protein | + 473
+Vitamins | 115 | Solubility = Vitamins A, D, E and K are fat-soluble while B vitamins and C are water-soluble | + 473
+Deficiency and Diseases | 296:7,8,9 473:0,1,9,10 116:0,2,4 | Transmission test = A deficiency disease arises from inadequate nutrients and cannot spread from person to person | + 116 473 297:6,7,8,9
+Phobias | 307:10,11,12 | Cynophobia = Intense fear of dogs | Ophidiophobia = Intense fear of snakes | Nyctophobia = Intense fear of darkness | Trypanophobia = Intense fear of needles or injections | Aerophobia = Intense fear of flying | + More clinical terms | Agoraphobia = Anxiety about situations where escape or access to help may feel difficult | Astraphobia = Intense fear of thunder and lightning | Hemophobia = Fear of blood | Glossophobia = Fear of speaking before an audience
+Taxonomy | 474:0,1,2 117:0,5,8 299:0,1,5 | Rank order = Kingdom → phylum or division → class → order → family → genus → species | + 117 299 474
+Plant Kingdom | 294 555:2,3,4 | Seed distinction = Gymnosperms bear exposed seeds while angiosperms enclose seeds within a fruit | + 472 566
+Animal Kingdom | 117 | Symmetry = Adult echinoderms generally have radial symmetry but their larvae are bilateral | + 398 474 567
+Microorganisms | 297 | Antibiotic target = Drugs that block bacterial cell-wall synthesis cannot stop replication of a virus | + 474:0,1,2
+Digestive system | 118 475:7 | Bile versus lipase = Bile disperses fat into small droplets, increasing the area available to the enzyme lipase | + 300 475
+Respiratory system | 119:0 301:0,1,2,3,4,5 600:5 | Inhalation sequence = Diaphragm contracts → chest volume increases → pressure falls → air enters | + 301
+Nervous system | 121:0,1,2,3,4 528:0,1,2,3 | Reflex arc = Receptor → sensory neuron → integration centre → motor neuron → effector | + 528
+Circulatory System | 119:2,3,4,5,6,7,8 527:0,1,2 | Direction rule = Arteries carry blood away from the heart even when it is oxygen-poor, as in the pulmonary artery | + 302 527 120:0,1,2,3
+Sensory Organs | 303 | Fovea = High density of cone cells gives the sharpest central vision | + 463 528:7,8,9
+Excretory system | 120:4 387:0,1,2,3,4,5,6,7,8 | Urine formation = Filtration moves small molecules out of blood, reabsorption recovers useful ones and secretion adds wastes | + Water balance in the kidney | Loop of Henle = Helps establish a concentration gradient in the renal medulla | ADH = Increases water permeability of the collecting ducts | Dehydration response = Increased ADH encourages water conservation and more concentrated urine | Aldosterone = Promotes sodium reabsorption and potassium secretion in the distal nephron
+Skeleton System | 306:0,1,2,3,4 124:0,1,2 477:9,10 | Tendon versus ligament = Muscle attaches to bone through a tendon while a ligament connects bones at a joint | + 306 477
+Endocrine/Exocrine glands | 304:0,1,2,3,4,5,6 476:1,2 | Exocrine glands = Release secretions through ducts, as in the salivary glands | Mixed gland = Pancreas sends enzymes through a duct and releases hormones into blood | + 122 304 476
+Enzymes and Hormones | 300:0,1,2,3,4,5 122:0,1,2,3 | Catalyst versus messenger = An enzyme speeds up a reaction while a hormone signals target cells with matching receptors | + 122 476
+Reproduction in Plants | 123 305:3 | Double fertilisation = In flowering plants one sperm forms the zygote and the other joins the central cell to initiate endosperm | + 566
+Reproduction in Animals | 124:5,6,7 305:4,5,6,7,8 | Fertilisation versus implantation = Fusion normally occurs in the uterine tube while the blastocyst implants in the uterine lining | + 305:0,1,2
+Vaccines | 298 | Immunological memory = Vaccination prepares memory cells for a faster response to later exposure | Serum versus vaccine = Ready-made antibodies give immediate temporary protection, while vaccines stimulate an active response | + How immune protection develops | Antigen = A target recognised by the adaptive immune system | Antibody = Protein made by plasma cells that binds a specific antigen | Memory cells = Persist after the initial response and can respond more rapidly on later exposure | Booster dose = A later immunisation that reinforces an existing immune response
+Scientific Studies | 307:0,1,2,3,4,5,6,7,8,9 | Malacology = Study of molluscs | Palynology = Study of pollen and spores | Bryology = Study of mosses and related bryophytes | + Biological specialisations | Herpetology = Study of reptiles and amphibians | Mammalogy = Study of mammals | Ethology = Study of animal behaviour | Dendrology = Study of trees and other woody plants
+Scientific names and Botanical names | 299 | Binomial convention = Capitalise the genus, use lowercase for the specific epithet and italicise both in print | + Botanical names of common crops | Cicer arietinum = Chickpea or Bengal gram | Pisum sativum = Garden pea | Arachis hypogaea = Groundnut or peanut | Helianthus annuus = Common sunflower
+Medical/Scientific Terms | 600:0,1,2,3,4,5 611:0,1 | Benign versus malignant = Malignant tumours can invade surrounding tissue and spread to distant sites | + 307:0,1,2,3,4,5,6,7,8,9 527
+Scientists and their famous works | 308 | Fleming versus Flemming = Alexander discovered penicillin, while Walther studied chromosomes and mitosis | + 571:0,1
 
 # 10 · Theory · Environment and Ecology
-Ecology and Ecosystem | 148 150:0,1,2
-Environment Acts/Conventions/Protocols | 155:0,1,2,5,8 156:0,1,3,4,5
-Food Chain and Food Web | 149 366:0,6,7
-Biomass Energy | 372
-Pollution | 154:0,1,2,3,4,5,6 373:5,6,7
+Ecology and Ecosystem | 148 150:0,1,2 | Energy versus matter = Energy dissipates as heat through trophic transfers while elements circulate between organisms and their environment | + 150 364 365
+Environment Acts/Conventions/Protocols | 155:0,1,2,5,8 156:0,1,3,4,5 | Treaty pairing = Montreal targets ozone-depleting substances, while Paris addresses climate change under the UNFCCC | + 155 156 458
+Food Chain and Food Web | 149 366:0,6,7 | Ten per cent approximation = If producers store 10,000 kJ, roughly 1,000 kJ may reach herbivores and 100 kJ the next level | + 366 609
+Biomass Energy | 372 | Anaerobic digestion = Microbes convert wet organic waste into methane-rich gas in oxygen-free conditions | Carbon balance = Burning biomass releases carbon, so its net impact depends on regrowth and production methods | + Compare biomass conversion routes | Direct combustion = Burning dry biomass provides heat for cooking or steam generation | Fermentation = Conversion of sugars to ethanol for use as a liquid fuel | Pyrolysis = Heating biomass without oxygen produces char, liquids and gases | Waste feedstock = Using residues can reduce demand for dedicated energy crops, though removing too much residue can deplete soil organic matter
+Pollution | 154:0,1,2,3,4,5,6 373:5,6,7 | Oxygen depletion = Nutrient enrichment → algal bloom → decomposition → higher oxygen demand → fish mortality | + 373
 
 # 11 · Notes · Ancient History
-Prehistory | 21:0,1,2,3 408:0,2,5,7,8
-Harappa | 409 167:1,6
-Vedic society | 25:0,1,2,3,4 169:0,1,6,7,8
-Religious traditions | 28:0,1,5,6,7 173:7,8 174:1,6
-Magadha | 26:0 171
-Mauryas | 29:0,4 175:0,3,4,6,7 176:0,1 413:8
-Post-Mauryan India | 513:0 177:2,4 30:0,2,3,4,5
-Guptas | 31:0,1,2,3,4 178:4,5 414:1,8
-South India | 32 179:0,5 184:0,3
-Texts and travellers | 33:0,4,8 391:1,2,5,6 608:0
+Prehistory | 21:0,1,2,3 408:0,2,5,7,8 21:4 | Prehistory and protohistory = Harappan writing exists but remains unread, unlike periods known only from material remains | + 22 166 408 679
+Harappa | 409 167:1,6 | Site comparison = Kalibangan is linked with a ploughed field, while Dholavira is known for water reservoirs | + 23 167 168 680
+Vedic society | 25:0,1,2,3,4 169:0,1,6,7,8 | Pastoral vocabulary = Terms referring to cattle and cattle raids reveal the economic importance of herds | + 24 25 169 170 410 512 681
+Religious traditions | 28:0,1,5,6,7 173:7,8 174:1,6 | Shared setting = Buddhism and Jainism emerged within the shramana traditions that questioned Vedic ritual authority | + 27 28 173 174 180 412 512 682
+Magadha | 26:0 171 | Expansion strategy = Bimbisara used marriage alliances as well as conquest, including the annexation of Anga | + 26 411
+Mauryas | 29:0,4 175:0,3,4,6,7 176:0,1 413:8 | Two kinds of evidence = Ashokan inscriptions communicate royal policy while Megasthenes describes the earlier Mauryan court | + 29 175 176 413 683
+Post-Mauryan India | 513:0 177:2,4 30:0,2,3,4,5 30:1 | Coin evidence = Royal portraits, names and scripts on coins help reconstruct dynastic succession and commerce | + 177 513 684
+Guptas | 31:0,1,2,3,4 178:4,5 414:1,8 | Land grants = Copperplate charters record beneficiaries, boundaries, revenue rights and exemptions | + 31 178 414 685
+South India | 32 179:0,5 184:0,3 | Tinai = Landscape categories connected the natural environment with livelihoods and poetic themes | + 179 184 686
+Texts and travellers | 33:0,4,8 391:1,2,5,6 608:0 | Traveller chronology = Faxian visited during Gupta rule, Xuanzang in Harsha’s age and Yijing later in the seventh century | + 33 391 608
 
 # 12 · Notes · Medieval History
-Northern kingdoms | 514:0,1,2,3,4,5,6,7,8
-South India | 32:3,4,5 415:0,1,3,4 184:0,1,2
-Delhi Sultanate | 35 36:0,1,3,4,5
-Deccan | 37 188:0,1,2
-Mughals | 39 189:0,4
-Marathas | 40:5,6,7 191:0,1,2,4,7,8,9
-Bhakti, Sufi and Sikh traditions | 41:0,2,3,4,5,8 418:0,3 42:0,6
+Northern kingdoms | 514:0,1,2,3,4,5,6,7,8 | Kannauj and geography = Control of the middle Ganga plain offered revenue and access to river routes | + 34 183 185 187 688
+South India | 32:3,4,5 415:0,1,3,4 184:0,1,2 | Temple economy = Land grants supported worship, craftspeople, local employment and redistribution | + 179 184 32 415 687
+Delhi Sultanate | 35 36:0,1,3,4,5 | Dynasty sequence = Mamluk → Khalji → Tughlaq → Sayyid → Lodi | + 36 378 186 416 543
+Deccan | 37 188:0,1,2 | Capital clue = Hampi on the Tungabhadra identifies Vijayanagara, whereas Gulbarga and Bidar identify Bahmani rule | + 188 382
+Mughals | 39 189:0,4 | Succession principle = Absence of a fixed eldest-son rule encouraged Mughal princes to compete for the throne | + 38 189 379 380 190 417 515
+Marathas | 40:5,6,7 191:0,1,2,4,7,8,9 | Revenue proportions = Chauth claimed a quarter of assessed revenue and sardeshmukhi an additional tenth | + 191 197:4,5
+Bhakti, Sufi and Sikh traditions | 41:0,2,3,4,5,8 418:0,3 42:0,6 | Devotional literature = The Guru Granth Sahib includes verses of Bhagats such as Kabir and Sheikh Farid alongside Sikh Gurus’ compositions | + 41 42 194 381 392 418
 
 # 13 · Notes · Modern History
-Regional states | 193:0,2,4,5,6,7 192:0,1,3
-Europeans | 196 419:0,1,5
-Company rule | 44 516:1,3
-Acts | 45:0,1,3,5,6 46:0,1,2,4
-Administration | 47:0,3,4,7 198:0,2,5,8
-Revenue | 47:0,1,2 516:1,3,6,7,8
-Education | 199:0,1,2,3,4,5,6,8
-Uprising of 1857 | 201 48:2,3
-Reform | 202 422:1,3
-Peasant movements | 50:0,1,2,3,5,6 203:0,1,2
-Congress | 51 423:7
-Swadeshi | 52:0,1 633:0 200:7
-Revolutionaries | 206 424:4,6
-Gandhi | 53 560:1 208:1,4
-Civil disobedience | 53:5 208:4,5 54:1 425:2,4
-Independence | 393:2,3,5,6,8,9 425:9 55:0,1
-Freedom fighters | 205:2,7,8,9 206:5,6 55:2,3,4
-After independence | 209 55:5,6
+Regional states | 193:0,2,4,5,6,7 192:0,1,3 | Successor states = Hyderabad, Awadh and Bengal grew from Mughal provinces as central control weakened | + 193 192
+Europeans | 196 419:0,1,5 | Naval strategy = Portuguese control relied on fortified coastal bases and the cartaz pass system | + 43 419
+Company rule | 44 516:1,3 | Plassey to Diwani = Political influence after 1757 became a formal revenue right after Buxar and the 1765 settlement | + 197 420 516 590
+Acts | 45:0,1,3,5,6 46:0,1,2,4 46:3 | Constitutional sequence = Parliament first regulated the Company, then took over administration and gradually expanded representation | + 45 516 590 661
+Administration | 47:0,3,4,7 198:0,2,5,8 | District Collector = The office grew from revenue collection into a broader unit of district administration | + 47 198 517
+Revenue | 47:0,1,2 516:1,3,6,7,8 | Settlement comparison = Permanent Settlement used zamindars, Ryotwari dealt with cultivators and Mahalwari assessed estates or villages | + 516 200
+Education | 199:0,1,2,3,4,5,6,8 | 1835 versus 1854 = The English education policy preceded Wood’s plan for a wider education system | + 422
+Uprising of 1857 | 201 48:2,3 | Long-term change = The 1858 settlement transferred Company government to the Crown | + 48 421
+Reform | 202 422:1,3 | Reform methods = Organisers used schools, journals, voluntary associations and petitions for legislation | + 49 422
+Peasant movements | 50:0,1,2,3,5,6 203:0,1,2 50:4 | Tebhaga demand = Sharecroppers sought to retain two-thirds of the harvest | + 203 560:2,3,4,5
+Congress | 51 423:7 | Surat and Lucknow = Moderates and Extremists split in 1907 and reunited in 1916 | + 204 423
+Swadeshi | 52:0,1 633:0 200:7 | Economic self-reliance = Promoting indigenous industry complemented the boycott of imported goods | Raksha Bandhan = Tagore used public tying of threads as a symbol of unity against partition | Bengal National College = Aurobindo Ghose served as its first principal in 1906 | 1906 Calcutta session = Congress endorsed swadeshi, boycott, national education and self-government | + Swadeshi beyond Bengal | V. O. Chidambaram Pillai = Organised the Swadeshi Steam Navigation Company at Tuticorin | Lala Lajpat Rai = Promoted the movement in Punjab | Bipin Chandra Pal = Carried the message to audiences in the Madras Presidency | National enterprise = Indian-owned shipping offered an economic alternative to the boycott of foreign goods
+Revolutionaries | 206 424:4,6 | Kakori versus Lahore = The 1925 train action targeted government funds while the 1928 Lahore attack followed Lajpat Rai’s death | + 424 561
+Gandhi | 53 560:1 208:1,4 | Movement sequence = Non-Cooperation withdrew support, Civil Disobedience openly broke selected laws and Quit India demanded immediate withdrawal | + 208
+Civil disobedience | 53:5 208:4,5 54:1 425:2,4 | Salt as a symbol = An everyday necessity allowed people across income groups to challenge a colonial monopoly | Dharasana = Nonviolent demonstrators targeted the salt works in Gujarat after Gandhi’s arrest | + 54 208 425
+Independence | 393:2,3,5,6,8,9 425:9 55:0,1 | Two plans = The Cabinet Mission sought a united framework in 1946, whereas the June 1947 plan accepted partition | + 55 207 393 425
+Freedom fighters | 205:2,7,8,9 206:5,6 55:2,3,4 | Women and resistance = Aruna Asaf Ali hoisted the flag in Bombay while Usha Mehta helped run underground Congress Radio | + 141 205 206 424
+After independence | 209 55:5,6 | Goa and Hyderabad = Operation Vijay ended Portuguese rule in Goa, while Operation Polo concerned Hyderabad | + Trace state reorganisation | Dhar Commission = Examined linguistic provinces and favoured administrative considerations | JVP Committee = Nehru, Vallabhbhai Patel and Pattabhi Sitaramayya initially advised postponement | Andhra State = Formed in 1953 from Telugu-speaking areas of Madras State | Fazl Ali Commission = Its recommendations informed the major reorganisation of 1956
 
 # 14 · Notes · Indian Polity
-Constituent Assembly | 210:0,1,4,5,6 426:0,1,2,3,4
-Preamble | 2 545:0,1,2
-Constitutional features | 400:0,2,4,8,9 3:0,1,4
-Territory and citizenship | 212:0,1,7,8,9 211:0,1,2,3,4
-Rights | 7:0,5 8:1,2 11:0 9
-Principles and duties | 10:1,2,3,6 11:1 214:0,6,7,10
-Parliament | 217:0,1,3 218:0,1,4 219:6,7,8
-President | 12:0,1,2,5,8 14:3 216:0 556:0,1
-Cabinet | 12:6,7 215:2,5,7
-States | 15:0,1,2,3,4 518:0,1 577:0,2
-Local government | 221:0,1,2,3,4,5,6 432:5,9
-Public bodies | 17:1,3,4,5,6,7,8,9
-Emergencies | 18 226:0,1,2,4
-Amendments | 227
-Sources | 3 | France = The Preamble echoes the French Revolution’s ideals of liberty, equality and fraternity
-Cases | 16 375:2,6,7,8
-Supreme Court | 223:0,1,2,3,4,5,6 519:4,6
-High Courts | 223:7,8,9 519:2,3 374:0,2,3
+Constituent Assembly | 210:0,1,4,5,6 426:0,1,2,3,4 | Assembly roles = After independence the Assembly also acted as legislature, with Mavalankar presiding in its legislative capacity | + 0 1 210 426 669
+Preamble | 2 545:0,1,2 | Interpretive value = The Preamble helps interpret ambiguous provisions but cannot alone confer governmental power | + 545:4,5,6
+Constitutional features | 400:0,2,4,8,9 3:0,1,4 | Federal balance = Divided legislative powers coexist with strong central powers during a national emergency | + 3 4 5 6 390 400 661
+Territory and citizenship | 212:0,1,7,8,9 211:0,1,2,3,4 | Article 4 = Territorial laws under Articles 2 and 3 may adjust the First and Fourth Schedules without using Article 368 | + 212 211
+Rights | 7:0,5 8:1,2 11:0 9 | Remedies = Article 32 concerns enforcement of fundamental rights, while Article 226 reaches other legal rights too | + 7 8 213 427 428 670
+Principles and duties | 10:1,2,3,6 11:1 214:0,6,7,10 | Three locations = Rights belong to Part III, policy principles to Part IV and duties to Part IVA | + 10 214 429
+Parliament | 217:0,1,3 218:0,1,4 219:6,7,8 | Financial control = Demands for grants are voted by Lok Sabha, followed by legislation authorising withdrawals | + 13 217 218 219 220 389 431 664
+President | 12:0,1,2,5,8 14:3 216:0 556:0,1 | Veto distinction = The President can return an ordinary bill once and must assent if Parliament passes it again | + 12 216 556
+Cabinet | 12:6,7 215:2,5,7 | Written advice = A national emergency requires written communication of the Union Cabinet’s decision | Cabinet committees = Smaller groups of ministers coordinate work across departments | Cabinet Secretary = Senior civil servant who heads the Cabinet Secretariat | + Cabinet and Parliament | Question Hour = Members seek information from ministers on their departments | No-confidence motion = Tests whether the ministry retains the support of Lok Sabha | Individual responsibility = Ministers hold office during the President’s pleasure in the parliamentary system | Article 78 = The Prime Minister communicates Council decisions to the President
+States | 15:0,1,2,3,4 518:0,1 577:0,2 | Concurrent List = Both levels legislate, with conflicts generally governed by Article 254 | + 15 221 518 576 577 667
+Local government | 221:0,1,2,3,4,5,6 432:5,9 | Rural and urban pairing = The 73rd and 74th amendments correspond to the Eleventh and Twelfth Schedules respectively | + 432
+Public bodies | 17:1,3,4,5,6,7,8,9 | Audit chain = The CAG audits accounts, while legislative committees examine findings and question the executive | + 224 376 377 433 535 556
+Emergencies | 18 226:0,1,2,4 226:3 | Financial emergency = Directions may include reduction of salaries of persons serving the Union or states, including judges | + Effects on Fundamental Rights | External emergency = Article 358 applies to emergencies based on war or external aggression | Armed rebellion = This ground alone does not trigger Article 358 | Presidential order = Under Article 359 the President may suspend access to courts for enforcement of specified Fundamental Rights during a national emergency | Protected guarantees = Articles 20 and 21 cannot be included in such an order
+Amendments | 227 | Ratification threshold = Specified federal changes also need ratification by at least half the state legislatures | + 19 434 665
+Sources | 3 | France = The Preamble echoes the French Revolution’s ideals of liberty, equality and fraternity | Government of India Act 1935 = An important administrative source for the federal scheme and office of Governor | + Compare borrowed institutions | Cabinet responsibility = British parliamentary tradition ties the executive to the confidence of the lower house | Independence of the judiciary = American influence often linked with judicial review and safeguards for judges | Directive Principles = Irish influence on non-justiciable goals of state policy | Constitutional amendment = South African influence on the amendment procedure is distinct from the Australian model of a joint sitting
+Cases | 16 375:2,6,7,8 | Amendment limit = Kesavananda protected the basic structure and Minerva Mills reaffirmed limits on the amending power | + 375 401 670
+Supreme Court | 223:0,1,2,3,4,5,6 519:4,6 | Original versus appellate = The former begins in the Supreme Court, while the latter reaches it from a lower court | + 9 519 663
+High Courts | 223:7,8,9 519:2,3 374:0,2,3 | Territorial nexus = A High Court may act when the cause of action arises wholly or partly in its territory | + 374 668
 
 # 15 · Notes · Geography
-Solar system | 57:0,1,2,3,4 230:6,7 443:0,1,7
-Earth’s interior | 444:0,1,2,3,4 58:2,3,6,7
-Rocks and oceans | 59:0,1,2,3,4,5 234:2,3,4
-Landforms | 60 445:0,1
-Atmosphere | 61 521:0,1,2,6,7
-Winds | 62:0,1,2,3 235:0,4 394:0,3,4
-India | 63:4,5,6 236:0,1,2,3,4,5,6
-Himalayas | 64:0,1,2 446:0,1,2,3,4,5,6
-Plateau | 237:2,3,4 65:4,5 446:7
-Plains and coasts | 65:0,1,2,3,6,7,8 69:0,5
-Rivers | 66:0,2,4,7 67:0,1,2,3,4,5
-Dams and lakes | 68:0,1,2,3,4 69:0,1,2,3
-Monsoon | 70 242:4,7
-Forests | 151 365:5,6
-Farming | 540:0,1 72:0,1 451:2,3,4 243:7,8,9
-Industry | 244:6,7,8 452:0,5,6,7,9 583:0,1
-World map | 77:0,1,2,3,4 76:0,1,3,4
-National parks | 367
-Transport | 245
-Population | 246:0,1,2,3,4 247:0,1,4 557:6,7
-Economic geography | 80:0,1,2 73:0,1,4,6 523:0,1
+Solar system | 57:0,1,2,3,4 230:6,7 443:0,1,7 | Eclipse geometry = Solar eclipses require new moon alignment while lunar eclipses require full moon alignment | + 56 230 443
+Earth’s interior | 444:0,1,2,3,4 58:2,3,6,7 | Crust comparison = Oceanic crust is generally thinner and denser than continental crust | + 58 231 444
+Rocks and oceans | 59:0,1,2,3,4,5 234:2,3,4 | Marine sediments = Shell fragments can accumulate and lithify to form limestone | + 59 234
+Landforms | 60 445:0,1 | Agent test = Wind builds dunes, glaciers leave moraines and rivers build deltas | + 232 445 584
+Atmosphere | 61 521:0,1,2,6,7 | Relative humidity = Cooling air without losing water vapour raises relative humidity towards saturation | + 233 521
+Winds | 62:0,1,2,3 235:0,4 394:0,3,4 | Deflection rule = Earth’s rotation deflects moving air right in the north and left in the south | + 62 235 394
+India | 63:4,5,6 236:0,1,2,3,4,5,6 236:7 | India’s time zone = The standard meridian runs near Mirzapur and sets one time for the country | + 63
+Himalayas | 64:0,1,2 446:0,1,2,3,4,5,6 | West to east = The Indus, Sutlej, Kali, Teesta and Dihang mark traditional subdivisions of the Himalayas | + 64 383 446
+Plateau | 237:2,3,4 65:4,5 446:7 | Western and Eastern Ghats = The Western Ghats form a more continuous rim while large rivers break the eastern rim | Deccan slope = Most of the plateau tilts eastward, carrying rivers towards the Bay of Bengal | + 237 446:7,8,9,10,11
+Plains and coasts | 65:0,1,2,3,6,7,8 69:0,5 | Porous to marshy = Streams disappear into Bhabar gravels and reappear in the wetter Terai belt | + 65 69
+Rivers | 66:0,2,4,7 67:0,1,2,3,4,5 67:6 | Seasonality = Snowmelt supplements monsoon rain in many Himalayan rivers, while peninsular flow depends more on rainfall | + 66 238 239 395 447 448
+Dams and lakes | 68:0,1,2,3,4 69:0,1,2,3 | Reservoir distinction = A dam impounds a river to create a reservoir, while a lagoon is separated from the sea by a barrier | + 68 69 240 449 450
+Monsoon | 70 242:4,7 | Tamil Nadu exception = The Coromandel coast receives important rainfall during the retreating monsoon | + 242
+Forests | 151 365:5,6 | Rainfall gradient = Declining moisture generally favours a transition from evergreen to deciduous to thorn vegetation | Mangrove adaptation = Breathing roots allow gas exchange in poorly aerated waterlogged soils | + Forest cover and legal classification | Reserved forest = Legal designation generally imposing stringent restrictions on use | Protected forest = Government may regulate activities and reserve particular trees under forest law | Forest cover = Satellite-based assessment uses canopy density and area regardless of ownership or legal status | Recorded forest area = Land entered as forest in government records may include areas with little tree cover
+Farming | 540:0,1 72:0,1 451:2,3,4 243:7,8,9 | Food security = Irrigation reduces dependence on variable monsoon rain and can make multiple cropping possible | + 71 72 243 442 451 522 540 558
+Industry | 244:6,7,8 452:0,5,6,7,9 583:0,1 | Location choice = Weight-losing inputs such as sugarcane favour processing near the source | + 73 244 452 537 583
+World map | 77:0,1,2,3,4 76:0,1,3,4 | Coordinate clue = Both the Equator and Prime Meridian cross Africa, placing land in all four hemispheres | + 76 248 241 358 455 456
+National parks | 367 | Nested areas = A national park can be the protected core of a larger biosphere reserve | + 152 368 369 457 587
+Transport | 245 | Mode comparison = Waterways suit bulk freight while road transport handles flexible last-mile delivery | + 74 360 453 523 614
+Population | 246:0,1,2,3,4 247:0,1,4 557:6,7 | Growth distinction = Population can still rise when its percentage growth rate falls | + 75 246 247 454 541 557 607
+Economic geography | 80:0,1,2 73:0,1,4,6 523:0,1 | Supply chain = Mining iron ore is primary, making steel is secondary and transporting steel is tertiary | + 73 80 523
 
 # 16 · Notes · Economics
-Basic concepts | 79:0,1,2 80:0,1,2 249:0,1,2,3
-Markets | 82 435:4,5,8,9
-GDP | 83:0,1,2,3 532:0,1,2,5 436:0,1
-Inflation and jobs | 84
-Budget | 85 256:0,2
-Banking | 257 88:0
-Monetary policy | 87 257:7,8
-Planning | 90 261:1,6
-Industry | 263 583:0,1
-Reforms | 91:0,1,2,3 264:0,1,2,8,9
-External sector | 525
-Development | 92:0,1,2,3,4,5 266:6,7
-Farming | 93:0,1,2,6 442:0,1,2,3,6,7
+Basic concepts | 79:0,1,2 80:0,1,2 249:0,1,2,3 | Positive versus normative = A testable statement describes what happens, while a value judgement says what ought to happen | + 79 80 249 250 524 573
+Markets | 82 435:4,5,8,9 | Price controls = A binding ceiling below equilibrium creates a shortage and a binding floor above it creates a surplus | + 81 252 253 251 435 676
+GDP | 83:0,1,2,3 532:0,1,2,5 436:0,1 | Double-counting example = Grain worth ₹40 becomes flour worth ₹60 and bread worth ₹100. Value added is ₹40 + ₹20 + ₹40, or ₹100 | + 83 254 436 532
+Inflation and jobs | 84 | Real wage test = With 5% nominal wage growth and 8% inflation, purchasing power falls | + 255 524
+Budget | 85 256:0,2 | Deficit comparison = Primary deficit removes interest payments from the fiscal deficit | + 86 256 385 396 437
+Banking | 257 88:0 | Balance-sheet view = A deposit is a liability of the bank while a loan it grants is an asset | + 87 88 258 259 403 404 438 440 533 563 675
+Monetary policy | 87 257:7,8 | Transmission sequence = Policy rate → bank funding cost → lending rates → borrowing and spending → inflation pressure | + 404 672
+Planning | 90 261:1,6 | Rolling plan = Targets and resources are revised each year as another year is added to the planning horizon | + 261 262 441 599
+Industry | 263 583:0,1 | Ownership test = Selling a minority stake raises receipts without necessarily handing control to private owners | + 91 384 583 613
+Reforms | 91:0,1,2,3 264:0,1,2,8,9 | 1991 crisis = Low foreign exchange reserves constrained imports and helped trigger stabilisation and structural reforms | + 264 599
+External sector | 525 | Trade versus current account = The current account includes services, primary income and transfers as well as merchandise trade | + 91 264 440
+Development | 92:0,1,2,3,4,5 266:6,7 | Growth versus distribution = Higher average income can coexist with wider inequality when gains concentrate at the top | + 265 266 439 534 602 627 678
+Farming | 93:0,1,2,6 442:0,1,2,3,6,7 | Price versus supply = MSP announces a support price while procurement is the actual purchase of produce | + 93 267 442 558
 
 # 17 · Notes · Static GK
-Fairs and festivals | 129:0,1,2 130:0,3,4 131:4,5,6,7
-Music | 127:0,1,2,3,4 128:0,1,2,3,4
-Monuments | 134 135:0
-Dances | 125 310:0,1
-Criminal laws | 20 229:0,1,6
-Organisations | 143:0,1,2,3,4 341:0,1,2,3
-Sports | 136:0,3,5 139:0,2,5 332:0,1,4,7
-Awards | 140
-Books | 142
-Science and technology | 145:0,2,5,6 346:0,1,3 347:2,6,7
-Schemes | 147:0,1,2,3,4 351:0,1,2,3,4
-Miscellaneous | 144:0,2,9 338:1,2,3 319:0,1,2
+Fairs and festivals | 129:0,1,2 130:0,3,4 131:4,5,6,7 | Kumbh geography = Haridwar lies on the Ganga, whereas Prayagraj is identified by the confluence | + 129 130 131 316 317 487 488 489 490 548 574
+Music | 127:0,1,2,3,4 128:0,1,2,3,4 | Raga versus tala = One organises melodic movement and the other organises recurring rhythmic beats | + 127 128 313 314 483 484 485 486 559
+Monuments | 134 135:0 | Patron pairing = Rajaraja built the great temple at Thanjavur and Rajendra founded Gangaikondacholapuram | + 133 135 322 323 324 325 363 493 494 591
+Dances | 125 310:0,1 | Dance distinction = Kathak evolved in northern India, while Kathakali is a dramatic tradition of Kerala | + 126 309 310 311 312 478 479 480 481 482 549 592 623
+Criminal laws | 20 229:0,1,6 | Evidence distinction = Admissibility of evidence belongs to the BSA while the investigation process is governed by the BNSS | + 228 229 520 578
+Organisations | 143:0,1,2,3,4 341:0,1,2,3 | Geneva and New York = WHO and ILO are in Geneva while the UN Secretariat is headquartered in New York | + 143 341 342 343 506 507 580
+Sports | 136:0,3,5 139:0,2,5 332:0,1,4,7 | Games and venue = New Delhi hosted the first Asian Games in 1951 and the Commonwealth Games in 2010 | + 136 137 138 139 326 328 332 333 330 496 497 498 499 500 501 529 530 551 553 562 588 594 604
+Awards | 140 | Civilian order = Bharat Ratna ranks above Padma Vibhushan, Padma Bhushan and Padma Shri | + 334 315 399 502 550 552 559
+Books | 142 | Book pairing = Gandhi’s autobiography focuses on experiments with truth, while Nehru wrote The Discovery of India in prison | + 141 336 335 337 503 504 505 561 593
+Science and technology | 145:0,2,5,6 346:0,1,3 347:2,6,7 | Geostationary test = A circular equatorial orbit moving eastward in one sidereal day appears fixed above Earth | + 145 346 146 347 348 509 531 586 603 625
+Schemes | 147:0,1,2,3,4 351:0,1,2,3,4 | Financial inclusion = Jan Dhan provides accounts, while insurance and pension schemes address different household risks | + 147 351 352 353 510 511 536 564 581
+Miscellaneous | 144:0,2,9 338:1,2,3 319:0,1,2 | Calendar pairing = Constitution Day marks adoption on 26 November and Republic Day marks commencement on 26 January | + 144 344 345 407 338 339 319 388 405 406 491 508

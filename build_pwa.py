@@ -187,6 +187,45 @@ def build_course_data():
 
     return subjects, lessons, links, guide, glossary, corrected, checks, examples, books, deep_notes
 
+def concept_pair(text):
+    # Keep equations such as P = F/A inside the explanation.
+    term, _, clue = text.partition(' = ')
+    if not term.strip() or not clue.strip():
+        raise ValueError(f'Incomplete map branch: {text}')
+    return [term, clue]
+
+
+def lesson_concepts(lessons):
+    additions = {}
+    for line in read(ROOT / 'map_lesson_topics.txt').splitlines():
+        if not line.strip() or line.startswith('#'):
+            continue
+        key, *entries = line.split(' | ')
+        i = int(key)
+        if i in additions or not 0 <= i < len(lessons) or not entries:
+            raise ValueError(f'Invalid lesson map: {line}')
+        additions[i] = [concept_pair(entry) for entry in entries]
+        labels = [fact[0].casefold() for fact in lessons[i]['f'] + additions[i]]
+        if len(labels) != len(set(labels)):
+            raise ValueError(f'Repeated term in lesson map {i}')
+    return additions
+
+
+def map_selection(title, selection, lessons, *, overview):
+    if not re.fullmatch(r'[0-9]+(?::[0-9]+(?:,[0-9]+)*)?', selection):
+        raise ValueError(f'{title}: invalid selection {selection}')
+    key, _, indices = selection.partition(':')
+    i = int(key)
+    # Only a whole lesson sheet carries the givens for a numerical problem.
+    if i >= len(lessons) or (lessons[i].get('given') and (overview or indices)):
+        raise ValueError(f'{title}: unsuitable lesson {i}')
+    facts = lessons[i]['f']
+    for j in (map(int, indices.split(',')) if indices else range(len(facts))):
+        if j >= len(facts) or not all(facts[j][:2]):
+            raise ValueError(f'{title}: invalid fact {i}_{j}')
+        yield f'{i}_{j}', facts[j][0]
+
+
 def chapter_maps(guide, lessons, subjects):
     """Bind the chapter selections to existing card IDs without copying their text."""
     by_part = {'Polity': 0, 'Ancient History': 1, 'Medieval History': 1, 'Modern History': 1,
@@ -201,33 +240,45 @@ def chapter_maps(guide, lessons, subjects):
             line = next(rows, '')
             if ' | ' not in line:
                 raise ValueError(f'Missing map for {part} / {title}')
-            name, selections, *extras = line.split(' | ')
+            core, _, deeper = line.partition(' | + ')
+            name, selections, *extras = core.split(' | ')
             if title != name:
                 raise ValueError(f'Expected map for {part} / {title}, found {name}')
             branches, labels = [], []
             for selection in selections.split():
-                if not re.fullmatch(r'[0-9]+(?::[0-9]+(?:,[0-9]+)*)?', selection):
-                    raise ValueError(f'{title}: invalid selection {selection}')
-                lesson_id, _, indices = selection.partition(':')
-                lesson_id = int(lesson_id)
-                # Numerical exercises need their scenario. Keep them in full lesson maps.
-                if lesson_id >= len(lessons) or lessons[lesson_id].get('given'):
-                    raise ValueError(f'{title}: unsuitable lesson {lesson_id}')
-                facts = lessons[lesson_id]['f']
-                for j in (map(int, indices.split(',')) if indices else range(len(facts))):
-                    if j >= len(facts) or not all(facts[j][:2]):
-                        raise ValueError(f'{title}: invalid fact {lesson_id}_{j}')
-                    branches.append(f'{lesson_id}_{j}')
-                    labels.append(facts[j][0])
+                for ref, term in map_selection(title, selection, lessons, overview=True):
+                    branches.append(ref)
+                    labels.append(term.casefold())
+            seen = set(branches)
             for extra in extras:
-                term, clue = extra.split(' = ')
-                if not term or not clue:
-                    raise ValueError(f'{title}: incomplete branch')
-                branches.append([term, clue])
-                labels.append(term)
-            if len(labels) < 3 or len(labels) != len(set(labels)):
+                pair = concept_pair(extra)
+                branches.append(pair)
+                labels.append(pair[0].casefold())
+            if len(labels) < 8 or len(labels) != len(set(labels)):
                 raise ValueError(f'{title}: missing or duplicate branches')
-            items.append(branches)
+            topics = []
+            # A chapter can add a dedicated comparison or worked example in
+            # addition to related lessons. Only a lesson has graded card IDs.
+            for group in deeper.split(' | + '):
+                if ' | ' in group:
+                    heading, *entries = group.split(' | ')
+                    pairs = [concept_pair(item) for item in entries]
+                    terms = [term.casefold() for term, _ in pairs]
+                    if not heading or len(pairs) < 2 or len(set(terms)) != len(terms) or set(terms) & set(labels):
+                        raise ValueError(f'{title}: missing or repeated topic terms {heading}')
+                    topics.append({'title': heading, 'refs': pairs})
+                    labels.extend(terms)
+                    continue
+                for selection in group.split():
+                    refs = [ref for ref, _ in map_selection(title, selection, lessons, overview=False)
+                            if ref not in seen]
+                    if len(refs) < 2 or len(set(refs)) != len(refs):
+                        raise ValueError(f'{title}: incomplete or repeated topic {selection}')
+                    topics.append({'refs': refs})
+                    seen.update(refs)
+            if not topics:
+                raise ValueError(f'{title}: expected at least one additional topic')
+            items.append({'refs': branches, 'topics': topics})
         result.append({'subject': subject, 'items': items})
     if next(rows, None) is not None:
         raise ValueError('Extra chapters in map_topics.txt')
@@ -238,12 +289,15 @@ def build_pwa():
     subjects, lessons, links, guide, glossary, corrected, checks, examples, books, deep_notes = build_course_data()
 
     maps = chapter_maps(guide, lessons, subjects)
+    additions = lesson_concepts(lessons)
     for pack_data in deep_notes.values():
         for chapter in pack_data['chapters']:
             assert chapter['tables'], chapter['id']
-            for table in chapter['tables']:
-                assert table['rows'] and all(len(row) == len(table['headers']) and all(row)
-                                             for row in table['rows']), chapter['id']
+            page_tables = [t for page in chapter['fullPages'] for t in page.get('tables', [])]
+            for table in chapter['tables'] + page_tables:
+                assert table['caption'] and len(table['headers']) > 1 and table['rows'], chapter['id']
+                assert all(len(row) == len(table['headers']) and all(row)
+                           for row in table['rows']), chapter['id']
     print(f"Mind maps: {sum(len(p['items']) for p in maps)} chapters, "
           f"{sum(len(p['chapters']) for p in deep_notes.values())} lectures, {len(lessons)} lessons")
 
@@ -264,7 +318,7 @@ def build_pwa():
     # Write split JS data bundles
     core_js = (
         f'const subjects={pack(subjects)},lessons={pack(lessons)},links={pack(links)},'
-        f'guide={pack(guide)},chapterMaps={pack(maps)},glossary={pack(glossary)},corrected={pack(corrected)},'
+        f'guide={pack(guide)},chapterMaps={pack(maps)},lessonConcepts={pack(additions)},glossary={pack(glossary)},corrected={pack(corrected)},'
         f'checks={pack(checks)},examples={pack(examples)},deepNotes={pack(deep_notes)};\n'
     )
     books_js = f'window.RECALL_BOOKS={pack(books)};\n'

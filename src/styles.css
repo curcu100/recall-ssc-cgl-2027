@@ -1383,8 +1383,16 @@ details .action{background:var(--surface-2);border:0;border-radius:12px;padding:
   color:var(--on-accent);background:var(--green);font-weight:750
 }
 .mm-tools .mm-tabs{margin:0}
-.mm-sheet{display:flex;align-items:center;gap:10px;margin-top:12px;font-size:.83rem;color:var(--ink-2)}
+.mm-sheet{display:flex;align-items:center;gap:4px;margin-top:12px;font-size:.83rem;color:var(--ink-2)}
 .mm-sheet select{min-width:0;flex:1;text-overflow:ellipsis;font-size:.87rem}
+.mm-info{margin-top:14px;padding:14px 16px;background:var(--dg-card);border:1px solid var(--line);border-radius:16px;overflow-wrap:anywhere}
+.mm-info summary{font-weight:700;cursor:pointer;color:var(--green);padding:6px 0}
+.mm-info summary::after{content:"+";font-size:1.2rem}
+.mm-info[open]>summary::after,.mm-info details[open]>summary::after{content:"−"}
+.mm-info details{background:var(--surface);box-shadow:none;padding-inline:12px}
+.mm-info p,.mm-info details,.mm-info li{margin-top:8px}
+.mm-info ul{padding-left:20px}
+.mm-reader{scroll-margin-top:84px}
 .mm-help{font-size:.81rem;margin:12px 0;color:var(--ink-2);text-align:center}
 .mm-help b{color:var(--green);margin-left:5px}
 .mm-canvas{

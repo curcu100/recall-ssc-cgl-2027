@@ -16,7 +16,7 @@ Every push to `main` (source branch) runs GitHub Actions (`.github/workflows/dep
 - `base_data/` — Original verified course text files, `audit/` unseen shift checks, `snapshots.json`, `expand_lists.py`, and `assess.py`. **Do not reorder or edit frozen lessons `0..660`.**
 - `cache/` — `books.json` (8 reference books, 1,195 pages) and `guide_names.json` (18 parts, 425 entries).
 - `scripts/` — Reference PDF compilers (`build_polity_notes.py`, `build_economics_notes.py`, `build_ancient_history_notes.py`) plus idempotent `reconstruct_pdf_tables.py` (Pass 1: 34 pages + promo `p.121` removal), `reconstruct_pdf_tables_pass2.py` (Pass 2: 53 additional pages w/ tables + 2 cleaned formula pages + p.213 `1909/1919` fix), `enrich_tables_diagrams.py` (chapter-level tables & `diagrams` links), and `polish_polity_pages.py` (v5.4.0–v5.4.2 subject-wise Polity polish: 48 pages, 12 scrambled reading-order pages restored, all tricks inside tables, 9 inline `pg.diagrams`, Art `246A(2)` / `96(2)` / `262` / `Bombay HC` / `p.213` fixes, 16th FC `T. Rabi Sankar`).
-- `map_topics.txt` — Chapter finder selections for mind maps. The reader uses permanent card IDs, plus supplementary chapter facts. Lesson and Master Notes maps follow the course data automatically.
+- `map_topics.txt` — Chapter finder selections for mind maps. The reader uses permanent card IDs, supplementary chapter facts and additional topics. Lesson and Master Notes maps follow course data, with extra lesson concepts in `map_lesson_topics.txt`.
 - `build_pwa.py` — Deterministic compiler (uses only Python stdlib + relative paths). Builds `dist/`, `Recall-SSC-CGL-2027-AMOLED.html`, and (with `--zip`) `Recall-PWA-Nord5.zip`.
 
 ## Non-Negotiable Invariants
@@ -28,7 +28,7 @@ Every push to `main` (source branch) runs GitHub Actions (`.github/workflows/dep
    ```
    Existing users' `localStorage` progress maps by numeric lesson index (`661–670` Polity, `671–678` Economics, `679–688` Ancient History). When adding a new subject PDF (e.g. `medieval_history` or `geography`), append it to the END of `pack_order` so its lessons get IDs `689+`.
 3. **Never commit raw PDFs (>100 MB or copyrighted):** Keep source PDFs locally (ignored by `.gitignore` under `pdfs/` and `*.pdf`) and commit only the cleaned `deep_notes/<slug>.json`, `deep_notes/<slug>_extra_lessons.json`, and compiler script in `scripts/`.
-4. **Always bump `CACHE_NAME` in `src/sw.js`:** Increment `recall-cgl27-v6.0.0` → `v6.0.1` / `v6.1.0` (etc.) on every release so Chrome on the OnePlus Nord 5 discards the old precache and serves the new bundle.
+4. **Always bump `CACHE_NAME` in `src/sw.js`:** Increment `recall-cgl27-v6.1.0` → `v6.1.1` / `v6.2.0` (etc.) on every release so Chrome on the OnePlus Nord 5 discards the old precache and serves the new bundle.
 5. **Subject-pack purity & zero watermarks:** Strip coaching watermarks, phone numbers, Telegram handles, batch banners, and poster/divider cover pages from `fullPages`. Verify `0` hits after compiling.
 6. **Verify time-sensitive SSC CGL facts online before patching:** Cross-check dates, officeholders, rates, amendments, and base years against official sources (PIB, RBI, ECI, SCI, MoSPI, Digital Sansad). Preserve historical context when noting a replaced rule/person.
 7. **Icons stay in `src/icons/`:** Keep `icon-192.png`, `icon-512.png`, `icon-maskable-512.png`, and `icon.svg` inside `src/icons/`.

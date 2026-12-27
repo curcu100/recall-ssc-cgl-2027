@@ -7,23 +7,25 @@ https://curcu100.github.io/recall-ssc-cgl-2027/
 
 ## Install on OnePlus Nord 5 (Android)
 1. Open the live URL above in **Google Chrome** while online.
-2. Wait ~2 seconds for the Service Worker (`recall-cgl27-v6.0.0`) to precache offline assets.
+2. Wait ~2 seconds for the Service Worker (`recall-cgl27-v6.1.0`) to precache offline assets.
 3. Tap **⋮ → Install app** (or the in-app **Install Recall** banner). After that, it runs fullscreen with **zero internet required**.
 
 ## Mind maps
 
 Open **Today → Mind maps** or **Subjects → Mind maps**. Search for a topic or fact, or choose a subject. The library covers 425 Chapter finder entries, 49 Master Notes lectures and 689 lessons. Current Affairs goes directly to its 10 dated lessons.
 
-- **Topics** folds each branch down to its key term. Tap to unfold a fact.
-- **Study** shows the connections. Tap a branch for the source lesson or lecture. Lesson facts can be bookmarked and practised.
-- **Recall** hides the terms. Use the clues to answer, then tap to reveal.
-- Use the topic picker for different comparisons in a lecture. The **.vmind** download includes all its chapter tables as separate sheets. Downloads follow the Nice Mind v3 text format. The PWA works offline without the Android app.
+Each chapter starts with at least eight overview branches. Use the arrows, topic picker or **Explore this map** list to browse 1,076 additional topics across the 425 chapters. For example, the Inflation chapter walks through a price index, and the Constituent Assembly chapter has five more topics covering dates, people, membership and committees.
 
-Chapter selections live in `map_topics.txt` in Chapter finder order. A bare lesson ID includes all its facts. For example, `0:0,3,5` selects the first, fourth and sixth facts of lesson 0. Extra `term = clue` fields supply context where a shared lesson has few facts on the chapter. These additions stay outside the lesson progress and quiz system. The build checks titles, references and repeated terms. Lesson maps and Master Notes sheets use the course data directly.
+- **Topics** folds each branch down to its key term. Tap to unfold the explanation.
+- **Study** shows the connections. Tap a course fact for its source and explanation. Lesson maps include key ideas and 152 worked examples across the course. The first topic of each Master Notes lecture includes its summary and exam traps. The picker covers all 239 tables, including 141 from individual pages.
+- **Recall** hides the terms, study notes and memory cues. Use the clues to answer, then tap to reveal. **Practise facts** quizzes the selected topic’s lesson cards. Supplementary explanations and comparisons use ungraded recall and leave lesson progress unchanged.
+- **.vmind** downloads the entire map with separate sheets for its topics, including worked examples and study notes. Downloads follow the Nice Mind v3 text format. The PWA works offline without the Android app.
+
+Chapter selections live in `map_topics.txt` in Chapter finder order. A bare lesson ID selects all its cards. For example, `0:0,3,5` selects the first, fourth and sixth facts of lesson 0. Extra `term = clue` fields supply context. After ` | + `, list additional lessons (the compiler skips cards already selected), or give a topic title followed by ` | term = clue` fields. Numerical problems keep their givens on a separate sheet. `map_lesson_topics.txt` adds background concepts to the ten dated Current Affairs lesson maps.
 
 After building, run `python3 scripts/check_mind_maps.py` for optional browser checks with Python Playwright and Chromium. The standard build still needs only Python.
 
-## Current Content & Design (v6.0.0 · Dec 2026)
+## Current Content & Design (v6.1.0 · Dec 2026)
 - **Polity Subject-Wise Deep Polish (v5.4.0–v5.4.2):** Re-audited **48** Indian Polity PDF pages directly against the original 216-page PDF — fixed **12 scrambled multi-column Article-ordering pages** (`p.61` `27→30`, `p.86` `56→61`, `p.110` `90→93`, `p.111` `94→98`, `p.124` `122→123`, `p.131` `155→163`, `p.137` `193→197`, `p.139` `202→213`, `p.148` `136→142`, `p.173` `256→258`, `p.174` `259→263`, `p.182` `324→329` + `308→310`), put **every PDF trick/mnemonic inside structured tables** (`p.14`, `p.18`, `p.25`, `p.32`, `p.34`, `p.68`, `p.78`, `p.88`, `p.123`, `p.149`, `p.155`, `p.166`), added **9 inline SVG page diagrams** (`59` total), removed all stray emojis/dingbats and `"typo corrected"` meta-notes (`0` hits), fixed **Art 246A(2)** (inter-state GST = Parliament exclusive), **Art 96(2)** Speaker vote clarification, **DNH & DD = Bombay HC** (`p.154`), **Central Govt** sets up water tribunals (`p.174`), `p.213` **1909/1919** heading split, and 16th FC (**T. Rabi Sankar** appt. Jun 2025). Also upgraded `sw.js` to network-first navigation + `cache: 'reload'` precache + auto-reload once on updates. Total: **239 structured tables** + **59 SVG diagrams**.
 - **Heritage Atlas UI:** Deep forest India Gate sunset hero + gold CTA, 8 bespoke multi-color monument subject tiles, illustrated Master Notes shelf, 7-day study calendar strip, dedicated **Progress** tab (`7 days / All time` accuracy + 7-day bar chart + per-subject mastery), distraction-free quiz sheet with circular `A/B/C/D` badges, warm gold streak pill, and 1-tap Sun/Moon theme toggle.
 - **689 active-recall lessons** · **5,838 recall questions** · **1,195 indexed book pages** · **49 Master Note lectures**
