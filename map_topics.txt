@@ -1,0 +1,462 @@
+# Chapter | lesson ID (optional colon and zero-based fact indices) | optional term = clue
+
+# 0 · Theory · Static GK
+Classical and Folk Dances | 125:0,1,2,4,5,7 126:0,1,2,4
+Artists and performers | 309:0,1,2,4,5 559:0,1,3,4
+Arts Awards | 315
+Festivals | 129:0,1,2,3,4,5 130:0,3,4,6
+Fairs | 131
+Musical Instruments | 127
+Folk Music | 128:4,5,6,7,8
+Folk Paintings | 132
+Tribes (India / World) | 318
+Languages of India and World | 491:0,1,2,3 319:0,5,6,7
+Traditional Dishes of Indian States | 320
+Traditional Dresses of Indian States | 320:2,3,4,5,6,7,9 492:3,8,11
+Temple Architecture in India | 133 322:0,3
+Forts of India | 323:0,1,2,3,4,5,6,7
+Caves in India | 135:1,2,3,4 322:9
+Samadhi Sthal | 324:0,1,2,3,4,5,6
+Tombs and Monuments | 190:0,1,2,3,4,5,6 134:7,8
+Famous Stupas | 325:0,1,2 135:0
+Famous Statues | 324:7,8,9
+Famous Monastery | 325:3,4,5
+Sports (Outdoor/Indoor) | 137:0,1,2,3,4,6,7,8
+Traditional Games of India | 330
+Sports Terminologies | 137:5,9 329:4,5,6,7
+Sports Personalities (India/World) | 139
+Sports Rules and Dimensions | 328
+Sports Stadiums | 327
+Sports Cups and Trophies | 136
+Sports Awards | 140:6,7,8 552:0,3,4
+Olympic, Asian and Commonwealth Games | 332
+Books and Authors | 141:0,1,2,3,4 142:0,2,4,7,8
+Famous Personalities | 334:4,5,6,7,8,9 338:0,4
+Important Days and Years | 144
+States G.K. | 355:0,1,2,3,4,5,6,7
+World G.K. | 357:0,1,2,3,4,5,6,7,8,9
+Organisations | 143
+First in India and World | 338:1,2,3,4,6 339:0,1,3,4,6
+Awards (National / International) | 140:0,1,2,3,4,5 334:0,4,7
+Religious Places | 325:6,7,8,9,10
+Famous Places in India | 356
+Superlatives (India/World) | 358:0,1,2,3,4,5,6,7,9,10
+Roadways | 245:0,1,2 | Golden Quadrilateral = Highway network linking Delhi, Mumbai, Chennai and Kolkata
+Railways | 245:3,4,5 453:0,1,2,3
+Airports | 245:6,7,8
+Waterways | 74:6,7 245:9 635:3
+Wildlife Projects | 371
+UNESCO World Heritage Sites | 363
+Ramsar Wetland Sites | 370
+Gardens | 361:0,1,2,3,4
+Hill Stations of India | 361:5,6,7,8,9,10
+Ports of India / World | 74:0,1,2,3,4,5 360:4,5,6,7
+National Parks | 152
+Wildlife Sanctuaries | 368
+Biosphere Reserves | 369
+Beaches, Stepwells and Waterfalls | 362:0,1,2 323:8,9,10 240:0,1,2,4
+Lakes of India/World | 69:0,1,2,3,4,5 241:0,1,2,3,4
+Valleys of India / World | 237:7,8 456:10 232:2
+Plateaus of India / World | 237:2,3,4 456:7,8
+Passes of India / World | 383
+Straits of India / World | 76:0,1,2,3,4,5,8 455:0,3,4
+Power Projects in India | 244:0,1,2,3,4,5 240:7,8,9
+Geographical Indication (GI) Tags | 321
+Indian States Area and Boundaries | 354
+Neighbouring countries of India | 78
+Inventions | 347
+Films | 340
+Government Schemes | 147
+Military Exercises | 349
+Indian Forces | 350
+Space Missions | 145
+Research Institutes | 348
+Census | 246:0,1,2,3,4,5,6,8,9
+
+# 1 · Theory · Ancient History
+Prehistoric Age | 21:0,1,2,3 22:0,1 166:0,1
+Indus Valley Civilisation | 23 167:1,6,7
+Vedic Age | 24:0,1,2,3 25:2,3 169:5,7
+Mahajanapadas | 26 411
+Magadha Empire | 171
+Jainism | 173:0,1,2,3,4,7,8 28:6,7 412:8
+Buddhism | 27:0,1,2,3 28:0,1 174:1,2,6
+Mauryan Empire | 29:0,1,2,3,4,5 175:4 176:0,2
+Sunga Dynasty | 513:0 177:0,1 513:2
+Kanva Dynasty | 177:1 513:2 177:3
+Satavahana Dynasty | 177:4,5 30:3 513:4,5,6
+Indo Greeks | 177:6 30:0,1 513:3
+Kushana Dynasty | 177:7 30:2 572:1,2 643:3
+Gupta Dynasty | 178:0,1,2,3,4,5 542:1,3 31:4
+Vakataka Dynasty | 513:7,8 178:6,7
+Vardhana Dynasty or Pushyabhuti Dynasty | 31:5 608:0,1,2,3,5,6
+Sangam Age | 32:0,1,2 179:0,1,2,5
+Chola Dynasty | 34:4,5,6 184:0,1,2,3,4,5,6
+Pallava Dynasty | 32:3 179:7,6 322:4
+Chalukya Dynasty | 32:4 179:8 181:4 322:5
+Pala Dynasty | 34:0,1 514:0,1 414:3
+Pratihara Dynasty | 183:1 514:0 34:2 622:5,6
+Rashtrakuta Dynasty | 34:3 183:2 514:0 322:9 134:2
+Other Dynasties of Ancient India | 183:3,4,5,6,7
+Philosophies & Philosophers of Ancient India | 180 512:4,5,8
+School of Art and Architecture | 135:0,1,5,6,7 322:3,9
+Foreign Invasion in Ancient India | 172
+Ancient Scripts & sculptures in India | 175:7,8 181:0,1,2,3,4
+Poets, Books and Authors of Ancient India | 33:0,1,4,5,7,8 391:1,2,4
+Arab Religious, social, and political leader | 182:0,1,2,3,4
+Famous Towns of Ancient India | 181:5,6,7 572:0,2 414:0
+
+# 2 · Theory · Medieval History
+Foreign Invasions | 185
+Rajput Dynasty | 183:3,4,5 514:4,8 185:1,2,3
+Kingdom of Mewar | 514:8 187:2,3,4,5,6
+Slave dynasty (Mamluk Dynasty) | 35:0 416:0,1 36:1,2 543:5,6 643:2
+Khalji (Khilji) Dynasty | 378:2 36:3 187:1 186:5,6
+Tughlaq Dynasty | 35:2 416:4,5,6
+Sayyid Dynasty | 35:3 378:4,5,6
+Lodi Dynasty | 35:4 378:7,8,9
+Administration and Architecture of Delhi Sultanate | 186:0,1,2,3,5,6 134:3,4
+Bhakti Movement | 41:0,1,2,3,4,5,8 194:4,6 418:7
+Sufi Movement | 418:0,1,2,3,4,5,6
+Vijayanagara Empire | 37:0,1,2,3 195:4,5
+Bahmani Sultanate | 37:4,5 188
+Babur | 38:0 379:0,1,2 417:0,1
+Humayun and Sher Shah Suri | 39:1,2 379:3,4 190:0,1
+Akbar | 39:3 379:5,6 189:0,4,5,6,7 380:1,2
+Jahangir | 380:5,6 417:4 190:4
+Shah Jahan | 39:5 190:5,7 417:3 380:7,8
+Aurangzeb and later Mughals | 39:6 379:8,9 417:5,6,7,8,9 39:7
+Mughal Administration | 515:0,1,2,3,4,5,6,8,9,10
+Mughal Architecture | 190:0,2,3,4,5,6 591:2,3,4
+Sikh Gurus | 381
+Sikh Empire | 192:0 197:6,7 44:5
+Jat Kingdom | 192:1 | Bharatpur = Centre of Jat power in eastern Rajasthan | Badan Singh = Established the Bharatpur ruling house before Suraj Mal | Lohagarh = Fort at Bharatpur whose name means iron fort
+Mysore Kingdom | 192:2,3 197:1,2,3 44:3
+Maratha Empire | 191:0,7,8,9 40:5,6,7
+Ahom Dynasty | 192:4,5 | Brahmaputra valley = Heartland of the Ahom kingdom in Assam | Paik system = Households supplied labour and military service to the Ahom state
+Vaghela Dynasty | 192:6 | Anahilavada = Vaghela capital at present-day Patan in Gujarat | Delhi Sultanate = Expansion under Alauddin Khalji ended Vaghela rule
+Suryavamsi Gajapati Dynasty | 192:7 | Odisha = Core region of the Gajapati kingdom | Purushottama Deva = Successor of Kapilendra Deva | Prataparudra Deva = Gajapati ruler who fought Krishnadevaraya of Vijayanagara
+Kakatiya Dynasty | 192:8 382:2 | Ganapati Deva = Kakatiya king succeeded by his daughter Rudramadevi | Prataparudra = Last Kakatiya ruler of Warangal before the Tughlaq conquest
+Nawabs and Begums of Bhopal | 193:0,1 | Sikandar Begum = Daughter of Qudsia Begum who ruled Bhopal | Shah Jahan Begum = Mother of Sultan Jahan Begum in the line of women rulers
+Nizams of Hyderabad | 193:2 | Asaf Jahi = Dynasty of the Nizams in the Deccan | Subsidiary alliance = Agreement with the East India Company in 1798 | Operation Polo = Indian military action in Hyderabad in 1948
+Nawabs of Awadh | 193:3,4 420:3 44:6
+Nawabs of Bengal | 193:5,6 420:0,1,2 44:0,1
+Manikya Dynasty | 193:7 | Tripura = Northeastern state ruled by the Manikya dynasty | Rajmala = Chronicle of the Tripura kings
+Other Dynasties | 183:3,4,6,7 193:8
+Books and Authors of Medieval India | 195:2,3 417:0,1,2,3,4
+Poets | 195:2 392:0,1,2,4,5,9,10
+Foreign Travelers | 195:0,1,4,5,9
+Famous towns of Medieval Period | 382
+
+# 3 · Theory · Modern History
+Advent of Europeans | 43 196:0,1,5
+The Revolt of 1857 | 48:0,1,2,3,4 201:0,1,2
+Socio Religious Reforms | 49 202:0,7
+Organisations before Indian National Congress | 204:0,1,2,3
+Indian National Congress and Muslim League | 51:0,1,2,3,7 204:5,7 423:8
+Partition of Bengal and Swadeshi movements | 52:0 633:0 206:1 52:3
+World Wars | 207
+Gandhian Era | 53 208:1,4,7
+Revolutionaries | 424
+Struggle for Independence | 54 393:3,5
+Princely States | 55:5 209:1,2,3,7
+Wars and tribal Revolts before Independence | 44:0,1,3 50:0,1,2,3,4
+British acts and Policies | 45:0,1,2,3,5 46:0,1,2,4
+Governor Generals and Viceroys | 198
+Kisan Sabha | 203:0,1,2 560:2,3
+Committees and Commissions before Independence | 199:5,6,7,8
+Educational institutions | 199:0,1,2,3,4 422:3,7
+Books, Newspapers & Magazines before Independence | 205:0,1,2,3,4,5,6 141:0,7
+Indian Industries during British Rule | 200:0,3,4,5,6,7
+Other Important Organisations | 202:0,2,3,4,5 204:1
+Nicknames and Slogans of Freedom Fighters | 205:2,7,8,9 633:4
+Events after Independence | 55:5,6 209:0,3,4,5,6,7
+
+# 4 · Theory · Polity
+Basics of Constitution | 400:0,2,4,8,9 401:6 4:0,2
+Constituent Assembly | 0:0,2,3,5 1:0,1,2,3 210:0,4
+Preamble and Objective Resolution | 0:1 2 545:0,1,2
+Sources of Indian Constitution | 3
+Formation of States and Union Territories | 212
+Citizenship | 211
+Fundamental Rights | 7:0,3,5 8:1,2,3,4,6,7 11:0
+Directive Principles of State Policy (DPSP) | 11:1 10
+Fundamental Duties | 214
+President | 12:0,1,2,5,8 556:0,1 616:6
+Vice President | 12:3,4 215:1 216:1 580:5
+Governors | 15:0,1,4 215:3
+Parliament | 13:0,1,2,3,4,5,6 218:0,4,8
+State Legislature | 518
+Prime Minister and Chief Minister | 215:2,4 12:7 15:2
+Council of Ministers | 215:5,6,7 12:6,7 15:2
+Emergency Provisions | 18 226:0,1,2
+Supreme Court | 223:0,1,2,3,4,5,6 519:4 616:3
+High Courts and Other Courts | 223:7,8,9 519:2,3 374:0,1,2
+Lokpal & Lokayuktas | 224:3,4 | Union composition = A chairperson and up to eight members, half of whom are judicial members
+Panchayats & Municipalities | 432
+Committees and Commissions | 222
+Election Commission | 17:6 376:5,6 433:5
+Comptroller and Auditor General of India | 17:1 649:1,2 376:2,3
+Attorney General and Advocate General | 17:0,2 376:0,1 617:1
+National Commission for Backward Classes | 17:9 224:1 227:8
+Union Public Service Commission | 17:5 556:6,7 376:7,8
+National Human Rights Commission | 224:5 225:2 377:3
+Government Bodies | 224:0,1,2,3,5,6,7,8
+Parts of Indian Constitution | 4 390:0,1,8,10
+Amendments | 19
+Schedules | 5 6
+Important Acts | 225
+Landmark Judgements | 375
+Indian Penal Code | 20:3,0,4,1,5,2 578:6
+Important Articles | 12:0,5,8 13:0,7 17:1,6 402:5,9
+
+# 5 · Theory · Geography
+Universe and Solar System | 230:0,1 56
+Earth and Its Composition | 538:0 444:0,1 58:0,1,2,3 444:4
+Distribution of Continents and Oceans | 77:0,1,2,3 358:0,1,4,2,3
+Volcano, Earthquake, Tsunami | 58:4,5,6,7 231:3,4,5,6,8
+Longitudes and latitudes | 63 236:0,1,3
+Atmosphere | 61 538:6,7,8,9
+Oceans and Ocean Currents | 62:4,5,6,7 394:8,9,10 234:9
+Sea | 359:2,3,4,5,6,7,8 234:6
+Tides | 234:0,1 | New and full moon = Solar and lunar tidal effects reinforce each other | First and third quarter = The Sun and Moon pull at right angles to Earth, reducing the tidal range
+River drainage system | 238:0,1,2,3,4 60:0,1,2 445:1,2
+Indus river | 66:7,5,6 239:0,1,2
+Ganga river | 66:0,1 395:4,5,6,7,8 447:4
+Brahmaputra river | 447:0,1,2,3 66:4 239:3
+Peninsular rivers | 67 239:5,6,8
+Major Rivers of the world | 248:0,1,2,3,4,5,6,7
+Soils | 71
+Vegetation | 151 365:0,1
+Agriculture | 540:0,1 72:0,1,3,4,5,6 243:8,9
+Rocks | 59
+Mineral and Energy resources | 73 244:0,1
+Climate | 565:0,1,2 70:2,3,4,5,6
+Mountains | 64:0,1,2 237:0,1,9 446:4,6,7,8
+Monsoon | 70:0,1 242:0,1,2,3,4,5,7
+Clouds | 233:0,1,2,3,4
+Rainfall | 233:5,6,8 70:3,4 242:2
+Winds | 62:0,1,2,3 394:0,1,2,3,4
+Islands | 69:6,7,8 450:8,9,10
+Deserts | 241:5 456:0,1,2,3,4,5,6
+Glaciers | 232
+Demography | 247:0,1,2,3,4,5,6 557:0,1,2
+Miscellaneous | 236:4,5,6 383:0,5,9 584:0,2,5
+
+# 6 · Theory · Economics
+Basics of Economics | 79 249:0,2,3
+Money | 250
+Cost, Production, Consumption and market | 252:4,5,6,7,8 82:0,1,2,3
+Demand and Supply | 81 435:8,9
+National Income | 83:2,3,4,5,6,7,8 436:5,6
+Inflation | 84:0,1,2,3,4,5 255:0,1,3
+Budget and economic survey | 256:0,2 85:0,1,2,3,4,5,6
+Taxation system of India | 86 396:2,4
+Reserve Bank of India | 438:1,2,3 257:7,8 87:0,1,2,3
+Banks | 257:0,1,2,3,4,5 403:2,3,4,5
+Banking Committees | 259:0,1,2,3,4,5,6 439:0,1
+Fiscal Policy and Monetary Policy | 85:7,5,6 87:0,1,3,4,5
+Financial Institutions | 88
+External Sectors | 91:4,5,6,7,8 264:6,7 525:2,7
+Policies of Government | 91:0,1,2,3 263:0,1,7,8
+List of Maharatna, Navratna, Miniratna PSUs | 263:3,4,5,6 384:0,2,3,6,7
+Stocks, Debentures and Foreign trade | 89:0,1,4,5 260:0,1,2 525:0,1
+Finance Commission | 256:3,4,5 17:4
+Niti Ayog/Planning Commission and Five-year plans | 261:6 90
+Unemployment | 84:6,7,8,9
+Poverty | 92:1,2,3,4,5 266:6,7
+Agriculture and Food Processing | 93 267:5,7
+Economic Acts | 256:8 267:4,5 264:8,9 403:9
+Economic Terminologies | 79:0,1,2 80 404:4
+Economic Curves | 266:0,1,2,3,4,5
+Banking Full Forms | 258
+Industries | 583:0,1,2,3,4 263:2,3,7,8
+
+# 7 · Theory · Physics
+Units and Measurements | 94
+Speed and Laws of motion | 95:0,1,2,3,4,5 96:0,1,2
+Force and Pressure | 96:1,2,4,5 273:0,1,3 460:3,5
+Work and Energy | 97:0,1,2,3 94:1,2
+Sound | 98 462:2,8
+Gravitation | 96:3 272:2,3,4,6 461:0,1,2
+Electric Current | 101:0,1,2,3,4,5,6 464:4,6,7
+Magnetic Field | 279:0,1,2,3,4,5,6 459:3,4
+Heat and thermodynamics | 97:4,5,6,7 274:0,3 275:0,1,2
+Fluid Mechanics | 273
+Waves | 276 462:0,1,6
+Light and Optics | 99:0,1,2,3,4 100:0,1,2,3
+Nuclear Physics | 102 397:7,8
+Discoveries | 280
+
+# 8 · Theory · Chemistry
+Structure of Atom | 281:0,1,2 103:0,1,2,3,4,5,6
+Acid, Base and Salts | 568:0,1,3,4,5 283:0,1,2 619:2
+Types of Chemical Reactions | 107
+Chemical formulas and common names | 106
+Chemical Properties | 288:0,1,2,3,4,6,7,8
+Oxidation & Reduction | 107:5,6 285:4,5,6,7
+States of Matter | 108:0,1,2,3 547:4,7
+Ideal Gas Law and molar mass | 286:0,1,2,3,4,5,8
+Solutions | 386
+Periodic table | 282:2,3,4,5 104:0,1,6,7
+Metals, Non - metals and alloys | 110 288:0,1
+Ores and Minerals | 469
+Metallurgy | 287
+Thermodynamics | 275 601:3,5
+Organic chemistry | 111:0,1,2,3,4 289:5,6 647:2,4
+Chemical tests | 283
+Radioactivity | 397
+Fuels | 290
+Polymers | 470
+Discoveries | 291
+Chemistry in Everyday life | 284:0,1,2,3,4 106:0,1,6,7 467:2
+
+# 9 · Theory · Biology
+Cell · Basic unit of life | 112
+Inheritance | 113:0,1,2,3,4,6 621:0,1
+Nutrition in Plants | 114 295:7,8
+Nutrition in Animals | 475:0,1,2,3 300:0,1,2,3,6
+Food and its Varieties | 296
+Vitamins | 115
+Deficiency and Diseases | 296:7,8,9 473:0,1,9,10 116:0,2,4
+Phobias | 307:10,11,12
+Taxonomy | 474:0,1,2 117:0,5,8 299:0,1,5
+Plant Kingdom | 294 555:2,3,4
+Animal Kingdom | 117
+Microorganisms | 297
+Digestive system | 118 475:7
+Respiratory system | 119:0 301:0,1,2,3,4,5 600:5
+Nervous system | 121:0,1,2,3,4 528:0,1,2,3
+Circulatory System | 119:2,3,4,5,6,7,8 527:0,1,2
+Sensory Organs | 303
+Excretory system | 120:4 387:0,1,2,3,4,5,6,7,8
+Skeleton System | 306:0,1,2,3,4 124:0,1,2 477:9,10
+Endocrine/Exocrine glands | 304:0,1,2,3,4,5,6 476:1,2 | Exocrine glands = Release secretions through ducts, as in the salivary glands
+Enzymes and Hormones | 300:0,1,2,3,4,5 122:0,1,2,3
+Reproduction in Plants | 123 305:3
+Reproduction in Animals | 124:5,6,7 305:4,5,6,7,8
+Vaccines | 298
+Scientific Studies | 307:0,1,2,3,4,5,6,7,8,9
+Scientific names and Botanical names | 299
+Medical/Scientific Terms | 600:0,1,2,3,4,5 611:0,1
+Scientists and their famous works | 308
+
+# 10 · Theory · Environment and Ecology
+Ecology and Ecosystem | 148 150:0,1,2
+Environment Acts/Conventions/Protocols | 155:0,1,2,5,8 156:0,1,3,4,5
+Food Chain and Food Web | 149 366:0,6,7
+Biomass Energy | 372
+Pollution | 154:0,1,2,3,4,5,6 373:5,6,7
+
+# 11 · Notes · Ancient History
+Prehistory | 21:0,1,2,3 408:0,2,5,7,8
+Harappa | 409 167:1,6
+Vedic society | 25:0,1,2,3,4 169:0,1,6,7,8
+Religious traditions | 28:0,1,5,6,7 173:7,8 174:1,6
+Magadha | 26:0 171
+Mauryas | 29:0,4 175:0,3,4,6,7 176:0,1 413:8
+Post-Mauryan India | 513:0 177:2,4 30:0,2,3,4,5
+Guptas | 31:0,1,2,3,4 178:4,5 414:1,8
+South India | 32 179:0,5 184:0,3
+Texts and travellers | 33:0,4,8 391:1,2,5,6 608:0
+
+# 12 · Notes · Medieval History
+Northern kingdoms | 514:0,1,2,3,4,5,6,7,8
+South India | 32:3,4,5 415:0,1,3,4 184:0,1,2
+Delhi Sultanate | 35 36:0,1,3,4,5
+Deccan | 37 188:0,1,2
+Mughals | 39 189:0,4
+Marathas | 40:5,6,7 191:0,1,2,4,7,8,9
+Bhakti, Sufi and Sikh traditions | 41:0,2,3,4,5,8 418:0,3 42:0,6
+
+# 13 · Notes · Modern History
+Regional states | 193:0,2,4,5,6,7 192:0,1,3
+Europeans | 196 419:0,1,5
+Company rule | 44 516:1,3
+Acts | 45:0,1,3,5,6 46:0,1,2,4
+Administration | 47:0,3,4,7 198:0,2,5,8
+Revenue | 47:0,1,2 516:1,3,6,7,8
+Education | 199:0,1,2,3,4,5,6,8
+Uprising of 1857 | 201 48:2,3
+Reform | 202 422:1,3
+Peasant movements | 50:0,1,2,3,5,6 203:0,1,2
+Congress | 51 423:7
+Swadeshi | 52:0,1 633:0 200:7
+Revolutionaries | 206 424:4,6
+Gandhi | 53 560:1 208:1,4
+Civil disobedience | 53:5 208:4,5 54:1 425:2,4
+Independence | 393:2,3,5,6,8,9 425:9 55:0,1
+Freedom fighters | 205:2,7,8,9 206:5,6 55:2,3,4
+After independence | 209 55:5,6
+
+# 14 · Notes · Indian Polity
+Constituent Assembly | 210:0,1,4,5,6 426:0,1,2,3,4
+Preamble | 2 545:0,1,2
+Constitutional features | 400:0,2,4,8,9 3:0,1,4
+Territory and citizenship | 212:0,1,7,8,9 211:0,1,2,3,4
+Rights | 7:0,5 8:1,2 11:0 9
+Principles and duties | 10:1,2,3,6 11:1 214:0,6,7,10
+Parliament | 217:0,1,3 218:0,1,4 219:6,7,8
+President | 12:0,1,2,5,8 14:3 216:0 556:0,1
+Cabinet | 12:6,7 215:2,5,7
+States | 15:0,1,2,3,4 518:0,1 577:0,2
+Local government | 221:0,1,2,3,4,5,6 432:5,9
+Public bodies | 17:1,3,4,5,6,7,8,9
+Emergencies | 18 226:0,1,2,4
+Amendments | 227
+Sources | 3 | France = The Preamble echoes the French Revolution’s ideals of liberty, equality and fraternity
+Cases | 16 375:2,6,7,8
+Supreme Court | 223:0,1,2,3,4,5,6 519:4,6
+High Courts | 223:7,8,9 519:2,3 374:0,2,3
+
+# 15 · Notes · Geography
+Solar system | 57:0,1,2,3,4 230:6,7 443:0,1,7
+Earth’s interior | 444:0,1,2,3,4 58:2,3,6,7
+Rocks and oceans | 59:0,1,2,3,4,5 234:2,3,4
+Landforms | 60 445:0,1
+Atmosphere | 61 521:0,1,2,6,7
+Winds | 62:0,1,2,3 235:0,4 394:0,3,4
+India | 63:4,5,6 236:0,1,2,3,4,5,6
+Himalayas | 64:0,1,2 446:0,1,2,3,4,5,6
+Plateau | 237:2,3,4 65:4,5 446:7
+Plains and coasts | 65:0,1,2,3,6,7,8 69:0,5
+Rivers | 66:0,2,4,7 67:0,1,2,3,4,5
+Dams and lakes | 68:0,1,2,3,4 69:0,1,2,3
+Monsoon | 70 242:4,7
+Forests | 151 365:5,6
+Farming | 540:0,1 72:0,1 451:2,3,4 243:7,8,9
+Industry | 244:6,7,8 452:0,5,6,7,9 583:0,1
+World map | 77:0,1,2,3,4 76:0,1,3,4
+National parks | 367
+Transport | 245
+Population | 246:0,1,2,3,4 247:0,1,4 557:6,7
+Economic geography | 80:0,1,2 73:0,1,4,6 523:0,1
+
+# 16 · Notes · Economics
+Basic concepts | 79:0,1,2 80:0,1,2 249:0,1,2,3
+Markets | 82 435:4,5,8,9
+GDP | 83:0,1,2,3 532:0,1,2,5 436:0,1
+Inflation and jobs | 84
+Budget | 85 256:0,2
+Banking | 257 88:0
+Monetary policy | 87 257:7,8
+Planning | 90 261:1,6
+Industry | 263 583:0,1
+Reforms | 91:0,1,2,3 264:0,1,2,8,9
+External sector | 525
+Development | 92:0,1,2,3,4,5 266:6,7
+Farming | 93:0,1,2,6 442:0,1,2,3,6,7
+
+# 17 · Notes · Static GK
+Fairs and festivals | 129:0,1,2 130:0,3,4 131:4,5,6,7
+Music | 127:0,1,2,3,4 128:0,1,2,3,4
+Monuments | 134 135:0
+Dances | 125 310:0,1
+Criminal laws | 20 229:0,1,6
+Organisations | 143:0,1,2,3,4 341:0,1,2,3
+Sports | 136:0,3,5 139:0,2,5 332:0,1,4,7
+Awards | 140
+Books | 142
+Science and technology | 145:0,2,5,6 346:0,1,3 347:2,6,7
+Schemes | 147:0,1,2,3,4 351:0,1,2,3,4
+Miscellaneous | 144:0,2,9 338:1,2,3 319:0,1,2

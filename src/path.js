@@ -186,7 +186,7 @@ function today(){
   '<div class="atlas-dash">'+
    planRun(c)+
    dayChecklist(c)+
-   '<section class="atlas-topics"><div class="between title"><h2>Explore subjects</h2>'+btn('All &amp; books','go:subjects','right','link')+'</div><div class="grid">'+subjects.map((_,s)=>tile(s)).join('')+'</div>'+noteShelf(packs)+'</section>'+
+   '<section class="atlas-topics"><div class="between title"><h2>Explore subjects</h2>'+btn('All &amp; books','go:subjects','right','link')+'</div><div class="grid">'+subjects.map((_,s)=>tile(s)).join('')+'</div>'+mindMaps.banner()+noteShelf(packs)+'</section>'+
    '<aside class="atlas-side">'+quickRevisionCard()+mapPreview(c)+'<div class="box quizbox" id="qd">'+dailyBox()+'</div></aside>'+
   '</div>';
 }

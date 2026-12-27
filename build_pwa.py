@@ -187,8 +187,65 @@ def build_course_data():
 
     return subjects, lessons, links, guide, glossary, corrected, checks, examples, books, deep_notes
 
+def chapter_maps(guide, lessons, subjects):
+    """Bind the chapter selections to existing card IDs without copying their text."""
+    by_part = {'Polity': 0, 'Ancient History': 1, 'Medieval History': 1, 'Modern History': 1,
+               'Physics': 4, 'Chemistry': 4, 'Biology': 4, 'Environment and Ecology': 6}
+    rows = iter(line for line in read(ROOT / 'map_topics.txt').splitlines()
+                if line.strip() and not line.startswith('#'))
+    result = []
+    for _, part, chapters in guide:
+        subject = subjects.index(part) if part in subjects else by_part[part]
+        items = []
+        for title, _ in chapters:
+            line = next(rows, '')
+            if ' | ' not in line:
+                raise ValueError(f'Missing map for {part} / {title}')
+            name, selections, *extras = line.split(' | ')
+            if title != name:
+                raise ValueError(f'Expected map for {part} / {title}, found {name}')
+            branches, labels = [], []
+            for selection in selections.split():
+                if not re.fullmatch(r'[0-9]+(?::[0-9]+(?:,[0-9]+)*)?', selection):
+                    raise ValueError(f'{title}: invalid selection {selection}')
+                lesson_id, _, indices = selection.partition(':')
+                lesson_id = int(lesson_id)
+                # Numerical exercises need their scenario. Keep them in full lesson maps.
+                if lesson_id >= len(lessons) or lessons[lesson_id].get('given'):
+                    raise ValueError(f'{title}: unsuitable lesson {lesson_id}')
+                facts = lessons[lesson_id]['f']
+                for j in (map(int, indices.split(',')) if indices else range(len(facts))):
+                    if j >= len(facts) or not all(facts[j][:2]):
+                        raise ValueError(f'{title}: invalid fact {lesson_id}_{j}')
+                    branches.append(f'{lesson_id}_{j}')
+                    labels.append(facts[j][0])
+            for extra in extras:
+                term, clue = extra.split(' = ')
+                if not term or not clue:
+                    raise ValueError(f'{title}: incomplete branch')
+                branches.append([term, clue])
+                labels.append(term)
+            if len(labels) < 3 or len(labels) != len(set(labels)):
+                raise ValueError(f'{title}: missing or duplicate branches')
+            items.append(branches)
+        result.append({'subject': subject, 'items': items})
+    if next(rows, None) is not None:
+        raise ValueError('Extra chapters in map_topics.txt')
+    return result
+
+
 def build_pwa():
     subjects, lessons, links, guide, glossary, corrected, checks, examples, books, deep_notes = build_course_data()
+
+    maps = chapter_maps(guide, lessons, subjects)
+    for pack_data in deep_notes.values():
+        for chapter in pack_data['chapters']:
+            assert chapter['tables'], chapter['id']
+            for table in chapter['tables']:
+                assert table['rows'] and all(len(row) == len(table['headers']) and all(row)
+                                             for row in table['rows']), chapter['id']
+    print(f"Mind maps: {sum(len(p['items']) for p in maps)} chapters, "
+          f"{sum(len(p['chapters']) for p in deep_notes.values())} lectures, {len(lessons)} lessons")
 
     if DIST.exists():
         shutil.rmtree(DIST)
@@ -197,7 +254,7 @@ def build_pwa():
     (DIST / 'icons').mkdir(parents=True, exist_ok=True)
 
     # Copy PWA shell & scripts
-    for name in ['index.html', 'styles.css', 'art.js', 'diagrams.js', 'guide.js', 'path.js', 'papers.js', 'notes.js', 'app.js', 'manifest.webmanifest', 'sw.js']:
+    for name in ['index.html', 'styles.css', 'art.js', 'diagrams.js', 'guide.js', 'path.js', 'papers.js', 'notes.js', 'vmind.js', 'maps.js', 'app.js', 'manifest.webmanifest', 'sw.js']:
         shutil.copy2(SRC / name, DIST / name)
     for ic in (SRC / 'icons').iterdir():
         if ic.is_file():
@@ -207,7 +264,7 @@ def build_pwa():
     # Write split JS data bundles
     core_js = (
         f'const subjects={pack(subjects)},lessons={pack(lessons)},links={pack(links)},'
-        f'guide={pack(guide)},glossary={pack(glossary)},corrected={pack(corrected)},'
+        f'guide={pack(guide)},chapterMaps={pack(maps)},glossary={pack(glossary)},corrected={pack(corrected)},'
         f'checks={pack(checks)},examples={pack(examples)},deepNotes={pack(deep_notes)};\n'
     )
     books_js = f'window.RECALL_BOOKS={pack(books)};\n'
@@ -234,6 +291,8 @@ def build_pwa():
         + read(SRC / 'path.js') + '\n'
         + read(SRC / 'papers.js') + '\n'
         + read(SRC / 'notes.js') + '\n'
+        + read(SRC / 'vmind.js') + '\n'
+        + read(SRC / 'maps.js') + '\n'
         + read(SRC / 'app.js') + '\n</script>'
     )
     script_block_re = re.compile(r'<script src="\./data/core\.js"></script>.*?<script src="\./app\.js"></script>', re.S)

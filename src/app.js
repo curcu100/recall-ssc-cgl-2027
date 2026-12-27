@@ -151,7 +151,7 @@ function updateReadProgress(){
 }
 
 function frame(){
-  let cur=({subject:'subjects',lesson:'subjects',reader:'subjects',chapters:'subjects',library:'subjects',notes:'subjects',note:'subjects',quiz:'practice',cards:'revision',report:'practice',papers:'practice',paper:'practice',review72:'practice',notebook:'revision',roadmap:'today'})[view]||view;
+  let cur=({maps:'subjects',map:'subjects',subject:'subjects',lesson:'subjects',reader:'subjects',chapters:'subjects',library:'subjects',notes:'subjects',note:'subjects',quiz:'practice',cards:'revision',report:'practice',papers:'practice',paper:'practice',review72:'practice',notebook:'revision',roadmap:'today'})[view]||view;
   let tabs=[['today','Today','home'],['subjects','Subjects','subjects'],['practice','Practice','practice'],['revision','Revise','rev'],['progress','Progress','progress']];
   let nav=tabs.map(([id,lbl,ic])=>'<button type="button" data-do="go:'+id+'" '+(cur===id?'aria-current="page" class="on"':'')+'>'+I(ic,20)+lbl+'</button>').join('');
   if($('desktopNav'))$('desktopNav').innerHTML=nav;
@@ -182,13 +182,16 @@ function render(keep=false){
   const routes={
     today,roadmap,chapters,subjects:directory,subject,lesson,library,reader,search,
     practice,papers,paper,review72,revision,progress:progressView,quiz,cards,report,notebook,
+    maps:mindMaps.library,
+    map:()=>mindMaps.reader(rawParts.slice(1).join('/')),
     notes:()=>notesView(slugArg||'polity'),
     note:()=>noteChapterView(slugArg||'polity',chapterSlug)
   };
   if(!Object.hasOwn(routes,view))view='today';
   frame();
-  main.className=['today','subjects','progress'].includes(view)?'':view==='quiz'?'test-shell':'narrow';
+  main.className=['today','subjects','progress','map'].includes(view)?'':view==='quiz'?'test-shell':'narrow';
   main.innerHTML=routes[view]();
+  mindMaps.connect();
   if(!keep){window.scrollTo(0,0);main.focus({preventScroll:true})}else window.scrollTo(0,y);
   if(view==='lesson'&&active?.i===arg){
     let elem=active.j<0?main.querySelector('.reason'):st.one?$('focus'):$('f'+active.j);
@@ -197,6 +200,7 @@ function render(keep=false){
     active=null;
   }
   if(view==='today')fitHero();
+  if(view==='chapters'&&!keep)main.querySelector('.topic[open]')?.scrollIntoView({block:'center'});
   if(view==='search'){
     updateSearch();
     if(!keep){$('find')?.focus({preventScroll:true});$('find')?.setSelectionRange(lastQuery.length,lastQuery.length)}
@@ -234,6 +238,7 @@ function directory(){
   let n=Object.keys(st.finished).length;
   const packs=(typeof deepNotes==='object'&&deepNotes)?Object.values(deepNotes):[];
   return title('Subjects',n+' of '+L.length+' lessons completed · '+pool.length.toLocaleString('en-IN')+' recall questions')+
+    mindMaps.banner()+
     (packs.length?'<div class="stack space" style="margin-bottom:16px">'+packs.map(notePromoCard).join('')+'</div>':'')+
     '<div class="grid">'+subjects.map((_,s)=>tile(s)).join('')+'</div>'+
     '<div class="section grid">'+chapterLink()+wordLink()+row('Reference library','Read all 8 source books offline','go:library','subjects')+row('Search everything','Find a person, Article, date or note','go:search','search')+'</div>';
@@ -248,6 +253,7 @@ function subject(){
   return before('All subjects','go:subjects')+
     '<div class="row gap">'+pic(arg)+'<div class="grow"><h1>'+subjects[arg]+'</h1><p class="muted">'+n+' of '+a.length+' lessons completed</p></div></div>'+
     bar(n,a.length)+
+    '<div class="space">'+mindMaps.banner(arg)+'</div>'+
     '<div class="row wrap space">'+btn('Practice','drill:'+arg,'practice')+btn('Flashcards','startcards:sub:'+arg,'rev','secondary')+'</div>'+
     (packs.length?'<div class="section stack">'+packs.map(notePromoCard).join('')+'</div>':'')+
     (arg===7?'<div class="section stack"><div class="tip"><p class="fine" style="color:var(--ink)">These are dated updates up to December 2026. Add newer events weekly with date and source.</p></div>'+row('Current affairs notebook',st.personal.length+' personal cards · Add a new event','go:notebook','note')+'</div>':'')+
@@ -267,7 +273,7 @@ function lesson(){
   return '<article class="lesson"><div class="between">'+before(subjects[l.s],'go:subject/'+l.s)+'<div class="row" style="margin-top:-10px">'+icon('note','note:'+i,'Lesson notes',!!st.notes[i])+btn('Aa','size','','link')+'</div></div>'+
     '<div class="eyebrow">Stage '+pad(stageOf(i).p+1)+' · '+l.g+'</div><h1>'+l.t+'</h1>'+
     '<div class="tip"><div class="eyebrow">'+I('bulb',16)+'Start here</div><p class="lead">'+esc(l.intro)+'</p></div>'+
-    lessonHelp(i)+memoryCue(i)+
+    btn('Mind map','go:map/lesson/'+i,'mind','link')+lessonHelp(i)+memoryCue(i)+
     '<div class="between subhead"><h3>'+l.f.length+' key facts</h3>'+btn('Test recall','startcards:lesson:'+i,'rev','link')+'</div>'+
     lineControls(i)+
     '<div class="box facts" '+(st.one?'hidden':'')+'>'+packs[i].map((k,j)=>{let f=all[k];return '<div class="fact" data-line="'+j+'" id="f'+j+'"><span class="badge">'+(j+1)+'</span><div class="grow"><h3>'+esc(f.a)+'</h3><p>'+esc(f.c)+'</p>'+(f.e?'<p class="aside">'+esc(f.e)+'</p>':'')+'</div>'+bookmark(k)+'</div>'}).join('')+'</div>'+
@@ -583,7 +589,7 @@ function settings(){
     row('Touch haptics',st.haptics?'On · Subtle vibration feedback':'Off','togglehaptics','bolt',st.haptics?'current':'')+
     (deferredInstall?row('Install app','Add Recall to your Android home screen','installpwa','download','current'):'')+
     '<div class="line" style="margin:4px 0"></div><h3>Progress backup</h3><p class="fine muted">Progress stays offline on this device. Export a JSON backup before clearing site data or moving phones.</p><div class="row">'+btn('Export','export','export','primary wide')+btn('Import','import','','secondary wide')+'</div><input id="importfile" type="file" accept=".json,application/json" style="display:none">'+
-    row('About & sources','v5.4.2 · Coverage, 2026 updates and exam pattern','about','info')+'</div>');
+    row('About & sources','v6.0.0 · Coverage, 2026 updates and exam pattern','about','info')+'</div>');
 }
 function sizeDialog(){modal('Reading size','<div class="tip lead">The Assembly adopted the Constitution on 26 November 1949.</div><div class="tabs">'+[15,16,17,19,21,23].map(n=>btn(n+' px','text:'+n,'',st.size===n?'on':'')).join('')+'</div>'+btn('Done','dismiss','tick','primary wide'))}
 function goalDialog(){modal('Daily goals','<form id="goalsform" class="stack"><p class="fine muted">2 lessons for a light day, 4 standard, 6 intensive. Keep room for flashcard revision.</p>'+['Lessons','Questions','Flashcards'].map((t,j)=>'<label>'+t+'<input type="number" inputmode="numeric" value="'+st.goals[j]+'" min="1" max="'+[L.length,500,500][j]+'" required></label>').join('')+'<button class="primary wide">Save goals</button></form>')}
@@ -630,7 +636,7 @@ async function restore(file){
   }catch{modal('Import failed','<p>Choose a valid Recall JSON backup. Your existing progress is unchanged.</p>')}
 }
 function about(){
-  modal('About Recall','<div class="stack"><p class="fine">Offline-first AMOLED Dark General Awareness PWA for SSC CGL 2027. Includes '+L.length+' lessons, '+pool.length.toLocaleString('en-IN')+' recall prompts, '+countEntries()+' indexed book chapters, and modular Master Notes ready for subject-wise PDF integration.</p>'+
+  modal('About Recall','<div class="stack"><p class="fine">Offline-first AMOLED Dark General Awareness PWA for SSC CGL 2027. Includes '+L.length+' lessons, '+pool.length.toLocaleString('en-IN')+' recall prompts, '+countEntries()+' indexed book chapters, and interactive mind maps for every chapter, lesson and Master Notes lecture.</p>'+
     '<div class="notice warm fine">'+subjectWarning+'</div>'+
     chapterLink()+row('Eight source PDFs','Browse the offline reference library','go:library','subjects')+
     '<h3>Verified Dec 2026 updates</h3><p class="fine muted">Includes the 216-page Polity PDF (23 lectures, 114 tables, 32 visuals), 147-page Economics PDF (14 lectures), and 122-page Ancient History PDF (12 lectures, duplicate p.113 removed) — watermark-free &amp; offline searchable. Verified updates: 107th Constitutional Amendment Act (effective 12 Dec 2026: Lok Sabha cap 850, State Assembly cap 650, J&amp;K in Article 54, 1971 freeze to 2051, Women’s Reservation post-delimitation), Supreme Court 38 judges (22 Dec 2026), 53rd CJI Justice Surya Kant, 15th VP C. P. Radhakrishnan, 16th FC (2026–31: 41% &amp; 10% GDP, Arvind Panagariya, T. Rabi Sankar appt. Jun 2025), Art 246A(2) inter-state GST (Parliament exclusive), 1909 vs 1919 Acts, 105th Amendment, RBI MPC 64th Meeting (4 Dec 2026: Repo 6.00%, SDF 5.75%, MSF 6.25%; Gov. Sanjay Malhotra), SEBI Chair Tuhin Kanta Pandey, GST 2.0 (0/5/18/40%), VB–G RAM G (125 days from 1 Jul 2026), GDP/WPI/IIP 2022–23 &amp; CPI 2024, Budget 2026–27 (4.3% FD), Dholavira UN Tourism Best Tourism Village 2026, Pali &amp; Prakrit Classical Languages (Oct 2024), Barabar Caves (Ajivika monks), Kharavela capital (Kalinganagara), Parantaka I “Maduraikonda”, Great Living Chola Temples (1987/2004), Padma Awards 2026, Men’s T20 WC 2026, and BNS/BNSS/BSA.</p>'+
@@ -662,10 +668,14 @@ document.addEventListener('click',ev=>{
   const el=ev.target.closest('[data-do]');if(!el)return;
   const parts=el.dataset.do.split(':'),a=parts[0],x=parts[1],v=parts[2],n=Number(x),z=st.sessions.quiz;
   if(z?.tier&&z.end<=Date.now()){tick();return}
+  if(a.startsWith('mm-'))return mindMaps.action(el,a,x);
   switch(a){
     case 'go':{
       if(dlg.open)dlg.close();
       const target=parts.slice(1).join(':');
+      if(view==='map'&&target.startsWith('chapters/')){
+        chapterQuery='';guideOpen=chapterSlug;
+      }
       if(target.startsWith('note/')){
         const [,sl,cid]=target.split('/');
         const qlow=(view==='search'&&lastQuery.trim().length>=2)?lastQuery.trim().toLowerCase():'';

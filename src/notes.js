@@ -307,6 +307,7 @@ function noteChapterView(slug, chId) {
       (ch.pdfRange ? '<span class="pill cyan">' + esc(ch.pdfRange) + '</span>' : '') +
       (ch.tag ? '<span class="pill">' + esc(ch.tag) + '</span>' : '') + '</div>' +
     '<h1>' + esc(ch.title) + '</h1>' +
+    btn('Mind map', 'go:map/note/' + esc(pack.id) + '/' + esc(ch.id), 'mind', 'link') +
     jumpBar +
     '<div class="tip"><div class="eyebrow">' + I('bulb', 16) + 'Core idea</div><p class="lead">' + esc(ch.summary) + '</p></div>' +
     (ch.mnemonic ? '<div class="memo"><span class="eyebrow">' + I('bolt', 15) + 'Memory cue</span><p>' + esc(ch.mnemonic) + '</p></div>' : '') +

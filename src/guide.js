@@ -28,7 +28,7 @@ function chapterList(){
    if(q&&!parts.every(v=>blob.includes(v)))return '';
    total++;
    let done=nums.filter(i=>st.finished[i]).length,ref=p+'-'+j;
-   return '<details class="topic" data-topic="'+ref+'" '+(guideOpen===ref?'open':'')+'><summary><span class="accent">'+pad(j+1)+' &nbsp;</span>'+esc(name)+'<small>'+(done===nums.length?'Completed':(done?done+' of ':'')+nums.length+' lesson'+(nums.length>1?'s':'')+(done?' completed':''))+'</small></summary><div class="stack">'+nums.map(i=>lrow(i,L[i].t,subjects[L[i].s]+' · '+L[i].f.length+' facts'+(st.finished[i]?' · Completed':''))).join('')+'</div></details>'
+   return '<details class="topic" data-topic="'+ref+'" '+(guideOpen===ref?'open':'')+'><summary><span class="accent">'+pad(j+1)+' &nbsp;</span>'+esc(name)+'<small>'+(done===nums.length?'Completed':(done?done+' of ':'')+nums.length+' lesson'+(nums.length>1?'s':'')+(done?' completed':''))+'</small></summary><div class="stack">'+btn('Chapter mind map','go:map/chapter/'+ref,'mind','secondary wide')+nums.map(i=>lrow(i,L[i].t,subjects[L[i].s]+' · '+L[i].f.length+' facts'+(st.finished[i]?' · Completed':''))).join('')+'</div></details>'
   }).join('');
   return content?'<h3 class="subhead">'+(b?'Notes':'Theory')+' · '+esc(t)+'</h3><div class="stack topics">'+content+'</div>':''
  }).join('');
