@@ -99,41 +99,61 @@
         {
           "p": 2,
           "lines": [
-            "Stone Age",
-            "Understanding Timeline",
-            "Ancient History",
-            "• Time period starts from",
-            "earliest times to 7th Century",
-            "AD.",
-            "Medieval History",
-            "• Time period starts from 8th",
-            "Century AD to 18th Century",
-            "AD, which is the start of",
-            "Islamic invasion.",
-            "Modern History",
-            "• Time period starts from 18th",
-            "Century AD onwards till now, which is the start of British",
-            "Rule.",
-            "• The number decreases in BC as we move ahead in timeline",
-            "• Century means: 100 Years",
-            "• For example:",
-            "• 8th Century BC is 700–800 BC",
-            "• 3rd Century AD is: 200–300 AD",
-            "• Earth is 4.5 Billion years old",
-            "• C.J. Thomsen (Three-Age System): categorised ancient history into three parts:",
-            "1. Stone (Pre-history)",
-            "2. Bronze (Proto-history)",
-            "3. Iron (History)",
-            "Proto-history:",
-            "• Bronze Age: Use of Bronze to make tools and other things",
-            "Pre-history:",
-            "• Stone Age: Use of stones to make tools",
-            "• Copper Age: Use of Copper tools",
-            "Classification of Ancient History",
-            "• Archaeology: No written evidence and they were obtained through excavation",
-            "• History: Written evidence were obtained that could be deciphered",
-            "• James Mill in his book \"The History of British India\" (1817) divided Indian History into three parts: Hindu, Muslim and British",
-            "Division of History"
+            "• BCE counts downward as time moves forward (e.g., 8th century BCE = 800–700 BCE; 3rd century CE = 200–300 CE). Earth is ~4.5 billion years old.",
+            "• Archaeology studies material remains without written records; History begins with deciphered written evidence.",
+            "• James Mill (The History of British India, 1817) famously divided Indian history into Hindu, Muslim & British periods."
+          ],
+          "tables": [
+            {
+              "caption": "Eras of Indian History (PDF p.2)",
+              "headers": [
+                "Era",
+                "Span (approx.)",
+                "Marker"
+              ],
+              "rows": [
+                [
+                  "Ancient History",
+                  "Earliest times → 7th c. CE",
+                  "Stone Age to Post-Gupta"
+                ],
+                [
+                  "Medieval History",
+                  "8th c. → 18th c. CE",
+                  "Start of Islamic invasions"
+                ],
+                [
+                  "Modern History",
+                  "18th c. CE → Present",
+                  "Beginning of British Rule"
+                ]
+              ]
+            },
+            {
+              "caption": "C. J. Thomsen’s Three-Age System",
+              "headers": [
+                "Age",
+                "Stage",
+                "Tool Material"
+              ],
+              "rows": [
+                [
+                  "Stone Age",
+                  "Pre-history (no writing)",
+                  "Stone (followed by Copper Age)"
+                ],
+                [
+                  "Bronze Age",
+                  "Proto-history (script undeciphered)",
+                  "Bronze"
+                ],
+                [
+                  "Iron Age",
+                  "History (deciphered writing)",
+                  "Iron"
+                ]
+              ]
+            }
           ]
         },
         {
@@ -368,38 +388,66 @@
         {
           "p": 12,
           "lines": [
-            "• Time Period of Indus Valley Civilisation : 2500-1750 BCE",
-            "1. Early Harappan:",
-            "• Time Period: 3000–2600 BCE",
-            "• Sites: Damb Sadaat, Kot Diji, Siswal, Amri-Nal)",
-            "• First Chairman of Archaeological Survey of India (ASI): Alexander Cunningham (Father of Indian Archaeology)",
-            "• Alexander Cunningham identified the location of ancient Taxila",
-            "• First Female Director of ASI: Debala Mitra",
-            "• A shift in the course of the Hakra river system is a key factor marking the transition from mature Harappan to Late Harappan phase",
-            "INDUS VALLEY CIVILIZATION (IVC)/HARAPPAN CIVILIZATION",
-            "2. Mature Harappan:",
-            "• Time Period: 2600–1900 BCE",
-            "• Sites: Mohenjodaro, Harappa, Dholavira, Lothal, Kalibangan, Rakhigarhi, Ganweriwala, Banawali)",
-            "3. Late Harappan:",
-            "• Time Period: 1900–1700 BCE",
-            "• Sites: Mitathal, Rangpur, Lothal, Jhukar, Amri, Desalpur, Daimabad, Ahar)",
-            "Indus Valley Civilisation/Harrapan Civilisation",
-            "• It is also known as Bronze Age.",
-            "• Named by: John Marshall (Director of Archaeological Survey of India (ASI)",
-            "• Key Discoveries:",
-            "• Harappa (1st site): Discovered in 1921 by Dayaram Sahni",
-            "• Mohenjodaro: Discovered in 1922 by Rakhal Das Banerjee; also known as the Garden of IVC/Oasis of Sindh",
-            "Sutkagendor",
-            "(PoK)",
-            "Western Most",
-            "Alamgirpur (UP)",
-            "Eastern Most",
-            "Daimobad (MH)",
-            "Southern Most",
-            "Manda (Kashmir)",
-            "Northern Most",
-            "• Cholistan region (present-day Pakistan, near Bahawalpur) was a thriving part of IVC",
-            "• Most Mature Harappan sites there were abandoned around 1800 BCE"
+            "• IVC (Bronze Age) named by John Marshall (ASI Director); 1st ASI Chairman: Alexander Cunningham (Father of Indian Archaeology, identified Taxila); 1st Female ASI Director: Debala Mitra.",
+            "• Harappa (1st site, 1921): Dayaram Sahni · Mohenjodaro (1922, “Oasis/Garden of IVC”): Rakhal Das Banerjee.",
+            "• Hakra river shift drove transition to Late Harappan; Cholistan sites (Bahawalpur, Pakistan) largely abandoned ~1800 BCE."
+          ],
+          "tables": [
+            {
+              "caption": "Three Chronological Phases of Harappan Civilisation",
+              "headers": [
+                "Phase",
+                "Period",
+                "Key Sites"
+              ],
+              "rows": [
+                [
+                  "Early Harappan",
+                  "3000–2600 BCE",
+                  "Damb Sadaat, Kot Diji, Siswal, Amri-Nal"
+                ],
+                [
+                  "Mature Harappan",
+                  "2600–1900 BCE",
+                  "Mohenjodaro, Harappa, Dholavira, Lothal, Kalibangan, Rakhigarhi, Ganweriwala, Banawali"
+                ],
+                [
+                  "Late Harappan",
+                  "1900–1700 BCE",
+                  "Mitathal, Rangpur, Jhukar, Amri, Desalpur, Daimabad, Ahar"
+                ]
+              ]
+            },
+            {
+              "caption": "Four Cardinal Boundaries of IVC (PDF p.12)",
+              "headers": [
+                "Direction",
+                "Extreme Site",
+                "Modern Region"
+              ],
+              "rows": [
+                [
+                  "Northernmost",
+                  "Manda",
+                  "Jammu & Kashmir (Chenab)"
+                ],
+                [
+                  "Southernmost",
+                  "Daimabad",
+                  "Maharashtra (Pravara)"
+                ],
+                [
+                  "Easternmost",
+                  "Alamgirpur",
+                  "Uttar Pradesh (Hindon)"
+                ],
+                [
+                  "Westernmost",
+                  "Sutkagendor",
+                  "Makran / Balochistan (Dasht)"
+                ]
+              ]
+            }
           ]
         },
         {
@@ -755,38 +803,37 @@
         {
           "p": 22,
           "lines": [
-            "VEDIC AGE",
-            "Vedic Period: 1500–500 BCE (Iron Age)",
-            "1. Early Vedic Period (Rigvedic): 1500–1000 BCE — They were pastoral community",
-            "2. Later Vedic Period: 1000–600 BCE",
-            "Boghazkoi Inscription (Türkiye):",
-            "• It mentions names such as Indra, Varun, etc.",
-            "• It is believed that Aryans arrived from Central Asia, where one group migrated from Turkey towards",
-            "Europe and other came towards India.",
-            "• Language of Aryans: Sanskrit",
-            "• The Aryans are credited with codifying the Vedas.",
-            "Vedas:",
-            "• The word Veda is derived from the Sanskrit root word \"Vid\", which means \"to know\".",
-            "• Oldest Text of Aryans is the Avesta/Zend-Avesta (Iran).",
-            "• Only Rig Veda was compiled during Early Vedic Age, rest three",
-            "Vedas were compiled in later vedic age.",
-            "• Apaurusheya: They are not created by man but gifted by God.",
-            "• They were orally passed (Shruti) from one generation to another.",
-            "Bal Gangadhar Tilak",
-            "He compiled the book: The",
-            "Arctic Home in the Vedas (he said \"all Indians were Aryans\").",
-            "Sub-divisions of the Vedas",
-            "1. Samhita",
-            "Collection of",
-            "Hymns (sukta)",
-            "2. Brahmanas",
-            "Sacrifices and rituals",
-            "3. Aryankas",
-            "Hermits (those who",
-            "lived in Jungles)",
-            "4. Upanishads",
-            "Bhakti (talk about",
-            "Bhakti Marg)"
+            "• Vedic Period: 1500–500 BCE (Iron Age) — Early Vedic / Rigvedic (1500–1000 BCE, pastoral) & Later Vedic (1000–600 BCE).",
+            "• Boghazkoi Inscription (Türkiye): names Indra, Varuna, Mitra, Nasatya — supports Central Asian migration theory.",
+            "• Vedas (root “Vid” = to know): Apaurusheya (not man-made), passed orally (Shruti). Oldest related Aryan text: Zend-Avesta (Iran). Only Rigveda is Early Vedic; other three are Later Vedic.",
+            "• Bal Gangadhar Tilak wrote “The Arctic Home in the Vedas”."
+          ],
+          "tables": [
+            {
+              "caption": "Four Sub-Divisions of Each Veda (PDF p.22)",
+              "headers": [
+                "Sub-Division",
+                "Core Content"
+              ],
+              "rows": [
+                [
+                  "1. Samhita",
+                  "Collection of hymns (suktas / mantras)"
+                ],
+                [
+                  "2. Brahmanas",
+                  "Prose explanations of sacrifices & rituals"
+                ],
+                [
+                  "3. Aranyakas",
+                  "“Forest books” for hermits (transition to philosophy)"
+                ],
+                [
+                  "4. Upanishads",
+                  "Philosophical texts (Vedanta · Jnana & Bhakti Marg)"
+                ]
+              ]
+            }
           ]
         },
         {
@@ -1184,7 +1231,7 @@
         }
       ],
       "diagrams": [
-        "hist_vedic_buddhism"
+        "hist_vedic_structure"
       ]
     },
     {
@@ -1284,100 +1331,124 @@
         {
           "p": 32,
           "lines": [
-            "Jainism and Buddhism",
-            "Reasons for Origin:",
-            "• Opposition to Brahmanical dominance: Rejected the ritualistic interpretation of the Vedas and Brahmanical supremacy",
-            "• Agrarian economy and punch-marked coins: Vedic animal sacrifices harmed the agrarian economy.",
-            "The increased use of punch-marked coins facilitated commercial growth, making the Vaishyas prosperous; they financed and supported these religions because their non-violent nature favored trade.",
-            "• Varna system: Birth-based social hierarchy was rejected, and equality was promoted. Jainism linked",
-            "Varna to actions (Karma), not to birth.",
-            "• Ahimsa (Non-violence): Both philosophies focused on the strict practice of non-violence",
-            "• Kshatriya leadership: Mahavira and Buddha were Kshatriyas, reflecting a reaction against Brahmanical supremacy",
-            "• Heterodox (Nastika) philosophy: Contrary to orthodox traditions, they rejected the infallibility and authority of the Vedas",
-            "• Concept of God: Neither believes in a supreme creator God. Jainism believes in divine/perfected souls, whereas early Buddhism is strictly agnostic regarding a creator JAINISM",
-            "• In Jainism, Tirthankaras are considered to be great teachers.",
-            "• There are total 24 Tirthankaras.",
-            "Important Tirthankaras",
-            "1st Tirthankar",
-            "• Name: Rishabh Dev",
-            "• Birth Place: Ayodhya",
-            "• Represented By: Bull",
-            "22nd Tirthankar",
-            "• Name: Arishtanemi",
-            "• Birth Place: Sauripura",
-            "• Represented By: Shankh",
-            "23rd Tirthankar",
-            "• Name: Parshavnath",
-            "• Birth Place: Varanasi",
-            "• Represented By: Serpent",
-            "Vardhaman Mahavir",
-            "• Also known as Nayaputta",
-            "• Birth: 540 BC (approx.);",
-            "Kundagram (Vaishali; Bihar).",
-            "• Death: 468 BC; Pavapuri (Bihar);",
-            "during the age of 72 years.",
-            "• Father: Siddhartha (Clan: Jnatrika; he was a Kshatriya).",
-            "• Mother: Trishala (Licchavi Princess)",
-            "• Wife: Yashoda",
-            "• Daughter: Priyadarshana (also known as Anojja) who married",
-            "Jamali (he was the first disciple of Mahavir).",
-            "• Mahavir left home at the age of 30 years; along with Makkhali Gosala."
+            "• Origin of Heterodox (Nastika) sects: opposed Brahmanical dominance, costly Vedic animal sacrifices (harming agrarian economy), & birth-based Varna; punch-marked coins boosted Vaishya traders; Kshatriya founders (Mahavira & Buddha). Neither accepts a supreme creator God.",
+            "• Vardhamana Mahavira (24th, “Nayaputta”): b. 540 BCE Kundagram (Vaishali, Bihar) · d. 468 BCE Pavapuri (age 72) · Father Siddhartha (Jnatrika) · Mother Trishala (Licchavi) · Wife Yashoda · Daughter Priyadarshana (m. Jamali, 1st disciple). Left home at 30 with Makkhali Gosala."
+          ],
+          "tables": [
+            {
+              "caption": "Important Jain Tirthankaras (Total: 24)",
+              "headers": [
+                "Number",
+                "Name",
+                "Birthplace",
+                "Emblem / Symbol"
+              ],
+              "rows": [
+                [
+                  "1st",
+                  "Rishabh Dev (Adinatha)",
+                  "Ayodhya",
+                  "Bull"
+                ],
+                [
+                  "22nd",
+                  "Arishtanemi (Neminatha)",
+                  "Sauripura",
+                  "Shankh (Conch)"
+                ],
+                [
+                  "23rd",
+                  "Parshvanatha",
+                  "Varanasi",
+                  "Serpent (Hooded Snake)"
+                ],
+                [
+                  "24th",
+                  "Vardhamana Mahavira",
+                  "Kundagram (Vaishali)",
+                  "Lion"
+                ]
+              ]
+            }
           ]
         },
         {
           "p": 33,
           "lines": [
-            "24th Tirthankar",
-            "• Name: Vardhaman Mahavir",
-            "• Birth Place: Kundagram",
-            "• Represented By: Lion",
-            "• Enlightment: At the age of 42 years; under a Sal tree at",
-            "Jambhikagrama(Bihar) near River Rijupalika.",
-            "• First Sermon at: Pava, Kushinagar (UP)",
-            "• In Rigvedas, only two Tirthankaras are mentioned: Rishabh Dev (1st) and Arishtanemi (22nd).",
-            "Terms",
-            "Death",
-            "Enlightment",
-            "Basadis",
-            "Kevalin",
-            "Jina",
-            "Asrava",
-            "Meaning",
-            "Moksha",
-            "Kaivalya",
-            "Jain Monasteries",
-            "Perfectly Learned",
-            "Jina is a being who has achieved enlightenment and is liberated from cycle of rebirth",
-            "Inflow of Karmic Practices",
-            "Terms related to Jainism",
-            ":",
-            ":",
-            ":",
-            ":",
-            ":",
-            ":",
-            "Ajivika Sect",
-            "• Founder: Makkhali Gosala",
-            "• This sect believed in extreme fatalism (fate) and asceticism (living extreme form of life by abstinence from worldly pleasure).",
-            "Five Principles of Living (Vows) → Panch Vrata",
-            "1. Ahimsa: Non-violence",
-            "2. Satya: Only speak the truth",
-            "3. Asteya: Do not steal",
-            "4. Aparigraha: Detach from materialistic things, people, and places",
-            "5. Brahmacharya: Celibacy (for ascentics) or Sexual monogamy/fidelity (for householders)",
-            "Jain Philosophy (Triratnas)",
-            "• According to Jainism, three principles to achieve",
-            "Moksha:",
-            "1. Right Knowledge (Samyaka Jnana) – K",
-            "2. Right Faith (Samyaka Darshana) – F",
-            "3. Right Conduct (Samyaka Charitra) – C",
-            "Division among Jains",
-            "• Chandragupta Maurya and Bhadrabahu left Magadha for Karnataka due to severe famine in Magadha and settled in Shravanabelagola (Chandragiri Mountains), where Chandragupta Maurya embraced",
-            "Jainism. He eventually undertook Sallekhana (ritual fasting) and passed away. Meanwhile, another group of Jains chose to remain in Magadha under the leadership of Sthulabhadra.",
-            "• Overtime, differences arose between these two groups.",
-            "• The followers of Bhadrabahu, who migrated to the South, adhered to strict ascetic practises, including nudity as a mark of renunciation, and came to be known as Digambaras (sky-clad).",
-            "• Lord Mahavira added the fifth vow (vrata) of Brahmacharya to the four existing vows (Chaturyama Dharma) propounded by his predecessor, Parshvanatha",
-            "• Jain Literature is Known as Angas"
+            "• Mahavira (24th Tirthankara): Enlightenment at 42 under a Sal tree at Jambhikagrama (Rijupalika river); 1st sermon at Pava; Rigveda mentions only Rishabh Dev (1st) & Arishtanemi (22nd).",
+            "• Ajivika Sect: founded by Makkhali Gosala (extreme fatalism & asceticism).",
+            "• Jain Triratnas (3 Jewels to Moksha): Right Knowledge (Samyak Jnana) · Right Faith (Samyak Darshana) · Right Conduct (Samyak Charitra).",
+            "• Split (Digambara vs Shvetambara): Chandragupta Maurya & Bhadrabahu migrated to Shravanabelagola (Sallekhana fasting) → Digambaras (sky-clad); Sthulabhadra stayed in Magadha → Shvetambaras. Texts: Angas."
+          ],
+          "tables": [
+            {
+              "caption": "Key Jainism Terms (PDF p.33 — reconstructed)",
+              "headers": [
+                "Term",
+                "Meaning"
+              ],
+              "rows": [
+                [
+                  "Moksha / Nirvana",
+                  "Liberation / Death (end of rebirth cycle)"
+                ],
+                [
+                  "Kaivalya",
+                  "Supreme Enlightenment / omniscience"
+                ],
+                [
+                  "Basadis",
+                  "Jain monasteries / temples"
+                ],
+                [
+                  "Kevalin",
+                  "Perfectly learned enlightened soul"
+                ],
+                [
+                  "Jina",
+                  "Conqueror of passions (liberated from rebirth)"
+                ],
+                [
+                  "Asrava",
+                  "Inflow of karmic matter into the soul"
+                ]
+              ]
+            },
+            {
+              "caption": "Five Vows (Panch Vrata) of Jainism",
+              "headers": [
+                "Vow",
+                "Meaning",
+                "Added By"
+              ],
+              "rows": [
+                [
+                  "1. Ahimsa",
+                  "Non-violence",
+                  "Parshvanatha (Chaturyama)"
+                ],
+                [
+                  "2. Satya",
+                  "Speak only truth",
+                  "Parshvanatha (Chaturyama)"
+                ],
+                [
+                  "3. Asteya",
+                  "Do not steal",
+                  "Parshvanatha (Chaturyama)"
+                ],
+                [
+                  "4. Aparigraha",
+                  "Non-possession / detachment",
+                  "Parshvanatha (Chaturyama)"
+                ],
+                [
+                  "5. Brahmacharya",
+                  "Celibacy / fidelity",
+                  "Added by Lord Mahavira"
+                ]
+              ]
+            }
           ]
         },
         {
@@ -1449,236 +1520,269 @@
         {
           "p": 35,
           "lines": [
-            "BUDDHISM",
-            "Gautam Buddha",
-            "• The founder of Buddhism",
-            "• He belonged to: Shakya Clan.",
-            "• He was also known as Shakyamuni, Tathagat.",
-            "• Birth: 563 BC; Lumbini, Nepal",
-            "• Death: 483 BC; Kushinagara, Uttar Pradesh",
-            "• Childhood name: Siddhartha",
-            "• Father: Suddhodhana",
-            "• Mother: Mahamaya (belonged to Koliya tribe)",
-            "• Step-mother: Mahaprajapati Goutami (first Bhikkhuni).",
-            "• Wife: Yashodhara",
-            "• Son: Rahul",
-            "• Buddha left home at the age of 29 years.",
-            "• First teacher: Alara Kalama",
-            "• Second teacher: Udraka Ramputra",
-            "• Enlightenment: Uruvela (Bodh Gaya); under a Bodhi tree (peepal tree) for 49 days near river Niranjana.",
-            "• First sermon: Sarnath; Varanasi",
-            "• Gautam Buddha is considered as \"Light of Asia\".",
-            "Terms",
-            "Birth",
-            "House Renunciation or",
-            "Great Departure",
-            "Enlightenment",
-            "First Sermon",
-            "Death",
-            "Meaning",
-            "Janma",
-            "Mahabhinishkramana",
-            "Nirvana",
-            "Dharmachakrapravartana",
-            "Parinirvana/Mahaparinirvana Symbol",
-            "Lotus/Bull",
-            "Horse (Name:Kanthak)",
-            "Bodhi tree",
-            "Wheel",
-            "Stupa",
-            "Important Symbol of Buddha’s Life",
-            "Eight Fold Path or Ashtangika Marga",
-            "• It is followed to end sufferings.",
-            "1. Right Mindfulness",
-            "2. Right View",
-            "3. Right Intention",
-            "4. Right Concentration",
-            "5. Right Speech",
-            "6. Right Action",
-            "7. Right Effort",
-            "8. Right Livelihood"
+            "• Gautam Buddha (“Light of Asia” · Shakyamuni · Tathagata): Shakya clan · b. 563 BCE Lumbini (Nepal) · d. 483 BCE Kushinagara (UP) · Childhood name Siddhartha.",
+            "• Family: Father Suddhodhana · Mother Mahamaya (Koliya) · Step-mother Mahaprajapati Gautami (1st Bhikkhuni) · Wife Yashodhara · Son Rahul.",
+            "• Left home at 29 · Teachers: Alara Kalama (1st), Udraka Ramaputra (2nd) · Enlightenment: Uruvela (Bodh Gaya) under Bodhi (Peepal) tree near Niranjana river (49 days) · 1st sermon: Sarnath.",
+            "• Ashtangika Marga (Eightfold Path): Right Mindfulness · View · Intention · Concentration · Speech · Action · Effort · Livelihood."
+          ],
+          "tables": [
+            {
+              "caption": "Buddha’s 5 Great Life Events, Terms & Symbols (PDF p.35)",
+              "headers": [
+                "Life Event",
+                "Buddhist Term",
+                "Symbol"
+              ],
+              "rows": [
+                [
+                  "Birth",
+                  "Janma",
+                  "Lotus / Bull"
+                ],
+                [
+                  "Great Departure (age 29)",
+                  "Mahabhinishkramana",
+                  "Horse (Kanthaka)"
+                ],
+                [
+                  "Enlightenment",
+                  "Nirvana / Bodhi",
+                  "Bodhi Tree (Peepal)"
+                ],
+                [
+                  "First Sermon (Sarnath)",
+                  "Dharmachakrapravartana",
+                  "Wheel (Chakra)"
+                ],
+                [
+                  "Death (Kushinagara)",
+                  "Mahaparinirvana",
+                  "Stupa"
+                ]
+              ]
+            }
           ]
         },
         {
           "p": 36,
           "lines": [
-            "Philosophy of Buddhism",
-            "• There are four Noble Truths:",
-            "1. The truth of suffering.",
-            "2. The truth of the cause of suffering (i.e., desire).",
-            "3. The truth of the end of suffering.",
-            "4. The truth of the path to the end of suffering (i.e. Eight Fold path)",
-            "Disciples of Gautam Buddha",
-            "• Sariputta",
-            "• Upali",
-            "• Moggallana",
-            "• Ananda",
-            "• Mahakasyapa",
-            "• Subhuti",
-            "Three Jewels of Buddhism (Triratna)",
-            "Mudras of Buddha: A Guide to Enlightenment",
-            "Buddhist Councils",
-            "2. Second Buddhist Council",
-            "• Vaishali (383 BC)",
-            "• Patronage: Kalashoka",
-            "• Presidency: Sabakami",
-            "3. Third Buddhist Council",
-            "• Pataliputra (250 BC)",
-            "• Patronage: Ashoka",
-            "• Presidency: Moggaliputta Tissa",
-            "1. First Buddhist Council",
-            "• Rajgriha (400/483 BC)",
-            "• Patronage: Ajatshatru",
-            "• Presidency: Mahakashyap"
+            "• Four Noble Truths: (1) Suffering (Dukkha) · (2) Cause = Desire (Tanha) · (3) End of suffering (Nirodha) · (4) Path = Eightfold Path (Magga).",
+            "• Major Disciples: Sariputta, Upali, Moggallana, Ananda, Mahakasyapa, Subhuti · Three Jewels (Triratna): Buddha, Dhamma, Sangha."
+          ],
+          "tables": [
+            {
+              "caption": "All Four Buddhist Councils — Chronological (PDF pp.36–37)",
+              "headers": [
+                "Council",
+                "Year & Place",
+                "Patron",
+                "President",
+                "Key Outcome"
+              ],
+              "rows": [
+                [
+                  "1st Council",
+                  "483 BCE · Rajgriha",
+                  "Ajatashatru",
+                  "Mahakasyapa",
+                  "Sutta (Ananda) & Vinaya (Upali) Pitakas"
+                ],
+                [
+                  "2nd Council",
+                  "383 BCE · Vaishali",
+                  "Kalashoka",
+                  "Sabakami",
+                  "Split: Sthaviravadins vs Mahasanghikas"
+                ],
+                [
+                  "3rd Council",
+                  "250 BCE · Pataliputra",
+                  "Ashoka",
+                  "Moggaliputta Tissa",
+                  "Abhidhamma Pitaka compiled"
+                ],
+                [
+                  "4th Council",
+                  "72 CE · Kundalvana (Kashmir)",
+                  "Kanishka",
+                  "Vasumitra",
+                  "Split: Hinayana vs Mahayana"
+                ]
+              ]
+            }
           ]
         },
         {
           "p": 37,
           "lines": [
-            "Sects of Buddhism",
-            "Vajrayana",
-            "• Tantric Buddhism (In the East)",
-            "• Roots: Tibet",
-            "• Eg: Sikkim, West Bengal",
-            "Hinayana",
-            "• They do not believe",
-            "in idol worship.",
-            "• Text: Pali",
-            "• They do not believe in",
-            "rebirth of Buddha",
-            "• Seen mostly in: Sri Lanka, Cambodia, etc. • Eg: In Southern India Mahayana",
-            "• They believe in idol worship",
-            "• Text: Sanskrit",
-            "• They believe in rebirth of Buddha",
-            "• Seen mostly in: Japan, China, South Korea",
-            "4. Fourth Buddhist Council",
-            "• Kundalvana (72 AD)",
-            "• Patronage: Kanishka",
-            "• Presidency: Vasumitra",
-            "• In 4th Buddhist Council, Buddhism was divided into two sects: Mahayana and Hinayana.",
-            "Buddhist Texts",
-            "1. Sutta Pitaka",
-            "• Collection of the Buddha's teachings, sermons, and dialogues",
-            "• It was compiled by Ananda.",
-            "Pitaka meaning: Basket",
-            "Divided into five Sections called Nikayas:",
-            "1. Digha Nikaya",
-            "2. Majjhima Nikaya",
-            "3. Samyutta Nikaya",
-            "4. Anguttara Nikaya",
-            "5. Khuddaka Nikaya",
-            "2. Vinaya Pitaka:",
-            "• Monastic codes and rules",
-            "3. Abhidhamma Pitaka:",
-            "• Interpretation of sutra Pitaka and Philosophical matters.",
-            "Literature In Pali language",
-            "• Milindpanho: Dialogue between Milinda and Nagasena (a Buddhist monk).",
-            "• Visuddhimagga: Written by Buddhaghosa.",
-            "• Nettipakarana",
-            "• Dipavamsa: Oldest surviving historical chronicle of Sri Lanka.",
-            "• Mahavamsa: A famous 5th- century CE epic poem written in Pali by the Monk Mahanama"
+            "• Tripitaka (“Three Baskets”): (1) Sutta Pitaka — teachings compiled by Ananda (5 Nikayas: Digha, Majjhima, Samyutta, Anguttara, Khuddaka) · (2) Vinaya Pitaka — monastic rules · (3) Abhidhamma Pitaka — philosophy.",
+            "• Pali Literature: Milindapanho (Menander & Nagasena) · Visuddhimagga (Buddhaghosa) · Nettipakarana · Dipavamsa (oldest Sri Lankan chronicle) · Mahavamsa (Mahanama, 5th c. CE)."
+          ],
+          "tables": [
+            {
+              "caption": "Three Major Sects of Buddhism (PDF p.37)",
+              "headers": [
+                "Sect",
+                "Core Belief / Text",
+                "Key Regions"
+              ],
+              "rows": [
+                [
+                  "Hinayana (Theravada)",
+                  "No idol worship · No rebirth of Buddha · Pali",
+                  "Sri Lanka, Cambodia, Myanmar, South India"
+                ],
+                [
+                  "Mahayana",
+                  "Idol worship · Bodhisattva & rebirth · Sanskrit",
+                  "China, Japan, South Korea, Vietnam"
+                ],
+                [
+                  "Vajrayana",
+                  "Tantric Buddhism (East India / Tibetan roots)",
+                  "Tibet, Sikkim, West Bengal"
+                ]
+              ]
+            }
           ]
         },
         {
           "p": 38,
           "lines": [
-            "Literature In Sanskrit language",
-            "• Buddhacharita: Buddha's biography by Ashvaghosha.",
-            "• Jataka Tales: It is about previous births of Buddha in both human and animal forms.",
-            "• Avadanasataka",
-            "• Divyavadana",
-            "• Arya Manjushri mula kalpa Bodhisattvas:",
-            "A Bodhisattva is a being who seeks enlightenment (Bodhi) not just for themselves, but for the benefit of all sentient beings.",
-            "The concept is centered to Mahayana Buddhism, where",
-            "Bodhisattvas delay their own Nirvana to help others attain liberation.",
-            "Some well-known Bodhisattvas:",
-            "• Avalokitesvara: Compassion",
-            "• Manjusri: Wisdom",
-            "• Vajrapani: Power & protection",
-            "• Maitreya: Future of Budha Buddhist Stupas:",
-            "Stupas",
-            "Kesariya Stupa",
-            "Dhamek",
-            "Ramabhar",
-            "Sanchi",
-            "Shanti Stupa",
-            "Chir Tope",
-            "Piprahwa Stupa",
-            "Bharhut Stupa",
-            "Borobudur Stupa",
-            "Amravati Stupa",
-            "Places / Locations",
-            "Bihar, Built by Ashoka (largest Stupa in India)",
-            "Sarnath, Uttar Pradesh",
-            "Kushinagara, Uttar Pradesh",
-            "Madhya Pradesh (Oldest Stupa in India)",
-            "Ladakh (White in colour)",
-            "Taxila, Pakistan (Dharmarajika Stupa)",
-            "Uttar Pradesh (First built by Sakya Dynasty)",
-            "Madhya Pradesh",
-            "Java, Indonesia (Largest Stupa in the world)",
-            "Andhra Pradesh (Built by Satavahanas)",
-            ":",
-            ":",
-            ":",
-            ":",
-            ":",
-            ":",
-            ":",
-            ":",
-            ":",
-            ":",
-            "Kesaria Stupa",
-            "• Built by: Ashoka",
-            "• Excavated by: K. K. Muhammed",
-            "• Discovered by: Colin Mackenzie in 1814",
-            "• Further works done by: Gupta Dynasty"
+            "• Sanskrit Buddhist Texts: Buddhacharita (Ashvaghosha) · Jataka Tales (previous births) · Avadanasataka · Divyavadana · Arya Manjushri Mulakalpa.",
+            "• Bodhisattvas (delay Nirvana to help others — Mahayana): Avalokitesvara (Compassion) · Manjushri (Wisdom) · Vajrapani (Power & protection) · Maitreya (Future Buddha).",
+            "• Kesaria Stupa notes: built by Ashoka, discovered by Colin Mackenzie (1814), excavated by K. K. Muhammed, enlarged under Guptas."
+          ],
+          "tables": [
+            {
+              "caption": "10 Famous Buddhist Stupas & Locations (PDF p.38 — reconstructed)",
+              "headers": [
+                "Stupa",
+                "Location / State",
+                "Exam Fact"
+              ],
+              "rows": [
+                [
+                  "Kesariya Stupa",
+                  "Bihar",
+                  "Built by Ashoka · Largest stupa in India"
+                ],
+                [
+                  "Dhamek Stupa",
+                  "Sarnath, UP",
+                  "Site of Buddha’s first sermon"
+                ],
+                [
+                  "Ramabhar Stupa",
+                  "Kushinagara, UP",
+                  "Cremation site of Buddha"
+                ],
+                [
+                  "Sanchi Stupa",
+                  "Madhya Pradesh",
+                  "Oldest surviving stone stupa in India"
+                ],
+                [
+                  "Shanti Stupa",
+                  "Ladakh",
+                  "White-domed peace stupa"
+                ],
+                [
+                  "Chir Tope",
+                  "Taxila, Pakistan",
+                  "Dharmarajika Stupa"
+                ],
+                [
+                  "Piprahwa Stupa",
+                  "Uttar Pradesh",
+                  "First built by Sakya clan"
+                ],
+                [
+                  "Bharhut Stupa",
+                  "Madhya Pradesh",
+                  "Shunga railings & Jataka carvings"
+                ],
+                [
+                  "Borobudur Stupa",
+                  "Java, Indonesia",
+                  "Largest Buddhist stupa in the world"
+                ],
+                [
+                  "Amaravati Stupa",
+                  "Andhra Pradesh",
+                  "Built by Satavahanas"
+                ]
+              ]
+            }
           ]
         },
         {
           "p": 39,
           "lines": [
-            "Amaravati Stupa",
-            "• Built by: Satavahana dynasty",
-            "• Location: Andhra Pradesh",
-            "• Discovered by: Colin Mackenzie (in 1797)",
-            "Important Monasteries",
-            "1. Thiksey: Ladakh",
-            "2. Hemis: Ladakh",
-            "3. Rumtek: Sikkim",
-            "4. Kye/Key Gompa: Himachal Pradesh",
-            "5. Alchi Gompa: Ladakh",
-            "Eight Holy Places of Buddhism",
-            "1. Lumbini",
-            "2. Rajgir",
-            "3. Bodh Gaya",
-            "4. Vaishali",
-            "Thiksey Monasteries,",
-            "Ladakh",
-            "Namdroling Monastery",
-            "(a Buddhist Monastery) is located in Bylakuppe, Karnataka is also known as \"The Golden Temple\".",
-            "5. Sarnath",
-            "6. Shravasti",
-            "7. Kushinagara",
-            "8. Sankosia",
-            "Sanchi Stupa",
-            "• It is the oldest Stupa of India built by King",
-            "Ashoka in 3rd Century BC.",
-            "• Significantly enlarged and beautified later by the Shunga dynasty.",
-            "• Adorned with elaborate gateways (toranas) by the Satavahana rulers in the 1st century BCE",
-            "• The carving on Stupa was done using Sandstone by Shunga Dynasty.",
-            "• It has four toranas (gateways) facing the four cardinal directions North, South, West, and East;",
-            "these were added during the Satavahana period.",
-            "• First discovered by: Henry Taylor in 1818.",
-            "• Chethiyagiri festival is celebrated at Sanchi.",
-            "• Relics of two important disciples of Buddha Sariputta and Moggallana are kept here.",
-            "Parts of a Stupa",
-            "• Anda (dome): Hemispherical dome",
-            "• Torana: Gateway",
-            "• Medhi: Elevated circular terrace on which Anda (hemispherical dome) rest.",
-            "• Vedika: Railings",
-            "• Pradakshina patha (circumambulatory path):",
-            "A circular path around stupa where devotees walk around."
+            "• Amaravati Stupa (AP): Satavahana dynasty; discovered by Colin Mackenzie (1797).",
+            "• Sanchi Stupa (MP): built by Ashoka (3rd c. BCE), enlarged in sandstone by Shungas, 4 cardinal Toranas added by Satavahanas (1st c. BCE). Discovered by Henry Taylor (1818); houses relics of Sariputta & Moggallana; Chethiyagiri festival.",
+            "• Eight Holy Places (Ashtamahasthana): Lumbini · Rajgir · Bodh Gaya · Vaishali · Sarnath · Shravasti · Kushinagara · Sankisa (Sankosia).",
+            "• Namdroling Monastery (Bylakuppe, Karnataka): known as “The Golden Temple”."
+          ],
+          "tables": [
+            {
+              "caption": "Important Buddhist Monasteries (PDF p.39)",
+              "headers": [
+                "Monastery",
+                "State / UT"
+              ],
+              "rows": [
+                [
+                  "Thiksey Monastery",
+                  "Ladakh"
+                ],
+                [
+                  "Hemis Monastery",
+                  "Ladakh"
+                ],
+                [
+                  "Alchi Gompa",
+                  "Ladakh"
+                ],
+                [
+                  "Rumtek Monastery",
+                  "Sikkim"
+                ],
+                [
+                  "Kye / Key Gompa",
+                  "Himachal Pradesh"
+                ]
+              ]
+            },
+            {
+              "caption": "Five Architectural Parts of a Stupa",
+              "headers": [
+                "Part",
+                "Meaning / Role"
+              ],
+              "rows": [
+                [
+                  "Anda",
+                  "Hemispherical solid dome (relic mound)"
+                ],
+                [
+                  "Medhi",
+                  "Elevated circular terrace supporting the Anda"
+                ],
+                [
+                  "Vedika",
+                  "Protective stone railing around the stupa"
+                ],
+                [
+                  "Torana",
+                  "Carved cardinal gateway (4 directions at Sanchi)"
+                ],
+                [
+                  "Pradakshina Patha",
+                  "Circular circumambulatory walkway"
+                ]
+              ]
+            }
           ]
         },
         {
@@ -1693,7 +1797,7 @@
         }
       ],
       "diagrams": [
-        "hist_vedic_buddhism"
+        "hist_buddhism_stupa"
       ]
     },
     {
@@ -2302,34 +2406,100 @@
         {
           "p": 55,
           "lines": [
-            "• Barabar Hill Caves (Built by Ashoka for Ajivika monks [CORRECTED — PDF misprint said Buddhist monks; Ashoka & Dasharatha dedicated Barabar & Nagarjuni caves to the Ajivika sect founded by Makkhali Gosala]) and Nagarjuni Caves (Built by Dashrath",
-            "Maurya, grandson of Ashoka) in Bihar are considered as the oldest surviving rock-cut caves in India.",
-            "• Lomas Rishi Caves in Bihar.",
-            "• Konagamana/Kanakamuni Stupa Rebuilt by Ashoka (after he visited Nigali Sagar).",
-            "Inscriptions",
-            "Nigali Sagar Inscription (Nepal)",
-            "Rummindei Pillar inscription",
-            "• Also known as Lumbini Pillar Edict located in Nepal.",
-            "• It depicts that Ashoka traveled to the Buddha's birthplace",
-            "• He reduced taxes of the people living in that area.",
-            "Mauryan Administration",
-            "Saptanga theory by Kautilya : He mentioned 7 elements to rule an administration effectively.",
-            "1. King: Raja",
-            "2. Secretary: Amatya",
-            "3. Territory: Janpada",
-            "4. Fort: Durga",
-            "5. Treasury: Kosha",
-            "6. Army: Danda",
-            "7. Friend: Mitra",
-            "Two Types of Courts",
-            "• 1. Dharmasthiya Nyayalaya: Presided by Vyavaharika (personal disputes).",
-            "• 2. Kantakasodhana Nyayalaya: Presided by Pradeshta (disputes between state and people).",
-            "Tax System",
-            "• Tax paid in gold: Hiranya.",
-            "• Emergency tax: Pranaya.",
-            "• Taxes paid in kind by villages: Pindakara.",
-            "• Army maintenance tax: Senabhaktam.",
-            "• Extra tax: Parsvam (surcharge)"
+            "• Barabar Hill Caves (Ashoka) & Nagarjuni Caves (grandson Dasharatha Maurya) in Bihar: oldest surviving rock-cut caves — built for Ajivika monks [CORRECTED: PDF misprint said Buddhist monks], incl. Lomas Rishi Cave.",
+            "• Nigali Sagar (Nepal): Ashoka rebuilt Konagamana Stupa · Rummindei (Lumbini) Pillar: commemorates Buddha’s birthplace; reduced village tax (Bhaga) to ⅛."
+          ],
+          "tables": [
+            {
+              "caption": "Kautilya’s Saptanga Theory — 7 Limbs of State (PDF p.55)",
+              "headers": [
+                "#",
+                "Element",
+                "Sanskrit Term"
+              ],
+              "rows": [
+                [
+                  "1",
+                  "King",
+                  "Raja / Swami"
+                ],
+                [
+                  "2",
+                  "Minister / Secretary",
+                  "Amatya"
+                ],
+                [
+                  "3",
+                  "Territory / Population",
+                  "Janapada"
+                ],
+                [
+                  "4",
+                  "Fort",
+                  "Durga"
+                ],
+                [
+                  "5",
+                  "Treasury",
+                  "Kosha"
+                ],
+                [
+                  "6",
+                  "Army / Coercion",
+                  "Danda"
+                ],
+                [
+                  "7",
+                  "Ally / Friend",
+                  "Mitra"
+                ]
+              ]
+            },
+            {
+              "caption": "Two Mauryan Courts & Five Key Taxes",
+              "headers": [
+                "Category",
+                "Term",
+                "Head / Meaning"
+              ],
+              "rows": [
+                [
+                  "Civil Court",
+                  "Dharmasthiya Nyayalaya",
+                  "Vyavaharika (personal disputes)"
+                ],
+                [
+                  "Criminal Court",
+                  "Kantakasodhana Nyayalaya",
+                  "Pradeshta (state vs people)"
+                ],
+                [
+                  "Gold Tax",
+                  "Hiranya",
+                  "Paid in cash / gold"
+                ],
+                [
+                  "Emergency Tax",
+                  "Pranaya",
+                  "Levied during crises"
+                ],
+                [
+                  "Village Kind Tax",
+                  "Pindakara",
+                  "Collective village assessment in kind"
+                ],
+                [
+                  "Army Tax",
+                  "Senabhaktam",
+                  "Maintenance of marching army"
+                ],
+                [
+                  "Surcharge",
+                  "Parsvam",
+                  "Extra tax above standard dues"
+                ]
+              ]
+            }
           ]
         },
         {
@@ -2750,40 +2920,56 @@
         {
           "p": 66,
           "lines": [
-            "Impact on Indian Society:",
-            "• They completely assimilated into the local culture (as warriors or Kshatriyas).",
-            "• Pottery: Red clay vessels.",
-            "• Equestrian techniques, the custom of wearing a turban, and the tradition of wearing a sherwani were introduced.",
-            "Polity:",
-            "• The Satrap system of governance was introduced (Satraps were called \"Strategos\" (military generals) by the Greeks).",
-            "• Under the Satrap system, the kingdom was divided into provinces, each under a military governor called a \"Mahakshatrapa,\" and lower-level governors were called \"Kshatrapas.\"",
-            "Culture:",
-            "• They worshipped Shiva and Lord Buddha.",
-            "Literature:",
-            "• Buddhacharita: Ashvaghosha",
-            "• Mahavastu and Divyavadana",
-            "• Kamasutra: Vatsyayana",
-            "Science:",
-            "• Medicine: Charaka Samhita – written in the 1st–2nd century CE (a book mentioning various medicines), composed by Charaka (Father of Medicine).",
-            "• Agnivesha Tantra: An ancient, lost Ayurvedic text (3rd–2nd century BCE).",
-            "• Sushruta: Father of Surgery.",
-            "Gandhara School of Art vs. Mathura School of Art",
-            "Gandhara Art",
-            "Initiated by the Indo-Greeks.",
-            "It is a Hellenistic style of Buddhist visual art.",
-            "Exquisite detailing.",
-            "Half-closed eyes.",
-            "The halo behind the statue of Buddha is not well-developed.",
-            "Grey schist is used for the art.",
-            "The clothing/robe is opaque.",
-            "Mathura Art",
-            "It is an indigenous art form that was later developed by the Kushanas.",
-            "It is associated with imaginative themes of Hinduism + Jainism + Buddhism.",
-            "Statues of Buddha are mainly built in the Abhaya Mudra (gesture of fearlessness).",
-            "Eyes are open.",
-            "The halo is well-developed.",
-            "Red sandstone is used for the art.",
-            "The clothing/robe is transparent."
+            "• Cultural Impact of Central Asian rulers: assimilated as Kshatriyas; red clay pottery; equestrian gear, turban & sherwani.",
+            "• Satrap System (Greek “Strategos”): provinces under Mahakshatrapa (higher) and Kshatrapa (lower) military governors; worshipped Shiva & Buddha.",
+            "• Texts & Science: Buddhacharita (Ashvaghosha) · Mahavastu & Divyavadana · Kamasutra (Vatsyayana) · Charaka Samhita (1st–2nd c. CE, Father of Medicine) · Agnivesha Tantra · Sushruta (Father of Surgery)."
+          ],
+          "tables": [
+            {
+              "caption": "Gandhara School vs Mathura School of Art (PDF p.66)",
+              "headers": [
+                "Feature",
+                "Gandhara Art",
+                "Mathura Art"
+              ],
+              "rows": [
+                [
+                  "Origin / Patrons",
+                  "Indo-Greeks (Hellenistic)",
+                  "Indigenous (developed by Kushanas)"
+                ],
+                [
+                  "Religion / Theme",
+                  "Buddhist themes only",
+                  "Hinduism + Jainism + Buddhism"
+                ],
+                [
+                  "Material Used",
+                  "Grey schist (bluish-grey stone)",
+                  "Spotted red sandstone"
+                ],
+                [
+                  "Style & Mudra",
+                  "Exquisite Hellenistic detailing",
+                  "Imaginative · Mainly Abhaya Mudra"
+                ],
+                [
+                  "Eyes",
+                  "Half-closed (meditative)",
+                  "Wide open (alert / spiritual)"
+                ],
+                [
+                  "Halo behind head",
+                  "Not well-developed (plain)",
+                  "Elaborately decorated halo"
+                ],
+                [
+                  "Robe / Drapery",
+                  "Heavy, opaque wavy folds",
+                  "Thin, transparent drapery"
+                ]
+              ]
+            }
           ]
         },
         {
@@ -2889,19 +3075,30 @@
         {
           "p": 70,
           "lines": [
-            "History of South India",
-            "• Time period: 2500-500 BC",
-            "• According to historical evidence, South India did not experience a distinct Bronze Age and directly transitioned to Megalithic Age (also known as Iron Age in South India) where 'there was use of large stone.",
-            "Structures found in India",
-            "Community",
-            "• They belonged to pastoral community.",
-            "• They knew about agriculture and practised it as a Secondary occupation.",
-            "Dolmen (found in graves)",
-            "Menhir",
-            "Pottery",
-            "Black and red",
-            "ware’ potteries Were used",
-            "The history of South India starts with Chera, Pandya and Chola Dynasty"
+            "• South India Megalithic Age (Iron Age, ~2500–500 BCE): skipped a distinct Bronze Age; pastoralists with secondary agriculture; Black and Red Ware pottery; history begins with Chera, Pandya & Chola dynasties."
+          ],
+          "tables": [
+            {
+              "caption": "Key Megalithic Burial Terms (PDF p.70)",
+              "headers": [
+                "Structure / Term",
+                "Meaning"
+              ],
+              "rows": [
+                [
+                  "Dolmen",
+                  "Table-like megalithic tomb made of large stone slabs"
+                ],
+                [
+                  "Menhir",
+                  "Tall upright standing memorial stone"
+                ],
+                [
+                  "Black & Red Ware",
+                  "Characteristic Iron Age pottery style"
+                ]
+              ]
+            }
           ]
         },
         {
@@ -3348,42 +3545,125 @@
         {
           "p": 82,
           "lines": [
-            "Officers in Adhisthana Adhikarana",
-            "1. Vishayapati : Head of District",
-            "2. Kumaramatya : High Ranking Officer",
-            "3. Rajasthaniya : Royal Representatives",
-            "4. Ayukta : General Administrative officers.",
-            "5. Sresthin : Representative of Merchants guild.",
-            "6. Sarthavaha: Caravan Leader",
-            "7. Prathama Kulika : Chief Artisan",
-            "8. Lekhaka : Record keeping official, also known as “Pustapala”",
-            "9. Dutaka : Messanger",
-            "10. Kayastha : Scribe",
-            "• Adhisthana Adhikarana was an administrative / Judicial division mentioned in Gupta-Period inscriptions, especially the Damodarpur copper plates from Bengal (5th – 6th century CE).",
-            "• It acted as:",
-            "• Local Court",
-            "• Revenue Office",
-            "• Administrative Supervisory Body",
-            "Taxes",
-            "1. Bhaga : 1/6th of the produce to be paid by cultivators",
-            "2. Bhoga : Periodic supplies of fruit, flowers to the King",
-            "3. Bali : Oppressive tax",
-            "4. Uparikara : Extra tax",
-            "5. Vishti : Form of forced labour",
-            "6. Halivakara: To be paid by one who owned a plough",
-            "7. Udakabhaga : Tax on water",
-            "8. Hiranya: Tax for special purpose (taxes paid in cash or gold.",
-            "9. Pranaya: Emergency tax",
-            "Culture",
-            "Idol of Varah",
-            "• Built by: Chandragupta II",
-            "• Avatar of Lord Vishnu",
-            "• Place: Udaygiri, Vidisha, Madhya Pradesh",
-            "Dasavatara Temple",
-            "• Place: Deogarh, Lalitpur, Uttar Pradesh",
-            "Bhitargaon Temple (UP)",
-            "• Dedicated to Lord Krishna",
-            "• It is also known as Brick Temple (one of the oldest)"
+            "• Adhisthana Adhikarana (Damodarpur copper plates, Bengal, 5th–6th c. CE): functioned as local court, revenue office & administrative supervisory body.",
+            "• Gupta Culture Sites: Varaha Idol (Udayagiri, Vidisha, MP — Chandragupta II) · Dashavatara Temple (Deogarh, Lalitpur, UP) · Bhitargaon Brick Temple (UP — one of the oldest brick temples)."
+          ],
+          "tables": [
+            {
+              "caption": "10 Gupta Officers in Adhisthana Adhikarana (PDF p.82)",
+              "headers": [
+                "#",
+                "Officer",
+                "Role / Meaning"
+              ],
+              "rows": [
+                [
+                  "1",
+                  "Vishayapati",
+                  "Head of District (Vishaya)"
+                ],
+                [
+                  "2",
+                  "Kumaramatya",
+                  "High-ranking officer"
+                ],
+                [
+                  "3",
+                  "Rajasthaniya",
+                  "Royal representative"
+                ],
+                [
+                  "4",
+                  "Ayukta",
+                  "General administrative officer"
+                ],
+                [
+                  "5",
+                  "Sresthin",
+                  "Representative of merchant guild"
+                ],
+                [
+                  "6",
+                  "Sarthavaha",
+                  "Leader of merchant caravan"
+                ],
+                [
+                  "7",
+                  "Prathama Kulika",
+                  "Chief artisan"
+                ],
+                [
+                  "8",
+                  "Lekhaka (Pustapala)",
+                  "Record-keeping official"
+                ],
+                [
+                  "9",
+                  "Dutaka",
+                  "Royal messenger"
+                ],
+                [
+                  "10",
+                  "Kayastha",
+                  "Scribe / clerk"
+                ]
+              ]
+            },
+            {
+              "caption": "Nine Gupta-Period Taxes (PDF p.82)",
+              "headers": [
+                "#",
+                "Tax Term",
+                "Meaning"
+              ],
+              "rows": [
+                [
+                  "1",
+                  "Bhaga",
+                  "1/6th of produce paid by cultivators"
+                ],
+                [
+                  "2",
+                  "Bhoga",
+                  "Periodic supply of fruits, flowers, wood to King"
+                ],
+                [
+                  "3",
+                  "Bali",
+                  "Oppressive / compulsory tax"
+                ],
+                [
+                  "4",
+                  "Uparikara",
+                  "Extra / additional tax"
+                ],
+                [
+                  "5",
+                  "Vishti",
+                  "Forced labour in lieu of tax"
+                ],
+                [
+                  "6",
+                  "Halivakara",
+                  "Plough tax (paid by plough owners)"
+                ],
+                [
+                  "7",
+                  "Udakabhaga",
+                  "Water / irrigation tax"
+                ],
+                [
+                  "8",
+                  "Hiranya",
+                  "Special-purpose tax in cash or gold"
+                ],
+                [
+                  "9",
+                  "Pranaya",
+                  "Emergency tax"
+                ]
+              ]
+            }
           ]
         },
         {
@@ -3744,7 +4024,7 @@
         }
       ],
       "diagrams": [
-        "hist_gupta_post"
+        "hist_deccan_post_gupta"
       ]
     },
     {
@@ -4222,35 +4502,37 @@
         {
           "p": 112,
           "lines": [
-            "Tripartite Struggle",
-            "• A prolonged political and military conflict between 8th – 10th CE to control Kannauj, a symbol of imperial legitimacy in North India",
-            "• Fought among three powerful dynasties:",
-            "1. Palas – East India (Bengal region)",
-            "2. Pratiharas – West and Central India (Rajasthan, MP, Gujarat)",
-            "3. Rashtrakutas – Deccan (Maharashtra and Karnataka)",
-            "Palas",
-            "• They are followers of Mahayana Buddhism.",
-            "1. Gopala",
-            "2. Dharampala",
-            "3. Devapala",
-            "4. Mahipala",
-            "5. Ramapala",
-            "Gopala (750 AD - 770 AD)",
-            "• Founder of the Pala Dynasty",
-            "• Elected by local leaders to end anarchy in Bengal",
-            "• Buddhist by religion (Mahayana Buddhism)",
-            "• Laid the foundation of Pala rule in Eastern India",
-            "• He was the founder of OdantaPuri University",
-            "• Son: Dharmapala (Founder of Vikramshila University famous for Vajrayan or Tantrik Buddhism studies (Bhagalpur, Bihar))",
-            "• Dharmapala Defeated Indrayudh, Conquered Kannauj for a brief time from Indrayudh and established",
-            "Chakrayudh as puppet ruler.",
-            "• Ruled over Bengal Region.",
-            "Dharmapala (770 AD - 810 AD)",
-            "• The Most expansionist ruler of Pala dynasty",
-            "• Title: Paramsaugat",
-            "• He founded Vikramashila University (famous for Vajrayana or Tantric Buddhist studies, Bhagalpur, Bihar) and Somapura University.",
-            "• He defeated Indrayudh and conquered Kannauj for a brief time and established Chakrayudh as puppet ruler.",
-            "Tripartite Struggle and Cholas"
+            "• Tripartite Struggle (8th–10th c. CE): fought over Kannauj (symbol of imperial legitimacy in North India).",
+            "• Pala Sequence: (1) Gopala → (2) Dharmapala → (3) Devapala → (4) Mahipala → (5) Ramapala (Mahayana Buddhists).",
+            "• Gopala (750–770 CE): elected founder; ended anarchy in Bengal; founded Odantapuri University.",
+            "• Dharmapala (770–810 CE, “Paramsaugat”): founded Vikramashila (Vajrayana, Bhagalpur) & Somapura Universities; defeated Indrayudha & installed Chakrayudha at Kannauj."
+          ],
+          "tables": [
+            {
+              "caption": "Three Contenders in the Tripartite Struggle (PDF p.112)",
+              "headers": [
+                "Dynasty",
+                "Region",
+                "Core Base"
+              ],
+              "rows": [
+                [
+                  "Palas",
+                  "East India",
+                  "Bengal & Bihar"
+                ],
+                [
+                  "Gurjara-Pratiharas",
+                  "West & Central India",
+                  "Rajasthan, MP, Gujarat"
+                ],
+                [
+                  "Rashtrakutas",
+                  "Deccan",
+                  "Maharashtra & Karnataka"
+                ]
+              ]
+            }
           ]
         },
         {
@@ -4476,7 +4758,7 @@
         }
       ],
       "diagrams": [
-        "hist_sangam_tripartite"
+        "hist_chola_tripartite"
       ]
     }
   ]

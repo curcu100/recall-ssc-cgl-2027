@@ -808,38 +808,73 @@
         {
           "p": 12,
           "lines": [
-            "SALIENT FEATURES OF THE CONSTITUTION",
             "• Indian Constitution is the lengthiest written Constitution in the world.",
-            "• Originally the Constitution contained 395 Articles, 22 Parts, 8 Schedules",
-            "• Presently it contains: More than 448 Articles, 25 Parts, 12 Schedules",
-            "Written Constitution",
-            "• Compiled and structure in a systematic form",
-            "• Formally constituted",
-            "• Not easy to amend",
-            "• Eg: India",
-            "Unwritten Constitution",
-            "• Not structured",
-            "• Not formally constituted",
-            "• Easy to amend",
-            "• Eg: UK, Israel",
-            "• A mix of Rigidity & Flexibility: Some parts of Indian constitution can be amended by simple majority",
-            "(Flexible) & some need special majority (Rigid). The topic is discussed in detail in Amendment Chapter.",
-            "FEDERALISM",
-            "•This refers to the existence of more than one level of government in the country.",
-            "Union/Centre",
-            "Local Bodies",
-            "• Under federalism, the states are not merely agents of federal government, they derive their authority from Constitution itself.",
-            "• India has a: Federation with a unitary bias / Strong Centre.",
-            "States",
-            "Three tier government exists in India Four parts (Part IV-A, IX-A, IX-B, and XIV-A) were added to the Indian Constitution through later CA",
-            "Added Parts of the Constitution:",
-            "• Part IV-A: Fundamental Duties (Added by the 42nd Amendment Act, 1976)",
-            "• Part IX-A: Municipalities (Added by the 74th Amendment Act, 1992)",
-            "• Part IX-B: Co-operative Societies (Added by the 97th Amendment Act, 2011)",
-            "• Part XIV-A: Tribunals (Added by the 42nd Amendment Act, 1976 7th Part repealed by 7th CA 1956",
-            "• Knesset- unicameral",
-            "parliament of Israel",
-            "Borrowed from Canada"
+            "• Originally: 395 Articles, 22 Parts, 8 Schedules. Presently: 448+ Articles, 25 Parts, 12 Schedules.",
+            "• Mix of Rigidity & Flexibility: some parts use simple majority (flexible), others need special majority (rigid).",
+            "• Federalism (borrowed from Canada): three-tier government (Union/Centre · States · Local Bodies) — states derive authority from the Constitution, with a strong Centre (unitary bias).",
+            "• Note: Knesset is the unicameral parliament of Israel."
+          ],
+          "tables": [
+            {
+              "caption": "Written vs Unwritten Constitution (PDF p.12)",
+              "headers": [
+                "Feature",
+                "Written (e.g., India)",
+                "Unwritten (e.g., UK, Israel)"
+              ],
+              "rows": [
+                [
+                  "Structure",
+                  "Compiled systematically",
+                  "Not structured in one document"
+                ],
+                [
+                  "Origin",
+                  "Formally constituted",
+                  "Evolved via customs & statutes"
+                ],
+                [
+                  "Amendment",
+                  "Rigid / not easy to amend",
+                  "Easy (ordinary law)"
+                ]
+              ]
+            },
+            {
+              "caption": "Parts Added or Repealed Since 1950",
+              "headers": [
+                "Part",
+                "Subject",
+                "Amendment / Status"
+              ],
+              "rows": [
+                [
+                  "Part IV-A",
+                  "Fundamental Duties",
+                  "Added · 42nd Amend (1976)"
+                ],
+                [
+                  "Part VII",
+                  "States in Part B of 1st Sch.",
+                  "Repealed · 7th Amend (1956)"
+                ],
+                [
+                  "Part IX-A",
+                  "Municipalities",
+                  "Added · 74th Amend (1992)"
+                ],
+                [
+                  "Part IX-B",
+                  "Co-operative Societies",
+                  "Added · 97th Amend (2011)"
+                ],
+                [
+                  "Part XIV-A",
+                  "Tribunals",
+                  "Added · 42nd Amend (1976)"
+                ]
+              ]
+            }
           ]
         },
         {
@@ -963,31 +998,71 @@
         {
           "p": 16,
           "lines": [
-            "• Initially 47, presently 52 subjects.",
-            "• Both State and Centre can make laws on subjects given in this list. But if both make law Centre's law will prevail over States' law. States' law can prevail only in 1 case when the States' Bill is given assent by President. Parliament can later nullify such a state law by passing another law on the same subject.",
-            "• The doctrine of repugnancy [Art. 254(1)]: a legal principle stating that when a conflict arises between a central law and a state law on a matter in the concurrent list, the central law prevails over the state law",
-            "Concurrent list subjects",
-            "• These subjects are not included in Union/State/Concurrent list.",
-            "• Parliament has the power to legislate on residuary subjects.",
-            "Subjects Transferred through 42nd Amendment (From State list to Concurrent list)",
-            "Schedule 8",
-            "• Originally there were 14 languages.",
-            "• Presently there are 22 languages.",
-            "Residuary List",
-            "• Education (including university, technical, and vocational education)",
-            "• Forests",
-            "• Weights and Measures",
-            "• Protection of Wild Animals and Birds",
-            "• Administration of Justice (constitution and organization of all courts except the Supreme Court and the High Courts)",
-            "List of constitutional amended languages",
-            "• 21st CAA, 1967",
-            "• 71st CAA, 1992",
-            "• 92nd CAA, 2003",
-            "• 96th CAA, 2011",
-            "Sindhi was added",
-            "Konkani, Manipuri, Nepali (Trick: KMN)",
-            "Bodo, Dogri, Maithili, Santhali (Trick: BDSM)",
-            "It changed the name 'Oriya' to 'Odia'"
+            "• Concurrent List: initially 47 subjects, presently 52. Both Centre & States may legislate; Union law prevails on conflict.",
+            "• Doctrine of Repugnancy [Art 254(1)]: Union law overrides inconsistent State law on a Concurrent List subject (unless State law has Presidential assent).",
+            "• Residuary List (Art 248): subjects outside all 3 lists; Parliament has exclusive power to legislate.",
+            "• 8th Schedule: originally 14 languages; presently 22 recognised languages (English is NOT in the 8th Schedule)."
+          ],
+          "tables": [
+            {
+              "caption": "5 Subjects Moved State → Concurrent List (42nd Amend, 1976)",
+              "headers": [
+                "No.",
+                "Subject Transferred"
+              ],
+              "rows": [
+                [
+                  "1",
+                  "Education (incl. university, technical & vocational)"
+                ],
+                [
+                  "2",
+                  "Forests"
+                ],
+                [
+                  "3",
+                  "Weights and Measures"
+                ],
+                [
+                  "4",
+                  "Protection of Wild Animals and Birds"
+                ],
+                [
+                  "5",
+                  "Administration of Justice (constitution & organisation of courts below SC/HC)"
+                ]
+              ]
+            },
+            {
+              "caption": "8th Schedule Language Amendments (PDF p.16)",
+              "headers": [
+                "Amendment",
+                "Year",
+                "Languages Added / Change"
+              ],
+              "rows": [
+                [
+                  "21st CAA",
+                  "1967",
+                  "Sindhi (15th language)"
+                ],
+                [
+                  "71st CAA",
+                  "1992",
+                  "Konkani, Manipuri, Nepali (Trick: KMN)"
+                ],
+                [
+                  "92nd CAA",
+                  "2003",
+                  "Bodo, Dogri, Maithili, Santhali (Trick: BDSM)"
+                ],
+                [
+                  "96th CAA",
+                  "2011",
+                  "Renamed “Oriya” → “Odia”"
+                ]
+              ]
+            }
           ]
         },
         {
@@ -1025,7 +1100,7 @@
         }
       ],
       "diagrams": [
-        "polity_federal"
+        "polity_schedules_sources"
       ]
     },
     {
@@ -1180,30 +1255,42 @@
         {
           "p": 21,
           "lines": [
-            "• It is an introductory statement in a Constitution, which states the reasons and guiding values of the Constitution.",
-            "• It contains the summary or the essence of the Constitution.",
-            "• It tells us about the philosophy of the Constitution.",
-            "• It was made after the entire Constitution was compiled.",
-            "• It is a modified version of the Objective Resolution (introduced on 13 Dec 1946 & approved on 22 jan 1947) presented by J.L. Nehru before the Constituent Assembly.",
-            "Comments on Preamble",
-            "“ID Card of Constitution”",
-            "N. A. Palkhivala",
-            "PREAMBLE",
-            "“Political Horoscope of Constitution”",
-            "K. M. Munshi",
-            "Ernest Barker",
-            "• Keynote of the constitution (in his book principles of social and political theory).",
-            "Pt. Thakur Das",
-            "• “Jewel set”, Soul of the Constitution, Most precious part, Yardstick which can measure the worth of the constitution.",
-            "Hidayatullah",
-            "• Preamble resembles the",
-            "Declaration of Independence of the USA but is more than a Declaration.",
-            "• 'We the people of India' taken from USA.",
-            "• On 26th January 1950, the Preamble (originally) declared India a Sovereign Democratic Republic.",
-            "Later this was amended by the 42nd CA (1976) which added the words Socialist, Secular, and Integrity (three words).",
-            "• Decoration by: Beohar Ram Manohar Sinha, Nand Lal Bose.",
-            "• Borrowed from: USA.",
-            "• Language of Preamble: Australia."
+            "• Introductory statement of reasons, guiding values, and philosophy of the Constitution — drafted after the full text was compiled.",
+            "• Modified version of Objectives Resolution (moved 13 Dec 1946; approved 22 Jan 1947).",
+            "• Borrowed idea & “We, the People of India”: USA · Language of Preamble: Australia.",
+            "• 42nd CA (1976) added Socialist, Secular, and Integrity (only amendment to Preamble).",
+            "• Decoration / calligraphy illumination: Beohar Ram Manohar Sinha & Nandalal Bose."
+          ],
+          "tables": [
+            {
+              "caption": "Famous Comments on the Preamble (PDF p.21)",
+              "headers": [
+                "Thinker / Jurist",
+                "Description"
+              ],
+              "rows": [
+                [
+                  "N. A. Palkhivala",
+                  "“Identity Card of the Constitution”"
+                ],
+                [
+                  "K. M. Munshi",
+                  "“Political Horoscope of the Constitution”"
+                ],
+                [
+                  "Ernest Barker",
+                  "“Keynote of the Constitution” (Principles of Social & Political Theory)"
+                ],
+                [
+                  "Pt. Thakur Das Bhargava",
+                  "“Jewel set · Soul of the Constitution · Most precious part · Yardstick”"
+                ],
+                [
+                  "M. Hidayatullah",
+                  "Resembles US Declaration of Independence, yet is more than a declaration"
+                ]
+              ]
+            }
           ]
         },
         {
@@ -1256,28 +1343,60 @@
         {
           "p": 24,
           "lines": [
-            "REPUBLIC",
-            "• A system of government in which the head of the state is elected by the people and not based on a hereditary succession.",
-            "• UK, Saudi Arabia, UAE are not a Republic State.",
-            "Direct Democracy",
-            "• A form of government in which citizens directly participate in the decisions making process and vote on laws policies themselves.",
-            "• Example: Switzerland, Uruguay, Latvia, Lithuania Indirectly Democracy",
-            "• A form of government in which citizens elect representation who makes laws and take decisions on their behalf.",
-            "• Example: Canada, India, USA, UK etc.",
-            "Objectives of the Constitution",
-            "JUSTICE",
-            "• Citizens cannot be discriminated on the grounds of caste, religion, and gender. Social inequalities have to be reduced. ideals of justice (social, economic, and political) were borrowed from Soviet Union (USSR)",
-            "• Three types of justice are given in Preamble: Social Economic and Political",
-            "LIBERTY",
-            "• There are no unreasonable restrictions on a citizen in what they think, how they wish to express their thoughts and the way they wish to follow up their thoughts in action.",
-            "• Five forms of liberty are given in Preamble: Thought, Expression, Belief, Faith, and Worship.",
-            "EQUALITY",
-            "• All are equal before the law. The traditional social inequalities must end. The government should ensure equal opportunities for all.",
-            "• Two types of equality are given in Preamble: Status and Opportunity.",
-            "FRATERNITY",
-            "• All of us should behave as if we are members of the same family. No one should treat a fellow citizen as inferior.",
-            "• The terms \"Liberty, Equality, Fraternity and Republic\" are taken from France and the Ideals of Justice are taken from Russia.",
-            "Constitutional monarchy in UK"
+            "• Republic: Head of State is elected, not hereditary (UK, Saudi Arabia, UAE are monarchies, NOT republics; UK is a constitutional monarchy).",
+            "• Borrowed ideals: Liberty, Equality, Fraternity & Republic from France; Social, Economic & Political Justice ideals from USSR."
+          ],
+          "tables": [
+            {
+              "caption": "Direct vs Indirect Democracy (PDF p.24)",
+              "headers": [
+                "Type",
+                "How Citizens Decide",
+                "Examples"
+              ],
+              "rows": [
+                [
+                  "Direct Democracy",
+                  "Citizens vote directly on laws & policy decisions",
+                  "Switzerland, Uruguay, Latvia, Lithuania"
+                ],
+                [
+                  "Indirect (Representative)",
+                  "Citizens elect representatives to make laws",
+                  "India, USA, UK, Canada"
+                ]
+              ]
+            },
+            {
+              "caption": "Four Objectives of the Preamble",
+              "headers": [
+                "Objective",
+                "Count / Forms",
+                "Source / Meaning"
+              ],
+              "rows": [
+                [
+                  "Justice",
+                  "3 — Social, Economic, Political",
+                  "USSR · End caste, religion & gender discrimination"
+                ],
+                [
+                  "Liberty",
+                  "5 — Thought, Expression, Belief, Faith, Worship",
+                  "France · No unreasonable restrictions"
+                ],
+                [
+                  "Equality",
+                  "2 — Status & Opportunity",
+                  "France · Equal before law; end social privilege"
+                ],
+                [
+                  "Fraternity",
+                  "1 (+ Integrity, 1976)",
+                  "France · Brotherhood & dignity of the individual"
+                ]
+              ]
+            }
           ]
         },
         {
@@ -1588,29 +1707,63 @@
         {
           "p": 30,
           "lines": [
-            "• 5th Constitutional amendment empowered the President to set a time limit for state legislature to express its views.",
-            "Article 4: Laws made under Article 2 and 3 to provide for the amendment of first and fourth Schedules",
-            "• 4(2) Any law made under Article 2 or Article 3 that amends the First or Fourth Schedule of the Constitution shall not be considered a constitutional amendment under Article 368. Therefore, such a law can be passed by a simple majority in Parliament.",
-            "• If Indian territory is to be ceded, then amendment is needed under Article 368. (Berubari Union case, 1960).",
-            "• 100th CA (2015): India-Bangladesh boundary agreement",
-            "• India transferred 111 enclaves to Bangladesh while Bangladesh transferred 51 enclaves to India.",
-            "INTEGRATION AND FORMATION OF STATES",
-            "Integration of the Princely States",
-            "• In 1947, 562 out of 565 princely states agreed to accede to the Indian Union by signing the Instrument of Accession.",
-            "The following 3 Major princely states initially refused to join India, but later:",
-            "1. On 26 October 1947, Maharaja Hari Singh signed the Instrument of Accession, thereby acceding the princely state of Jammu and Kashmir to the Dominion of India and seeking military assistance following an invasion by tribal forces supported by Pakistan.",
-            "2. Junagarh became part of India after conducting a referendum.",
-            "3. Hyderabad was integrated into India through a military operation “Operation POLO” in September 1948.",
-            "• In 1950, a four fold Classification of states was done: Part A, Part B, Part C, Part D.",
-            "Note: Bill related to subject matters given in Article 3 shall be introduced with the prior recommendation of the President, who shall refer this bill to the legislature of the state concerned.",
-            "Total members present & voting",
-            "2",
-            "+ 1",
-            "9th CA 1960",
-            "Part A: Governors province",
-            "Part B: Princely states",
-            "Part C: Chief commissioners",
-            "Part D: Andaman and Nicobar"
+            "• 5th CA: empowered President to set a time limit for state legislatures to express views on Art 3 bills.",
+            "• Art 4(2): laws under Art 2 or 3 amending 1st/4th Schedules are NOT Art 368 amendments (simple majority: >50% present & voting).",
+            "• Ceding Indian territory requires an Art 368 amendment (Berubari Union 1960; 9th CA 1960).",
+            "• 100th CA (2015): India–Bangladesh Land Boundary Agreement (111 enclaves to Bangladesh, 51 to India).",
+            "• Note: An Art 3 bill requires prior Presidential recommendation and referral to the concerned state legislature."
+          ],
+          "tables": [
+            {
+              "caption": "Integration of 3 Holdout Princely States (562/565 joined immediately)",
+              "headers": [
+                "State",
+                "Date / Method",
+                "Key Detail"
+              ],
+              "rows": [
+                [
+                  "Jammu & Kashmir",
+                  "26 Oct 1947 · Instrument of Accession",
+                  "Signed by Maharaja Hari Singh after tribal invasion"
+                ],
+                [
+                  "Junagarh",
+                  "Referendum (Plebiscite)",
+                  "People voted to accede to India"
+                ],
+                [
+                  "Hyderabad",
+                  "Sep 1948 · Operation Polo",
+                  "Integrated through police/military action"
+                ]
+              ]
+            },
+            {
+              "caption": "1950 Four-Fold Classification of States (abolished by 7th CA, 1956)",
+              "headers": [
+                "Category",
+                "Description"
+              ],
+              "rows": [
+                [
+                  "Part A",
+                  "Former Governor’s Provinces"
+                ],
+                [
+                  "Part B",
+                  "Former Princely States with legislatures"
+                ],
+                [
+                  "Part C",
+                  "Chief Commissioner’s Provinces"
+                ],
+                [
+                  "Part D",
+                  "Andaman & Nicobar Islands"
+                ]
+              ]
+            }
           ]
         },
         {
@@ -1680,49 +1833,77 @@
         {
           "p": 34,
           "lines": [
-            "1966: Punjab Reorganisation Act",
-            "• Chandigarh - 1 Nov 1966 Punjab",
-            "• Daman and Diu became a separate UT in 1987 (after Goa became a state)",
-            "31st Oct 2019:",
-            "• Jammu and Kashmir reorganized into UT of J&K and Ladakh and legislative council of J&K formally abolished.",
-            "• Out of 107 seats in the Legislative Assembly of Jammu and Kashmir 24 remain vacant for PoK.",
-            "Tricks",
-            "N",
-            "A",
-            "M",
-            "A",
-            "A",
-            "S",
-            "M",
-            "A",
-            "G",
-            "K",
-            "Article Numbers",
-            "Article 371",
-            "Article 371-A",
-            "Article 371-B",
-            "Article 371-C",
-            "Article 371-D",
-            "Article 371-E",
-            "Article 371-F",
-            "Article 371-G",
-            "Article 371-H",
-            "Article 371-I",
-            "Article 371-J",
-            "Subject Matters",
-            "Special provisions regarding Maharashtra and Gujarat",
-            "Special provisions regarding Nagaland Special provisions regarding Assam",
-            "Special provisions regarding Manipur",
-            "Special provisions regarding Andhra Pradesh or Telangana Establishment of a Central University in Andhra Pradesh",
-            "Special provisions regarding Sikkim",
-            "Special provisions regarding Mizoram",
-            "Special provisions regarding Arunachal Pradesh",
-            "Special provisions regarding Goa Special provisions regarding Karnataka Haryana Chandigarh",
-            "• Maharashtra & Gujarat (Article 371): Directs the setting up of separate development boards for lagging regions like Vidarbha, Marathwada, Saurashtra, and Kutch.",
-            "• Nagaland (Article 371A): Dictates that acts of the Indian Parliament regarding Naga customary law, social practices, and land ownership do not apply unless approved by the Nagaland Assembly.",
-            "• Assam & Manipur (Articles 371B & 371C): Provides for the creation of specific committees in the state legislatures comprised of members elected from tribal and hill areas.",
-            "• Andhra Pradesh & Telangana (Articles 371D & 371E): Focuses on ensuring equitable opportunities in public employment and education for locals across different sub-regions.",
-            "• Karnataka (Article 371J): Establishes a special development board and local education/job quotas for the backward Kalyana-Karnataka region"
+            "• 1966: Punjab Reorganisation Act → Haryana created & Chandigarh made UT (1 Nov 1966).",
+            "• 1987: Daman & Diu became a separate UT after Goa attained statehood (merged with DNH on 26 Jan 2020).",
+            "• 31 Oct 2019: J&K reorganised into UTs of J&K (with Assembly) and Ladakh; J&K Legislative Council abolished; 24 seats kept vacant for PoK.",
+            "• Mnemonic for Art 371–371J (in order): N-A-M-A-A-S-M-A-G-K (excl. 371 MH/GJ)."
+          ],
+          "tables": [
+            {
+              "caption": "Special Provisions for States — Articles 371 to 371-J (PDF p.34)",
+              "headers": [
+                "Article",
+                "State(s)",
+                "Key Special Provision"
+              ],
+              "rows": [
+                [
+                  "Art 371",
+                  "Maharashtra & Gujarat",
+                  "Separate development boards (Vidarbha, Marathwada, Saurashtra, Kutch)"
+                ],
+                [
+                  "Art 371-A",
+                  "Nagaland",
+                  "Parliament acts on Naga customary law/land need Assembly consent"
+                ],
+                [
+                  "Art 371-B",
+                  "Assam",
+                  "Special committee of tribal-area MLAs in Assembly"
+                ],
+                [
+                  "Art 371-C",
+                  "Manipur",
+                  "Committee of Hill Areas MLAs in Assembly"
+                ],
+                [
+                  "Art 371-D",
+                  "Andhra Pradesh & Telangana",
+                  "Equitable opportunities in education & public employment"
+                ],
+                [
+                  "Art 371-E",
+                  "Andhra Pradesh",
+                  "Central University in Andhra Pradesh"
+                ],
+                [
+                  "Art 371-F",
+                  "Sikkim",
+                  "Minimum 30-seat Assembly & protection of old laws"
+                ],
+                [
+                  "Art 371-G",
+                  "Mizoram",
+                  "Mizo customary law & land ownership protection"
+                ],
+                [
+                  "Art 371-H",
+                  "Arunachal Pradesh",
+                  "Special Governor responsibility for law & order"
+                ],
+                [
+                  "Art 371-I",
+                  "Goa",
+                  "Legislative Assembly shall have at least 30 members"
+                ],
+                [
+                  "Art 371-J",
+                  "Karnataka",
+                  "Development board & quota for Hyderabad–Karnataka (Kalyana Karnataka)"
+                ]
+              ]
+            }
           ]
         }
       ],
@@ -2133,7 +2314,7 @@
         }
       ],
       "diagrams": [
-        "polity_writs"
+        "polity_fr_overview"
       ]
     },
     {
@@ -2523,36 +2704,59 @@
         {
           "p": 60,
           "lines": [
-            "The 2018 Sabarimala Temple judgment",
-            "• was a landmark Supreme Court case that struck down the traditional ban on women of menstruating age (10 to 50 years) entering the shrine.",
-            "• The Verdict (4:1 Majority): The Supreme Court ruled that the exclusion of women violated fundamental rights to equality (Article 14) and freedom of religion (Article 25).",
-            "• The Core Argument: The majority stated that devotion cannot be subjected to gender discrimination and that biological factors should not restrict a woman's right to worship.",
-            "• The Dissent: Justice Indu Malhotra dissented, arguing that courts should not interfere in deeply held religious practices unless they are harmful social evils.",
-            "• Current Status: The ruling sparked massive protests. Multiple review petitions were filed, and the case was referred to a larger 9-judge constitutional bench for a final decision on broader religious rights.",
-            "Article 26: Freedom to manage Religious Affairs",
-            "• Every religious denomination or any section thereof shall have the right to",
-            "(a)",
-            "Establish and maintain",
-            "institutions for religious and charitable purposes.",
-            "(b)",
-            "Manage its own affairs",
-            "in matters of religion.",
-            "(c)",
-            "Own and acquire movable",
-            "and immovable property.",
-            "(d)",
-            "Administer such",
-            "property in accordance",
-            "with law.",
-            "• The 'Essential Religious Practice Doctrine' (ERP) developed by the Supreme Court is the primary basis by which the court decides which religious practice will receive protection under Article 25.",
-            "Shayara Bano v. Union of India (2017)",
-            "• The Core Issue: Instant triple talaq (talaq-e-biddat) allows a Muslim man to instantly divorce his wife by saying \"talaq\" three times in one sitting.",
-            "• Supreme Court Ruling (Aug 22, 2017): A 5-judge Constitution Bench declared the practice unconstitutional, illegal, and void by a 3:2 majority.",
-            "• Legal Ground: The court ruled the practice was \"manifestly arbitrary\" and violated fundamental rights under the Indian Constitution.",
-            "The Shirur Mutt Case",
-            "(The Commissioner, Hindu Religious Endowments, Madras v. Sri Lakshmindra Thirtha Swamiar of Sri",
-            "Shirur Mutt, decided on April 16, 1954) is a landmark Supreme Court of India judgment that defined the limits of state control over religious institutions and gave birth to the Essential Religious Practices",
-            "(ERP) doctrine"
+            "• Essential Religious Practice (ERP) Doctrine: developed by Supreme Court to distinguish core religious tenets from secular activities."
+          ],
+          "tables": [
+            {
+              "caption": "Article 26 — Freedom to Manage Religious Affairs (4 Clauses)",
+              "headers": [
+                "Clause",
+                "Right Guaranteed to Every Religious Denomination"
+              ],
+              "rows": [
+                [
+                  "26(a)",
+                  "Establish and maintain institutions for religious & charitable purposes"
+                ],
+                [
+                  "26(b)",
+                  "Manage its own affairs in matters of religion"
+                ],
+                [
+                  "26(c)",
+                  "Own and acquire movable and immovable property"
+                ],
+                [
+                  "26(d)",
+                  "Administer such property in accordance with law"
+                ]
+              ]
+            },
+            {
+              "caption": "Landmark Religious-Freedom Supreme Court Cases (PDF p.60)",
+              "headers": [
+                "Case & Year",
+                "Bench / Majority",
+                "Key Holding"
+              ],
+              "rows": [
+                [
+                  "Shirur Mutt Case (1954)",
+                  "7-Judge Bench (16 Apr 1954)",
+                  "Defined & established Essential Religious Practice (ERP) doctrine"
+                ],
+                [
+                  "Shayara Bano v. UOI (2017)",
+                  "5-Judge Bench (22 Aug 2017)",
+                  "Instant triple talaq (talaq-e-biddat) unconstitutional — manifestly arbitrary"
+                ],
+                [
+                  "Sabarimala Judgment (2018)",
+                  "4:1 Majority",
+                  "Struck down ban on women aged 10–50; Justice Indu Malhotra dissented; review pending before larger bench"
+                ]
+              ]
+            }
           ]
         },
         {
@@ -2925,28 +3129,44 @@
         {
           "p": 73,
           "lines": [
-            "Elements of the Basic structure of the constitution",
-            "1. Separation of Power",
-            "2. Unity & Integrity of the Nation",
-            "3. Fundamental Rights",
-            "4. Judicial Review",
-            "5. Supremacy of the Constitution",
-            "6. Parliamentary System of Government",
-            "Difference between FRs and DPSPs",
-            "Fundamental Rights (FRs)",
-            "• Negative obligations",
-            "• Justiciable rights",
-            "• Focused on political democracy",
-            "• Protected by legal sanctions",
-            "• Oriented towards individual welfare",
-            "• Automatically enforceable, Court can invalidate laws violating FRs.",
-            "Directive Principles of State Policy (DPSPs)",
-            "• Positive obligations",
-            "• Non-justiciable",
-            "• Promotes social/economic welfare",
-            "• Backed by moral/political sanctions",
-            "• Focused on societal welfare",
-            "• Require legislative enactment, Courts cannot invalidate laws violating DPSP."
+            "• Core Elements of the Basic Structure of the Constitution: (1) Separation of Powers · (2) Unity & Integrity of the Nation · (3) Fundamental Rights · (4) Judicial Review · (5) Supremacy of the Constitution · (6) Parliamentary System of Government."
+          ],
+          "tables": [
+            {
+              "caption": "Fundamental Rights (FRs) vs Directive Principles (DPSPs) (PDF p.73)",
+              "headers": [
+                "Dimension",
+                "Fundamental Rights (Part III)",
+                "DPSPs (Part IV)"
+              ],
+              "rows": [
+                [
+                  "Obligation",
+                  "Negative (limits state power)",
+                  "Positive (directs state action)"
+                ],
+                [
+                  "Enforceability",
+                  "Justiciable — courts invalidate violating laws",
+                  "Non-justiciable — needs legislation"
+                ],
+                [
+                  "Focus",
+                  "Political democracy",
+                  "Social & economic welfare"
+                ],
+                [
+                  "Sanction",
+                  "Protected by legal sanctions (Art 32 / 226)",
+                  "Backed by moral & political sanctions"
+                ],
+                [
+                  "Orientation",
+                  "Individual welfare",
+                  "Societal & community welfare"
+                ]
+              ]
+            }
           ]
         }
       ],
@@ -3152,36 +3372,39 @@
         {
           "p": 79,
           "lines": [
-            "1. Simple Majority",
-            "• A majority of more than 50% of the members present and voting in the house (also called a functional or working majority). Abstentions and absences are not counted.",
-            "Where it is used:",
-            "• Passing ordinary, money, and financial bills.",
-            "• Passing confidence motions, no-confidence motions, censure motions, and adjournment motions.",
-            "• Electing the Speaker and Deputy Speaker of the Lok Sabha.",
-            "• Approving a President’s Rule (State Emergency) or Financial Emergency.",
-            "2. Absolute Majority",
-            "• A majority of more than 50% of the total membership of the House. (For example, in the 543-member",
-            "Lok Sabha, this is 272 or more votes).",
-            "Where it is used:",
-            "• Required for forming the government at the Center and in State Legislatures.",
-            "• Not typically used alone for routine parliamentary bill-passing, though it often acts as a baseline requirement inside special majorities.",
-            "3. Effective Majority",
-            "• A majority of more than 50% of the effective strength of the House. This is calculated by taking the total strength and subtracting vacant seats (total members minus vacancies).",
-            "Where it is used:",
-            "• Removal of the Vice-President of India from the Rajya Sabha.",
-            "• Removal of the Speaker and Deputy Speaker of the Lok Sabha, or the Deputy Chairman of the Rajya Sabha.",
-            "4. Special Majority",
-            "• Any majority requirement other than simple, absolute, or effective majorities. The Indian Constitution specifies different kinds of special majorities:",
-            "Members of the house",
-            "2",
-            "+ 1",
-            "By Article 249",
-            "• A majority of at least two-thirds of the members present and voting.",
-            "• Used exclusively by the Rajya Sabha to pass a resolution empowering the Parliament to make laws on a subject listed in the State List in the national interest.",
-            "• Other Uses: This exact threshold is also used under Article 312 for creating a new All India Service.",
-            "Total members present & voting",
-            "2",
-            "+ 1"
+            "• Majority formulas: Simple = >50% of present & voting · Absolute = >50% of total strength (e.g., 272 in 543-seat LS) · Effective = >50% of (total − vacancies)."
+          ],
+          "tables": [
+            {
+              "caption": "Four Types of Parliamentary Majorities (PDF p.79)",
+              "headers": [
+                "Majority Type",
+                "Formula / Threshold",
+                "Where Used"
+              ],
+              "rows": [
+                [
+                  "Simple Majority",
+                  ">50% present & voting (functional)",
+                  "Ordinary/Money/Financial bills; Confidence, No-Confidence, Censure & Adjournment motions; Speaker election; President’s Rule & Financial Emergency"
+                ],
+                [
+                  "Absolute Majority",
+                  ">50% of total membership (272/543 LS)",
+                  "Government formation; base component inside Art 368 special majority"
+                ],
+                [
+                  "Effective Majority",
+                  ">50% of effective strength (total − vacancies)",
+                  "Removal of VP (in RS), LS Speaker/Dy Speaker, RS Dy Chairman"
+                ],
+                [
+                  "Special Majority (Art 249 / 312)",
+                  "≥⅔ present & voting (RS only)",
+                  "Art 249 (State List law in national interest) · Art 312 (new All India Service)"
+                ]
+              ]
+            }
           ]
         },
         {
@@ -3338,37 +3561,46 @@
         {
           "p": 84,
           "lines": [
-            "PART V - UNION EXECUTIVE",
-            "Part V of the constitution is divided into 5 chapters",
-            "PRESIDENT OF INDIA (Article 52–62)",
-            "Chapter 1:",
-            "Union Executive (President + Vice",
-            "President + Prime Minister + Council of Ministers + Attorney General) (Art 52-78)",
-            "Article 52:",
-            "• There shall be a President of India, who shall be the Head of the Union Executive.",
-            "• Head of the Country",
-            "• First Citizen of India",
-            "• Nominal Head / Titular Head / De jure head of the Country",
-            "Article 53: Executive Powers",
-            "• Executive Power of Union shall vest in President.",
-            "• He is the Supreme Commander of all the Defence forces (Army, Navy, Airforce).",
-            "Article 54: Election of President",
-            "• President is elected by an electoral college",
-            "(i) Elected members of both Houses of Parliament (Lok Sabha + Rajya Sabha)",
-            "(ii) Elected MLAs of (States + Union Territories of Delhi, Puducherry, and Jammu & Kashmir — J&K added by the 107th Constitutional Amendment Act, 2026, effective 12 Dec 2026).",
-            "(iii) Nominated MPs and MLAs do not participate in the election of the President.",
-            "Chapter 4:",
-            "Union Judiciary",
-            "(Art 124-147)",
-            "Chapter 2:",
-            "Parliament",
-            "(Art 79-122)",
-            "Chapter 3:",
-            "Legislative Powers of the",
-            "President (Art 123)",
-            "Chapter 5:",
-            "Comptroller and Auditor General of India (Art 148-151)",
-            "Note: MPs are members of the Parliament at the national level and make laws for the entire country, whereas MLAs are members of the Legislative Assembly at the state level and make laws only for their respective state."
+            "• Article 52: President of India — Head of Union Executive, Head of State, First Citizen, Nominal / Titular / De jure head.",
+            "• Article 53: Executive power of Union vests in President; Supreme Commander of Defence Forces (Army, Navy, Air Force).",
+            "• Article 54 (Electoral College): Elected MPs of LS & RS + Elected MLAs of all States and UTs of Delhi, Puducherry & J&K (added by 107th Amend, 12 Dec 2026). Nominated MPs/MLAs do NOT vote."
+          ],
+          "tables": [
+            {
+              "caption": "Part V of the Constitution — All 5 Chapters (Art 52–151)",
+              "headers": [
+                "Chapter",
+                "Subject",
+                "Articles"
+              ],
+              "rows": [
+                [
+                  "Chapter 1",
+                  "Union Executive (Pres., VP, PM, CoM, AG)",
+                  "Art 52–78"
+                ],
+                [
+                  "Chapter 2",
+                  "Parliament (LS, RS, Bills, Budget)",
+                  "Art 79–122"
+                ],
+                [
+                  "Chapter 3",
+                  "Legislative Powers of President (Ordinances)",
+                  "Art 123"
+                ],
+                [
+                  "Chapter 4",
+                  "Union Judiciary (Supreme Court)",
+                  "Art 124–147"
+                ],
+                [
+                  "Chapter 5",
+                  "Comptroller & Auditor General (CAG)",
+                  "Art 148–151"
+                ]
+              ]
+            }
           ]
         },
         {
@@ -3462,26 +3694,75 @@
         {
           "p": 88,
           "lines": [
-            "Trick to Remember Articles: (PrEEM TReQing pe chalna hai, so Come In Time)",
-            "52— Pr - President (Art 52)",
-            "53— E - Executive (Art 53)",
-            "54— E - Election (Art 54)",
-            "55— M - Manner of Election (Art 55)",
-            "56 T - Term (Art 56)",
-            "57 Re - Re-election (Art 57)",
-            "58 Q - Qualifications (Art 58)",
-            "59 C - Conditions of office (Art 59)",
-            "60 O - Oath (Art 60)",
-            "61 In - Impeachment (Art 61)",
-            "62 Time - Time to fill Vacancy (Art 62)",
-            "VICE PRESIDENT OF INDIA (Article (63-71)",
-            "Article 63:",
-            "• There shall be a Vice-President of India.",
-            "• post of vice president is borrowed from U.S. Constitution",
-            "Article 64:",
-            "• Vice President shall be the ex-officio Chairman of the Council of States (Rajya Sabha).",
-            "• VP holds the second highest constitutional post.",
-            "• VP can act as President only for a maximum period of 6 months."
+            "• Mnemonic for President Articles 52–62: “PrEEM TReQing pe chalna hai, so Come In Time”.",
+            "• Vice-President (Part V, Art 63–71): Post borrowed from USA (Art 63); ex-officio Chairman of Rajya Sabha (Art 64); 2nd highest constitutional office; acts as President for max 6 months."
+          ],
+          "tables": [
+            {
+              "caption": "President Articles 52–62 Memory Table (PDF p.88)",
+              "headers": [
+                "Article",
+                "Cue",
+                "Subject"
+              ],
+              "rows": [
+                [
+                  "Art 52",
+                  "Pr",
+                  "President of India"
+                ],
+                [
+                  "Art 53",
+                  "E",
+                  "Executive Power of Union"
+                ],
+                [
+                  "Art 54",
+                  "E",
+                  "Election (Electoral College)"
+                ],
+                [
+                  "Art 55",
+                  "M",
+                  "Manner of Election (STV / PR)"
+                ],
+                [
+                  "Art 56",
+                  "T",
+                  "Term of Office (5 years)"
+                ],
+                [
+                  "Art 57",
+                  "Re",
+                  "Eligibility for Re-election"
+                ],
+                [
+                  "Art 58",
+                  "Q",
+                  "Qualifications (35 yrs, LS eligible)"
+                ],
+                [
+                  "Art 59",
+                  "C",
+                  "Conditions of Office"
+                ],
+                [
+                  "Art 60",
+                  "O",
+                  "Oath or Affirmation (by CJI)"
+                ],
+                [
+                  "Art 61",
+                  "In",
+                  "Impeachment Procedure"
+                ],
+                [
+                  "Art 62",
+                  "Time",
+                  "Time to fill Vacancy (6 months)"
+                ]
+              ]
+            }
           ]
         },
         {
@@ -3988,7 +4269,7 @@
         }
       ],
       "diagrams": [
-        "polity_pres_vp"
+        "polity_pm_com_ag"
       ]
     },
     {
@@ -4083,40 +4364,71 @@
         {
           "p": 102,
           "lines": [
-            "PART V - PARLIAMENT [Article 79–122]",
-            "Article 79: Constitution of Parliament",
-            "There shall be a Parliament of India that consists of:",
-            "• The President + Two Houses (Lok Sabha + Rajya Sabha).",
-            "Lok Sabha:",
-            "It is a Non-Permanent House also known as the 1st Chamber, Lower House, or House of the People (Hindi name adopted in 1954).",
-            "• Constituted on: April 17, 1952",
-            "• First sitting: May 13, 1952",
-            "• Members are elected directly by the people.",
-            "Rajya Sabha:",
-            "It is a Permanent House also known as the 2nd",
-            "Chamber, House of Elders, Upper House, or Council of States (Hindi name adopted in 1954).",
-            "• Constituted on: April 3, 1952",
-            "• First sitting: May 13, 1952",
-            "• Represents States.",
-            "• The Parliamentary System is borrowed from the UK (Westminster Model).",
-            "President:",
-            "President is an integral part of Parliament.",
-            "No Bill becomes law without his assent.",
-            "Parliament House, New Delhi (new building)",
-            "A triangular, four-story complex in the Central Vista",
-            "• Inaugurated on May 28, 2023.",
-            "• Designed by architect Bimal Patel three main gates (out of the total six entrances)",
-            "• Gaja Dwar (Elephant): Located on the north",
-            "• Ashva Dwar (Horse): Located on the south",
-            "• Garuda Dwar (Eagle): Located on the east",
-            "Parliament",
-            "Themes of new Parliament building",
-            "Lok Sabha: peacock",
-            "Rajya Sabha: Lotus",
-            "Article 80: Composition of Council of States (Rajya Sabha)",
-            "Total Members: 250",
-            "238 Elected Members",
-            "12 nominated by the President from the fields of Literature, Science, Arts, and Social Service (LISAS)."
+            "• Article 79: Parliament consists of President + Lok Sabha + Rajya Sabha (Westminster model borrowed from UK). President is an integral part — no Bill becomes law without assent.",
+            "• Article 80 (Rajya Sabha max): 250 = 238 elected + 12 nominated (Literature, Science, Arts, Social Service — LISAS).",
+            "• New Parliament Building (Central Vista): triangular 4-storey complex inaugurated 28 May 2023; architect Bimal Patel."
+          ],
+          "tables": [
+            {
+              "caption": "Lok Sabha vs Rajya Sabha — Foundation Facts (PDF p.102)",
+              "headers": [
+                "Feature",
+                "Lok Sabha (Lower)",
+                "Rajya Sabha (Upper)"
+              ],
+              "rows": [
+                [
+                  "Nature / Names",
+                  "Non-permanent · 1st Chamber · House of People (1954)",
+                  "Permanent · 2nd Chamber · House of Elders · Council of States"
+                ],
+                [
+                  "Constituted On",
+                  "17 April 1952",
+                  "3 April 1952"
+                ],
+                [
+                  "First Sitting",
+                  "13 May 1952",
+                  "13 May 1952"
+                ],
+                [
+                  "Represents / Election",
+                  "Directly elected by people",
+                  "Represents States & 3 UTs (indirect)"
+                ],
+                [
+                  "New Bldg Theme",
+                  "Peacock (National Bird)",
+                  "Lotus (National Flower)"
+                ]
+              ]
+            },
+            {
+              "caption": "New Parliament Building — 3 Main Gates",
+              "headers": [
+                "Gate Name",
+                "Symbol",
+                "Direction"
+              ],
+              "rows": [
+                [
+                  "Gaja Dwar",
+                  "Elephant",
+                  "North"
+                ],
+                [
+                  "Ashva Dwar",
+                  "Horse",
+                  "South"
+                ],
+                [
+                  "Garuda Dwar",
+                  "Eagle",
+                  "East"
+                ]
+              ]
+            }
           ]
         },
         {
@@ -4848,80 +5160,176 @@
         {
           "p": 122,
           "lines": [
-            "Consolidated Fund of India (Article 266(1)):",
-            "1. All revenues received by government of India.",
-            "2. All loan raised.",
-            "3. All money received in repayment of loans.",
-            "4. Largest and most important fund.",
-            "5. No money can be withdraw from the Consolidated Fund without an appropriation",
-            "Act passed by Parliament.",
-            "Public Account of India (Article 266(2)):",
-            "1. Money held by government as the banker/ trustee.",
-            "2. Includes: provident fund, small savings, deposits, etc.",
-            "3. No parliamentary approval required for withdraw.",
-            "Types of Funds in the Constitution",
-            "Contingency Fund of India (Article 267):",
-            "1. Fund for emergency/unforeseen expenditure",
-            "2. Controlled by President of India.",
-            "3. Operated by finance secretary on behalf of President.",
-            "4. Requires post-facto approval of parliament.",
-            "Cut Motions",
-            "Policy Cut: Reduce the",
-            "amount to Rs. 1 to criticize government policy.",
-            "Economy Cut: Reduce",
-            "by a specified amount",
-            "to suggest savings.",
-            "Token Cut: Reduce by Rs.",
-            "100 to raise a specific",
-            "grievance.",
-            "Article 115: Supplementary, Additional, and Excess Grants",
-            "1. Supplementary grant: Granted when the amount authorized by Parliament is found insufficient.",
-            "2. Additional grant: Granted for additional expenditure upon some new service.",
-            "3. Excess grant: Granted when money has been spent on any service in excess of the amount granted to that service in the budget.",
-            "Article 116: Vote on Account, Votes of Credit, and Exceptional Grants",
-            "Vote on Account: Authorizes the government to withdraw funds from the Consolidated fund of India for essential, short-term expenditures. It deals solely with the expenditure side of the budget",
-            "Votes on Credit: Financial grants given to the Executive from India's resources to meet urgent financial needs where details cannot be shared ordinarily in a budget. It acts like a blank cheque given to the Executive by the Lok Sabha.",
-            "Exceptional Grants:",
-            "Special provisions made by Parliament used to meet specific expenses not covered under regular budgetary allocations.",
-            "Cut motions are moved during the voting on Demands for Grants to Show disapproval towards the government"
+            "• Cut motions are moved during voting on Demands for Grants to express disapproval of government policy, spending, or specific issues."
+          ],
+          "tables": [
+            {
+              "caption": "Three Constitutional Funds of India (PDF p.122)",
+              "headers": [
+                "Fund",
+                "Article",
+                "Purpose & Withdrawal Approval"
+              ],
+              "rows": [
+                [
+                  "Consolidated Fund of India",
+                  "Art 266(1)",
+                  "All revenues, loans raised & repayments · Largest fund · Needs Appropriation Act"
+                ],
+                [
+                  "Public Account of India",
+                  "Art 266(2)",
+                  "Govt acts as banker/trustee (PF, small savings, deposits) · NO Parliament approval"
+                ],
+                [
+                  "Contingency Fund of India",
+                  "Art 267",
+                  "Unforeseen/emergency expenses · Controlled by President (via Finance Sec.) · Post-facto approval"
+                ]
+              ]
+            },
+            {
+              "caption": "Three Types of Cut Motions",
+              "headers": [
+                "Motion",
+                "Reduction Proposed",
+                "Purpose"
+              ],
+              "rows": [
+                [
+                  "Policy Cut",
+                  "Reduce demand to ₹1",
+                  "Disapprove underlying government policy"
+                ],
+                [
+                  "Economy Cut",
+                  "Reduce by a specified amount",
+                  "Suggest economy / savings in expenditure"
+                ],
+                [
+                  "Token Cut",
+                  "Reduce by ₹100",
+                  "Ventilate a specific grievance"
+                ]
+              ]
+            },
+            {
+              "caption": "Additional Grants (Art 115 & Art 116)",
+              "headers": [
+                "Grant Type",
+                "Article",
+                "When Used"
+              ],
+              "rows": [
+                [
+                  "Supplementary Grant",
+                  "Art 115",
+                  "Authorised amount proves insufficient"
+                ],
+                [
+                  "Additional Grant",
+                  "Art 115",
+                  "Need arises for a new service not in Budget"
+                ],
+                [
+                  "Excess Grant",
+                  "Art 115",
+                  "Money already spent exceeds voted grant"
+                ],
+                [
+                  "Vote on Account",
+                  "Art 116",
+                  "Advance withdrawal for routine govt expenses before full Budget passes"
+                ],
+                [
+                  "Vote of Credit",
+                  "Art 116",
+                  "Blank cheque for urgent unforeseen needs (e.g., war)"
+                ],
+                [
+                  "Exceptional Grant",
+                  "Art 116",
+                  "Special purpose outside regular financial year service"
+                ]
+              ]
+            }
           ]
         },
         {
           "p": 123,
           "lines": [
-            "Stages in Enactment of Budget",
-            "1. Presentation",
-            "2. Discussion",
-            "3. Scrutiny by departmental committees",
-            "4. Voting on demands for grants",
-            "5. Passing of Appropriation bill",
-            "6. Passing of Finance bill",
-            "Article 117: Special Provisions for Financial Bills",
-            "• Financial bills deals with money matters + some other matters of general legislation",
-            "• All Money Bills are Financial Bills, but vice versa is not true.",
-            "• The procedure of a financial bill is the same as an ordinary bill, except that a financial bill (Category 1) can be introduced only in the Lok Sabha and with the prior recommendation of the President.",
-            "Financial Bills are divided into three categories:",
-            "• Money Bills (Article 110): Deal exclusively with financial matters",
-            "• Financial Bills (Category I) (Article 117(1)): Contain matters listed under Article 110 along with other general legislative provisions.",
-            "• Financial Bills (Category II) (Article 117(3)): Involve expenditure from the Consolidated Fund of India but do not include any of the exclusive matters listed under Article 110.",
-            "Article 118 (Rules of Procedure):",
-            "• Each House of Parliament may make rules for regulating its procedure and conduct of business.",
-            "Article 119 (Regulation of Procedure for Financial Business):",
-            "• Parliament can regulate laws related to financial procedures.",
-            "Article 120 (Language to be Used in Parliament):",
-            "• Business of Parliament shall be transacted in Hindi or in English.",
-            "• Unless Parliament provides by law, the use of English was set to be removed after 15 years.",
-            "• The presiding officer may allow any member to express themselves in their mother tongue.",
-            "Article 121 (Restriction on Discussion in Parliament):",
-            "• No discussions shall take place in Parliament with respect to the conduct of any judge of the Supreme",
-            "Court or of a High Court.",
-            "Trick- PDS DAF",
-            "P- Presentation",
-            "D- Discussion",
-            "S- Scrutiny",
-            "D- demands for grants",
-            "A- Appropriation bill",
-            "F- Finance bill"
+            "• All Money Bills are Financial Bills, but NOT all Financial Bills are Money Bills.",
+            "• Art 118: Rules of Procedure of each House · Art 119: Financial business procedure by law.",
+            "• Art 120: Language of Parliament — Hindi or English (Presiding officer may permit mother tongue).",
+            "• Art 121: No discussion in Parliament on the conduct of any SC or HC judge (except during removal motion).",
+            "• Mnemonic for 6 Budget Stages: PDS DAF."
+          ],
+          "tables": [
+            {
+              "caption": "6 Stages of Budget Enactment (Trick: PDS DAF)",
+              "headers": [
+                "Stage",
+                "Cue",
+                "Step"
+              ],
+              "rows": [
+                [
+                  "1",
+                  "P",
+                  "Presentation of the Budget"
+                ],
+                [
+                  "2",
+                  "D",
+                  "General Discussion"
+                ],
+                [
+                  "3",
+                  "S",
+                  "Scrutiny by Departmental Standing Committees"
+                ],
+                [
+                  "4",
+                  "D",
+                  "Voting on Demands for Grants (LS only)"
+                ],
+                [
+                  "5",
+                  "A",
+                  "Passing of Appropriation Bill"
+                ],
+                [
+                  "6",
+                  "F",
+                  "Passing of Finance Bill"
+                ]
+              ]
+            },
+            {
+              "caption": "Three Categories of Financial Bills (PDF p.123)",
+              "headers": [
+                "Category",
+                "Article",
+                "Scope"
+              ],
+              "rows": [
+                [
+                  "Money Bill",
+                  "Art 110",
+                  "Exclusively money matters; LS only; RS 14 days"
+                ],
+                [
+                  "Financial Bill (Cat. I)",
+                  "Art 117(1)",
+                  "Art 110 matters + general legislation; LS only + Pres. rec., else ordinary bill procedure"
+                ],
+                [
+                  "Financial Bill (Cat. II)",
+                  "Art 117(3)",
+                  "Involves Consolidated Fund expenditure (no Art 110 items); either House"
+                ]
+              ]
+            }
           ]
         },
         {
@@ -4995,7 +5403,7 @@
         }
       ],
       "diagrams": [
-        "polity_parliament"
+        "polity_budget_stages"
       ]
     },
     {
@@ -5165,40 +5573,69 @@
         {
           "p": 133,
           "lines": [
-            "Chapter III: State Legislature (Articles 168–212)",
-            "Article 168 Constitution of Legislatures in States",
-            "Every State shall have a Legislature, consisting of the Governor.",
-            "• All states have a Legislative Assembly (Unicameral legislature).",
-            "• 6 States have a Legislative Council as well (Bicameral legislature); they are:",
-            "1. Andhra Pradesh",
-            "2. Bihar",
-            "3. Telangana",
-            "4. Maharashtra",
-            "5. Karnataka",
-            "6. Uttar Pradesh.",
-            "3 UTs out of 8 have a Legislative Assembly:",
-            "Delhi, Puducherry, and J&K.",
-            "Article 169 Abolition or Creation of Legislative Councils",
-            "• Parliament can create or abolish Legislative Councils just by a Simple Majority, based on a resolution passed by the State Legislative Assembly by a Special Majority.",
-            "• Such a law is not considered an amendment under Article 368.",
-            "Article 170 Composition of Legislative Assemblies",
-            "• 170(1) Legislative Assembly: not less than 60 and not more than 650 members (raised from 500 by the 107th Amendment Act, 2026, effective 12 Dec 2026) should be elected by direct election.",
-            "• 170(2) Constituencies should have roughly equal population-seat ratio.",
-            "Special Cases:",
-            "• Goa, Arunachal Pradesh, Sikkim:",
-            "Minimum 30 members.",
-            "• Mizoram: 40 members.",
-            "Nagaland: 46 members.",
-            "According to 2001 census - 87th CA",
-            "Top 5 States by Legislative Assembly Seats",
-            "• Uttar Pradesh: 403 seats",
-            "• West Bengal: 294 seats",
-            "• Maharashtra: 288 seats",
-            "• Bihar: 243 seats",
-            "• Tamil Nadu: 234 seats",
-            "The Delimitation Commission",
-            "• The Delimitation Commission of India is an independent, statutory body set up by the Government of India to redraw the boundaries of Lok Sabha and State Legislative Assembly constituencies after a decadal census.",
-            "• form by president"
+            "• Art 168: State Legislature = Governor + Assembly (all 28 states + 3 UTs: Delhi, Puducherry, J&K).",
+            "• 6 Bicameral States (have Legislative Council): Andhra Pradesh, Bihar, Telangana, Maharashtra, Karnataka, Uttar Pradesh.",
+            "• Art 169: Parliament creates/abolishes Legislative Council by Simple Majority (NOT Art 368) after State Assembly special resolution.",
+            "• Art 170(1): Assembly size 60 to 650 (cap raised from 500 by 107th Amend, Dec 2026); 2001 census basis via 87th CA.",
+            "• Delimitation Commission: independent statutory body appointed by President to redraw LS/VS boundaries post-census."
+          ],
+          "tables": [
+            {
+              "caption": "State Assembly Special Minimum Sizes (PDF p.133)",
+              "headers": [
+                "State(s)",
+                "Minimum Assembly Seats"
+              ],
+              "rows": [
+                [
+                  "Goa, Arunachal Pradesh, Sikkim",
+                  "30 seats (exception to 60 min.)"
+                ],
+                [
+                  "Mizoram",
+                  "40 seats"
+                ],
+                [
+                  "Nagaland",
+                  "46 seats"
+                ]
+              ]
+            },
+            {
+              "caption": "Top 5 States by Legislative Assembly (Vidhan Sabha) Seats",
+              "headers": [
+                "Rank",
+                "State",
+                "Seats"
+              ],
+              "rows": [
+                [
+                  "1",
+                  "Uttar Pradesh",
+                  "403"
+                ],
+                [
+                  "2",
+                  "West Bengal",
+                  "294"
+                ],
+                [
+                  "3",
+                  "Maharashtra",
+                  "288"
+                ],
+                [
+                  "4",
+                  "Bihar",
+                  "243"
+                ],
+                [
+                  "5",
+                  "Tamil Nadu",
+                  "234"
+                ]
+              ]
+            }
           ]
         },
         {
@@ -5349,7 +5786,7 @@
         }
       ],
       "diagrams": [
-        "polity_motions_state"
+        "polity_state_gov"
       ]
     },
     {
@@ -5828,25 +6265,69 @@
         {
           "p": 155,
           "lines": [
-            "Trick for Articles 214–222 (\"NHRC AAO REST karo\"):",
-            "N No Article",
-            "H High Court (Art. 214)",
-            "R Court of Records (Art. 215)",
-            "C Constitution (Art. 216)",
-            "A Appointment (Art. 217)",
-            "A Application of certain provisions (Art. 218)",
-            "O Oath (Art. 219)",
-            "R Restrictions (Art. 220)",
-            "S Salary (Art. 221)",
-            "T Transfer (Art. 222)",
-            "Article 232 : Transfer of Cases to Federal Court (Repealed)",
-            "• By the 7th Constitutional Amendment Act, 1956.",
-            "Article 233(1) : District Judge to be appointed by the Governor in consultation with the High Court.",
-            "Article 233(2) : A person not already in the service of the Union or of the State shall only be eligible to be appointed a district judge if he has been for not less than seven years an advocate or a pleader and is recommended by the High Court for appointment → Judicial Review is done by High Court.",
-            "Article 233(3) : A District Judge in India holds the highest judicial authority in a district, exercising both original and appellate civil jurisdiction.",
-            "SUBORDINATE COURTS",
-            "Article 233(A) : The 20th Constitutional Amendment Act, 1966 inserted Article 233A in the Constitution of India to validate irregular appointments, postings, and promotions of district judges, ensuring the legality of their judgments.",
-            "Article 234 : Recruitment of Persons Other than District Judges to the Judicial Services shall be made by the Governor of the state."
+            "• Art 232: Transfer of cases to Federal Court (repealed by 7th CA, 1956).",
+            "• Art 233(1): District Judges appointed by Governor in consultation with High Court.",
+            "• Art 233(2): Direct recruit needs 7+ years as advocate/pleader + HC recommendation.",
+            "• Art 233(3): Highest judicial authority in a district (original + appellate civil jurisdiction).",
+            "• Art 233A (20th CA, 1966): validates irregular District Judge appointments/judgments.",
+            "• Art 234: Recruitment below District Judge by Governor (with SPSC + HC)."
+          ],
+          "tables": [
+            {
+              "caption": "High Court Articles 214–222 Trick (“NHRC AAO REST karo”)",
+              "headers": [
+                "Article",
+                "Cue",
+                "Provision"
+              ],
+              "rows": [
+                [
+                  "Art 214",
+                  "H",
+                  "High Court for each State"
+                ],
+                [
+                  "Art 215",
+                  "R",
+                  "High Court as Court of Record"
+                ],
+                [
+                  "Art 216",
+                  "C",
+                  "Constitution of High Courts"
+                ],
+                [
+                  "Art 217",
+                  "A",
+                  "Appointment & conditions of HC Judges"
+                ],
+                [
+                  "Art 218",
+                  "A",
+                  "Application of certain SC provisions to HCs"
+                ],
+                [
+                  "Art 219",
+                  "O",
+                  "Oath or Affirmation by HC Judges"
+                ],
+                [
+                  "Art 220",
+                  "R",
+                  "Restrictions on practice after retirement"
+                ],
+                [
+                  "Art 221",
+                  "S",
+                  "Salaries of Judges"
+                ],
+                [
+                  "Art 222",
+                  "T",
+                  "Transfer of a Judge from one HC to another"
+                ]
+              ]
+            }
           ]
         },
         {
@@ -5926,7 +6407,7 @@
         }
       ],
       "diagrams": [
-        "polity_judiciary"
+        "polity_high_sub_courts"
       ]
     },
     {
@@ -6081,35 +6562,65 @@
         {
           "p": 163,
           "lines": [
-            "Gram Nyayalayas:",
-            "• Established under Gram Nyayalayas Act 2008 (effective 2nd Oct 2009).",
-            "• It is a formal court (part of judicial system).",
-            "• Presided over by a Nyayadhikari (judicial officer).",
-            "• Has legal powers to try cases (civil + criminal).",
-            "• Aim: affordable and speedy justice in rural areas.",
-            "• Criminal appeals are heard by the Court of Session and civil appeals by the District Court.",
-            "Nyaya Panchayat:",
-            "• A traditional / local village-level body.",
-            "• Established by state laws (varies from state to state).",
-            "• Members are usually local people, not necessarily legally trained.",
-            "• Deals with minor civil and petty criminal disputes.",
-            "• Focus: informal justice, quick settlement.",
-            "3 Tier System",
-            "Village level Block level District level",
-            "(Intermediate)",
-            "Gram Panchayat Panchayat Samiti Zila Parishad",
-            "Gram",
-            "sabha",
-            "Gram",
-            "panchayat",
-            "Nyaya",
-            "panchayat",
-            "• Article 243C (Composition of Panchayats):",
-            "1. All seats shall be filled by persons chosen by direct election.",
-            "2. Chairpersons at the village level are elected as state laws provide, while those at intermediate and district levels are elected indirectly.",
-            "• Article 243D (Reservation of Seats):",
-            "1. Seats are reserved for SC/ST in proportion to their population",
-            "2. 1/3rd of seats are reserved for women."
+            "• Art 243C: All Panchayat seats filled by direct election; intermediate/district chairs elected indirectly.",
+            "• Art 243D: SC/ST reservation proportional to population; at least ⅓rd seats reserved for women."
+          ],
+          "tables": [
+            {
+              "caption": "Gram Nyayalayas vs Nyaya Panchayat (PDF p.163)",
+              "headers": [
+                "Feature",
+                "Gram Nyayalayas",
+                "Nyaya Panchayat"
+              ],
+              "rows": [
+                [
+                  "Legal Basis",
+                  "Gram Nyayalayas Act, 2008 (eff. 2 Oct 2009)",
+                  "State laws (varies by state)"
+                ],
+                [
+                  "Nature",
+                  "Formal court in judicial system",
+                  "Traditional / local village-level body"
+                ],
+                [
+                  "Presiding Head",
+                  "Nyayadhikari (judicial officer)",
+                  "Local villagers (not necessarily lawyers)"
+                ],
+                [
+                  "Jurisdiction & Appeals",
+                  "Civil + Criminal · Appeals to Session / District Court",
+                  "Minor civil & petty criminal · Informal quick settlement"
+                ]
+              ]
+            },
+            {
+              "caption": "Three-Tier Panchayati Raj Hierarchy (73rd Amend)",
+              "headers": [
+                "Level",
+                "Tier Name",
+                "Grassroots / Bodies"
+              ],
+              "rows": [
+                [
+                  "Village Level",
+                  "Gram Panchayat",
+                  "Gram Sabha · Gram Panchayat · Nyaya Panchayat"
+                ],
+                [
+                  "Block (Intermediate)",
+                  "Panchayat Samiti",
+                  "Indirectly elected chairperson"
+                ],
+                [
+                  "District Level",
+                  "Zila Parishad",
+                  "Indirectly elected chairperson"
+                ]
+              ]
+            }
           ]
         },
         {
@@ -6870,40 +7381,42 @@
         {
           "p": 186,
           "lines": [
-            "1. Chairman: Should be experienced in public affairs.",
-            "2. Members:",
-            "• A judge of a High Court or qualified to be appointed as one.",
-            "• Special knowledge of finances and accounts of the government.",
-            "• Wide experience in financial matters and administration.",
-            "• Or special knowledge of economics.",
-            "3. Re-appointment: Members are eligible for re-appointment.",
-            "Qualifications",
-            "Header: Commissions and Chairpersons",
-            "Finance Commission",
-            "First Finance Commission (1951)",
-            "14th Finance Commission",
-            "15th Finance Commission",
-            "16th Finance Commission (2026-31)",
-            "Chairpersons",
-            "K. C. Neogy",
-            "Y. V. Reddy",
-            "N. K. Singh",
-            "Arvind Panagariya",
-            "Members of the 16th Finance",
-            "Commission (Top-Left Box)",
-            "• Ajay Narayan Jha",
-            "• Annie George Mathew",
-            "• Manoj Panda",
-            "• Soumya Kanti Ghosh (Part-time)",
-            "• Article-281: Presentation of the recommendations of the Finance Commission.",
-            "• The Central Finance Commission submits its report directly to the President of India. The President causes these recommendations (along with an explanatory memorandum regarding the action taken on them) to be laid before both Houses of Parliament.",
-            "Note: State Finance Commission (Article 243-I and 243-Y): Established by the 73rd and 74th",
-            "Constitutional Amendment Acts, the State Finance Commission submits its recommendations to the Governor of the respective state, who then causes them to be presented before the State Legislature.",
-            "• makes recommendations to the President on the distribution of the net proceeds of taxes shared between the Center and the States (these recommendations are not binding).",
-            "• Vertical Devolution: This is the statutory process of dividing the total share of the \"Divisible Pool of Taxes\" between the Center and all the States. (In contrast, the distribution of funds among the states themselves is called \"Horizontal Devolution\").",
-            "• Example: The 15th Finance Commission fixed the states' share for vertical devolution at 41%.",
-            "Previously (in the 14th Commission), it was 42%, but it was reduced by 1% because Jammu &",
-            "Kashmir and Ladakh became new Union Territories."
+            "• Finance Commission Qualifications: Chairman experienced in public affairs; 4 Members (HC judge/qualified · govt finance & accounts · financial admin · economics). Eligible for re-appointment.",
+            "• 16th FC Members: Ajay Narayan Jha, Annie George Mathew, Manoj Panda, Soumya Kanti Ghosh (part-time).",
+            "• Art 281: Central FC submits report to President (laid before Parliament); State FC (Art 243-I & 243-Y) submits to Governor (laid before State Legislature).",
+            "• Recommendations are advisory (non-binding). Vertical Devolution = Centre ↔ States (41% in 15th & 16th FC, down from 42% in 14th due to J&K/Ladakh UTs). Horizontal Devolution = among States."
+          ],
+          "tables": [
+            {
+              "caption": "Key Finance Commissions & Chairpersons (PDF p.186)",
+              "headers": [
+                "Finance Commission",
+                "Period / Year",
+                "Chairperson"
+              ],
+              "rows": [
+                [
+                  "1st Finance Commission",
+                  "1951 (1952–57)",
+                  "K. C. Neogy"
+                ],
+                [
+                  "14th Finance Commission",
+                  "2015–20 (42% share)",
+                  "Y. V. Reddy"
+                ],
+                [
+                  "15th Finance Commission",
+                  "2021–26 (41% share)",
+                  "N. K. Singh"
+                ],
+                [
+                  "16th Finance Commission",
+                  "2026–31 (41% share)",
+                  "Arvind Panagariya"
+                ]
+              ]
+            }
           ]
         },
         {
@@ -7673,32 +8186,35 @@
         {
           "p": 213,
           "lines": [
-            "Government of India Act, 1919",
-            "• Also known as Montagu-Chelmsford Reforms",
-            "• Montagu - Secretary of State for India and Lord Chelmsford - Viceroy of India.",
-            "• Dyarchy introduced in provinces.",
-            "• Classified all the subjects of administration into the central subjects and the provincial subjects.",
-            "Provincial subjects were further divided into two parts: Transferred and Reserved Subjects:",
-            "• Members: Official majority in central legislative council and non-official majority in Provincial legislative council.",
-            "• It provided for the association of Indians with Executive Councils of the Viceroys and Governor (Satyendra Prasad Sinha was the 1st Indian to join, later appointed as the Law member).",
-            "• It introduced Separate Electorate for Muslims (System of Communal Representation) i.e. Muslim members were elected by muslim voters (Lord Minto: Father of Communal Electorate).",
-            "• Members were allowed to ask supplementary questions, move resolutions on the budget and so on.",
-            "• It also provided for the separate representation of presidency corporations, chambers of commerce, universities and zamindars.",
-            "• It introduced Bicameralism and direct elections in the country for the 1st time consisting of an Upper",
-            "House (Council of State) and a Lower House (Legislative Assembly).",
-            "• It required that 3 of the 6 members of the Viceroy's executive council (other than the Commander-in-",
-            "Chief) were to be Indian. (Secretary of state’s salary be paid out of the British Exchequer)",
-            "• It created a new office of the High Commissioner for India in London and transferred to him some of the functions.",
-            "• Public Service Commission was established and a Central Public Service Commission was set up in 1926 for recruiting civil servants.",
-            "• It separated Provincial budget from central budget.",
-            "• It extended the system of Separate Electorate for: Sikhs, Indian Christians, Anglo-Indians and Europeans.",
-            "Not Answerable",
-            "to the provincial",
-            "legislative council",
-            "Answerable to",
-            "the provincial",
-            "legislative council",
-            "1st Chairman- Ross Barker"
+            "Government of India Act, 1919 (Montagu–Chelmsford Reforms — Montagu: Secretary of State; Chelmsford: Viceroy):",
+            "• Introduced Bicameralism & direct elections for the first time (Council of State + Legislative Assembly).",
+            "• Required 3 of 6 members of Viceroy’s Executive Council (excl. C-in-C) to be Indians.",
+            "• Created High Commissioner for India in London; Secretary of State’s salary paid by British Exchequer.",
+            "• Central Public Service Commission set up in 1926 (1st Chairman: Sir Ross Barker).",
+            "• Separated Provincial budget from Central budget; extended Separate Electorate to Sikhs, Indian Christians, Anglo-Indians & Europeans.",
+            "• [CORRECTED PDF MISPRINT]: Original p.213 mixed two 1909 Morley–Minto Act bullets here — Separate Electorate for Muslims (Lord Minto: Father of Communal Electorate) and Satyendra Prasad Sinha as 1st Indian in Viceroy’s Executive Council belong to the Indian Councils Act, 1909, NOT 1919."
+          ],
+          "tables": [
+            {
+              "caption": "GOI Act 1919 — Provincial Dyarchy (Transferred vs Reserved Subjects)",
+              "headers": [
+                "Subject Type",
+                "Administered By",
+                "Accountability"
+              ],
+              "rows": [
+                [
+                  "Reserved Subjects",
+                  "Governor + Executive Council",
+                  "NOT answerable to Provincial Legislative Council"
+                ],
+                [
+                  "Transferred Subjects",
+                  "Governor + Indian Ministers",
+                  "Answerable to Provincial Legislative Council"
+                ]
+              ]
+            }
           ]
         },
         {
@@ -7745,7 +8261,7 @@
         }
       ],
       "diagrams": [
-        "polity_bodies_acts"
+        "polity_historical_acts"
       ]
     }
   ]

@@ -985,12 +985,12 @@ dialog.dg-dialog{width:min(880px,96vw);max-height:92dvh;padding:18px 18px 20px}
 .note-table.cols-2 th,.note-table.cols-2 td{white-space:normal;overflow-wrap:anywhere;word-break:break-word;padding:8px 10px}
 .note-table.cols-2 th:first-child,.note-table.cols-2 td:first-child{position:static;width:38%;min-width:0;max-width:none}
 .note-table.cols-3{min-width:0;width:100%}
-.note-table.cols-3 th{white-space:normal;padding:8px 9px}
-.note-table.cols-3 td{padding:8px 9px;overflow-wrap:anywhere}
-.note-table.cols-3 th:first-child,.note-table.cols-3 td:first-child{min-width:60px;max-width:110px}
-.note-table.has-idx{min-width:420px}
+.note-table.cols-3 th{white-space:normal;padding:8px 8px}
+.note-table.cols-3 td{padding:8px 8px;overflow-wrap:break-word;word-break:normal}
+.note-table.cols-3 th:first-child,.note-table.cols-3 td:first-child{min-width:56px;max-width:none}
+.note-table.has-idx{min-width:0;width:100%}
 .note-table.has-idx th:first-child,.note-table.has-idx td:first-child{
-  width:32px;min-width:32px;max-width:36px;text-align:center;padding:8px 4px;
+  width:42px;min-width:42px;max-width:52px;text-align:center;padding:8px 6px;white-space:nowrap;
 }
 .note-table.has-idx th{white-space:normal;padding:8px 8px}
 .note-table.has-idx td{padding:8px 8px}

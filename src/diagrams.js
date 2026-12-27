@@ -1,7 +1,7 @@
-// Handcrafted, theme-aware SVG visual diagrams & schematic maps for Master Notes (v5.2.0 · 34 diagrams, 49/49 chapters).
+// Handcrafted, theme-aware SVG visual diagrams & schematic maps for Master Notes (v5.3.0 · 50 diagrams, 49/49 dedicated).
 // Adapts automatically to AMOLED Atlas Dark (#000000) and Warm Paper Atlas Light (#faf8f1).
 const STUDY_DIAGRAMS = {
-  // ===== POLITY (16 Diagrams) =====
+  // ===== POLITY (23 Diagrams) =====
   polity_timeline_organs: {
     title: 'Making of the Constitution & Three Organs of Government',
     caption: 'Constitutional timeline (1946–1950) above the separation of powers across Legislature, Executive, and Judiciary.',
@@ -1444,6 +1444,751 @@ const STUDY_DIAGRAMS = {
         <text x="${x + 73}" y="246" text-anchor="middle" class="dg-micro-dark">${sub}</text>
         ${body.split('\n').map((ln, k) => `<text x="${x + 73}" y="${264 + k * 13}" text-anchor="middle" class="dg-micro">${ln}</text>`).join('')}
       `).join('')}
+    </svg>`
+  },
+
+  // ===== v5.3.0 DEDICATED CHAPTER DIAGRAMS (+16 → 50 total, 49/49 unique!) =====
+
+  polity_schedules_sources: {
+    title: 'All 12 Schedules Grid & Top Borrowed Sources',
+    caption: 'Quick visual matrix of the 12 Schedules (originally 8) above the 8 primary constitutional sources — trick: TEARS OF OLD PM.',
+    svg: `<svg viewBox="0 0 680 340" class="dg-svg" role="img" aria-label="12 Schedules grid and top borrowed sources">
+      <rect width="680" height="340" rx="16" fill="var(--dg-bg)"/>
+      <text x="24" y="27" class="dg-kicker">ALL 12 SCHEDULES · MNEMONIC: T-E-A-R-S  O-F  O-L-D  P-M</text>
+      ${[
+        [24, 40, '1st · T', 'Territories', '28 S + 8 UT', 'var(--dg-soft)', 'var(--dg-green)'],
+        [185, 40, '2nd · E', 'Emoluments', 'Salaries', 'var(--dg-soft)', 'var(--dg-green)'],
+        [346, 40, '3rd · A', 'Affirmations', 'Oaths (not P/VP/G)', 'var(--dg-soft)', 'var(--dg-green)'],
+        [507, 40, '4th · R', 'Rajya Sabha', 'Seat allocation', 'var(--dg-soft)', 'var(--dg-green)'],
+        [24, 96, '5th · S', 'Scheduled Areas', '10 States', 'var(--dg-blue-soft)', 'var(--dg-blue)'],
+        [185, 96, '6th · O', 'Other Tribal', 'AMTM (4 NE)', 'var(--dg-blue-soft)', 'var(--dg-blue)'],
+        [346, 96, '7th · F', 'Federal Lists', '100 · 61 · 52', 'var(--dg-blue-soft)', 'var(--dg-blue)'],
+        [507, 96, '8th · O', 'Official Lang.', '22 (orig. 14)', 'var(--dg-blue-soft)', 'var(--dg-blue)'],
+        [24, 152, '9th · L', 'Land Reforms', '1st Am. (1951)', 'var(--dg-cream)', 'var(--dg-gold)'],
+        [185, 152, '10th · D', 'Defection', '52nd Am. (1985)', 'var(--dg-cream)', 'var(--dg-gold)'],
+        [346, 152, '11th · P', 'Panchayats', '73rd · 29 items', 'var(--dg-cream)', 'var(--dg-gold)'],
+        [507, 152, '12th · M', 'Municipalities', '74th · 18 items', 'var(--dg-cream)', 'var(--dg-gold)']
+      ].map(([x, y, s, t, d, bg, col]) => `
+        <rect x="${x}" y="${y}" width="149" height="46" rx="9" fill="${bg}" stroke="${col}" stroke-width="1.2"/>
+        <text x="${x + 10}" y="${y + 18}" class="dg-micro-dark">${s}</text>
+        <text x="${x + 139}" y="${y + 18}" text-anchor="end" class="dg-micro">${t}</text>
+        <text x="${x + 74}" y="${y + 36}" text-anchor="middle" class="dg-tiny-bold">${d}</text>
+      `).join('')}
+      <line x1="24" y1="214" x2="656" y2="214" stroke="var(--dg-line)" stroke-dasharray="4 4"/>
+      <text x="24" y="236" class="dg-kicker">TOP 8 BORROWED SOURCES</text>
+      ${[
+        [24, 248, 'GOI Act 1935', 'Fed. · Gov · PSC'],
+        [185, 248, 'UK', 'Parl. · Writs · CAG'],
+        [346, 248, 'USA', 'FR · JR · Pres. Imp.'],
+        [507, 248, 'Ireland', 'DPSP · RS nom.'],
+        [24, 290, 'Canada', 'Strong Centre'],
+        [185, 290, 'Australia', 'Concurrent · Art 108'],
+        [346, 290, 'USSR / Germany', 'FD (51A) / Emerg.'],
+        [507, 290, 'S. Africa / Japan', 'Art 368 / Art 21']
+      ].map(([x, y, c, d]) => `
+        <rect x="${x}" y="${y}" width="149" height="35" rx="8" fill="var(--dg-card)" stroke="var(--dg-line-strong)"/>
+        <text x="${x + 74}" y="${y + 15}" text-anchor="middle" class="dg-micro-dark">${c}</text>
+        <text x="${x + 74}" y="${y + 28}" text-anchor="middle" class="dg-micro">${d}</text>
+      `).join('')}
+    </svg>`
+  },
+
+  polity_fr_overview: {
+    title: 'Fundamental Rights Map (Part III · Art 12–35)',
+    caption: 'Six Fundamental Rights groups (originally seven before 44th Amend removed Art 31 Property), highlighting the 5 Articles exclusive to citizens.',
+    svg: `<svg viewBox="0 0 680 318" class="dg-svg" role="img" aria-label="Six Fundamental Rights overview Articles 12 to 35">
+      <rect width="680" height="318" rx="16" fill="var(--dg-bg)"/>
+      <text x="24" y="28" class="dg-kicker">MAGNA CARTA OF INDIA · PART III (USA MODEL · JUSTICIABLE)</text>
+      <rect x="24" y="42" width="306" height="38" rx="10" fill="var(--dg-card)" stroke="var(--dg-line-strong)"/>
+      <text x="177" y="65" text-anchor="middle" class="dg-tiny-bold">Art 12: Definition of “State”</text>
+      <rect x="350" y="42" width="306" height="38" rx="10" fill="var(--dg-card)" stroke="var(--dg-line-strong)"/>
+      <text x="503" y="65" text-anchor="middle" class="dg-tiny-bold">Art 13: Laws vs FR Void (Judicial Review)</text>
+
+      ${[
+        [24, 92, '1. Equality', 'Art 14–18', 'Law eq. · No disc. (15*)\nJobs (16*) · Untouch. (17)\nTitles abolished (18)', 'var(--dg-soft)', 'var(--dg-green)'],
+        [239, 92, '2. Freedom', 'Art 19–22', '6 Freedoms (19*)\nConviction (20) · Life (21)\nEdu. (21A) · Arrest (22)', 'var(--dg-blue-soft)', 'var(--dg-blue)'],
+        [454, 92, '3. Exploitation', 'Art 23–24', 'No trafficking / begar (23)\nNo child labour &lt;14 yrs\nin factories/mines (24)', 'var(--dg-cream)', 'var(--dg-gold)'],
+        [24, 184, '4. Religion', 'Art 25–28', 'Conscience (25) · Manage\naffairs (26) · No relig. tax\n(27) · Instruction (28)', 'var(--dg-cream)', 'var(--dg-gold)'],
+        [239, 184, '5. Culture &amp; Edu.', 'Art 29–30', 'Minority lang./script (29*)\nMinority institutions (30*)\n(Art 31 → 300A in 1978)', 'var(--dg-pink)', 'var(--dg-bad)'],
+        [454, 184, '6. Remedies', 'Art 32–35', '5 Writs in SC (Art 32)\n“Heart &amp; Soul” — Ambedkar\nArmed forces (33) · Martial (34)', 'var(--dg-soft)', 'var(--dg-green)']
+      ].map(([x, y, h, art, body, bg, col]) => `
+        <rect x="${x}" y="${y}" width="202" height="80" rx="12" fill="${bg}" stroke="${col}" stroke-width="1.3"/>
+        <text x="${x + 12}" y="${y + 21}" class="dg-label-bold">${h}</text>
+        <text x="${x + 190}" y="${y + 21}" text-anchor="end" class="dg-micro-dark">${art}</text>
+        ${body.split('\n').map((ln, k) => `<text x="${x + 12}" y="${y + 40 + k * 14}" class="dg-micro">${ln}</text>`).join('')}
+      `).join('')}
+
+      <rect x="24" y="278" width="632" height="26" rx="8" fill="var(--dg-forest)"/>
+      <text x="340" y="295" text-anchor="middle" fill="#ffcf66" font-size="10.5" font-weight="700">* Citizens ONLY: Articles 15, 16, 19, 29, 30   ·   Absolute (never suspended): Art 20 &amp; Art 21</text>
+    </svg>`
+  },
+
+  polity_pm_com_ag: {
+    title: 'PM, Council of Ministers & Attorney General (Art 74–78)',
+    caption: 'How real executive authority flows from the nominal President through the PM and 3-tier Council of Ministers (15% cap, 91st Amend) plus India’s first law officer.',
+    svg: `<svg viewBox="0 0 680 310" class="dg-svg" role="img" aria-label="Prime Minister Council of Ministers and Attorney General hierarchy">
+      <rect width="680" height="310" rx="16" fill="var(--dg-bg)"/>
+      <text x="24" y="28" class="dg-kicker">REAL vs NOMINAL EXECUTIVE (PART V · ART 74–78)</text>
+      <rect x="24" y="46" width="166" height="68" rx="12" fill="var(--dg-cream)" stroke="var(--dg-gold)" stroke-width="1.4"/>
+      <text x="107" y="70" text-anchor="middle" class="dg-head-y">PRESIDENT (De jure)</text>
+      <text x="107" y="88" text-anchor="middle" class="dg-micro">Acts on CoM advice (Art 74)</text>
+      <text x="107" y="102" text-anchor="middle" class="dg-micro">May return once (44th Am.)</text>
+
+      <path d="M190 80h26m-5-4 5 4-5 4" stroke="var(--dg-green)" stroke-width="2" fill="none"/>
+      <rect x="218" y="46" width="214" height="68" rx="12" fill="var(--dg-soft)" stroke="var(--dg-green)" stroke-width="1.6"/>
+      <text x="325" y="70" text-anchor="middle" class="dg-head-g">PRIME MINISTER (De facto)</text>
+      <text x="325" y="88" text-anchor="middle" class="dg-micro">Art 75: Appointed by Pres.</text>
+      <text x="325" y="102" text-anchor="middle" class="dg-micro">Art 78: Channel to President</text>
+
+      <path d="M432 80h26" stroke="var(--dg-blue)" stroke-width="2" stroke-dasharray="4 3"/>
+      <rect x="460" y="46" width="196" height="68" rx="12" fill="var(--dg-blue-soft)" stroke="var(--dg-blue)" stroke-width="1.4"/>
+      <text x="558" y="70" text-anchor="middle" class="dg-head-b">ATTORNEY GEN. (Art 76)</text>
+      <text x="558" y="88" text-anchor="middle" class="dg-micro">1st Law Officer · SC judge qual.</text>
+      <text x="558" y="102" text-anchor="middle" class="dg-micro">Speaks in Parl. · NO vote</text>
+
+      <line x1="325" y1="114" x2="325" y2="140" stroke="var(--dg-green)" stroke-width="2"/>
+      <rect x="24" y="140" width="632" height="106" rx="14" fill="var(--dg-card)" stroke="var(--dg-line-strong)"/>
+      <text x="340" y="162" text-anchor="middle" class="dg-kicker">3-TIER COUNCIL OF MINISTERS · CAP: 15% OF LOK SABHA (91st AMEND, 2003)</text>
+      ${[
+        [44, 'Cabinet Ministers', 'Inner core · Top ministries\n(Only “Cabinet” in Art 352*)', 'var(--dg-soft)', 'var(--dg-green)'],
+        [244, 'Ministers of State', 'Independent charge OR\nattached to Cabinet min.', 'var(--dg-cream)', 'var(--dg-gold)'],
+        [444, 'Deputy Ministers', 'Assist Cabinet / MoS\n(no independent charge)', 'var(--dg-blue-soft)', 'var(--dg-blue)']
+      ].map(([x, h, d, bg, col]) => `
+        <rect x="${x}" y="176" width="192" height="58" rx="10" fill="${bg}" stroke="${col}" stroke-width="1.2"/>
+        <text x="${x + 96}" y="196" text-anchor="middle" class="dg-label-bold">${h}</text>
+        ${d.split('\n').map((ln, k) => `<text x="${x + 96}" y="${212 + k * 13}" text-anchor="middle" class="dg-micro">${ln}</text>`).join('')}
+      `).join('')}
+
+      <rect x="24" y="260" width="632" height="36" rx="10" fill="var(--dg-pink)" stroke="var(--dg-bad)" stroke-width="1"/>
+      <text x="340" y="276" text-anchor="middle" class="dg-micro-r">Collective Resp. (Art 75(3)): To LOK SABHA only — swim &amp; sink together!  ·  Individual Resp. (Art 75(2)): Pleasure of President.</text>
+      <text x="340" y="290" text-anchor="middle" class="dg-micro">*Word “Cabinet” added once in Art 352 by 44th Amend (1978)  ·  Non-MP minister must get elected within 6 months.</text>
+    </svg>`
+  },
+
+  polity_budget_stages: {
+    title: '6 Budget Stages (PDS DAF), 3 Funds & 3 Cut Motions',
+    caption: 'Complete enactment flow of the Annual Financial Statement (Art 112), India’s three constitutional funds, and parliamentary cut motions.',
+    svg: `<svg viewBox="0 0 680 326" class="dg-svg" role="img" aria-label="Six stages of budget enactment three funds and cut motions">
+      <rect width="680" height="326" rx="16" fill="var(--dg-bg)"/>
+      <text x="24" y="28" class="dg-kicker">6 STAGES OF BUDGET ENACTMENT (ART 112) · TRICK: P-D-S  D-A-F</text>
+      ${[
+        [24, '1 · P', 'Presentation', 'FM in LS'],
+        [130, '2 · D', 'Discussion', 'General (no vote)'],
+        [236, '3 · S', 'Scrutiny', 'Dept. Comm.'],
+        [342, '4 · D', 'Demands', 'Vote (LS only)'],
+        [448, '5 · A', 'Appropriation', 'Art 114 (draw)'],
+        [554, '6 · F', 'Finance Bill', 'Tax changes']
+      ].map(([x, s, h, d], i) => `
+        <rect x="${x}" y="42" width="102" height="66" rx="11" fill="${i >= 3 ? 'var(--dg-cream)' : 'var(--dg-soft)'}" stroke="${i >= 3 ? 'var(--dg-gold)' : 'var(--dg-green)'}" stroke-width="1.3"/>
+        <text x="${x + 51}" y="62" text-anchor="middle" class="dg-micro-dark">${s}</text>
+        <text x="${x + 51}" y="79" text-anchor="middle" class="dg-tiny-bold">${h}</text>
+        <text x="${x + 51}" y="95" text-anchor="middle" class="dg-micro">${d}</text>
+        ${i < 5 ? `<path d="M${x + 102} 75h4" stroke="var(--dg-green)" stroke-width="1.8"/>` : ''}
+      `).join('')}
+
+      <line x1="24" y1="126" x2="656" y2="126" stroke="var(--dg-line)" stroke-dasharray="4 4"/>
+      <text x="24" y="149" class="dg-kicker">THREE CONSTITUTIONAL FUNDS OF INDIA</text>
+      ${[
+        [24, 'Consolidated Fund', 'Art 266(1)', 'All taxes, loans &amp; repayments\nLargest fund · Needs\nAppropriation Act', 'var(--dg-soft)', 'var(--dg-green)'],
+        [239, 'Public Account', 'Art 266(2)', 'Govt as trustee (PF, deposits,\nsmall savings) · NO Parl.\napproval needed', 'var(--dg-blue-soft)', 'var(--dg-blue)'],
+        [454, 'Contingency Fund', 'Art 267', 'Emergency corpus · Held by\nPresident (Fin. Secretary)\nPost-facto Parl. approval', 'var(--dg-pink)', 'var(--dg-bad)']
+      ].map(([x, h, art, b, bg, col]) => `
+        <rect x="${x}" y="162" width="202" height="78" rx="12" fill="${bg}" stroke="${col}" stroke-width="1.3"/>
+        <text x="${x + 101}" y="182" text-anchor="middle" class="dg-label-bold">${h}</text>
+        <text x="${x + 101}" y="196" text-anchor="middle" class="dg-micro-dark">${art}</text>
+        ${b.split('\n').map((ln, k) => `<text x="${x + 101}" y="${210 + k * 12}" text-anchor="middle" class="dg-micro">${ln}</text>`).join('')}
+      `).join('')}
+
+      <text x="24" y="262" class="dg-kicker">THREE CUT MOTIONS (MOVED DURING DEMANDS FOR GRANTS — LS ONLY)</text>
+      <rect x="24" y="272" width="202" height="40" rx="9" fill="var(--dg-card)" stroke="var(--dg-bad)"/>
+      <text x="125" y="289" text-anchor="middle" class="dg-tiny-bold">Policy Cut → ₹1</text>
+      <text x="125" y="303" text-anchor="middle" class="dg-micro">Disapproves govt policy</text>
+      <rect x="239" y="272" width="202" height="40" rx="9" fill="var(--dg-card)" stroke="var(--dg-gold)"/>
+      <text x="340" y="289" text-anchor="middle" class="dg-tiny-bold">Economy Cut → Fixed Amt</text>
+      <text x="340" y="303" text-anchor="middle" class="dg-micro">Suggests spending savings</text>
+      <rect x="454" y="272" width="202" height="40" rx="9" fill="var(--dg-card)" stroke="var(--dg-blue)"/>
+      <text x="555" y="289" text-anchor="middle" class="dg-tiny-bold">Token Cut → −₹100</text>
+      <text x="555" y="303" text-anchor="middle" class="dg-micro">Raises specific grievance</text>
+    </svg>`
+  },
+
+  polity_state_gov: {
+    title: 'Part VI: State Executive, Legislature & Art 371–371J Map',
+    caption: 'Governor, CM & State Legislature (VS cap 650 per 107th Amend, 6 bicameral states) plus the N-A-M-A-A-S-M-A-G-K mnemonic for special state provisions.',
+    svg: `<svg viewBox="0 0 680 326" class="dg-svg" role="img" aria-label="Part VI State Executive Legislature and Article 371 special provisions">
+      <rect width="680" height="326" rx="16" fill="var(--dg-bg)"/>
+      <text x="24" y="28" class="dg-kicker">PART VI · STATE GOVERNMENT ARCHITECTURE (ART 152–213)</text>
+      <rect x="24" y="42" width="202" height="114" rx="12" fill="var(--dg-cream)" stroke="var(--dg-gold)" stroke-width="1.4"/>
+      <text x="125" y="64" text-anchor="middle" class="dg-head-y">GOVERNOR (Art 153–162)</text>
+      <text x="125" y="83" text-anchor="middle" class="dg-micro">Appt: President · Min. 35 yrs</text>
+      <text x="125" y="99" text-anchor="middle" class="dg-micro">Oath: HC Chief Justice</text>
+      <text x="125" y="115" text-anchor="middle" class="dg-micro">Ord: Art 213 · Pardon: Art 161</text>
+      <text x="125" y="131" text-anchor="middle" class="dg-micro">(No death sentence pardon!)</text>
+      <text x="125" y="146" text-anchor="middle" class="dg-micro-dark">Reserves bill: Art 200 / 201</text>
+
+      <rect x="239" y="42" width="202" height="114" rx="12" fill="var(--dg-soft)" stroke="var(--dg-green)" stroke-width="1.4"/>
+      <text x="340" y="64" text-anchor="middle" class="dg-head-g">CM · CoM · AG (163–167)</text>
+      <text x="340" y="83" text-anchor="middle" class="dg-micro">Real head · Resp. to VS</text>
+      <text x="340" y="99" text-anchor="middle" class="dg-micro">CoM cap: 15% VS (min. 12)</text>
+      <text x="340" y="115" text-anchor="middle" class="dg-micro">Advocate Gen. (Art 165)</text>
+      <text x="340" y="131" text-anchor="middle" class="dg-micro">1st Law Officer of State</text>
+      <text x="340" y="146" text-anchor="middle" class="dg-micro-dark">No vote in Legislature</text>
+
+      <rect x="454" y="42" width="202" height="114" rx="12" fill="var(--dg-blue-soft)" stroke="var(--dg-blue)" stroke-width="1.4"/>
+      <text x="555" y="64" text-anchor="middle" class="dg-head-b">LEGISLATURE (168–212)</text>
+      <text x="555" y="83" text-anchor="middle" class="dg-micro">VS: 60–650* (107th Amend)</text>
+      <text x="555" y="99" text-anchor="middle" class="dg-micro">Exceptions: GA/AR/SK 30</text>
+      <text x="555" y="115" text-anchor="middle" class="dg-micro">Top: UP 403 · WB 294 · MH 288</text>
+      <text x="555" y="131" text-anchor="middle" class="dg-micro">VC: 6 States (Art 169 simple)</text>
+      <text x="555" y="146" text-anchor="middle" class="dg-micro-dark">UTs w/ VS: DL · PY · J&amp;K</text>
+
+      <line x1="24" y1="172" x2="656" y2="172" stroke="var(--dg-line)" stroke-dasharray="4 4"/>
+      <text x="24" y="195" class="dg-kicker">SPECIAL STATE PROVISIONS (ART 371–371J) · MNEMONIC: N-A-M-A-A-S-M-A-G-K</text>
+      ${[
+        [24, 208, '371', 'MH &amp; GJ'],
+        [130, 208, '371-A', 'Nagaland'],
+        [236, 208, '371-B', 'Assam'],
+        [342, 208, '371-C', 'Manipur'],
+        [448, 208, '371-D', 'AP &amp; TG'],
+        [554, 208, '371-E', 'AP Univ.'],
+        [24, 256, '371-F', 'Sikkim'],
+        [130, 256, '371-G', 'Mizoram'],
+        [236, 256, '371-H', 'Arunachal'],
+        [342, 256, '371-I', 'Goa (30+)'],
+        [448, 256, '371-J', 'Karnataka'],
+        [554, 256, 'KUMBAT', '6 VCs']
+      ].map(([x, y, a, st], i) => `
+        <rect x="${x}" y="${y}" width="102" height="40" rx="8" fill="${i === 11 ? 'var(--dg-cream)' : 'var(--dg-card)'}" stroke="${i === 11 ? 'var(--dg-gold)' : 'var(--dg-line-strong)'}"/>
+        <text x="${x + 51}" y="${y + 17}" text-anchor="middle" class="dg-micro-dark">${a}</text>
+        <text x="${x + 51}" y="${y + 32}" text-anchor="middle" class="dg-micro">${st}</text>
+      `).join('')}
+      <text x="340" y="313" text-anchor="middle" class="dg-tiny">*107th Amend (12 Dec 2026) raised max Vidhan Sabha strength from 500 → 650 (effective post-delimitation).</text>
+    </svg>`
+  },
+
+  polity_high_sub_courts: {
+    title: 'High Courts (Art 214–226), Subordinate Courts & Lok Adalat',
+    caption: 'State-level judicial ladder from District Courts & Gram Nyayalayas up to 25 High Courts, plus the NHRC AAO REST mnemonic for Articles 214–222.',
+    svg: `<svg viewBox="0 0 680 318" class="dg-svg" role="img" aria-label="High Courts Articles 214 to 226 and Subordinate Courts">
+      <rect width="680" height="318" rx="16" fill="var(--dg-bg)"/>
+      <text x="24" y="28" class="dg-kicker">25 HIGH COURTS (ART 214–226) · TRICK: “NHRC AAO REST KARO”</text>
+      ${[
+        [24, '214', 'H · High Court'],
+        [94, '215', 'R · Record Ct'],
+        [164, '216', 'C · Constit.'],
+        [234, '217', 'A · Appt.'],
+        [304, '218', 'A · SC Rules'],
+        [374, '219', 'O · Oath (Gov)'],
+        [444, '220', 'R · Restrict.'],
+        [514, '221', 'S · Salary'],
+        [584, '222', 'T · Transfer']
+      ].map(([x, art, lbl]) => `
+        <rect x="${x}" y="42" width="66" height="54" rx="9" fill="var(--dg-blue-soft)" stroke="var(--dg-blue)" stroke-width="1.2"/>
+        <text x="${x + 33}" y="63" text-anchor="middle" class="dg-label-bold">${art}</text>
+        <text x="${x + 33}" y="82" text-anchor="middle" class="dg-micro" font-size="8.2">${lbl}</text>
+      `).join('')}
+
+      <line x1="24" y1="114" x2="656" y2="114" stroke="var(--dg-line)" stroke-dasharray="4 4"/>
+      <text x="24" y="137" class="dg-kicker">WRIT POWER: SUPREME COURT (ART 32) vs HIGH COURT (ART 226)</text>
+      <rect x="24" y="148" width="306" height="62" rx="11" fill="var(--dg-soft)" stroke="var(--dg-green)" stroke-width="1.3"/>
+      <text x="177" y="169" text-anchor="middle" class="dg-head-g">Supreme Court (Art 32)</text>
+      <text x="177" y="186" text-anchor="middle" class="dg-micro">FRs ONLY · Cannot refuse (itself a FR)</text>
+      <text x="177" y="200" text-anchor="middle" class="dg-micro">Pan-India territorial reach · Ret. age: 65 yrs</text>
+
+      <rect x="350" y="148" width="306" height="62" rx="11" fill="var(--dg-cream)" stroke="var(--dg-gold)" stroke-width="1.4"/>
+      <text x="503" y="169" text-anchor="middle" class="dg-head-y">High Court (Art 226 — Wider!)</text>
+      <text x="503" y="186" text-anchor="middle" class="dg-micro">FRs + Ordinary Legal Rights · Discretionary</text>
+      <text x="503" y="200" text-anchor="middle" class="dg-micro">State / cause of action · Ret. age: 62 yrs</text>
+
+      <text x="24" y="232" class="dg-kicker">SUBORDINATE &amp; ALTERNATIVE JUSTICE (ART 233–237)</text>
+      <rect x="24" y="244" width="202" height="58" rx="11" fill="var(--dg-card)" stroke="var(--dg-line-strong)"/>
+      <text x="125" y="264" text-anchor="middle" class="dg-tiny-bold">District / Sessions Judge</text>
+      <text x="125" y="279" text-anchor="middle" class="dg-micro">Art 233 · Appt by Governor + HC</text>
+      <text x="125" y="293" text-anchor="middle" class="dg-micro">7 yrs advocate (direct entry)</text>
+
+      <rect x="239" y="244" width="202" height="58" rx="11" fill="var(--dg-card)" stroke="var(--dg-line-strong)"/>
+      <text x="340" y="264" text-anchor="middle" class="dg-tiny-bold">Lok Adalat (NALSA 1987)</text>
+      <text x="340" y="279" text-anchor="middle" class="dg-micro">No court fee · Final binding award</text>
+      <text x="340" y="293" text-anchor="middle" class="dg-micro">NO appeal · Art 39A free aid</text>
+
+      <rect x="454" y="244" width="202" height="58" rx="11" fill="var(--dg-card)" stroke="var(--dg-line-strong)"/>
+      <text x="555" y="264" text-anchor="middle" class="dg-tiny-bold">Gram Nyayalaya (2008)</text>
+      <text x="555" y="279" text-anchor="middle" class="dg-micro">Eff. 2 Oct 2009 · Mobile rural ct</text>
+      <text x="555" y="293" text-anchor="middle" class="dg-micro">Head: Nyayadhikari (formal)</text>
+    </svg>`
+  },
+
+  polity_historical_acts: {
+    title: 'British Colonial Acts: Company Rule vs Crown Rule (1773–1947)',
+    caption: 'Clear separation between East India Company Rule (1773–1853) and British Crown Rule (1858–1947), spotlighting the classic 1909 vs 1919 vs 1935 exam traps.',
+    svg: `<svg viewBox="0 0 680 324" class="dg-svg" role="img" aria-label="Company Rule 1773-1853 versus Crown Rule 1858-1947 acts timeline">
+      <rect width="680" height="324" rx="16" fill="var(--dg-bg)"/>
+      <text x="24" y="28" class="dg-kicker">PHASE 1 · COMPANY RULE (1773–1853)</text>
+      <line x1="56" y1="68" x2="624" y2="68" stroke="var(--dg-green)" stroke-width="3" stroke-linecap="round"/>
+      ${[
+        [76, '1773', 'Regulating Act', 'GG Bengal (Hastings)\nSC Calcutta (1774)'],
+        [208, '1784', 'Pitt’s India Act', 'Board of Control\n(Dual govt system)'],
+        [340, '1813', 'Charter Act', 'Trade monopoly ended\n(exc. Tea &amp; China)'],
+        [472, '1833', 'Charter Act', 'GG of India (Bentinck)\nAll monopoly ended'],
+        [604, '1853', 'Charter Act', 'Open ICS exam\nLegis. ≠ Exec.']
+      ].map(([x, yr, h, d]) => `
+        <circle cx="${x}" cy="68" r="8" fill="var(--dg-green)" stroke="var(--dg-bg)" stroke-width="2.2"/>
+        <text x="${x}" y="50" text-anchor="middle" class="dg-label-bold">${yr}</text>
+        <text x="${x}" y="90" text-anchor="middle" class="dg-micro-dark">${h}</text>
+        ${d.split('\n').map((ln, k) => `<text x="${x}" y="${104 + k * 12}" text-anchor="middle" class="dg-micro">${ln}</text>`).join('')}
+      `).join('')}
+
+      <line x1="24" y1="132" x2="656" y2="132" stroke="var(--dg-line)" stroke-dasharray="4 4"/>
+      <text x="24" y="156" class="dg-kicker">PHASE 2 · BRITISH CROWN RULE (1858–1947)</text>
+      <line x1="56" y1="196" x2="624" y2="196" stroke="var(--dg-gold)" stroke-width="3" stroke-linecap="round"/>
+      ${[
+        [76, '1858', 'GOI Act', 'Viceroy (Canning)\nSec. of State'],
+        [208, '1909', 'Morley-Minto*', 'Muslim Sep. Elect.\nS.P. Sinha (Exec.)'],
+        [340, '1919', 'Montagu-Chelms.', 'Prov. Dyarchy\nBicameralism · PSC'],
+        [472, '1935', 'GOI Act', 'Fed. · Centre Dyarchy\nRBI · Fed. Court'],
+        [604, '1947', 'Indep. Act', '2 Dominions\n15 Aug 1947']
+      ].map(([x, yr, h, d], i) => `
+        <circle cx="${x}" cy="196" r="8.5" fill="${i === 3 ? 'var(--dg-blue)' : 'var(--dg-gold)'}" stroke="var(--dg-bg)" stroke-width="2.2"/>
+        <text x="${x}" y="178" text-anchor="middle" class="dg-label-bold">${yr}</text>
+        <text x="${x}" y="218" text-anchor="middle" class="dg-micro-dark">${h}</text>
+        ${d.split('\n').map((ln, k) => `<text x="${x}" y="${232 + k * 12}" text-anchor="middle" class="dg-micro">${ln}</text>`).join('')}
+      `).join('')}
+
+      <rect x="24" y="262" width="632" height="46" rx="11" fill="var(--dg-card)" stroke="var(--dg-line-strong)"/>
+      <text x="40" y="281" class="dg-tiny-bold">High-Frequency Exam Trap (*Corrected vs PDF p.213):</text>
+      <text x="40" y="297" class="dg-micro">1909 = Separate electorate for Muslims (Minto)  ·  1919 = Extended to Sikhs, Christians, Anglo-Indians, Europeans  ·  1935 = Blueprint of Constitution.</text>
+    </svg>`
+  },
+
+  econ_gdp_methods: {
+    title: 'Three Methods to Calculate GDP & GVA Chain',
+    caption: 'Value-Added (Cotton → Shirt), Income, and Expenditure methods all yield the same GDP identity. Bottom: Real vs Nominal GDP & GDP Deflator.',
+    svg: `<svg viewBox="0 0 680 318" class="dg-svg" role="img" aria-label="Three GDP calculation methods and cotton to shirt GVA chain">
+      <rect width="680" height="318" rx="16" fill="var(--dg-bg)"/>
+      <text x="24" y="28" class="dg-kicker">THREE EQUIVALENT GDP METHODS (BASE YEAR: 2022–23)</text>
+      <rect x="24" y="42" width="202" height="86" rx="12" fill="var(--dg-soft)" stroke="var(--dg-green)" stroke-width="1.4"/>
+      <text x="125" y="64" text-anchor="middle" class="dg-head-g">1. VALUE ADDED (GVA)</text>
+      <text x="125" y="83" text-anchor="middle" class="dg-micro">Σ (Output − Interm. Input)</text>
+      <text x="125" y="99" text-anchor="middle" class="dg-micro">Avoids double counting</text>
+      <text x="125" y="114" text-anchor="middle" class="dg-micro-g">Adopted by CSO in 2015</text>
+
+      <rect x="239" y="42" width="202" height="86" rx="12" fill="var(--dg-blue-soft)" stroke="var(--dg-blue)" stroke-width="1.4"/>
+      <text x="340" y="64" text-anchor="middle" class="dg-head-b">2. INCOME METHOD</text>
+      <text x="340" y="83" text-anchor="middle" class="dg-micro">Wages + Rent + Interest + Profit</text>
+      <text x="340" y="99" text-anchor="middle" class="dg-micro">CoE + Operating Surplus</text>
+      <text x="340" y="114" text-anchor="middle" class="dg-micro-b">+ Mixed Income (self-emp.)</text>
+
+      <rect x="454" y="42" width="202" height="86" rx="12" fill="var(--dg-cream)" stroke="var(--dg-gold)" stroke-width="1.4"/>
+      <text x="555" y="64" text-anchor="middle" class="dg-head-y">3. EXPENDITURE</text>
+      <text x="555" y="85" text-anchor="middle" class="dg-label-bold">C + I + G + (X − M)</text>
+      <text x="555" y="102" text-anchor="middle" class="dg-micro">Household + Inv. + Govt</text>
+      <text x="555" y="116" text-anchor="middle" class="dg-micro-dark">+ Net Exports</text>
+
+      <line x1="24" y1="146" x2="656" y2="146" stroke="var(--dg-line)" stroke-dasharray="4 4"/>
+      <text x="24" y="169" class="dg-kicker">NO DOUBLE COUNTING · COTTON → SHIRT GVA EXAMPLE</text>
+      ${[
+        [24, 'Cotton', 'Out ₹100', 'VA: +₹100'],
+        [156, 'Yarn', 'Out ₹200', 'VA: +₹100'],
+        [288, 'Fabric', 'Out ₹400', 'VA: +₹200'],
+        [420, 'Shirt', 'Out ₹800', 'VA: +₹400'],
+        [552, 'GDP = ₹800', 'NOT ₹1,500!', 'Σ VA = 800']
+      ].map(([x, h, l1, l2], i) => `
+        <rect x="${x}" y="182" width="106" height="58" rx="10" fill="${i === 4 ? 'var(--dg-forest)' : 'var(--dg-card)'}" stroke="${i === 4 ? 'var(--dg-gold)' : 'var(--dg-green)'}" stroke-width="1.3"/>
+        <text x="${x + 53}" y="201" text-anchor="middle" fill="${i === 4 ? '#ffcf66' : 'var(--dg-ink)'}" font-size="10.5" font-weight="800">${h}</text>
+        <text x="${x + 53}" y="216" text-anchor="middle" fill="${i === 4 ? '#fffceb' : 'var(--dg-muted)'}" font-size="9">${l1}</text>
+        <text x="${x + 53}" y="231" text-anchor="middle" fill="${i === 4 ? '#8ef5c0' : 'var(--dg-green)'}" font-size="9.5" font-weight="700">${l2}</text>
+        ${i < 4 ? `<path d="M${x + 106} 211h26m-5-4 5 4-5 4" stroke="var(--dg-green)" stroke-width="1.8" fill="none"/>` : ''}
+      `).join('')}
+
+      <rect x="24" y="256" width="632" height="46" rx="11" fill="var(--dg-card)" stroke="var(--dg-line-strong)"/>
+      <text x="340" y="275" text-anchor="middle" class="dg-tiny-bold">Real GDP (Constant Base Prices — inflation adjusted)   vs   Nominal GDP (Current Prices)</text>
+      <text x="340" y="292" text-anchor="middle" class="dg-micro">GDP Deflator = (Nominal GDP ÷ Real GDP) × 100   ·   Equal ONLY in the Base Year (2022–23)</text>
+    </svg>`
+  },
+
+  econ_banking_rbi: {
+    title: 'RBI Structure, RRB Ownership (50/35/15) & Coin Mint Marks',
+    caption: 'Complete banking institution snapshot: RBI timeline (1926 → 2026), NABARD & RRB ownership shares, and the 4 Indian mint marks below coin years.',
+    svg: `<svg viewBox="0 0 680 318" class="dg-svg" role="img" aria-label="RBI timeline RRB ownership split and Indian coin mint marks">
+      <rect width="680" height="318" rx="16" fill="var(--dg-bg)"/>
+      <text x="24" y="28" class="dg-kicker">RESERVE BANK OF INDIA · “FATHER OF ALL BANKS”</text>
+      <line x1="56" y1="70" x2="624" y2="70" stroke="var(--dg-blue)" stroke-width="3" stroke-linecap="round"/>
+      ${[
+        [68, '1926', 'Hilton Young', 'Recommended'],
+        [176, '1934', 'RBI Act', 'Passed'],
+        [284, '1935', '1 Apr Ops', 'Calcutta'],
+        [392, '1937', 'HQ Moved', 'to Mumbai'],
+        [500, '1949', 'Nationalised', '1 Jan 1949'],
+        [608, '2026', '26th Gov.', 'S. Malhotra']
+      ].map(([x, yr, l1, l2], i) => `
+        <circle cx="${x}" cy="70" r="8.5" fill="${i === 5 ? 'var(--dg-gold)' : 'var(--dg-blue)'}" stroke="var(--dg-bg)" stroke-width="2.2"/>
+        <text x="${x}" y="51" text-anchor="middle" class="dg-label-bold">${yr}</text>
+        <text x="${x}" y="94" text-anchor="middle" class="dg-sub-bold">${l1}</text>
+        <text x="${x}" y="109" text-anchor="middle" class="dg-micro">${l2}</text>
+      `).join('')}
+
+      <line x1="24" y1="128" x2="656" y2="128" stroke="var(--dg-line)" stroke-dasharray="4 4"/>
+      <!-- Left: RRB Ownership Bar -->
+      <rect x="24" y="142" width="320" height="156" rx="13" fill="var(--dg-card)" stroke="var(--dg-line-strong)"/>
+      <text x="184" y="165" text-anchor="middle" class="dg-kicker">RRB OWNERSHIP SPLIT (NARASIMHAM COMM.)</text>
+      <rect x="44" y="182" width="140" height="34" rx="6" fill="var(--dg-forest)"/>
+      <text x="114" y="204" text-anchor="middle" fill="#fffceb" font-size="11" font-weight="800">50% Centre</text>
+      <rect x="186" y="182" width="98" height="34" rx="6" fill="var(--dg-blue)"/>
+      <text x="235" y="204" text-anchor="middle" fill="#fff" font-size="10.5" font-weight="800">35% Sponsor</text>
+      <rect x="286" y="182" width="42" height="34" rx="6" fill="var(--dg-gold)"/>
+      <text x="307" y="204" text-anchor="middle" fill="#1b1400" font-size="10" font-weight="800">15%</text>
+      <text x="307" y="230" text-anchor="middle" class="dg-micro">State</text>
+      <line x1="44" y1="242" x2="324" y2="242" stroke="var(--dg-line)"/>
+      <text x="184" y="262" text-anchor="middle" class="dg-tiny-bold">NABARD: 12 Jul 1982 · Mumbai</text>
+      <text x="184" y="278" text-anchor="middle" class="dg-micro">B. Sivaraman Comm. · Supervises RRBs</text>
+
+      <!-- Right: Mint Marks -->
+      <rect x="360" y="142" width="296" height="156" rx="13" fill="var(--dg-card)" stroke="var(--dg-line-strong)"/>
+      <text x="508" y="165" text-anchor="middle" class="dg-kicker">COIN MINT MARKS (BELOW YEAR)</text>
+      ${[
+        [378, 180, '◆', 'Mumbai', 'Diamond'],
+        [516, 180, '★', 'Hyderabad', 'Star'],
+        [378, 236, '○', 'Kolkata', 'No mark'],
+        [516, 236, '●', 'Noida', 'Solid dot']
+      ].map(([x, y, sym, city, desc]) => `
+        <rect x="${x}" y="${y}" width="124" height="46" rx="9" fill="var(--dg-soft)" stroke="var(--dg-green)" stroke-width="1.1"/>
+        <text x="${x + 22}" y="${y + 29}" text-anchor="middle" fill="var(--dg-green)" font-size="16" font-weight="800">${sym}</text>
+        <text x="${x + 42}" y="${y + 21}" class="dg-label-bold">${city}</text>
+        <text x="${x + 42}" y="${y + 36}" class="dg-micro">${desc}</text>
+      `).join('')}
+    </svg>`
+  },
+
+  econ_poverty_indices: {
+    title: 'Poverty Committees, Unemployment Types & SDGs (2030)',
+    caption: 'Evolution of India’s poverty line methodology (Lakdawala → Tendulkar → Rangarajan), 4 major unemployment types, and global HDI / SDG milestones.',
+    svg: `<svg viewBox="0 0 680 318" class="dg-svg" role="img" aria-label="Poverty committees unemployment types and SDG 2030">
+      <rect width="680" height="318" rx="16" fill="var(--dg-bg)"/>
+      <text x="24" y="28" class="dg-kicker">INDIA’S POVERTY ESTIMATION COMMITTEES (2011–12 LINES)</text>
+      ${[
+        [24, 'Lakdawala (1993)', 'Calorie-based · URP\nCPI-IW &amp; CPI-AL\nState-specific lines', 'var(--dg-card)', 'var(--dg-line-strong)'],
+        [239, 'Tendulkar (2005/09)', 'MRP · +Health &amp; Edu.\nRural ₹816 · Urban ₹1,000\n21.9% overall BPL', 'var(--dg-cream)', 'var(--dg-gold)'],
+        [454, 'Rangarajan (2012/14)', 'MMRP · +Protein &amp; Fat\nRural ₹972 · Urban ₹1,407\n(Not officially adopted)', 'var(--dg-soft)', 'var(--dg-green)']
+      ].map(([x, h, b, bg, col], i) => `
+        <rect x="${x}" y="42" width="202" height="84" rx="12" fill="${bg}" stroke="${col}" stroke-width="1.4"/>
+        <text x="${x + 101}" y="64" text-anchor="middle" class="dg-label-bold">${h}</text>
+        ${b.split('\n').map((ln, k) => `<text x="${x + 101}" y="${83 + k * 14}" text-anchor="middle" class="dg-micro">${ln}</text>`).join('')}
+        ${i < 2 ? `<path d="M${x + 202} 84h13m-4-4 4 4-4 4" stroke="var(--dg-line-strong)" stroke-width="1.8" fill="none"/>` : ''}
+      `).join('')}
+
+      <line x1="24" y1="142" x2="656" y2="142" stroke="var(--dg-line)" stroke-dasharray="4 4"/>
+      <text x="24" y="164" class="dg-kicker">KEY TYPES OF UNEMPLOYMENT (FREQUENTLY MATCHED IN SSC)</text>
+      ${[
+        [24, 'Disguised', 'MP = 0 · Excess farm labour'],
+        [185, 'Seasonal', 'Crop / tourism off-season'],
+        [346, 'Structural', 'Skill mismatch w/ tech'],
+        [507, 'Frictional / Cycl.', 'Job switch / Recession']
+      ].map(([x, h, d]) => `
+        <rect x="${x}" y="176" width="149" height="48" rx="10" fill="var(--dg-blue-soft)" stroke="var(--dg-blue)" stroke-width="1.2"/>
+        <text x="${x + 74}" y="196" text-anchor="middle" class="dg-tiny-bold">${h}</text>
+        <text x="${x + 74}" y="212" text-anchor="middle" class="dg-micro">${d}</text>
+      `).join('')}
+
+      <rect x="24" y="240" width="306" height="62" rx="11" fill="var(--dg-soft)" stroke="var(--dg-green)" stroke-width="1.3"/>
+      <text x="177" y="261" text-anchor="middle" class="dg-head-g">HDI (1990 · UNDP)</text>
+      <text x="177" y="278" text-anchor="middle" class="dg-micro">Mahbub ul Haq &amp; Amartya Sen (Nobel 1998)</text>
+      <text x="177" y="292" text-anchor="middle" class="dg-micro">Health · Education · Standard of Living (GNI)</text>
+
+      <rect x="350" y="240" width="306" height="62" rx="11" fill="var(--dg-cream)" stroke="var(--dg-gold)" stroke-width="1.3"/>
+      <text x="503" y="261" text-anchor="middle" class="dg-head-y">UN SDGs (2016–2030)</text>
+      <text x="503" y="278" text-anchor="middle" class="dg-micro">Adopted 2015 (replaced MDGs)</text>
+      <text x="503" y="292" text-anchor="middle" class="dg-micro">17 Goals · 169 Targets · Target Year: 2030</text>
+    </svg>`
+  },
+
+  econ_basel_sebi: {
+    title: 'Basel III Capital Stack, SEBI & 1991 LPG Reforms',
+    caption: 'Visual breakdown of Basel III minimum capital buffers (India requires 9% CRAR vs 8% global base), SEBI statutory setup, and the 1991 New Economic Policy.',
+    svg: `<svg viewBox="0 0 680 318" class="dg-svg" role="img" aria-label="Basel III capital stack SEBI and 1991 LPG reforms">
+      <rect width="680" height="318" rx="16" fill="var(--dg-bg)"/>
+      <!-- Left: Basel III Capital Stack -->
+      <rect x="24" y="22" width="290" height="274" rx="14" fill="var(--dg-card)" stroke="var(--dg-line-strong)"/>
+      <text x="169" y="45" text-anchor="middle" class="dg-kicker">BASEL III CAPITAL STACK (% RWA)</text>
+      <rect x="52" y="64" width="234" height="44" rx="8" fill="var(--dg-cream)" stroke="var(--dg-gold)" stroke-width="1.3"/>
+      <text x="169" y="84" text-anchor="middle" class="dg-tiny-bold">CCB Buffer · 2.5%</text>
+      <text x="169" y="99" text-anchor="middle" class="dg-micro">Capital Conservation Buffer</text>
+
+      <rect x="52" y="114" width="234" height="44" rx="8" fill="var(--dg-blue-soft)" stroke="var(--dg-blue)" stroke-width="1.3"/>
+      <text x="169" y="134" text-anchor="middle" class="dg-tiny-bold">Tier 2 Capital · 2.0%</text>
+      <text x="169" y="149" text-anchor="middle" class="dg-micro">Subordinated debt · Reval. reserves</text>
+
+      <rect x="52" y="164" width="234" height="38" rx="8" fill="var(--dg-pink)" stroke="var(--dg-bad)" stroke-width="1.3"/>
+      <text x="169" y="187" text-anchor="middle" class="dg-tiny-bold">AT1 (Tier 1 Add.) · 1.5%</text>
+
+      <rect x="52" y="208" width="234" height="50" rx="8" fill="var(--dg-soft)" stroke="var(--dg-green)" stroke-width="1.5"/>
+      <text x="169" y="230" text-anchor="middle" class="dg-label-bold">CET1 Core · 4.5%</text>
+      <text x="169" y="246" text-anchor="middle" class="dg-micro">Common Equity (highest quality)</text>
+
+      <text x="169" y="279" text-anchor="middle" class="dg-micro-dark">Global min: 8% (10.5% w/ CCB)  ·  India: 9% (+2.5% = 11.5%)</text>
+
+      <!-- Right Top: SEBI -->
+      <rect x="332" y="22" width="324" height="128" rx="14" fill="var(--dg-blue-soft)" stroke="var(--dg-blue)" stroke-width="1.4"/>
+      <text x="494" y="46" text-anchor="middle" class="dg-head-b">SEBI · CAPITAL MARKET REGULATOR</text>
+      <text x="494" y="68" text-anchor="middle" class="dg-tiny">Est. 1988 (non-stat.) → Statutory: SEBI Act 1992</text>
+      <text x="494" y="86" text-anchor="middle" class="dg-tiny">HQ: Mumbai · Protects investors · Regulates NSE/BSE</text>
+      <text x="494" y="104" text-anchor="middle" class="dg-tiny">Primary Market (IPO) vs Secondary Market (Trading)</text>
+      <rect x="366" y="114" width="256" height="24" rx="12" fill="var(--dg-card)"/>
+      <text x="494" y="130" text-anchor="middle" class="dg-micro-dark">Chair (2025–26): Tuhin Kanta Pandey</text>
+
+      <!-- Right Bottom: 1991 LPG -->
+      <rect x="332" y="166" width="324" height="130" rx="14" fill="var(--dg-soft)" stroke="var(--dg-green)" stroke-width="1.4"/>
+      <text x="494" y="190" text-anchor="middle" class="dg-head-g">1991 LPG REFORMS (BoP CRISIS)</text>
+      <text x="494" y="207" text-anchor="middle" class="dg-micro">PM P.V. Narasimha Rao · FM Dr. Manmohan Singh</text>
+      <rect x="348" y="218" width="90" height="62" rx="9" fill="var(--dg-card)"/>
+      <text x="393" y="238" text-anchor="middle" class="dg-label-bold">L</text>
+      <text x="393" y="253" text-anchor="middle" class="dg-micro-dark">Liberalisation</text>
+      <text x="393" y="268" text-anchor="middle" class="dg-micro">End Licence Raj</text>
+      <rect x="449" y="218" width="90" height="62" rx="9" fill="var(--dg-card)"/>
+      <text x="494" y="238" text-anchor="middle" class="dg-label-bold">P</text>
+      <text x="494" y="253" text-anchor="middle" class="dg-micro-dark">Privatisation</text>
+      <text x="494" y="268" text-anchor="middle" class="dg-micro">Disinvestment</text>
+      <rect x="550" y="218" width="90" height="62" rx="9" fill="var(--dg-card)"/>
+      <text x="595" y="238" text-anchor="middle" class="dg-label-bold">G</text>
+      <text x="595" y="253" text-anchor="middle" class="dg-micro-dark">Globalisation</text>
+      <text x="595" y="268" text-anchor="middle" class="dg-micro">Open FDI / Trade</text>
+    </svg>`
+  },
+
+  econ_planning_fyp: {
+    title: 'All 12 Five-Year Plans Roadmap (1951–2017) → NITI Aayog',
+    caption: 'Compact timeline of all 12 FYPs with plan holidays, models, and the transition to NITI Aayog (2015) and VB–G RAM G Act (125 days, 1 Jul 2026).',
+    svg: `<svg viewBox="0 0 680 326" class="dg-svg" role="img" aria-label="12 Five-Year Plans roadmap to NITI Aayog and VB-G RAM G">
+      <rect width="680" height="326" rx="16" fill="var(--dg-bg)"/>
+      <text x="24" y="27" class="dg-kicker">PLANNING COMMISSION ERA (1951–2017) · 12 FIVE-YEAR PLANS</text>
+      ${[
+        [24, 40, '1st · 1951–56', 'Harrod-Domar', 'Agri &amp; Dams'],
+        [185, 40, '2nd · 1956–61', 'Mahalanobis', 'Heavy Industry'],
+        [346, 40, '3rd · 1961–66', 'Gadgil Yojna', 'Wars &amp; Drought'],
+        [507, 40, '4th · 1969–74', 'Gadgil Formula', '14 Banks Nat.'],
+        [24, 102, '5th · 1974–78', 'D.P. Dhar', 'Garibi Hatao'],
+        [185, 102, '6th · 1980–85', 'NABARD (1982)', 'RLEGP · IRDP'],
+        [346, 102, '7th · 1985–90', 'Food &amp; Work', 'Productivity'],
+        [507, 102, '8th · 1992–97', 'Rao-Manmohan', 'LPG · Human Dev.'],
+        [24, 164, '9th · 1997–02', 'Equity Growth', 'Social Justice'],
+        [185, 164, '10th · 2002–07', '8% Target', 'MGNREGA (2006)'],
+        [346, 164, '11th · 2007–12', 'Faster &amp; Incl.', '9% → 7.9%'],
+        [507, 164, '12th · 2012–17', 'Sustainable', 'Last FYP!']
+      ].map(([x, y, h, l1, l2], i) => `
+        <rect x="${x}" y="${y}" width="149" height="52" rx="9" fill="${i < 4 ? 'var(--dg-soft)' : i < 8 ? 'var(--dg-blue-soft)' : 'var(--dg-cream)'}" stroke="${i < 4 ? 'var(--dg-green)' : i < 8 ? 'var(--dg-blue)' : 'var(--dg-gold)'}" stroke-width="1.2"/>
+        <text x="${x + 74}" y="${y + 18}" text-anchor="middle" class="dg-micro-dark">${h}</text>
+        <text x="${x + 74}" y="${y + 33}" text-anchor="middle" class="dg-tiny-bold">${l1}</text>
+        <text x="${x + 74}" y="${y + 46}" text-anchor="middle" class="dg-micro">${l2}</text>
+      `).join('')}
+
+      <rect x="24" y="226" width="632" height="24" rx="7" fill="var(--dg-pink)" stroke="var(--dg-bad)" stroke-width="1"/>
+      <text x="340" y="242" text-anchor="middle" class="dg-micro-r">Gaps: Plan Holiday (1966–69)  ·  Rolling Plan (1978–80, Janata Govt)  ·  Annual Plans (1990–92, BoP Crisis)</text>
+
+      <rect x="24" y="260" width="306" height="48" rx="11" fill="var(--dg-soft)" stroke="var(--dg-green)" stroke-width="1.4"/>
+      <text x="177" y="280" text-anchor="middle" class="dg-head-g">NITI Aayog (1 Jan 2015)</text>
+      <text x="177" y="296" text-anchor="middle" class="dg-micro">Bottom-up Think Tank · No fund-grant power · Chair: PM</text>
+
+      <rect x="350" y="260" width="306" height="48" rx="11" fill="var(--dg-cream)" stroke="var(--dg-gold)" stroke-width="1.4"/>
+      <text x="503" y="280" text-anchor="middle" class="dg-head-y">VB–G RAM G Act (1 Jul 2026)</text>
+      <text x="503" y="296" text-anchor="middle" class="dg-micro">Replaced MGNREGA · 125 days/yr rural household</text>
+    </svg>`
+  },
+
+  hist_vedic_structure: {
+    title: 'Vedic Texts Hierarchy & Early vs Later Vedic Shift',
+    caption: 'How each of the 4 Vedas divides into 4 layers (Samhita → Upanishads), above the political and social shift from Rigvedic pastoralism to Later Vedic kingdoms.',
+    svg: `<svg viewBox="0 0 680 318" class="dg-svg" role="img" aria-label="Vedic literature hierarchy and Early vs Later Vedic shift">
+      <rect width="680" height="318" rx="16" fill="var(--dg-bg)"/>
+      <text x="24" y="28" class="dg-kicker">FOUR VEDAS · SHRUTI (“HEARD”) · APAURUSHEYA</text>
+      ${[
+        [24, 'Rigveda', '1028 Hymns · 10 Mand.\nGayatri (3rd) · Purusha (10th)\nPriest: Hotri', 'var(--dg-soft)', 'var(--dg-green)'],
+        [185, 'Yajurveda', 'Sacrificial formulas\nShukla &amp; Krishna\nPriest: Adhvaryu', 'var(--dg-cream)', 'var(--dg-gold)'],
+        [346, 'Samaveda', 'Origin of Indian music\nMelodies (7 swaras)\nPriest: Udgatri', 'var(--dg-blue-soft)', 'var(--dg-blue)'],
+        [507, 'Atharvaveda', 'Magic, spells &amp; healing\nDaily life &amp; Ayurveda\nPriest: Brahma', 'var(--dg-pink)', 'var(--dg-bad)']
+      ].map(([x, h, b, bg, col]) => `
+        <rect x="${x}" y="42" width="149" height="82" rx="11" fill="${bg}" stroke="${col}" stroke-width="1.3"/>
+        <text x="${x + 74}" y="62" text-anchor="middle" class="dg-label-bold">${h}</text>
+        ${b.split('\n').map((ln, k) => `<text x="${x + 74}" y="${80 + k * 14}" text-anchor="middle" class="dg-micro">${ln}</text>`).join('')}
+      `).join('')}
+
+      <text x="24" y="146" class="dg-kicker">FOUR SUB-DIVISIONS INSIDE EACH VEDA (IN ORDER)</text>
+      ${[
+        [24, '1. Samhita', 'Hymns &amp; mantras'],
+        [185, '2. Brahmanas', 'Rituals &amp; sacrifices'],
+        [346, '3. Aranyakas', 'Forest books (hermits)'],
+        [507, '4. Upanishads', 'Philosophy (Vedanta)']
+      ].map(([x, h, d], i) => `
+        <rect x="${x}" y="158" width="149" height="44" rx="9" fill="var(--dg-card)" stroke="var(--dg-line-strong)"/>
+        <text x="${x + 74}" y="177" text-anchor="middle" class="dg-tiny-bold">${h}</text>
+        <text x="${x + 74}" y="192" text-anchor="middle" class="dg-micro">${d}</text>
+        ${i < 3 ? `<path d="M${x + 149} 180h12m-4-3 4 3-4 3" stroke="var(--dg-gold)" stroke-width="1.6" fill="none"/>` : ''}
+      `).join('')}
+
+      <line x1="24" y1="216" x2="656" y2="216" stroke="var(--dg-line)" stroke-dasharray="4 4"/>
+      <text x="24" y="238" class="dg-kicker">EARLY VEDIC (1500–1000 BCE)  →  LATER VEDIC (1000–600 BCE)</text>
+      <rect x="24" y="248" width="306" height="56" rx="11" fill="var(--dg-soft)" stroke="var(--dg-green)" stroke-width="1.2"/>
+      <text x="177" y="268" text-anchor="middle" class="dg-tiny-bold">Early Vedic · Rigvedic</text>
+      <text x="177" y="283" text-anchor="middle" class="dg-micro">Pastoral (cows) · Indra/Agni/Varuna</text>
+      <text x="177" y="296" text-anchor="middle" class="dg-micro">Karma-based Varna · Sabha, Samiti, Vidatha</text>
+
+      <rect x="350" y="248" width="306" height="56" rx="11" fill="var(--dg-cream)" stroke="var(--dg-gold)" stroke-width="1.2"/>
+      <text x="503" y="268" text-anchor="middle" class="dg-tiny-bold">Later Vedic · Iron (Shyama Ayas)</text>
+      <text x="503" y="283" text-anchor="middle" class="dg-micro">Settled Agri · Prajapati/Vishnu/Rudra</text>
+      <text x="503" y="296" text-anchor="middle" class="dg-micro">Birth-based Varna · Ashvamedha/Rajasuya</text>
+    </svg>`
+  },
+
+  hist_buddhism_stupa: {
+    title: 'Annotated Buddhist Stupa Cross-Section & 4 Councils',
+    caption: 'Parts of a classical stupa (e.g., Sanchi): Torana, Vedika, Medhi, Pradakshina Patha, Anda, Harmika & Chhatri — above the 4 Buddhist Councils.',
+    svg: `<svg viewBox="0 0 680 332" class="dg-svg" role="img" aria-label="Annotated cross section of a Buddhist stupa and four Buddhist councils">
+      <rect width="680" height="332" rx="16" fill="var(--dg-bg)"/>
+      <text x="24" y="27" class="dg-kicker">ANATOMY OF A BUDDHIST STUPA (e.g., SANCHI STUPA, MP)</text>
+      <!-- Ground & Card -->
+      <rect x="24" y="38" width="632" height="170" rx="14" fill="var(--dg-card)" stroke="var(--dg-line-strong)"/>
+      <line x1="90" y1="186" x2="590" y2="186" stroke="var(--dg-line-strong)" stroke-width="2"/>
+      <!-- Pradakshina Patha -->
+      <rect x="150" y="176" width="380" height="10" rx="2" fill="var(--dg-blue-soft)" stroke="var(--dg-blue)" stroke-width="1"/>
+      <!-- Medhi terrace -->
+      <rect x="200" y="154" width="280" height="22" rx="3" fill="var(--dg-cream)" stroke="var(--dg-gold)" stroke-width="1.3"/>
+      <!-- Anda dome -->
+      <path d="M220 154 A120 82 0 0 1 460 154 Z" fill="var(--dg-soft)" stroke="var(--dg-green)" stroke-width="1.8"/>
+      <!-- Harmika -->
+      <rect x="318" y="61" width="44" height="14" rx="2" fill="var(--dg-cream)" stroke="var(--dg-gold)" stroke-width="1.3"/>
+      <!-- Yashti + 3 Chhatris -->
+      <line x1="340" y1="43" x2="340" y2="61" stroke="var(--dg-ink)" stroke-width="2"/>
+      <line x1="322" y1="46" x2="358" y2="46" stroke="var(--dg-gold)" stroke-width="3" stroke-linecap="round"/>
+      <line x1="326" y1="52" x2="354" y2="52" stroke="var(--dg-gold)" stroke-width="2.5" stroke-linecap="round"/>
+      <!-- Vedika railing left/right -->
+      <rect x="152" y="148" width="40" height="28" fill="none" stroke="var(--dg-bad)" stroke-width="1.6"/>
+      <path d="M162 148v28M172 148v28M182 148v28M152 162h40" stroke="var(--dg-bad)" stroke-width="1"/>
+      <!-- Torana Gateway right -->
+      <rect x="514" y="116" width="8" height="70" fill="var(--dg-gold)"/>
+      <rect x="546" y="116" width="8" height="70" fill="var(--dg-gold)"/>
+      <rect x="506" y="118" width="56" height="6" rx="2" fill="var(--dg-forest)"/>
+      <rect x="508" y="130" width="52" height="5" rx="2" fill="var(--dg-forest)"/>
+      <rect x="510" y="142" width="48" height="5" rx="2" fill="var(--dg-forest)"/>
+      <!-- Callouts -->
+      <text x="415" y="53" class="dg-micro-dark">← Chhatri (3 umbrellas)</text>
+      <text x="415" y="70" class="dg-micro">← Harmika (sacred square box)</text>
+      <text x="340" y="122" text-anchor="middle" class="dg-label-bold">ANDA</text>
+      <text x="340" y="137" text-anchor="middle" class="dg-micro">(Hemispherical relic dome)</text>
+      <text x="340" y="169" text-anchor="middle" class="dg-micro-dark">MEDHI (Elevated circular terrace)</text>
+      <text x="42" y="156" class="dg-micro-dark">Vedika</text>
+      <text x="42" y="169" class="dg-micro">(Railing)</text>
+      <line x1="88" y1="158" x2="148" y2="158" stroke="var(--dg-bad)" stroke-dasharray="3 2"/>
+      <text x="572" y="127" class="dg-micro-dark">Torana</text>
+      <text x="572" y="140" class="dg-micro">(Gateway)</text>
+      <text x="340" y="201" text-anchor="middle" class="dg-micro-b">Pradakshina Patha (Circumambulatory walkway)</text>
+
+      <!-- 4 Councils bar -->
+      <text x="24" y="229" class="dg-kicker">FOUR BUDDHIST COUNCILS (CHRONOLOGICAL)</text>
+      ${[
+        [24, '1st · 483 BCE', 'Rajgriha · Ajatashatru', 'Pres: Mahakasyapa'],
+        [185, '2nd · 383 BCE', 'Vaishali · Kalashoka', 'Pres: Sabakami'],
+        [346, '3rd · 250 BCE', 'Pataliputra · Ashoka', 'Moggaliputta Tissa'],
+        [507, '4th · 72 CE', 'Kundalvana · Kanishka', 'Vasumitra (Hina/Maha)']
+      ].map(([x, h, l1, l2], i) => `
+        <rect x="${x}" y="241" width="149" height="54" rx="10" fill="${i === 2 ? 'var(--dg-soft)' : i === 3 ? 'var(--dg-cream)' : 'var(--dg-card)'}" stroke="${i === 2 ? 'var(--dg-green)' : i === 3 ? 'var(--dg-gold)' : 'var(--dg-line-strong)'}"/>
+        <text x="${x + 74}" y="259" text-anchor="middle" class="dg-micro-dark">${h}</text>
+        <text x="${x + 74}" y="274" text-anchor="middle" class="dg-micro">${l1}</text>
+        <text x="${x + 74}" y="287" text-anchor="middle" class="dg-micro">${l2}</text>
+      `).join('')}
+      <text x="340" y="315" text-anchor="middle" class="dg-tiny">Sanchi: Ashoka (brick) → Shungas (stone/vedika) → Satavahanas (4 cardinal toranas)  ·  Jain Councils: 1st Pataliputra · 2nd Vallabhi.</text>
+    </svg>`
+  },
+
+  hist_deccan_post_gupta: {
+    title: 'Post-Gupta & Deccan Powers Schematic Map (600–973 CE)',
+    caption: 'Spatial map placing Harshavardhana (North), Vakatakas/Maitrakas, Badami Chalukyas, Rashtrakutas, Pallavas, and Eastern Chalukyas across peninsular India.',
+    svg: `<svg viewBox="0 0 680 314" class="dg-svg" role="img" aria-label="Post-Gupta and Deccan kingdoms schematic map">
+      <rect width="680" height="314" rx="16" fill="var(--dg-bg)"/>
+      <text x="24" y="28" class="dg-kicker">REGIONAL KINGDOMS AFTER THE GUPTAS (SCHEMATIC MAP)</text>
+      <!-- Stylized India Outline -->
+      <path d="M180 62 L390 66 L435 128 L385 186 L345 276 Q320 296 296 276 L246 196 L186 150 L132 132 Z" fill="var(--dg-card)" stroke="var(--dg-line-strong)" stroke-width="1.8"/>
+      <!-- Narmada divider -->
+      <line x1="186" y1="150" x2="388" y2="150" stroke="var(--dg-blue)" stroke-width="2" stroke-dasharray="5 3"/>
+      <text x="292" y="144" text-anchor="middle" class="dg-micro-b">Narmada R. (Harsha vs Pulakeshin II, 618 CE)</text>
+
+      <!-- North: Pushyabhuti -->
+      <circle cx="285" cy="96" r="24" fill="var(--dg-soft)" stroke="var(--dg-green)" stroke-width="1.6"/>
+      <text x="285" y="94" text-anchor="middle" class="dg-tiny-bold">Harsha</text>
+      <text x="285" y="106" text-anchor="middle" class="dg-micro">Kannauj</text>
+      <text x="462" y="78" class="dg-label-bold">Pushyabhuti (606–647 CE)</text>
+      <text x="462" y="93" class="dg-micro">Thanesar → Kannauj · Xuanzang</text>
+      <text x="462" y="106" class="dg-micro">Banabhatta: Harshacharita</text>
+
+      <!-- West Deccan: Rashtrakuta -->
+      <circle cx="255" cy="186" r="21" fill="var(--dg-pink)" stroke="var(--dg-bad)" stroke-width="1.5"/>
+      <text x="255" y="185" text-anchor="middle" class="dg-micro-dark">Rashtr.</text>
+      <text x="255" y="197" text-anchor="middle" class="dg-micro">Ellora</text>
+      <text x="34" y="182" class="dg-label-bold">Rashtrakutas</text>
+      <text x="34" y="196" class="dg-micro">Cap: Manyakheta</text>
+      <text x="34" y="209" class="dg-micro">Krishna I: Kailasa Temple</text>
+
+      <!-- Karnataka: Badami Chalukya -->
+      <circle cx="280" cy="230" r="20" fill="var(--dg-blue-soft)" stroke="var(--dg-blue)" stroke-width="1.5"/>
+      <text x="280" y="229" text-anchor="middle" class="dg-micro-dark">Chaluk.</text>
+      <text x="280" y="241" text-anchor="middle" class="dg-micro">Badami</text>
+      <text x="34" y="240" class="dg-label-bold">Badami Chalukyas</text>
+      <text x="34" y="254" class="dg-micro">Aihole insc. (Ravikirti)</text>
+      <text x="34" y="267" class="dg-micro">Pattadakal (UNESCO · Vesara)</text>
+
+      <!-- Pallavas SE -->
+      <circle cx="348" cy="236" r="20" fill="var(--dg-cream)" stroke="var(--dg-gold)" stroke-width="1.5"/>
+      <text x="348" y="235" text-anchor="middle" class="dg-micro-dark">Pallava</text>
+      <text x="348" y="247" text-anchor="middle" class="dg-micro">Kanchi</text>
+      <text x="462" y="228" class="dg-label-bold">Pallavas (Kanchipuram)</text>
+      <text x="462" y="243" class="dg-micro">Narasimhavarman I (Vatapikonda)</text>
+      <text x="462" y="256" class="dg-micro">Mahabalipuram Rathas · Shore</text>
+
+      <!-- Vengi / Ikshvaku East -->
+      <text x="462" y="158" class="dg-label-bold">Eastern Deccan / East</text>
+      <text x="462" y="173" class="dg-micro">Ikshvakus (Vijayapuri / Nagarjunakonda)</text>
+      <text x="462" y="186" class="dg-micro">Eastern Chalukyas (Vengi)</text>
+
+      <!-- West Gujarat Maitraka -->
+      <text x="34" y="96" class="dg-label-bold">Maitrakas (Valabhi)</text>
+      <text x="34" y="110" class="dg-micro">Gujarat · 2nd Jain Council</text>
+      <text x="34" y="123" class="dg-micro">Important learning centre</text>
+    </svg>`
+  },
+
+  hist_chola_tripartite: {
+    title: 'Imperial Chola Admin Pyramid & Great Living Temples',
+    caption: 'Decentralised Chola hierarchy (Uttiramerur Kudavolai ballot elections), Tripartite Struggle over Kannauj, and the 3 UNESCO Great Living Chola Temples.',
+    svg: `<svg viewBox="0 0 680 318" class="dg-svg" role="img" aria-label="Imperial Chola administration pyramid and UNESCO temples">
+      <rect width="680" height="318" rx="16" fill="var(--dg-bg)"/>
+      <text x="24" y="28" class="dg-kicker">IMPERIAL CHOLA ADMINISTRATION PYRAMID (9th–13th c. CE)</text>
+      <!-- Pyramid tiers -->
+      <polygon points="184,48 258,84 110,84" fill="var(--dg-forest)"/>
+      <text x="184" y="76" text-anchor="middle" fill="#ffcf66" font-size="9.5" font-weight="800">KING</text>
+      <polygon points="104,90 264,90 288,126 80,126" fill="var(--dg-cream)" stroke="var(--dg-gold)"/>
+      <text x="184" y="112" text-anchor="middle" class="dg-tiny-bold">Mandalam (Province)</text>
+      <polygon points="74,132 294,132 316,168 52,168" fill="var(--dg-blue-soft)" stroke="var(--dg-blue)"/>
+      <text x="184" y="154" text-anchor="middle" class="dg-tiny-bold">Valanadu (Division)</text>
+      <polygon points="46,174 322,174 342,210 26,210" fill="var(--dg-soft)" stroke="var(--dg-green)"/>
+      <text x="184" y="196" text-anchor="middle" class="dg-tiny-bold">Nadu (District · Assembly: Nattar)</text>
+      <rect x="24" y="216" width="320" height="40" rx="9" fill="var(--dg-card)" stroke="var(--dg-line-strong)"/>
+      <text x="184" y="233" text-anchor="middle" class="dg-micro-dark">Village: Ur (non-Brahmin) · Sabha (Brahmin) · Nagaram (Trade)</text>
+      <text x="184" y="247" text-anchor="middle" class="dg-micro">Uttiramerur Insc. · Kudavolai lottery · 3-yr term</text>
+
+      <!-- Right: Temples & Rulers -->
+      <rect x="364" y="42" width="292" height="122" rx="13" fill="var(--dg-cream)" stroke="var(--dg-gold)" stroke-width="1.4"/>
+      <text x="510" y="64" text-anchor="middle" class="dg-head-y">GREAT LIVING CHOLA TEMPLES</text>
+      <text x="510" y="80" text-anchor="middle" class="dg-micro">UNESCO (1987 · extended 2004)</text>
+      <text x="510" y="100" text-anchor="middle" class="dg-tiny-bold">1. Brihadisvara, Thanjavur (Rajaraja I)</text>
+      <text x="510" y="118" text-anchor="middle" class="dg-tiny-bold">2. Gangaikonda Cholapuram (Rajendra I)</text>
+      <text x="510" y="136" text-anchor="middle" class="dg-tiny-bold">3. Airavatesvara, Darasuram (Rajaraja II)</text>
+      <text x="510" y="153" text-anchor="middle" class="dg-micro">Bronze Nataraja (Ananda Tandava)</text>
+
+      <rect x="364" y="176" width="292" height="80" rx="13" fill="var(--dg-blue-soft)" stroke="var(--dg-blue)" stroke-width="1.3"/>
+      <text x="510" y="198" text-anchor="middle" class="dg-head-b">TRIPARTITE &amp; LAND GRANTS</text>
+      <text x="510" y="216" text-anchor="middle" class="dg-micro">Kannauj: Palas · Pratiharas · Rashtrakutas</text>
+      <text x="510" y="232" text-anchor="middle" class="dg-micro">Brahmadeya (Brahmin) · Devadana (Temple)</text>
+      <text x="510" y="246" text-anchor="middle" class="dg-micro">Vellanvagi (Peasant) · Shalabhoga (School)</text>
+
+      <rect x="24" y="268" width="632" height="34" rx="9" fill="var(--dg-card)" stroke="var(--dg-line-strong)"/>
+      <text x="340" y="289" text-anchor="middle" class="dg-micro-dark">Parantaka I = “Maduraikonda” (corr. p.118!)  ·  Taxes: Vetti (forced labour) &amp; Kadamai (land revenue)  ·  Pala Univs: Odantapuri · Vikramashila · Somapura</text>
     </svg>`
   }
 };
