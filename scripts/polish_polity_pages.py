@@ -543,8 +543,294 @@ def main():
         ]),
     ], ['pg_p213_dyarchy'])
 
+    # --- v5.4.2: Reading-order, parenthesis & accuracy pass (all 18 flagged pages) ---
+
+    # p.55 — 'the the' duplicate word
+    p55 = get_page(pol, 55)
+    p55['lines'] = [l.replace('the the ', 'the ') for l in p55['lines']]
+
+    # p.58 — Remove duplicate Judicial Custody paragraph & fix spacing
+    set_page(pol, 58, [
+        'Article 22: Protection against Arrest & Detention in certain cases',
+        '• 22(1): Right to consult and be defended by a legal practitioner of one’s choice.',
+        '• 22(2): Arrested person must be produced before the nearest magistrate within 24 hours (excluding travel time).',
+        '• 22(3): Clauses (1) and (2) do NOT apply to enemy aliens or persons under preventive detention.',
+        '• 22(4): Preventive detention cannot exceed 3 months unless approved by an Advisory Board.',
+        '• 22(5): Grounds of detention must be communicated, with an opportunity to make a representation.',
+        '• 22(7): Parliament may prescribe circumstances and maximum period of preventive detention.',
+        '• Punitive detention: Occurs after a crime is committed.',
+        '• Preventive detention: To prevent a possible future offence (e.g., historic MISA — Maintenance of Internal Security Act).',
+        '• Judicial Custody: Accused is kept in jail under a Magistrate’s supervision following a court order (not police lock-up); police need court permission for further interrogation.',
+        '• UAPA (Unlawful Activities (Prevention) Act, 1967): India’s primary anti-terrorism and national security law targeting unlawful activities & secessionist threats.',
+        'Main Difference — Article 20 vs Article 22:',
+        '• Article 20: Protection in respect of conviction for offences.',
+        '• Article 22: Protection against arrest and detention.',
+    ], [])
+
+    # p.61 — Restore exact PDF order: Art 27 → Art 28 → [Heading: Art 29–30] → Art 29 → Art 30 → St. Stephen's
+    set_page(pol, 61, [
+        'Article 27: Freedom as to Payment of Taxes for Promotion of Any Particular Religion',
+        '• Prohibits only the levy of taxes (not fee) for promotion or maintenance of any particular religion.',
+        'Article 28: Freedom from Attending Religious Instruction',
+        '• No religious instruction shall be provided in any educational institution wholly funded by the State.',
+        'Article 29–30: Cultural and Educational Rights',
+        'Article 29: Protection of Interests of Minorities',
+        '• 29(1): Any section of citizens with a distinct language, script, or culture has the right to conserve it.',
+        '• 29(2): Protection against discrimination in admission to State-run / State-aided educational institutions.',
+        'Article 30: Right of Minorities to Establish and Administer Educational Institutions',
+        '• The State cannot discriminate based on religion or language while providing grant-in-aid.',
+        '• Scope: Article 29 is NOT solely specific to minorities, whereas Article 30 is specifically for minorities (religious & linguistic). The term “Minority” is nowhere defined in the Constitution.',
+        '• Religious Minorities: Groups whose faith has a smaller population than the majority religion (e.g., Muslims, Christians, Sikhs, Buddhists, Jains & Parsis in India).',
+        '• Linguistic Minorities: Groups whose mother tongue differs from the state/regional majority language (e.g., Tamil speakers in Delhi or Kannada speakers in Maharashtra).',
+        'St. Stephen’s College Case (1992):',
+        '• Minority-run colleges have a Fundamental Right under Art 30(1) to manage their own administration & admissions.',
+        '• Aided minority institutions may reserve up to 50% of seats for their own community members based on merit.',
+        '• The State may regulate academic excellence, but cannot impose rules that destroy the institution’s minority identity.',
+    ], [])
+
+    # p.86 — Restore exact order: Art 56 → 57 → 58 → 59 → 60 → 61
+    set_page(pol, 86, [
+        'Article 56: Term of Office of President',
+        '• Term of Office of President is 5 years.',
+        '• May resign by addressing the resignation letter to the Vice-President.',
+        'Article 57: Eligibility for Re-election of President',
+        '• A naturalised citizen can become President; eligible for re-election any number of times.',
+        '• Election rule: Proportional Representation & Electoral Quota (50% + 1 of valid votes; e.g., V. V. Giri, 1969 — if no one reaches quota in 1st preference, 2nd preference votes are counted).',
+        'Article 58: Qualifications for Election as President',
+        '• Must be a citizen of India, minimum 35 years of age, and qualified for election to the Lok Sabha.',
+        '• Must NOT hold any office of profit (not defined in the Constitution).',
+        '• Office of Profit: Posts appointed/removed by government; President, VP, PM & Governor are NOT offices of profit.',
+        'Article 59: Conditions of Office of President',
+        '• 59(1): Shall not be a member of either House of Parliament or State Legislature (must vacate seat before entering office).',
+        '• 59(3): Entitled to emoluments & allowances determined by Parliament.',
+        '• 59(4): Emoluments & allowances cannot be diminished during the term.',
+        'Article 60: Oath or Affirmation by the President',
+        '• Administered in the presence of the Chief Justice of India (or senior-most SC judge if CJI is unavailable).',
+        'Article 61: Procedure for Impeachment of the President',
+        '• Ground of Removal: Violation of the Constitution (not defined in the Constitution).',
+        '• All members of Parliament (elected + nominated) participate in impeachment.',
+        '• Immunities (Art 361): Immune from criminal proceedings during term; civil proceedings allowed after 2 months’ written notice.',
+        '• Dr. Rajendra Prasad: 1st President of India and longest-serving (1950–1962).',
+    ], [])
+
+    # p.110 — Restore exact order: Art 90 → 91 → 92 → 93
+    set_page(pol, 110, [
+        '• Deputy Chairman: Elected by Rajya Sabha from among its members; acts as Chairman when Chairman is absent.',
+        '• While the Chairman is presiding over the House, he acts impartially.',
+        'Article 90: Vacation, Resignation & Removal of Deputy Chairman',
+        '• Resignation: By writing to the Chairman.',
+        '• Removal: By Effective Majority of the total membership of Rajya Sabha (Majority of total membership − Vacancies).',
+        '• Deputy Chairman of Rajya Sabha: Harivansh Narayan Singh (re-elected for a consecutive term).',
+        'Article 91: Power/Duty of Deputy Chairman',
+        '• Presides in the absence of the Chairman.',
+        '• If both Chairman & Deputy Chairman seats are vacant: President chooses any member of RS to discharge duties.',
+        '• If both are absent: One member from the Panel of Vice-Chairpersons (max. 6 members, nominated by Chairman) presides (not explicitly mentioned in the Constitution).',
+        'Article 92: Chairman & Deputy Chairman Not to Preside During Their Removal',
+        '• They may participate in proceedings but cannot preside while their own removal resolution is under consideration.',
+        '• Chairman of RS (not a member of RS): Cannot vote in the first instance; exercises only a casting vote in a tie.',
+        '• Deputy Chairman of RS (member of RS): Can vote in the first instance; when presiding, exercises a casting vote in a tie.',
+        'Article 93: Speaker and Deputy Speaker of Lok Sabha',
+        '• Elected by Lok Sabha members by Simple Majority.',
+        '• First Speaker of Lok Sabha: Ganesh Vasudev Mavalankar.',
+    ], [])
+
+    # p.111 — Restore exact order: Art 94 → 95 → 96 → 97 → 98 + clarify Art 96(2) + fix 'inter inter'
+    set_page(pol, 111, [
+        '• First Deputy Speaker: M. A. Ayyangar · 1st Female Speaker: Meira Kumar · Note: No Deputy Speaker appointed since 2019.',
+        '• Speaker is ex-officio President of the Indian Parliamentary Group (IPG) and may refer any privilege question suo motu for investigation.',
+        'Article 94: Vacation, Resignation & Removal of Speaker and Deputy Speaker',
+        '• Resignation: Speaker resigns to Deputy Speaker and vice-versa.',
+        '• Removal: By Effective Majority of Lok Sabha.',
+        '• Continuity: Speaker does NOT immediately resign upon dissolution of LS; continues till the newly elected LS meets.',
+        '• Election Dates: Speaker’s election date is fixed by the President; Deputy Speaker’s election date is fixed by the Speaker.',
+        'Article 95: Powers/Duty of Deputy Speaker',
+        '• Presides when Speaker is absent (Deputy Speaker is NOT subordinate to the Speaker).',
+        '• If both seats are vacant: President chooses any member to discharge duties.',
+        '• If both are absent: One member from the Panel of Chairpersons (max. 10 members, nominated by Speaker) presides.',
+        'Article 96: Speaker & Deputy Speaker Not to Preside During Their Removal',
+        '• They may participate but cannot preside while a motion for their own removal is under discussion.',
+        '• While a removal resolution is under consideration (Art 96(2)): Speaker retains the right to vote in the first instance, but has NO casting vote in case of a tie.',
+        'Article 97: Salaries and Allowances',
+        '• Salaries of Chairman & Deputy Chairman of RS and Speaker & Deputy Speaker of LS are decided by Parliament.',
+        'Article 98: Secretariat of Parliament',
+        '• Each House has its own separate secretarial staff; appointed by President on advice of Speaker (LS) / Chairman (RS).',
+        'Functions of the Cabinet Secretariat:',
+        '• Ensure inter-ministerial coordination · Management of major crises · Monitoring policy implementation · Organizing agendas · Recording minutes.',
+    ], [])
+
+    # p.114 — Remove stray ')'
+    p114 = get_page(pol, 114)
+    p114['lines'] = [l.replace('not Article 105).', 'not Article 105.') for l in p114['lines']]
+
+    # p.124 — Restore exact order: Art 122 → Art 123
+    set_page(pol, 124, [
+        'Article 122: Courts Not to Inquire into Proceedings of Parliament',
+        '• No court shall inquire into Parliament proceedings; conduct of MPs or officers is not subject to court jurisdiction.',
+        'Article 123: Power of President to Promulgate Ordinances During Recess',
+        '• President may issue ordinances when both Houses or even one House is NOT in session (legislative power, not a parallel legislature).',
+        '• An ordinance has the same force as an Act of Parliament:',
+        '• (a) Must be laid before both Houses and ceases to operate if not approved within 6 weeks of reassembly (max life without approval: 6 months + 6 weeks).',
+        '• (b) Can be withdrawn anytime by the President.',
+        '• Cooper v. Union of India (1970): President’s satisfaction can be questioned in court on grounds of mala fide.',
+        '• Must stay within Parliament’s legislative competence (Union & Concurrent Lists). Governor’s ordinance power = Art 213.',
+        '• D. C. Wadhwa v. State of Bihar (1986): Relates to misuse and repeated re-promulgation of ordinances.',
+        'Special Powers of Rajya Sabha:',
+        '• 1. Authorise Parliament to create a new All India Service (Art 312 — currently 3: IAS, IPS, IFoS).',
+        '• 2. Authorise Parliament to legislate on a State List subject (Art 249).',
+        'Parliamentary Committees:',
+        '• Mentioned in the Constitution without specific tenure/function details — governed by rules of each House; appointed by & work under Speaker/Chairman.',
+    ], [])
+
+    # p.131 — Restore exact order: Art 155 → 156 → 157 → 158 → 159 → 160 → 161 → 163
+    set_page(pol, 131, [
+        'Article 155: Appointment of Governor',
+        '• Appointed by the President by warrant under hand and seal.',
+        '• Conventions: Governor should not be domiciled in that state, and the CM is consulted.',
+        'Article 156: Term of Office of Governor',
+        '• 156(1): Holds office during the pleasure of the President (a unitary feature).',
+        '• 156(2): May resign by writing to the President.',
+        '• 156(3): Term is 5 years from entering office, subject to earlier removal or resignation.',
+        'Article 157: Qualifications for Appointment as Governor',
+        '• Must be a citizen of India and at least 35 years of age.',
+        'Article 158: Conditions of Governor’s Office',
+        '• 158(1): Cannot be a member of Parliament or State Legislature (must vacate seat before entering office).',
+        '• 158(2): Cannot hold any office of profit.',
+        '• 158(3): Entitled to rent-free official residence; emoluments & privileges determined by Parliament.',
+        '• 158(3A): If serving multiple states, emoluments are shared per Presidential order.',
+        '• 158(4): Emoluments & allowances cannot be reduced during tenure.',
+        'Article 159: Oath or Affirmation by Governor',
+        '• Administered by the Chief Justice of the High Court (or senior-most judge in absence).',
+        'Article 160: Discharge of Governor’s Functions in Contingencies',
+        '• President may make provision for discharging Governor’s functions in contingencies.',
+        'Article 161: Power of Governor to Grant Pardons',
+        '• May grant pardons, reprieves, respites, remissions or commute sentences — CANNOT pardon a death sentence (President only) or Court-Martial sentences.',
+        'Article 163: Council of Ministers to Aid and Advise Governor',
+        '• 163(1): Council of Ministers headed by CM aids & advises the Governor, except where the Constitution grants discretionary powers.',
+    ], [])
+
+    # p.137 — Restore exact order: Art 193 → 194 → 195 → 196 → 197
+    set_page(pol, 137, [
+        'Article 193: Penalty for Sitting and Voting',
+        '• Sitting/voting before taking oath or when disqualified incurs a fine decided by law (Rs. 500/day).',
+        'Article 194: Powers, Privileges & Immunities',
+        '• Powers, privileges and immunities of State Legislatures and their members.',
+        'Article 195: Salaries and Allowances of Members',
+        '• Salaries and allowances of State Legislature members.',
+        'Article 196: Introduction and Passing of Bills',
+        '• Ordinary bills may originate in either House (if bicameral); must pass both Houses & receive Governor’s assent.',
+        '• Legislative Assembly (LA) has the upper hand: if a bill originates in LC and LA disagrees, it lapses (no joint sitting in Part VI).',
+        '• Case 1 (LA → LC → Governor): Ordinary bill passed by LA, forwarded to LC, then to Governor for assent.',
+        '• Case 2 (LC returns once): LC may return the bill once for reconsideration; if LA passes it again, LC must pass it (max delay = 4 months: 3 months 1st instance + 1 month 2nd instance).',
+        'Article 197: Restriction on Powers of Legislative Council (Bills Other Than Money Bills)',
+    ], [])
+
+    # p.139 — Restore exact order: Art 202 → 213 + move Permanent Executive note cleanly to bottom
+    set_page(pol, 139, [
+        'Article 202: Annual Financial Statement (State Budget).',
+        'Article 203: Procedure in Legislature with Respect to Estimates (Demands for grants require Governor’s recommendation).',
+        'Article 204: Appropriation Bills.',
+        'Article 205: Supplementary, Additional, and Excess Grants.',
+        'Article 206: Votes on Account, Votes of Credit, and Exceptional Grants.',
+        'Article 207: Special Provisions for Financial Bills (Money bills require prior Governor recommendation).',
+        'Article 208: Rules of Procedure.',
+        'Article 209: Regulation of Procedure Relating to Financial Business.',
+        'Article 210: Language to be Used in the Legislature.',
+        'Article 211: Restriction on Discussion in the Legislature.',
+        'Article 212: Courts Not to Inquire into Legislature Proceedings.',
+        'Article 213: Power of Governor to Promulgate Ordinances During Recess of the Legislature.',
+        '• Side Note — Permanent Executive: IAS, IPS, IRS.',
+    ], [])
+
+    # p.146 — Remove stray ')' on Article 128
+    p146 = get_page(pol, 146)
+    p146['lines'] = [l.replace('Retired Judges)', 'Retired Judges') for l in p146['lines']]
+
+    # p.148 — Restore exact order: Art 136 → 137 → 138 → 139 → 139A → 140 → 141 → 142 + fix 42th → 42nd
+    set_page(pol, 148, [
+        'Article 136: Special Leave to Appeal',
+        '• SC can grant special leave to appeal from any court/tribunal judgment (except military tribunals / courts-martial).',
+        'Article 137: Review of Judgments',
+        '• SC can review its own judgments/orders (“Judicial review” is borrowed from the US Constitution and not explicitly named in India’s Constitution).',
+        '• Justice Syed Shah Mohammed Quadri classified Judicial Review into 3 categories: (1) Constitutional amendments; (2) Legislation (Parliament, State & subordinate); (3) Administrative action.',
+        'Article 138: Enlargement of SC Jurisdiction',
+        '• Parliament may expand SC’s jurisdiction by law.',
+        'Article 139: Power to Issue Certain Writs',
+        '• SC issues writs for FRs under Art 32; for other purposes, Parliament’s authorisation is required.',
+        '• Article 139A (42nd CA, 1976): Empowers SC to transfer cases, appeals, or proceedings from one or more High Courts to itself.',
+        'Article 140: Ancillary Powers of the Supreme Court.',
+        'Article 141: Law Declared by SC Binding on All Courts.',
+        'Article 142: Enforcement of Decrees & Orders (“Complete Justice”)',
+        '• Empowers SC to pass any decree or order necessary for doing “complete justice” in any pending matter.',
+        'Judicial Overreach:',
+        '• Happens when a court steps outside its legal jurisdiction and interferes with executive or legislative policy-making.',
+    ], [])
+
+    # p.154 — Fix Maharashtra HC → Bombay HC for DNH & DD + remove stray ')'
+    p154 = get_page(pol, 154)
+    p154['lines'] = [
+        l.replace('whereas SC cannot).', 'whereas SC cannot.')
+         .replace('under Maharashtra HC', 'under Bombay HC')
+         .replace('Punjab & Haryana HC).', 'Punjab & Haryana HC.')
+        for l in p154['lines']
+    ]
+
+    # p.173 — Restore exact order: Art 255 → [2. Admin Relations] → Art 256 → 257 → 258 + close parens
+    set_page(pol, 173, [
+        'Article 255: If a prior recommendation/sanction (President or Governor) was required but not obtained, the law is NOT invalid if assent is obtained subsequently.',
+        '• Examples: Art 3 Bills (new states / boundaries — prior Presidential recommendation) & Money Bills (Art 109/110 — prior Presidential recommendation in LS).',
+        '2. Administrative Relations (Part XI, Articles 256–263)',
+        'Article 256: Obligation of States & Union to ensure compliance with parliamentary laws.',
+        '• Example: During CAA implementation disputes, it was reiterated that implementing parliamentary laws is a constitutional obligation of States under Art 256.',
+        'Article 257: Control of the Union over States in certain cases (no impediment to Union executive power).',
+        '• Example: Centre may issue executive directions for construction/maintenance of national or military communication routes (National Highways) and Protection of Railways.',
+        'Article 258: Power of the Union to confer powers on States.',
+        '• 1. By Agreement (Article 258(1)): President, WITH the state government’s consent, entrusts Union executive functions to state officers (conditional & voluntary).',
+        '• 2. By Parliamentary Law (Article 258(2)): Parliament passes a Union-list law conferring powers/duties directly on state officers (state consent NOT required).',
+    ], [])
+
+    # p.174 — Restore exact order: Art 259 → 260 → 261 → 262 → 263 + fix water tribunal authority (Central Govt)
+    set_page(pol, 174, [
+        'Article 259 (Repealed): Originally dealt with “Armed Forces in States in Part B of the First Schedule” — repealed by the 7th Constitutional Amendment Act, 1956.',
+        'Article 260: Government of India may, by agreement, undertake functions in territories outside India (e.g., bilateral judicial/administrative agreement abroad).',
+        'Article 261: Public acts, records, and judicial proceedings of the Union & every State are recognised throughout India.',
+        'Article 262: Adjudication of disputes relating to waters of inter-State rivers.',
+        '• Article 262(1): Empowers Parliament to provide by law for adjudication of inter-State river or river-valley water disputes.',
+        '• Article 262(2): Allows Parliament to exclude jurisdiction of the SC and all other courts over such disputes (though SC has intervened on constitutional/award-implementation issues).',
+        '• Inter-State River Water Disputes Act, 1956: Authorises the Central Government to set up ad-hoc tribunals (e.g., Cauvery & Krishna Tribunals).',
+        '• River Boards Act, 1956: Provides for river boards to regulate/develop inter-State river valleys (rarely operationalised).',
+        'Article 263: Inter-State Council (constitutional body).',
+        '• Permanent Inter-State Council established on 28 May 1990 by Presidential Order on the recommendation of the Sarkaria Commission.',
+    ], [])
+
+    # p.182 — Restore exact order: Elections (324–329 + ECI note + CEC) → Part XIV Services (308–310)
+    set_page(pol, 182, [
+        '• First Chief Election Commissioner: Sukumar Sen · Current Chief Election Commissioner: Gyanesh Kumar (26th CEC).',
+        '• Note: Election Commission of India is a 3-member body where the CEC and the 2 Election Commissioners have equal powers (no veto — decisions taken by majority).',
+        'Important Articles Related to Elections:',
+        'Article 324: Superintendence, direction, and control of elections (19th Amendment, 1966 abolished election tribunals).',
+        'Article 325: No person ineligible for inclusion in, or claim inclusion in a special electoral roll on grounds of religion, race, caste, or sex.',
+        'Article 326: Elections to Lok Sabha & State Legislative Assemblies based on adult suffrage (Representation of the People Act).',
+        'Article 327: Power of Parliament to make provisions regarding elections to Legislatures.',
+        'Article 328: Power of State Legislature to make provisions regarding elections to such Legislature.',
+        'Article 329: Bars interference by courts in electoral matters.',
+        'Part XIV, Chapter I — Services (Articles 308–314):',
+        'Article 308: Defines “State” for Part XIV (Union & State services).',
+        'Article 309: Recruitment and conditions of service of persons serving the Union or a State.',
+        'Article 310: Tenure of office of persons serving the Union or a State.',
+    ], [])
+
+    # p.200 — Clean dangling '44th Amendment:-' line & stray trailing quote
+    p200 = get_page(pol, 200)
+    p200['lines'] = [
+        '• 44th Amendment (1978): Emergency can be declared by the President ONLY after receiving a written recommendation from the Union Cabinet.'
+        if l.startswith('• Added by the 44th Amendment')
+        else l.replace('scrutiny."', 'scrutiny.')
+        for l in p200['lines']
+        if 'receiving a decision from the Cabinet' not in l
+    ]
+
     POL_PATH.write_text(json.dumps(pol, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
-    print('polity.json: polished 30 pages (tricks in tables, zero emojis, zero typo meta-notes, 9 page SVG diagrams, Art 246A & p.213 fixed)!')
+    print('polity.json: polished 48 pages (all ordering bugs fixed, tricks in tables, zero emojis, zero typo meta-notes, 9 page SVG diagrams, Art 246A/262/96(2)/Bombay HC/p.213 fixed)!')
 
 
 if __name__ == '__main__':

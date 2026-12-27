@@ -1,5 +1,5 @@
 // Recall SSC CGL 2027 — Offline-First Service Worker
-const CACHE_NAME = 'recall-cgl27-v5.4.1';
+const CACHE_NAME = 'recall-cgl27-v5.4.2';
 const CORE_ASSETS = [
   './',
   './index.html',
