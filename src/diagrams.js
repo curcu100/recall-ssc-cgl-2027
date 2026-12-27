@@ -1,4 +1,4 @@
-// Handcrafted, theme-aware SVG visual diagrams & schematic maps for Master Notes (v6.3.0 · 84 diagrams, 49/49 dedicated + 9 Polity + 25 Economics page visuals).
+// Handcrafted, theme-aware SVG visual diagrams & schematic maps for Master Notes (v6.4.0 · 90 diagrams, 49/49 dedicated + 9 Polity + 31 Economics page visuals).
 // Adapts automatically to AMOLED Atlas Dark (#000000) and Warm Paper Atlas Light (#faf8f1).
 const STUDY_DIAGRAMS = {
   // ===== POLITY (23 Chapter + 9 PDF Page Diagrams) =====
@@ -2489,7 +2489,7 @@ const STUDY_DIAGRAMS = {
     </svg>`
   },
 
-  // ===== v6.2.0–v6.3.0 ECONOMICS IN-PAGE VISUAL DIAGRAMS (+25 → 84 total) =====
+  // ===== v6.2.0–v6.4.0 ECONOMICS IN-PAGE VISUAL DIAGRAMS (+31 → 90 total) =====
 
   pg_e11_ppc: {
     title: 'Production Possibility Curve (PPC / PPF) & MRT (PDF p.11)',
@@ -2950,6 +2950,169 @@ const STUDY_DIAGRAMS = {
         <text x="200" y="${98 + i * 18}" text-anchor="end" class="dg-micro-b">${lbl}</text>
         <rect x="210" y="${88 + i * 18}" width="${Math.max(12, Math.round(val * 15.2))}" height="12" rx="4" fill="${col}"/>
         <text x="${216 + Math.max(12, Math.round(val * 15.2))}" y="${98 + i * 18}" class="dg-micro-b">₹${val} L Cr</text>
+      `).join('')}
+    </svg>`
+  },
+
+  pg_e12_mp_mc: {
+    title: 'Marginal Product (MP) vs Marginal Cost (MC) Mirror Curves (PDF p.12)',
+    caption: 'MP rises to a peak then falls (diminishing returns); MC is its mirror image — falling to a minimum right where MP peaks, then rising.',
+    svg: `<svg viewBox="0 0 680 218" class="dg-svg" role="img" aria-label="Stacked mirror curves showing Marginal Product peaking where Marginal Cost reaches its minimum">
+      <rect width="680" height="218" rx="16" fill="var(--dg-bg)"/>
+      <text x="340" y="22" text-anchor="middle" class="dg-kicker">MIRROR RELATIONSHIP · MP PEAK = MC MINIMUM</text>
+      <line x1="150" y1="36" x2="150" y2="104" stroke="var(--dg-line-strong)" stroke-width="1.6"/>
+      <line x1="150" y1="104" x2="540" y2="104" stroke="var(--dg-line-strong)" stroke-width="1.6"/>
+      <path d="M180 86 Q280 20 390 104 Q410 118 426 124" fill="none" stroke="var(--dg-bad)" stroke-width="2.6"/>
+      <text x="140" y="54" text-anchor="end" class="dg-micro-b">Graph (a)</text>
+      <text x="140" y="68" text-anchor="end" class="dg-micro">Marginal Prod.</text>
+      <text x="536" y="96" text-anchor="end" class="dg-micro">Labour (L)</text>
+      <text x="434" y="100" class="dg-micro-b">MP</text>
+
+      <line x1="150" y1="122" x2="150" y2="196" stroke="var(--dg-line-strong)" stroke-width="1.6"/>
+      <line x1="150" y1="196" x2="540" y2="196" stroke="var(--dg-line-strong)" stroke-width="1.6"/>
+      <path d="M180 144 Q280 222 440 130" fill="none" stroke="var(--dg-blue)" stroke-width="2.6"/>
+      <text x="140" y="152" text-anchor="end" class="dg-micro-b">Graph (b)</text>
+      <text x="140" y="166" text-anchor="end" class="dg-micro">Marginal Cost</text>
+      <text x="536" y="188" text-anchor="end" class="dg-micro">Quantity (Q)</text>
+      <text x="448" y="133" class="dg-micro-b">MC</text>
+
+      <line x1="286" y1="42" x2="286" y2="196" stroke="var(--dg-gold)" stroke-width="1.8" stroke-dasharray="4 3"/>
+      <circle cx="286" cy="54" r="4.5" fill="var(--dg-bad)"/>
+      <circle cx="286" cy="182" r="4.5" fill="var(--dg-blue)"/>
+      <text x="296" y="48" class="dg-micro-y">MP Peak</text>
+      <text x="296" y="188" class="dg-micro-y">MC Min</text>
+    </svg>`
+  },
+
+  pg_e71_mint_currency: {
+    title: 'Currency Printing Presses & Coin Mint Marks in India (PDF p.71)',
+    caption: 'Four banknote printing presses (Nasik, Dewas, Mysore, Salboni) and four coin mints identified by the mark stamped beneath the year.',
+    svg: `<svg viewBox="0 0 680 186" class="dg-svg" role="img" aria-label="India currency printing presses and four coin minting marks">
+      <rect width="680" height="186" rx="16" fill="var(--dg-bg)"/>
+      <rect x="20" y="18" width="310" height="150" rx="12" fill="var(--dg-card)" stroke="var(--dg-green)" stroke-width="1.4"/>
+      <text x="175" y="40" text-anchor="middle" class="dg-head-g">CURRENCY PRINTING PRESSES (4)</text>
+      <text x="175" y="56" text-anchor="middle" class="dg-micro">Banknotes (100% cotton) · RBI except ₹1 note</text>
+      ${[
+        [34, 72, 'Nasik', 'Maharashtra (GOI)'],
+        [182, 72, 'Dewas', 'Madhya Pradesh (GOI)'],
+        [34, 118, 'Mysore', 'Karnataka (BRBNMPL)'],
+        [182, 118, 'Salboni', 'West Bengal (BRBNMPL)']
+      ].map(([x, y, c, s]) => `
+        <rect x="${x}" y="${y}" width="134" height="38" rx="8" fill="var(--dg-soft)" stroke="var(--dg-green)" stroke-width="1"/>
+        <text x="${x+67}" y="${y+16}" text-anchor="middle" class="dg-tiny-bold">${c}</text>
+        <text x="${x+67}" y="${y+30}" text-anchor="middle" class="dg-micro">${s}</text>
+      `).join('')}
+
+      <rect x="350" y="18" width="310" height="150" rx="12" fill="var(--dg-card)" stroke="var(--dg-gold)" stroke-width="1.4"/>
+      <text x="505" y="40" text-anchor="middle" class="dg-head-y">COIN MINTS &amp; MARKS (4)</text>
+      <text x="505" y="56" text-anchor="middle" class="dg-micro">Check tiny mark below the year on coin</text>
+      ${[
+        [364, 72, '◆', 'Mumbai', 'Diamond mark'],
+        [512, 72, '★', 'Hyderabad', 'Star mark'],
+        [364, 118, '—', 'Kolkata', 'No mark'],
+        [512, 118, '●', 'Noida', 'Round dot mark']
+      ].map(([x, y, sym, c, s]) => `
+        <rect x="${x}" y="${y}" width="134" height="38" rx="8" fill="var(--dg-cream)" stroke="var(--dg-gold)" stroke-width="1"/>
+        <text x="${x+24}" y="${y+24}" text-anchor="middle" font-size="16" font-weight="800" fill="var(--dg-gold-ink)">${sym}</text>
+        <text x="${x+82}" y="${y+16}" text-anchor="middle" class="dg-tiny-bold">${c}</text>
+        <text x="${x+82}" y="${y+30}" text-anchor="middle" class="dg-micro">${s}</text>
+      `).join('')}
+    </svg>`
+  },
+
+  pg_e79_mudra: {
+    title: 'PMMY (MUDRA) Loan Categories — 4 Tiers (PDF p.79)',
+    caption: 'Pradhan Mantri Mudra Yojana (8 April 2015, 100% funded by SIDBI) provides collateral-free micro-enterprise loans up to ₹20 lakh.',
+    svg: `<svg viewBox="0 0 680 156" class="dg-svg" role="img" aria-label="PMMY MUDRA four loan categories: Shishu, Kishor, Tarun, and Tarun Plus">
+      <rect width="680" height="156" rx="16" fill="var(--dg-bg)"/>
+      <rect x="190" y="14" width="300" height="30" rx="15" fill="var(--dg-forest)"/>
+      <text x="340" y="33" text-anchor="middle" fill="#fffceb" font-size="11.5" font-weight="700">MUDRA LOANS · 4 CATEGORIES</text>
+      ${[
+        [20, 'SHISHU', 'Up to ₹50,000', 'New micro units', 'var(--dg-cream)', 'var(--dg-gold)'],
+        [182, 'KISHOR', '₹50K – ₹5 Lakh', 'Growing units', 'var(--dg-blue-soft)', 'var(--dg-blue)'],
+        [344, 'TARUN', '₹5 – ₹10 Lakh', 'Expanding units', 'var(--dg-soft)', 'var(--dg-green)'],
+        [506, 'TARUN PLUS', '₹10 – ₹20 Lakh', 'Repaid Tarun tier', 'var(--dg-pink)', 'var(--dg-bad)']
+      ].map(([x, t, amt, sub, bg, br], i) => `
+        <rect x="${x}" y="58" width="154" height="82" rx="12" fill="${bg}" stroke="${br}" stroke-width="1.5"/>
+        <text x="${x+77}" y="80" text-anchor="middle" class="dg-kicker">${t}</text>
+        <text x="${x+77}" y="105" text-anchor="middle" font-size="14" font-weight="800" fill="var(--dg-ink)">${amt}</text>
+        <text x="${x+77}" y="126" text-anchor="middle" class="dg-micro">${sub}</text>
+        ${i < 3 ? `<path d="M${x+156} 99 h6" stroke="var(--dg-line-strong)" stroke-width="2"/>` : ''}
+      `).join('')}
+    </svg>`
+  },
+
+  pg_e83_bank_balance: {
+    title: 'How Banks Work: Liability vs Asset & Liquidity Order (PDF p.83)',
+    caption: 'Deposits must be returned to customers (Bank’s Liability); Loans earn interest income (Bank’s Asset). Spread = Lending Rate − Deposit Rate.',
+    svg: `<svg viewBox="0 0 680 198" class="dg-svg" role="img" aria-label="How banks work with deposits as liabilities, loans as assets, and liquidity order">
+      <rect width="680" height="198" rx="16" fill="var(--dg-bg)"/>
+      <text x="340" y="22" text-anchor="middle" class="dg-kicker">LIQUIDITY ORDER:  CASH  &gt;  GOLD  &gt;  CHEQUE  &gt;  BOND</text>
+      <rect x="24" y="38" width="212" height="142" rx="12" fill="var(--dg-cream)" stroke="var(--dg-gold)" stroke-width="1.5"/>
+      <text x="130" y="60" text-anchor="middle" class="dg-head-y">BANK’S LIABILITY</text>
+      <text x="130" y="77" text-anchor="middle" class="dg-micro-b">Customer Deposits (must repay)</text>
+      <rect x="40" y="88" width="180" height="36" rx="8" fill="var(--dg-card)" stroke="var(--dg-line-strong)"/>
+      <text x="130" y="104" text-anchor="middle" class="dg-micro-b">Savings A/c · 3–4% int.</text>
+      <text x="130" y="117" text-anchor="middle" class="dg-micro">Demand Deposit (liquid)</text>
+      <rect x="40" y="132" width="180" height="36" rx="8" fill="var(--dg-card)" stroke="var(--dg-line-strong)"/>
+      <text x="130" y="148" text-anchor="middle" class="dg-micro-b">Fixed Deposit (FD) · 6–7%</text>
+      <text x="130" y="161" text-anchor="middle" class="dg-micro">Time / Term Deposit</text>
+
+      <path d="M238 108 h34 m-6-5 6 5 -6 5" stroke="var(--dg-gold)" stroke-width="2.2" fill="none"/>
+      <rect x="276" y="66" width="128" height="84" rx="14" fill="var(--dg-forest)"/>
+      <text x="340" y="96" text-anchor="middle" fill="#ffcf66" font-size="11" font-weight="700">BANK</text>
+      <text x="340" y="115" text-anchor="middle" fill="#fffceb" font-size="11" font-weight="700">Spread =</text>
+      <text x="340" y="131" text-anchor="middle" fill="#fffceb" font-size="10">Loan % − Dep %</text>
+      <path d="M406 108 h34 m-6-5 6 5 -6 5" stroke="var(--dg-green)" stroke-width="2.2" fill="none"/>
+
+      <rect x="444" y="38" width="212" height="142" rx="12" fill="var(--dg-soft)" stroke="var(--dg-green)" stroke-width="1.5"/>
+      <text x="550" y="60" text-anchor="middle" class="dg-head-g">BANK’S ASSET</text>
+      <text x="550" y="77" text-anchor="middle" class="dg-micro-b">Loans Given (earns interest)</text>
+      <rect x="460" y="92" width="180" height="72" rx="8" fill="var(--dg-card)" stroke="var(--dg-line-strong)"/>
+      <text x="550" y="114" text-anchor="middle" class="dg-micro-b">Example Spread:</text>
+      <text x="550" y="132" text-anchor="middle" class="dg-tiny-bold">9% (loan) − 4% (deposit)</text>
+      <text x="550" y="150" text-anchor="middle" class="dg-micro-g">= 5% Net Interest Spread</text>
+    </svg>`
+  },
+
+  pg_e113_poverty_wave: {
+    title: 'Three Types of Poverty Relative to the Poverty Line (PDF p.113)',
+    caption: 'Usually Poor stay below the line; Churning Poor move in and out; Occasionally Poor stay above most of the time.',
+    svg: `<svg viewBox="0 0 680 176" class="dg-svg" role="img" aria-label="Wave diagram comparing Usually Poor, Churning Poor, and Occasionally Poor relative to the poverty line">
+      <rect width="680" height="176" rx="16" fill="var(--dg-bg)"/>
+      <line x1="28" y1="86" x2="652" y2="86" stroke="var(--dg-ink)" stroke-width="1.8" stroke-dasharray="6 4"/>
+      <text x="34" y="77" class="dg-micro-b">POVERTY LINE</text>
+      <path d="M28 96 Q110 156 196 86 Q240 42 292 86 Q340 132 390 86 Q430 58 470 54 Q525 22 586 58 Q620 74 652 50" fill="none" stroke="var(--dg-gold)" stroke-width="3.2"/>
+      <circle cx="110" cy="126" r="6" fill="var(--dg-bad)"/>
+      <circle cx="340" cy="108" r="6" fill="var(--dg-blue)"/>
+      <circle cx="525" cy="40" r="6" fill="var(--dg-green)"/>
+      <text x="116" y="150" text-anchor="middle" class="dg-tiny-bold" fill="var(--dg-bad)">USUALLY POOR</text>
+      <text x="116" y="164" text-anchor="middle" class="dg-micro">Normally below line</text>
+      <text x="340" y="150" text-anchor="middle" class="dg-tiny-bold" fill="var(--dg-blue)">CHURNING POOR</text>
+      <text x="340" y="164" text-anchor="middle" class="dg-micro">Move in &amp; out of line</text>
+      <text x="546" y="150" text-anchor="middle" class="dg-tiny-bold" fill="var(--dg-green)">OCCASIONALLY POOR</text>
+      <text x="546" y="164" text-anchor="middle" class="dg-micro">Normally above line</text>
+    </svg>`
+  },
+
+  pg_e118_sez_wheel: {
+    title: 'Six Objectives of Special Economic Zones (SEZs) (PDF p.118)',
+    caption: 'SEZ Policy 2000 · SEZ Act 2005 · Asia’s first EPZ set up at Kandla, Gujarat (1965). Note MAT & Section 10AA sunset (1 Apr 2020).',
+    svg: `<svg viewBox="0 0 680 172" class="dg-svg" role="img" aria-label="Six objectives of Special Economic Zones: exports, promotion, investment, jobs, forex, infrastructure">
+      <rect width="680" height="172" rx="16" fill="var(--dg-bg)"/>
+      <text x="340" y="22" text-anchor="middle" class="dg-kicker">SEZ · SIX CORE OBJECTIVES (POLICY 2000 · ACT 2005)</text>
+      ${[
+        [24, 36, '01', 'Increase Exports', 'var(--dg-pink)', 'var(--dg-bad)'],
+        [236, 36, '02', 'Promote Trade & Industry', 'var(--dg-cream)', 'var(--dg-gold)'],
+        [448, 36, '03', 'Attract Investment (FDI)', 'var(--dg-blue-soft)', 'var(--dg-blue)'],
+        [24, 102, '04', 'Employment Generation', 'var(--dg-soft)', 'var(--dg-green)'],
+        [236, 102, '05', 'Earn Foreign Exchange', 'var(--dg-blue-soft)', 'var(--dg-blue)'],
+        [448, 102, '06', 'Infrastructure Development', 'var(--dg-cream)', 'var(--dg-gold)']
+      ].map(([x, y, n, lbl, bg, br]) => `
+        <rect x="${x}" y="${y}" width="204" height="52" rx="11" fill="${bg}" stroke="${br}" stroke-width="1.4"/>
+        <circle cx="${x+28}" cy="${y+26}" r="14" fill="var(--dg-forest)"/>
+        <text x="${x+28}" y="${y+30}" text-anchor="middle" fill="#fffceb" font-size="11" font-weight="800">${n}</text>
+        <text x="${x+122}" y="${y+30}" text-anchor="middle" class="dg-micro-b">${lbl}</text>
       `).join('')}
     </svg>`
   },
