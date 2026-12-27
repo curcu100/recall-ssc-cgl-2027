@@ -1,4 +1,4 @@
-// Handcrafted, theme-aware SVG visual diagrams & schematic maps for Master Notes (v6.4.0 · 90 diagrams, 49/49 dedicated + 9 Polity + 31 Economics page visuals).
+// Handcrafted, theme-aware SVG visual diagrams & schematic maps for Master Notes (v6.5.0 · 100 diagrams: 50 chapter + 9 Polity + 41 Economics page visuals).
 // Adapts automatically to AMOLED Atlas Dark (#000000) and Warm Paper Atlas Light (#faf8f1).
 const STUDY_DIAGRAMS = {
   // ===== POLITY (23 Chapter + 9 PDF Page Diagrams) =====
@@ -3374,6 +3374,287 @@ const STUDY_DIAGRAMS = {
       <text x="573" y="101" text-anchor="middle" class="dg-tiny-bold">India: 0.685 (130/193)</text>
       <text x="573" y="118" text-anchor="middle" class="dg-micro">Top: Iceland (0.972)</text>
       <text x="573" y="133" text-anchor="middle" class="dg-micro">193rd: S. Sudan (0.388)</text>
+    </svg>`
+  },
+
+  pg_e02_branches: {
+    title: 'Branches of Economics: Micro vs Macro (PDF p.2)',
+    caption: 'Scarcity (limited resources vs unlimited wants — Lionel Robbins) splits economics into Microeconomics (bottom-up) and Macroeconomics (top-down).',
+    svg: `<svg viewBox="0 0 680 218" class="dg-svg" role="img" aria-label="Branches of Economics tree splitting into Microeconomics and Macroeconomics">
+      <rect width="680" height="218" rx="16" fill="var(--dg-bg)"/>
+      <rect x="200" y="16" width="280" height="44" rx="22" fill="var(--dg-forest)"/>
+      <text x="340" y="34" text-anchor="middle" fill="#ffcf66" font-size="10.5" font-weight="800" letter-spacing="0.9">ECONOMICS</text>
+      <text x="340" y="50" text-anchor="middle" fill="#fffceb" font-size="10.5" font-weight="600">Limited Resources  ↔  Unlimited Wants</text>
+      <path d="M340 60v18M174 78h332M174 78v16M506 78v16" stroke="var(--dg-line-strong)" stroke-width="2" fill="none"/>
+      <rect x="28" y="94" width="292" height="106" rx="14" fill="var(--dg-soft)" stroke="var(--dg-green)" stroke-width="1.5"/>
+      <text x="174" y="118" text-anchor="middle" class="dg-head-g">MICROECONOMICS</text>
+      <rect x="114" y="126" width="120" height="20" rx="10" fill="var(--dg-card)" stroke="var(--dg-green)" stroke-width="1"/>
+      <text x="174" y="140" text-anchor="middle" class="dg-micro-g">Bottom-Up · Small Scale</text>
+      <text x="174" y="162" text-anchor="middle" class="dg-tiny-bold">Consumers · Firms · Single Markets</text>
+      <text x="174" y="178" text-anchor="middle" class="dg-tiny">Demand, supply, price, competition</text>
+      <text x="174" y="192" text-anchor="middle" class="dg-micro">Adam Smith (1776) · Alfred Marshall (1890)</text>
+      <rect x="360" y="94" width="292" height="106" rx="14" fill="var(--dg-blue-soft)" stroke="var(--dg-blue)" stroke-width="1.5"/>
+      <text x="506" y="118" text-anchor="middle" class="dg-head-b">MACROECONOMICS</text>
+      <rect x="446" y="126" width="120" height="20" rx="10" fill="var(--dg-card)" stroke="var(--dg-blue)" stroke-width="1"/>
+      <text x="506" y="140" text-anchor="middle" class="dg-micro-b">Top-Down · Entire Economy</text>
+      <text x="506" y="162" text-anchor="middle" class="dg-tiny-bold">GDP · Inflation · Policy · Jobs</text>
+      <text x="506" y="178" text-anchor="middle" class="dg-tiny">Aggregate demand/supply, fiscal &amp; monetary</text>
+      <text x="506" y="192" text-anchor="middle" class="dg-micro">J. M. Keynes · General Theory (1936)</text>
+    </svg>`
+  },
+
+  pg_e03_systems_tree: {
+    title: 'Classification of Economic Systems (PDF p.3)',
+    caption: 'Every economic system is classified along three axes — Ownership, Motive, and Government Role — producing Capitalist, Socialist, or Mixed economies.',
+    svg: `<svg viewBox="0 0 680 222" class="dg-svg" role="img" aria-label="Classification tree of economic systems into Capitalist, Socialist, and Mixed economies">
+      <rect width="680" height="222" rx="16" fill="var(--dg-bg)"/>
+      <rect x="170" y="16" width="340" height="44" rx="22" fill="var(--dg-forest)"/>
+      <text x="340" y="34" text-anchor="middle" fill="#ffcf66" font-size="10.5" font-weight="800" letter-spacing="0.9">ECONOMIC SYSTEM</text>
+      <text x="340" y="50" text-anchor="middle" fill="#fffceb" font-size="10.5" font-weight="600">Classified by:  Ownership · Motive · Govt Role</text>
+      <path d="M340 60v18M124 78h432M124 78v18M340 78v18M556 78v18" stroke="var(--dg-line-strong)" stroke-width="2" fill="none"/>
+      ${[
+        [24, '1. CAPITALIST', 'Market Economy', 'Private ownership', 'Profit motive', 'Minimal govt (laissez-faire)', 'e.g. USA', 'var(--dg-cream)', 'var(--dg-gold)', 'dg-head-y'],
+        [240, '2. SOCIALIST', 'Centrally Planned', 'State / public ownership', 'Social welfare', 'Complete state control', 'e.g. USSR, N. Korea', 'var(--dg-pink)', 'var(--dg-bad)', 'dg-head-r'],
+        [456, '3. MIXED', 'Dual Economy', 'Public + Private', 'Profit + Welfare', 'Limited / regulatory govt', 'e.g. India', 'var(--dg-soft)', 'var(--dg-green)', 'dg-head-g']
+      ].map(([x, h, sub, l1, l2, l3, ex, bg, br, hc]) => `
+        <rect x="${x}" y="96" width="200" height="108" rx="14" fill="${bg}" stroke="${br}" stroke-width="1.5"/>
+        <text x="${x + 100}" y="118" text-anchor="middle" class="${hc}">${h}</text>
+        <text x="${x + 100}" y="133" text-anchor="middle" class="dg-tiny-italic">${sub}</text>
+        <line x1="${x + 20}" y1="142" x2="${x + 180}" y2="142" stroke="var(--dg-line)"/>
+        <text x="${x + 100}" y="158" text-anchor="middle" class="dg-micro-dark">${l1}</text>
+        <text x="${x + 100}" y="172" text-anchor="middle" class="dg-micro">${l2}</text>
+        <text x="${x + 100}" y="186" text-anchor="middle" class="dg-micro">${l3}</text>
+        <rect x="${x + 30}" y="191" width="140" height="10" rx="5" fill="none"/>
+        <text x="${x + 100}" y="199" text-anchor="middle" class="dg-micro-b">${ex}</text>
+      `).join('')}
+    </svg>`
+  },
+
+  pg_e05_three_sectors: {
+    title: 'Three Sectors of the Economy by Activity (PDF p.5)',
+    caption: 'Raw extraction (Primary) feeds manufacturing & utilities (Secondary), which rely on distribution & services (Tertiary).',
+    svg: `<svg viewBox="0 0 680 206" class="dg-svg" role="img" aria-label="Three sectors of economy: Primary, Secondary, and Tertiary with five examples each">
+      <rect width="680" height="206" rx="16" fill="var(--dg-bg)"/>
+      <text x="340" y="24" text-anchor="middle" class="dg-kicker">SECTORS BY NATURE OF ECONOMIC ACTIVITY</text>
+      ${[
+        [24, '1. PRIMARY', 'Red Collar · Extraction', ['Agriculture', 'Mining', 'Fishing', 'Livestock', 'Forestry'], 'var(--dg-soft)', 'var(--dg-green)', 'dg-head-g'],
+        [242, '2. SECONDARY', 'Blue Collar · Value Added', ['Construction', 'Manufacturing', 'Water Supply', 'Solar Power', 'Electricity'], 'var(--dg-cream)', 'var(--dg-gold)', 'dg-head-y'],
+        [460, '3. TERTIARY', 'White Collar · Services', ['Healthcare', 'Trade & Logistics', 'Communications', 'Banking', 'Transport'], 'var(--dg-blue-soft)', 'var(--dg-blue)', 'dg-head-b']
+      ].map(([x, h, sub, items, bg, br, hc], idx) => `
+        <rect x="${x}" y="38" width="196" height="150" rx="14" fill="${bg}" stroke="${br}" stroke-width="1.5"/>
+        <text x="${x + 98}" y="60" text-anchor="middle" class="${hc}">${h}</text>
+        <text x="${x + 98}" y="75" text-anchor="middle" class="dg-micro">${sub}</text>
+        <line x1="${x + 16}" y1="84" x2="${x + 180}" y2="84" stroke="var(--dg-line)"/>
+        ${items.map((it, j) => `
+          <rect x="${x + 18}" y="${92 + j * 18}" width="160" height="15" rx="6" fill="var(--dg-card)"/>
+          <text x="${x + 98}" y="${103 + j * 18}" text-anchor="middle" class="dg-micro-dark">${it}</text>
+        `).join('')}
+        ${idx < 2 ? `<path d="M${x + 198} 113 h18 m-5 -4 5 4 -5 4" stroke="var(--dg-line-strong)" stroke-width="2" fill="none"/>` : ''}
+      `).join('')}
+    </svg>`
+  },
+
+  pg_e07_sector_share: {
+    title: 'Census 2011: Workforce Share vs GDP Share by Sector (PDF p.7)',
+    caption: 'Structural mismatch in India: Primary employs the most workers (54.6%) but adds the least GDP (14.39%); Tertiary leads GDP (54.15%) with 21.1% workforce.',
+    svg: `<svg viewBox="0 0 680 218" class="dg-svg" role="img" aria-label="Paired horizontal bar chart comparing workforce share and GDP share across Primary, Secondary, and Tertiary sectors">
+      <rect width="680" height="218" rx="16" fill="var(--dg-bg)"/>
+      <text x="26" y="26" class="dg-kicker">CENSUS 2011 · EMPLOYMENT VS OUTPUT SHARE (%)</text>
+      <rect x="430" y="14" width="12" height="12" rx="3" fill="var(--dg-gold)"/>
+      <text x="448" y="24" class="dg-micro-dark">Workforce (LFPR)</text>
+      <rect x="556" y="14" width="12" height="12" rx="3" fill="var(--dg-green)"/>
+      <text x="574" y="24" class="dg-micro-dark">% Share in GDP</text>
+      ${[
+        [52, 'Primary', 'Agriculture', 54.6, 14.39],
+        [106, 'Secondary', 'Industry', 24.3, 31.46],
+        [160, 'Tertiary', 'Services', 21.1, 54.15]
+      ].map(([y, lbl, sub, emp, gdp]) => `
+        <text x="26" y="${y + 15}" class="dg-sub-bold">${lbl}</text>
+        <text x="26" y="${y + 29}" class="dg-micro">${sub}</text>
+        <rect x="116" y="${y}" width="470" height="16" rx="5" fill="var(--dg-card)" stroke="var(--dg-line)"/>
+        <rect x="116" y="${y}" width="${(emp / 60 * 470).toFixed(1)}" height="16" rx="5" fill="var(--dg-gold)"/>
+        <text x="${(116 + emp / 60 * 470 + 8).toFixed(1)}" y="${y + 12}" class="dg-micro-y">${emp.toFixed(1)}%</text>
+        <rect x="116" y="${y + 21}" width="470" height="16" rx="5" fill="var(--dg-card)" stroke="var(--dg-line)"/>
+        <rect x="116" y="${y + 21}" width="${(gdp / 60 * 470).toFixed(1)}" height="16" rx="5" fill="var(--dg-green)"/>
+        <text x="${(116 + gdp / 60 * 470 + 8).toFixed(1)}" y="${y + 33}" class="dg-micro-g">${gdp.toFixed(2)}%</text>
+      `).join('')}
+      <text x="351" y="210" text-anchor="middle" class="dg-tiny">Female share in Primary (2011–12): 62.8%  vs  Men: 43.6%</text>
+    </svg>`
+  },
+
+  pg_e15_demand_shift: {
+    title: 'Movement Along vs Shift in Demand Curve (PDF p.15)',
+    caption: 'Own-price changes move you along D₀. Non-price changes (income, tastes, related goods) shift the entire curve right (increase) or left (decrease).',
+    svg: `<svg viewBox="0 0 680 186" class="dg-svg" role="img" aria-label="Two panels showing rightward shift for increase in demand and leftward shift for decrease in demand">
+      <rect width="680" height="186" rx="16" fill="var(--dg-bg)"/>
+      <text x="176" y="24" text-anchor="middle" class="dg-head-g">RIGHTWARD SHIFT (+)</text>
+      <line x1="78" y1="36" x2="78" y2="142" stroke="var(--dg-line-strong)" stroke-width="1.8"/>
+      <line x1="78" y1="142" x2="280" y2="142" stroke="var(--dg-line-strong)" stroke-width="1.8"/>
+      <line x1="108" y1="48" x2="220" y2="130" stroke="var(--dg-muted)" stroke-width="2.2"/>
+      <line x1="148" y1="48" x2="260" y2="130" stroke="var(--dg-green)" stroke-width="2.6"/>
+      <path d="M168 89 h30 m-6 -5 6 5 -6 5" stroke="var(--dg-green)" stroke-width="2.2" fill="none"/>
+      <text x="116" y="64" class="dg-micro">D₀</text>
+      <text x="266" y="132" class="dg-micro-g">D₁</text>
+      <text x="64" y="88" text-anchor="middle" class="dg-micro" transform="rotate(-90 64 88)">Price</text>
+      <text x="179" y="158" text-anchor="middle" class="dg-micro-dark">Quantity Demanded ↑</text>
+      <text x="179" y="173" text-anchor="middle" class="dg-tiny">Income ↑ · Preference ↑</text>
+
+      <line x1="340" y1="22" x2="340" y2="170" stroke="var(--dg-line)" stroke-dasharray="4 4"/>
+
+      <text x="504" y="24" text-anchor="middle" class="dg-head-r">LEFTWARD SHIFT (−)</text>
+      <line x1="406" y1="36" x2="406" y2="142" stroke="var(--dg-line-strong)" stroke-width="1.8"/>
+      <line x1="406" y1="142" x2="608" y2="142" stroke="var(--dg-line-strong)" stroke-width="1.8"/>
+      <line x1="476" y1="48" x2="588" y2="130" stroke="var(--dg-muted)" stroke-width="2.2"/>
+      <line x1="436" y1="48" x2="548" y2="130" stroke="var(--dg-bad)" stroke-width="2.6"/>
+      <path d="M524 89 h-30 m6 -5 -6 5 6 5" stroke="var(--dg-bad)" stroke-width="2.2" fill="none"/>
+      <text x="594" y="132" class="dg-micro">D₀</text>
+      <text x="444" y="64" class="dg-micro-r">D₂</text>
+      <text x="392" y="88" text-anchor="middle" class="dg-micro" transform="rotate(-90 392 88)">Price</text>
+      <text x="507" y="158" text-anchor="middle" class="dg-micro-dark">Quantity Demanded ↓</text>
+      <text x="507" y="173" text-anchor="middle" class="dg-tiny">Income ↓ · Demand Falls</text>
+    </svg>`
+  },
+
+  pg_e45_budget_tree: {
+    title: 'Government Budget Tree: Revenue vs Capital (PDF p.45)',
+    caption: 'Revenue items are recurring with NO change in assets/liabilities. Capital items are rare/one-off and ALWAYS change assets or liabilities.',
+    svg: `<svg viewBox="0 0 680 264" class="dg-svg" role="img" aria-label="Government Budget tree splitting into Revenue and Capital, each split into Receipts and Expenditure">
+      <rect width="680" height="264" rx="16" fill="var(--dg-bg)"/>
+      <rect x="215" y="14" width="250" height="36" rx="18" fill="var(--dg-forest)"/>
+      <text x="340" y="37" text-anchor="middle" fill="#fffceb" font-size="11.5" font-weight="800">GOVERNMENT BUDGET</text>
+      <path d="M340 50v14M176 64h328M176 64v14M504 64v14" stroke="var(--dg-line-strong)" stroke-width="2" fill="none"/>
+
+      <rect x="36" y="78" width="280" height="44" rx="12" fill="var(--dg-soft)" stroke="var(--dg-green)" stroke-width="1.5"/>
+      <text x="176" y="96" text-anchor="middle" class="dg-head-g">1. REVENUE BUDGET</text>
+      <text x="176" y="112" text-anchor="middle" class="dg-micro">Recurring · No change in Assets or Liabilities</text>
+
+      <rect x="364" y="78" width="280" height="44" rx="12" fill="var(--dg-cream)" stroke="var(--dg-gold)" stroke-width="1.5"/>
+      <text x="504" y="96" text-anchor="middle" class="dg-head-y">2. CAPITAL BUDGET</text>
+      <text x="504" y="112" text-anchor="middle" class="dg-micro">Rare / One-off · Changes Assets or Liabilities</text>
+
+      <path d="M176 122v12M96 134h160M96 134v12M256 134v12" stroke="var(--dg-green)" stroke-width="1.6" fill="none"/>
+      <path d="M504 122v12M424 134h160M424 134v12M584 134v12" stroke="var(--dg-gold)" stroke-width="1.6" fill="none"/>
+
+      ${[
+        [20, 'A. Rev. Receipts', 'var(--dg-green)', ['Tax: Direct &amp; Indirect', 'Non-Tax: Interest', 'Profit / Dividend', 'Fees &amp; Fines']],
+        [180, 'B. Rev. Expend.', 'var(--dg-green)', ['Salaries / Wages', 'Pensions &amp; Subsidies', 'Interest Paid', 'Grants &amp; Fin. Aid']],
+        [348, 'A. Cap. Receipts', 'var(--dg-gold)', ['↓ Assets: Asset sale', '↑ Liab.: Borrowings', 'Disinvestment', 'Loan recoveries']],
+        [508, 'B. Cap. Expend.', 'var(--dg-gold)', ['↑ Assets: Roads, PSUs', 'Colleges &amp; Dev. work', '↓ Liab.: Loan repay', 'Giving loans']]
+      ].map(([x, h, col, items]) => `
+        <rect x="${x}" y="146" width="152" height="104" rx="11" fill="var(--dg-card)" stroke="${col}" stroke-width="1.3"/>
+        <text x="${x + 76}" y="165" text-anchor="middle" class="dg-tiny-bold">${h}</text>
+        <line x1="${x + 12}" y1="173" x2="${x + 140}" y2="173" stroke="var(--dg-line)"/>
+        ${items.map((it, j) => `<text x="${x + 76}" y="${191 + j * 16}" text-anchor="middle" class="dg-micro">${it}</text>`).join('')}
+      `).join('')}
+    </svg>`
+  },
+
+  pg_e69_rbi_timeline: {
+    title: 'Reserve Bank of India (RBI) Founding Timeline (PDF p.69)',
+    caption: 'Hilton Young Commission (1926) → RBI Act (1934) → Operations (1 Apr 1935, Calcutta) → HQ Mumbai (1937) → Nationalisation (1 Jan 1949).',
+    svg: `<svg viewBox="0 0 680 156" class="dg-svg" role="img" aria-label="RBI founding timeline from 1926 to 1949">
+      <rect width="680" height="156" rx="16" fill="var(--dg-bg)"/>
+      <text x="340" y="24" text-anchor="middle" class="dg-kicker">RBI EVOLUTION · 1926 TO 1949</text>
+      <line x1="68" y1="68" x2="612" y2="68" stroke="var(--dg-green)" stroke-width="3" stroke-linecap="round"/>
+      ${[
+        [72, '1926', 'Hilton Young', 'Commission', 'var(--dg-blue)'],
+        [206, '1934', 'RBI Act', 'Passed', 'var(--dg-green)'],
+        [340, '1935', 'Operations Start', '1 Apr (Calcutta)', 'var(--dg-gold)'],
+        [474, '1937', 'HQ Shifted', 'to Mumbai', 'var(--dg-green)'],
+        [608, '1949', 'Nationalised', '1 Jan (Act 1948)', 'var(--dg-gold)']
+      ].map(([x, yr, l1, l2, col]) => `
+        <circle cx="${x}" cy="68" r="10" fill="${col}" stroke="var(--dg-bg)" stroke-width="2.5"/>
+        <text x="${x}" y="48" text-anchor="middle" class="dg-label-bold">${yr}</text>
+        <rect x="${x - 56}" y="88" width="112" height="48" rx="10" fill="var(--dg-card)" stroke="var(--dg-line-strong)"/>
+        <text x="${x}" y="109" text-anchor="middle" class="dg-micro-dark">${l1}</text>
+        <text x="${x}" y="125" text-anchor="middle" class="dg-micro">${l2}</text>
+      `).join('')}
+    </svg>`
+  },
+
+  pg_e87_money_aggregates: {
+    title: 'RBI Money Supply Aggregates: M0 to M4 (PDF p.87)',
+    caption: 'Liquidity decreases as you move from M1 (Narrow) to M4 (Broadest). M0 = High-Powered / Reserve Money; M3 = Broad Money (AMR).',
+    svg: `<svg viewBox="0 0 680 198" class="dg-svg" role="img" aria-label="Nested boxes showing RBI money supply aggregates M1, M2, M3, M4 and M0 Reserve Money">
+      <rect width="680" height="198" rx="16" fill="var(--dg-bg)"/>
+      <rect x="20" y="20" width="144" height="158" rx="14" fill="var(--dg-cream)" stroke="var(--dg-gold)" stroke-width="1.6"/>
+      <text x="92" y="44" text-anchor="middle" class="dg-head-y">M0</text>
+      <text x="92" y="60" text-anchor="middle" class="dg-micro-y">Base / High-Powered</text>
+      <text x="92" y="75" text-anchor="middle" class="dg-micro-y">Reserve Money</text>
+      <line x1="36" y1="86" x2="148" y2="86" stroke="var(--dg-line)"/>
+      <text x="92" y="105" text-anchor="middle" class="dg-micro-dark">Currency in circulation</text>
+      <text x="92" y="122" text-anchor="middle" class="dg-micro">+ Bankers’ dep. w/ RBI</text>
+      <text x="92" y="139" text-anchor="middle" class="dg-micro">+ Other dep. w/ RBI</text>
+      <text x="92" y="162" text-anchor="middle" class="dg-micro-b">Total printed by RBI</text>
+
+      <rect x="182" y="20" width="478" height="158" rx="14" fill="var(--dg-blue-soft)" stroke="var(--dg-blue)" stroke-width="1.5"/>
+      <text x="644" y="40" text-anchor="end" class="dg-micro-b">M4 = M3 + Total Post Office Deposits</text>
+      <rect x="198" y="48" width="446" height="118" rx="12" fill="var(--dg-soft)" stroke="var(--dg-green)" stroke-width="1.5"/>
+      <text x="630" y="67" text-anchor="end" class="dg-micro-g">M3 (Broad Money / AMR) = M1 + Net Time Deposits of Banks</text>
+      <rect x="214" y="76" width="330" height="78" rx="11" fill="var(--dg-card)" stroke="var(--dg-line-strong)" stroke-width="1.3"/>
+      <text x="530" y="94" text-anchor="end" class="dg-micro-dark">M2 = M1 + Post Office Savings</text>
+      <rect x="228" y="102" width="218" height="42" rx="9" fill="var(--dg-forest)"/>
+      <text x="337" y="120" text-anchor="middle" fill="#ffcf66" font-size="10.5" font-weight="800">M1 · NARROW MONEY</text>
+      <text x="337" y="135" text-anchor="middle" fill="#fffceb" font-size="9">Currency + Demand Dep. + Other RBI Dep.</text>
+      <text x="488" y="130" text-anchor="middle" class="dg-micro">Most Liquid →</text>
+    </svg>`
+  },
+
+  pg_e91_balance_sheet: {
+    title: 'Commercial Bank Balance Sheet & NDTL (PDF p.91)',
+    caption: 'Deposits (Demand + Time) form NDTL on the Liabilities side; RBI reserves (CRR & SLR) plus loans granted sit on the Assets side.',
+    svg: `<svg viewBox="0 0 680 202" class="dg-svg" role="img" aria-label="Commercial bank balance sheet showing Liabilities deposits versus Assets loans and reserves">
+      <rect width="680" height="202" rx="16" fill="var(--dg-bg)"/>
+      <text x="340" y="23" text-anchor="middle" class="dg-kicker">COMMERCIAL BANK BALANCE SHEET  ·  ASSETS = LIABILITIES</text>
+      <rect x="24" y="36" width="302" height="148" rx="14" fill="var(--dg-cream)" stroke="var(--dg-gold)" stroke-width="1.5"/>
+      <text x="175" y="58" text-anchor="middle" class="dg-head-y">LIABILITIES (DEPOSITS · NDTL)</text>
+      <rect x="40" y="70" width="270" height="46" rx="9" fill="var(--dg-card)" stroke="var(--dg-line-strong)"/>
+      <text x="175" y="88" text-anchor="middle" class="dg-tiny-bold">Demand Deposits (payable on demand)</text>
+      <text x="175" y="105" text-anchor="middle" class="dg-micro">Savings Accounts (SA)  ·  Current Accounts (CA)</text>
+      <rect x="40" y="124" width="270" height="46" rx="9" fill="var(--dg-card)" stroke="var(--dg-line-strong)"/>
+      <text x="175" y="142" text-anchor="middle" class="dg-tiny-bold">Time / Term Deposits (fixed maturity)</text>
+      <text x="175" y="159" text-anchor="middle" class="dg-micro">Fixed Deposits (FDs)  ·  Recurring Deposits (RDs)</text>
+
+      <rect x="354" y="36" width="302" height="148" rx="14" fill="var(--dg-soft)" stroke="var(--dg-green)" stroke-width="1.5"/>
+      <text x="505" y="58" text-anchor="middle" class="dg-head-g">ASSETS (RESERVES &amp; LOANS)</text>
+      <rect x="370" y="70" width="270" height="46" rx="9" fill="var(--dg-card)" stroke="var(--dg-line-strong)"/>
+      <text x="505" y="88" text-anchor="middle" class="dg-tiny-bold">Loans &amp; Advances Granted</text>
+      <text x="505" y="105" text-anchor="middle" class="dg-micro">Retail · Corporate · Priority Sector (PSL)</text>
+      <rect x="370" y="124" width="130" height="46" rx="9" fill="var(--dg-blue-soft)" stroke="var(--dg-blue)" stroke-width="1.1"/>
+      <text x="435" y="142" text-anchor="middle" class="dg-micro-b">CRR (3.00%)</text>
+      <text x="435" y="158" text-anchor="middle" class="dg-micro">Cash w/ RBI · 0%</text>
+      <rect x="510" y="124" width="130" height="46" rx="9" fill="var(--dg-pink)" stroke="var(--dg-bad)" stroke-width="1.1"/>
+      <text x="575" y="142" text-anchor="middle" class="dg-micro-r">SLR (18.00%)</text>
+      <text x="575" y="158" text-anchor="middle" class="dg-micro">Cash / Gold / G-Sec</text>
+    </svg>`
+  },
+
+  pg_e94_laf_corridor: {
+    title: 'RBI Liquidity Adjustment Facility (LAF) Corridor (PDF p.94)',
+    caption: 'Policy rates after 64th MPC Meeting (4 Dec 2026): SDF forms the floor (5.75%), Repo is the operating target (6.00%), and MSF is the ceiling (6.25%).',
+    svg: `<svg viewBox="0 0 680 176" class="dg-svg" role="img" aria-label="RBI LAF interest rate corridor showing SDF floor at 5.75%, Repo rate at 6.00%, and MSF ceiling at 6.25%">
+      <rect width="680" height="176" rx="16" fill="var(--dg-bg)"/>
+      <text x="340" y="24" text-anchor="middle" class="dg-kicker">RBI LAF CORRIDOR  ·  64TH MPC (4 DEC 2026)</text>
+      <line x1="90" y1="88" x2="590" y2="88" stroke="var(--dg-line-strong)" stroke-width="3" stroke-linecap="round"/>
+      <rect x="34" y="42" width="184" height="94" rx="14" fill="var(--dg-blue-soft)" stroke="var(--dg-blue)" stroke-width="1.6"/>
+      <text x="126" y="64" text-anchor="middle" class="dg-micro-b">CORRIDOR FLOOR</text>
+      <text x="126" y="90" text-anchor="middle" class="dg-big-b">5.75%</text>
+      <text x="126" y="110" text-anchor="middle" class="dg-tiny-bold">SDF Rate</text>
+      <text x="126" y="125" text-anchor="middle" class="dg-micro">Replaced Reverse Repo (2022)</text>
+
+      <rect x="248" y="36" width="184" height="106" rx="14" fill="var(--dg-soft)" stroke="var(--dg-green)" stroke-width="2"/>
+      <text x="340" y="59" text-anchor="middle" class="dg-micro-g">OPERATING TARGET</text>
+      <text x="340" y="88" text-anchor="middle" class="dg-big-g">6.00%</text>
+      <text x="340" y="110" text-anchor="middle" class="dg-tiny-bold">Repo Rate</text>
+      <text x="340" y="126" text-anchor="middle" class="dg-micro">Governor: Sanjay Malhotra</text>
+
+      <rect x="462" y="42" width="184" height="94" rx="14" fill="var(--dg-cream)" stroke="var(--dg-gold)" stroke-width="1.6"/>
+      <text x="554" y="64" text-anchor="middle" class="dg-micro-y">CORRIDOR CEILING</text>
+      <text x="554" y="90" text-anchor="middle" class="dg-big-y">6.25%</text>
+      <text x="554" y="110" text-anchor="middle" class="dg-tiny-bold">MSF Rate</text>
+      <text x="554" y="125" text-anchor="middle" class="dg-micro">Emergency · max 2% NDTL</text>
+
+      <text x="340" y="160" text-anchor="middle" class="dg-tiny">Symmetric width: ±25 bps around Repo  ·  Call Money (1d) · Notice (2–14d) · Term (&gt;14d)</text>
     </svg>`
   }
 };

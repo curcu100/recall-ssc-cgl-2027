@@ -111,35 +111,8 @@
           "lines": [
             "BASICS OF ECONOMY",
             "• Economics is the study of how people, businesses, and governments use limited resources to produce, distribute, and consume goods and services.",
-            "Scarcity Definition of Economic (Given by Lionel Robbins)",
-            "• Economics is the science that studies human behavior as a relationship between limited resources and unlimited wants.",
-            "Key wordings",
-            "• \"Most of the decisions are taken as a result of animal spirits\" - John",
-            "Maynard Keynes.",
-            "• \"Managing animal spirits requires active role of the government\" - Robert J. Shiller",
-            "(Nobel Prize-winning economist).",
-            "• \"We need to revive the animal spirit in the country's economy\" - Manmohan Singh.",
-            "Branches of Economics",
-            "• Economics is broadly divided into two main categories: Macroeconomics and Microeconomics.",
-            "Aspects",
-            "Macroeconomics",
-            "Microeconomics",
-            "Definition",
-            "It studies the economy as a whole.",
-            "It studies individual consumers, firms, and markets.",
-            "Approach",
-            "Top down",
-            "Bottom up",
-            "It is focused on the actions of It is focused on the actions of individuals or government and countries that are businesses including concepts like demand, supply, Focus Area taken to influence broader etc. economics like aggregate demand, aggregate supply, prices, etc.",
-            "Scope",
-            "Large-scale, entire economy",
-            "Small-scale, specific sector",
-            "Father",
-            "J. M. Keynes (from England) wrote",
-            "Adam Smith (Founding Father of Modern the \"General Theory of Economy) wrote the book \"The Wealth of Nations\"",
-            "Employment, Interest and Money\"",
-            "• Father of Economy Alfred Marshall wrote the “Principles of Economics”",
-            "GDP, inflation rates, fiscal policies, Pricing of a product, consumer , Examples national income, unemployment competition in a market rates"
+            "Scarcity Definition of Economics (Lionel Robbins)",
+            "• Economics is the science that studies human behaviour as a relationship between limited resources and unlimited wants."
           ],
           "tables": [
             {
@@ -162,8 +135,8 @@
                 ],
                 [
                   "Focus Area",
-                  "Demand, supply, firm pricing",
-                  "Aggregate demand/supply, inflation, GDP"
+                  "Actions of individuals/businesses: demand, supply, prices",
+                  "Actions of governments/countries: aggregate demand & supply, prices"
                 ],
                 [
                   "Scope",
@@ -172,68 +145,54 @@
                 ],
                 [
                   "Father / Key Book",
-                  "Adam Smith (Wealth of Nations); Alfred Marshall (Principles)",
-                  "J. M. Keynes (General Theory, 1936)"
+                  "Adam Smith (Founding Father of Modern Economy · Wealth of Nations); Alfred Marshall (Father of Economics · Principles of Economics)",
+                  "J. M. Keynes (England · General Theory of Employment, Interest and Money, 1936)"
                 ],
                 [
                   "Examples",
-                  "Product price, consumer choice, market competition",
-                  "GDP, CPI, fiscal policy, unemployment"
+                  "Product pricing, consumer choice, market competition",
+                  "GDP, inflation, fiscal policy, national income, unemployment"
+                ]
+              ]
+            },
+            {
+              "caption": "Key Quotes — “Animal Spirits” (PDF p.2)",
+              "headers": [
+                "Economist / Leader",
+                "Statement"
+              ],
+              "rows": [
+                [
+                  "John Maynard Keynes",
+                  "“Most of the decisions are taken as a result of animal spirits.”"
+                ],
+                [
+                  "Robert J. Shiller (Nobel Laureate)",
+                  "“Managing animal spirits requires active role of the government.”"
+                ],
+                [
+                  "Manmohan Singh",
+                  "“We need to revive the animal spirit in the country's economy.”"
                 ]
               ]
             }
+          ],
+          "diagrams": [
+            "pg_e02_branches"
           ]
         },
         {
           "p": 3,
           "lines": [
-            "The economic system can be classified based on ownership, motive and government role",
-            "Ownership",
-            "1. Capitalist economy",
-            "Economic system",
-            "Motive",
-            "2. Socialist economy",
-            "Government role",
-            "3. Mixed economy",
-            "Criteria",
-            "Capitalist Economy",
-            "Socialist Economy",
-            "Mixed Economy",
-            "Ownership",
-            "Private ownership",
-            "Public or State ownership",
-            "Public + Private ownership",
-            "Economic motive",
-            "Profit",
-            "Social welfare",
-            "Both (Profit + Social welfare)",
-            "Government role",
-            "No role (Demand-supply)",
-            "Complete involvement",
-            "Limited role",
-            "Income distribution",
-            "Unequal (High Inequality)",
-            "Equal (Theoretically)",
-            "Less unequal",
-            "Economic freedom",
-            "Complete",
-            "Lack of freedom",
-            "Limited freedom",
-            "Example",
-            "USA",
-            "USSR, North Korea",
-            "India",
-            "Socialist economy (Central Planned economy)",
-            "• Government controls and makes decisions regarding production, exchange, and consumption of goods and services. E.g. USSR.",
+            "Socialist Economy (Centrally Planned Economy)",
+            "• Government controls and makes decisions regarding production, exchange, and consumption of goods and services (e.g., USSR).",
             "• Concept of Socialism given by Karl Marx — radical form of socialism (Books: “Das Kapital”, “The Communist Manifesto”).",
             "Spillover Effect",
-            "• Macroeconomics considers \"spillover effect\", where an event in one part of the economy (or world) impacts others. E.g. The great US depression affecting others.",
-            "Adam smith",
-            "Known as: Father of Microeconomics",
-            "Key Work: The Wealth of Nations (1776).",
-            "Core Ideas:",
-            "• Invisible Hand: Markets regulate themselves through the forces of demand and supply, leading to efficient outcomes.",
-            "• Market Economy: Individuals pursuing their self-interest unintentionally promote overall economic welfare.",
+            "• Macroeconomics considers the “spillover effect”, where an event in one part of the economy (or world) impacts others (e.g., the Great US Depression affecting other economies).",
+            "Adam Smith",
+            "• Known as: Father of Microeconomics · Key Work: The Wealth of Nations (1776).",
+            "• Invisible Hand: Markets regulate themselves through forces of demand and supply, leading to efficient outcomes.",
+            "• Market Economy: Individuals pursuing self-interest unintentionally promote overall economic welfare.",
             "• Laissez-faire Policy: Advocated minimal government interference in economic activities."
           ],
           "tables": [
@@ -284,27 +243,17 @@
                 ]
               ]
             }
+          ],
+          "diagrams": [
+            "pg_e03_systems_tree"
           ]
         },
         {
           "p": 4,
           "lines": [
-            "Alfred Marshall",
-            "• Also Known as: Father of Microeconomics.",
-            "• Key Work: Principles of Economics (1890).",
-            "• Core Contributions: Developed the modern theory of demand and supply; introduced concepts like elasticity of demand, consumer surplus, and partial equilibrium analysis.",
-            "John Maynard Keynes",
-            "• Known as: Father of Macroeconomics.",
-            "• Key Work: The General Theory of Employment, Interest and Money (1936).",
-            "• Core Ideas: Unlike the strict Laissez-Faire approach, Keynes argued that government intervention is necessary to manage \"Animal spirits\" and revive the economy during downturns; supported fiscal policy and public spending to boost demand and employment.",
             "Classification of Goods",
-            "• Goods are classified based on two criteria: Excludability (paid) and Rivalry (limited).",
-            "• Excludable: Must pay to use it (e.g., buying a ticket) · Non-Excludable: Cannot prevent anyone from using it (e.g., air, free YouTube videos).",
-            "• Rivalrous: One person’s consumption reduces availability for others (e.g., eating an apple, limited-edition car) · Non-Rivalrous: Consumption does not affect yours (e.g., watching a sunset, breathing air).",
-            "• Private Goods (Excludable & Rivalrous): Food, clothing, cars, parking spaces.",
-            "• Club Goods (Excludable & Non-Rivalrous): Cinemas, private parks, Netflix subscription.",
-            "• Common Goods (Non-Excludable & Rivalrous): Fish in ocean, grazing lands, groundwater.",
-            "• Public Goods (Non-Excludable & Non-Rivalrous): Streetlights, national defence, air."
+            "• Goods are classified by two criteria: Excludability (paid vs free) and Rivalry (finite vs shareable).",
+            "• See PDF p.5 for the Non-Excludable half of the matrix: Common Goods (fish in ocean, grazing lands, groundwater) and Public Goods (streetlights, national defence, air)."
           ],
           "tables": [
             {
@@ -318,12 +267,12 @@
                 [
                   "Alfred Marshall",
                   "Father of Microeconomics · Principles of Economics (1890)",
-                  "Modern demand & supply, price elasticity, consumer surplus, partial equilibrium"
+                  "Modern demand & supply, price elasticity, consumer surplus, partial equilibrium analysis"
                 ],
                 [
                   "John Maynard Keynes",
-                  "Father of Macroeconomics · General Theory (1936)",
-                  "Challenged laissez-faire; govt intervention manages “animal spirits” via fiscal spending"
+                  "Father of Macroeconomics · General Theory of Employment, Interest and Money (1936)",
+                  "Challenged laissez-faire; argued govt intervention manages “animal spirits” via fiscal policy & public spending"
                 ]
               ]
             },
@@ -372,22 +321,8 @@
         {
           "p": 5,
           "lines": [
-            "RIVALROUS",
-            "NON-RIVALROUS",
-            "COMMON POOL RESOURCES",
-            "PUBLIC GOODS",
-            "Non- Excludable",
-            "• Excludability: Non-Excludable & Rivalrous. Free",
-            "• Excludability: Non-Excludable & Non-Rivalrous. to access, but finite supply (prone to depletion).",
-            "Free to all; one's use doesn't hurt another's.",
-            "Examples: Fish stocks in the ocean, timber in a Examples: National defense, air, street lights, forest, coal. free-to-air TV.",
-            "Opportunity Cost: The value of the next best alternative given up. Natural resources like sunlight often have zero opportunity cost for the consumer.",
-            "Free Rider Problem: A challenge with Public Goods where people benefit without paying (e.g., using a street light without paying taxes).",
-            "Sectors of economy",
-            "• There are three sector of economy on the basis of nature of activities:",
-            "1. Primary sector",
-            "2. Secondary sector",
-            "3. Tertiary sector"
+            "• Opportunity Cost: The value of the next best alternative given up. Natural resources like sunlight often have zero opportunity cost for the consumer.",
+            "• Free Rider Problem: A challenge with Public Goods where people benefit without paying (e.g., using a street light without paying taxes)."
           ],
           "tables": [
             {
@@ -409,32 +344,10 @@
                   "National defence, air, street lights, free-to-air TV"
                 ]
               ]
-            },
-            {
-              "caption": "Three Sectors of Economy (by Nature of Activity)",
-              "headers": [
-                "Sector",
-                "Activity Focus",
-                "PDF Examples"
-              ],
-              "rows": [
-                [
-                  "1. Primary",
-                  "Extraction & natural resources",
-                  "Agriculture, mining, fishing, livestock, forestry"
-                ],
-                [
-                  "2. Secondary",
-                  "Manufacturing & utilities",
-                  "Construction, manufacturing, water supply, solar power, electricity"
-                ],
-                [
-                  "3. Tertiary",
-                  "Services & distribution",
-                  "Healthcare, trade & logistics, communications, banking, transport"
-                ]
-              ]
             }
+          ],
+          "diagrams": [
+            "pg_e05_three_sectors"
           ]
         },
         {
@@ -468,35 +381,11 @@
         {
           "p": 7,
           "lines": [
-            "• Activities in this sector are also known as Gold Collar jobs.",
-            "• E.g. Media, financial services, education executives, research scientists, IT leaders, policymakers, politicians.",
-            "According to Census 2011:",
-            "Sector",
-            "LFPR (Labour Force Participation Rate)",
-            "% in GDP",
-            "• Primary Sector",
-            "54.6% (Highest)",
-            "14.39%",
-            "• Secondary Sector",
-            "24.30%",
-            "31.46%",
-            "• Tertiary Sector",
-            "21.10%",
-            "54.15% (Highest)",
-            "• Female participation in the primary sector is 62.8% in India (as of 2011-12) compared to only 43.6% of men.",
-            "Sectors on the Basis of Employment",
-            "Organized Sector",
-            "Unorganized Sector",
-            "Enterpises where terms of employment are regular",
-            "Characterized by small and scattered units largely outside government control.",
-            "Registered by government; follow rules, regulations, Does not follow rules and regulations passed by the government. and various laws (Factories Act, Minimum Wages Act, Payment of Gratuity Act, Shops and Establishment Act).",
-            "Workers paid according to fixed scale with regular, Jobs are low-paid and often irregular. timely payment.",
-            "Entitled to annual increments, PF, paid leave, No provision for overtime, paid holidays, leave due to gratuity, medical benefits, and safe working sickness, etc. conditions.",
-            "Can form trade unions.",
-            "Cannot form trade unions.",
-            "Real Sector vs Financial Sector Real Sector Financial Sector",
-            "• Involves the actual physical production of",
-            "• Deals with monetary assets and instruments such goods and services using tangible inputs like as mutual funds, stocks, and banking services. land and labour."
+            "Quinary Sector — Gold Collar Jobs",
+            "• Activities in the quinary sector are also known as Gold Collar jobs.",
+            "• Examples: Media, financial services, education executives, research scientists, IT leaders, policymakers, politicians.",
+            "Gender Gap in Primary Sector (2011–12)",
+            "• Female participation in the primary sector is 62.8% in India (2011–12), compared to only 43.6% for men."
           ],
           "tables": [
             {
@@ -534,18 +423,18 @@
               "rows": [
                 [
                   "Registration & Laws",
-                  "Registered; follows Factories/MW/Gratuity Acts",
-                  "Small/scattered units; largely outside govt control"
+                  "Regular employment; registered; follows Factories Act, Minimum Wages Act, Payment of Gratuity Act & Shops and Establishment Act",
+                  "Small, scattered units largely outside government control; does not follow govt rules"
                 ],
                 [
                   "Pay & Hours",
-                  "Fixed pay scale, timely salary, overtime",
-                  "Low-paid, irregular, no overtime pay"
+                  "Fixed pay scale, regular timely salary, annual increments & overtime",
+                  "Low-paid, irregular jobs, no overtime pay"
                 ],
                 [
                   "Benefits",
-                  "PF, paid leave, gratuity, medical, safe workplace",
-                  "No paid leave, sick leave or social security"
+                  "PF, paid leave, gratuity, medical benefits & safe workplace",
+                  "No paid holidays, sick leave, or social security"
                 ],
                 [
                   "Unions",
@@ -571,40 +460,17 @@
                 ]
               ]
             }
+          ],
+          "diagrams": [
+            "pg_e07_sector_share"
           ]
         },
         {
           "p": 8,
           "lines": [
-            "Sectors on the Basis of Ownership",
-            "PUBLIC SECTOR V/S PRIVATE SECTOR",
-            "Public Sector (For Society)",
-            "• Definition: Government owned organizations and services.",
-            "• Examples: BHEL, SAIL, ONGC.",
-            "Private Sector (For Profit)",
-            "Public Sector",
-            "• Focus on public welfare; non-profit-oriented.",
-            "• Benefits: Equal access & stability. Challenges: Free-rider problem (people benefit without paying taxes).",
-            "Private Sector",
-            "• Profit-driven, competitive, market-oriented (profit over welfare).",
-            "• Benefits: Innovation & efficiency. Challenges: Job insecurity.",
-            "• Definition: Businesses Owned by Individuals or companies.",
-            "• Funded by taxes.",
-            "• Examples: Reliance, Wipro, ITC.",
-            "Difference between Normative and Positive Economics",
-            "Normative Economics",
-            "• Based on opinions, value judgments, and theoretical prescriptions.",
-            "• Cannot be tested or scientifically verified.",
-            "• Deals with idealistic conditions (\"what ought to be\").",
-            "• Example: Unemployment level should ideally not exceed 5%.",
-            "Positive Economics",
-            "• Based on actual verifiable data, facts, and quantitative measurements.",
-            "• Statements and conclusions can be tested, proved, and scientifically validated.",
-            "• Deals with objective, practical reality (\"what is\").",
-            "• Example: The measured unemployment rate is currently 20%.",
             "Parallel Economy",
             "• The parallel economy refers to the illicit functioning of an underground sector that generates unaccounted black money through tax evasion, contraband trafficking, and clandestine operations.",
-            "• It poses an impediment to government fiscal machinery, reduces national tax revenue, and distorts monetary stability."
+            "• It impedes government fiscal machinery, reduces national tax revenue, and distorts monetary stability."
           ],
           "tables": [
             {
@@ -781,8 +647,6 @@
             "Also known as the Production Possibility Frontier (PPF).",
             "• Example (Budget Constraint)",
             "Imagine a person has ₹6000:",
-            "Option A: Buy 6 pairs of shoes (₹6000) and 0 jeans.",
-            "Option B: Buy 6 pairs of jeans (₹6000) and 0 shoes.",
             "Inverse Relationship: As spending on one product increases, funds available for the other decrease.",
             "Graph Characteristics",
             "• It shows the trade-off between two goods (e.g. Shoes and Jeans).",
@@ -870,31 +734,13 @@
           "p": 13,
           "lines": [
             "Law of Diminishing Marginal Utility",
-            "• States that as a person consumes more units of a goods, the additional satisfaction (utility) derived from each extra unit gradually decreases, assuming all other factor remain constant.",
-            "• Example (Golgappa / Panipuri): The 1st Golgappa gives immense joy. By the 10th one, the satisfaction drops significantly.",
+            "• States that as a person consumes more units of a good, the additional satisfaction (utility) derived from each extra unit gradually decreases, assuming all other factors remain constant.",
+            "• Example (Golgappa / Panipuri): The 1st golgappa gives immense joy; by the 10th one, satisfaction drops significantly.",
             "Indifference Curve (IC)",
-            "• Definition: A consumer's indifference curve is a graph that shows different combinations of two goods that provide the consumer with the same level of satisfaction or happiness.",
-            "Example: Point A",
-            "Point B",
-            "• we have 1 unit of food",
-            "• we have 2 units of food",
-            "Both points make one equally happy, so and 12 units of clothing and 6 units of clothing they lie on the same indifference curve.",
-            "Graph Properties:",
-            "• Shape: Convex to the origin (Rectangular Hyperbola).",
-            "• Slope: Determined by the Marginal Rate of Substitution (MRS) — the rate at which a consumer is willing to give up one good for another to maintain the same satisfaction.",
-            "• No Intersection: Two ICs never intersect.",
-            "Example: \"Chai & Samosa\" Combination",
-            "• Scenario: you love, both chai and Samosas. You are equally happy (indifferent)with any of these combinations.",
-            "• Combo A: 1 Chai + 12 Samosas (Starting point).",
-            "• Combo B: Want a 2nd Chai → Willing to sacrifice 6 Samosas.",
-            "Samosa",
-            "New Total: 2 Chai + 6 Samosas.",
-            "• Combo C: Want a 3rd Chai → Willing to sacrifice only 2",
-            "Samosas. Total: 3 Chai + 4 Samosas.",
-            "• Combo D: Want a 4th Chai → Willing to sacrifice only 1",
-            "Samosa. Total: 4 Chai + 3 Samosas.",
-            "Chai",
-            "• Conclusion: You are willing to give up less and less of one good to get more of the other. This decreasing rate is why the curve is convex (bends inward)."
+            "• Definition: A graph showing different combinations of two goods that provide the consumer with the same level of satisfaction (e.g., 1 unit food + 12 units clothing gives equal utility to 2 units food + 6 units clothing).",
+            "• Shape: Convex to the origin (bends inward), approaching a rectangular hyperbola.",
+            "• Slope: Determined by the Marginal Rate of Substitution (MRS) — the rate at which a consumer is willing to give up one good for another to maintain the same satisfaction. Decreasing MRS explains convexity.",
+            "• No Intersection: Two indifference curves never intersect."
           ],
           "tables": [
             {
@@ -940,21 +786,11 @@
         {
           "p": 14,
           "lines": [
-            "Isoquant Curve",
-            "• Definition: A curve showing combinations of inputs (e.g., Labor and Capital) that produce the same quantity of output.",
-            "• Slope: Marginal Rate of Technical Substitution (MRTS).",
-            "• iso = same",
-            "• quant = quantity",
-            "Budget line:",
-            "• Possible combination of two goods that a consumer can buy with a fixed amount of Income",
+            "• Isoquant (“iso” = same, “quant” = quantity): Combinations of inputs (labour and capital) yielding the same output; slope = MRTS.",
+            "• Budget Line: All affordable combinations of two goods bought with a fixed income.",
             "Theory of Demand",
-            "• The quantity of a good or service that consumers are willing and able to buy at a particular price during a specific period of time (Willingness + Ability).",
-            "Law of Demand",
-            "• Fundamental principle which states that there is an inverse relationship between price and quantity demanded.",
-            "• There is an inverse relationship between price and demand. When the price of a product increases, people tend to buy less of it, and when the price decreases, people usually buy more of it. However, this is not always true. This is true only under given conditions",
-            "1. Income is constant.",
-            "2. Price of other related goods is constant.",
-            "3. No change in tastes and preferences."
+            "• Demand: Quantity of a good or service that consumers are willing and able to buy at a particular price during a specific period (Willingness + Ability).",
+            "• Law of Demand (Ceteris Paribus): Inverse relationship between price and quantity demanded holds only when: (1) income is constant, (2) prices of related goods are constant, and (3) tastes & preferences do not change."
           ],
           "tables": [
             {
@@ -990,29 +826,13 @@
         {
           "p": 15,
           "lines": [
-            "Movement vs Shift in Demand Curve",
-            "1. Movement along the demand curve: Occurs when there is a change in the price of the product itself.",
-            "2. Shift in demand curve: Occurs when factors other than price change, such as income, preferences, or prices of related goods.",
-            "• Rightward Shift: Increase in demand.",
-            "• Leftward Shift: Decrease in demand.",
-            "Curve shift to the rightward",
-            "Curve shift to the leftward",
-            "Occurs when demand increases",
-            "Occurs when demand decreases",
-            "Exceptions to Law of Demand",
-            "• Giffen Goods: Low-income, non-luxury, and essential products (like rice or bread) that defy the standard law of demand. Demand rises as their price increases and falls when the price decreases.",
-            "• Veblen Goods: Luxury goods driven by status (Snob effect).",
-            "• Example: iPhone, Mercedes. Higher price makes them more desirable for show-off.",
-            "• The income effect and the substitution effect explain how a change in the price of a good alters the total quantity a consumer demands (Price Effect = Substitution Effect + Income Effect).",
-            "• This framework was famously introduced in English-speaking economics by John Hicks and R. G. D. Allen in 1934, building on earlier utility theory",
-            "Ex Ante (Expected) Aggregate Demand:",
-            "• Intended expenditure on goods and services during a given period.",
-            "• AD= C(Intendedconsumption) + I(Intendedinvestment)",
-            "• AD= C + I",
+            "• Price Effect = Substitution Effect + Income Effect — explains how a price change alters total quantity demanded (introduced in English-speaking economics by John Hicks and R. G. D. Allen in 1934, building on utility theory).",
+            "Ex Ante (Expected) Aggregate Demand",
+            "• Intended expenditure on goods and services during a given period: AD = C (Intended Consumption) + I (Intended Investment).",
             "Equilibrium Condition",
-            "• Equilibrium is reached when Aggregate Demand equals Aggregate Supply (AD=AS).",
-            "• If AD>AS: Producers increase output to meet demand.",
-            "• If AD<AS: Inventory buildup occurs, so producers reduce output."
+            "• Equilibrium is reached when Aggregate Demand equals Aggregate Supply (AD = AS).",
+            "• If AD > AS: Producers increase output to meet demand.",
+            "• If AD < AS: Inventory buildup occurs, so producers reduce output."
           ],
           "tables": [
             {
@@ -1060,27 +880,18 @@
                 ]
               ]
             }
+          ],
+          "diagrams": [
+            "pg_e15_demand_shift"
           ]
         },
         {
           "p": 16,
           "lines": [
-            "Supply",
-            "• Definition: The amount of a product or service that producers are willing and able to provide at a given price during a specific period.",
-            "• Supply Curve: A supply curve is a graphical representation of the relationship between the price of a good or service and the quantity that producers are willing and able to supply in a given period of time",
-            "• Price ↑ → Supply ↑ (Producers want to maximize their profit).",
-            "Equilibrium",
-            "• Definition: The point where the Demand Curve intersects the Supply Curve.",
-            "• At Equilibrium: Quantity Demanded = Quantity Supplied",
-            "• Determines the Equilibrium Price (Market Clearing Price) and Equilibrium Quantity.",
-            "• Effect of Shifts: Equilibrium shifts if external factors alter either Demand or Supply.",
-            "Price Elasticity",
-            "• Price elasticity of demand measures how much the quantity demanded of a good or service changes in response to a change in its price.",
-            "Example: A luxury sports car's price decreases by 5%, and the quantity demanded increases by 15%.",
-            "Perfectly Elastic Demand:",
-            "• In perfectly elastic demand, a small rise in price results in a fall in demand to zero, while a small fall in price causes an increase in demand to infinity. In such a case, the demand is perfectly elastic.",
-            "• E.g., luxury products such as gold and cars.",
-            "• Worked Example: If price falls 5% and quantity demanded rises 15% → e_d = 15% ÷ 5% = 3 (Elastic, e_d > 1)."
+            "• Supply: The amount of a product or service that producers are willing and able to provide at a given price during a specific period (Profit motive: Price ↑ → Supply ↑).",
+            "• Equilibrium (Market Clearing Price): Intersection of Demand and Supply curves; shifts if external factors alter Demand or Supply.",
+            "• Price Elasticity of Demand: Measures how much quantity demanded responds to a change in price. Worked Example: Luxury sports car price falls 5%, quantity demanded rises 15% → e_d = 15% ÷ 5% = 3 (Elastic).",
+            "• Perfectly Elastic Demand: A tiny rise in price drops demand to zero, while a tiny fall raises demand to infinity (textbook example: gold, luxury cars)."
           ],
           "tables": [
             {
@@ -1121,17 +932,10 @@
         {
           "p": 17,
           "lines": [
-            "Relatively Elastic Demand",
-            "• Relatively elastic demand is when a small change in price leads to a large change in the quantity demanded of a product or service. This means that consumers are sensitive to price changes.",
-            "Relatively Inelastic Demand:",
-            "• Relatively inelastic demand is when the demand for a product changes in response to price, but the change is not proportional to the price change.",
-            "This means that the price of a product changes more than the demand for that product.",
-            "Perfectly Inelastic Demand:",
-            "• Perfectly inelastic demand is when the demand for a product remains the same regardless of price changes. This means that the quantity demanded is fixed and does not change. E.g.",
-            "Necessary goods (water, wheat and rice).",
-            "Unitary Elastic Demand:",
-            "• The demand curve for unitary elastic demand is a rectangular hyperbola. It occurs when a change",
-            "(rise or fall) in price results in an equally proportional change in demand. In this case total revenue is maximum."
+            "• Relatively Elastic: A small % change in price causes a larger % change in quantity demanded (consumers are price-sensitive).",
+            "• Relatively Inelastic: Price changes more sharply than quantity demanded (consumers are less sensitive).",
+            "• Perfectly Inelastic: Quantity demanded remains fixed regardless of any price change.",
+            "• Unitary Elastic: % change in price equals % change in quantity demanded; total revenue is maximised here."
           ],
           "tables": [
             {
@@ -1172,23 +976,9 @@
         {
           "p": 18,
           "lines": [
-            "Income Elasticity:",
-            "• Income elasticity of demand measures the relationship between a change in the quantity demanded for a particular good and a change in real income.",
-            "• For most goods, when income goes up, demand goes up. The demand curve shifts to the right, showing a positive relationship.",
-            "Luxury Goods:",
-            "Inferior Goods:",
-            "• Income Elasticity of Demand > 1 (Positive)",
-            "• Income Elasticity of demand < 0 (Negative)",
-            "• Demand increases more than proportionately",
-            "• Demand decreases when Income increases when income increases because consumers switch to better-quality",
-            "• People buy these goods mainly when their goods income rises.",
-            "• Example: Low-quality food grains, Public",
-            "• Example: Luxury cars, Designer clothes, transport",
-            "Expensive vacations",
-            "Cross-Price Elasticity of Demand",
-            "• Cross-price elasticity is an economic measure of how a change in the price of one good affects the demand for another good.",
-            "• E.g. If the price of Pepsi rises by 10% and Coke's demand increases by 5%.",
-            "• Formula: Income Elasticity (e_Y) = %Δ Quantity Demanded ÷ %Δ Income."
+            "• Income Elasticity of Demand (e_Y): Measures how quantity demanded responds to a change in real income. Formula: e_Y = %Δ Quantity Demanded ÷ %Δ Income.",
+            "• For normal goods, higher income shifts the demand curve rightward (positive relationship); consumers switch away from inferior goods as income rises.",
+            "• Cross-Price Elasticity (e_XY): Measures how a price change in one good affects demand for another (e.g., Pepsi price +10%, Coke demand +5% → e_XY = +0.5)."
           ],
           "tables": [
             {
@@ -1349,26 +1139,8 @@
           "p": 21,
           "lines": [
             "MICROECONOMICS PART-2",
-            "Cross-Price Elasticity of Demand",
-            "• Cross-price elasticity is an economic measure of how a change in the price of one good affects the demand for another good.",
-            "• E.g. If the price of Pepsi rises by 10% and Coke's demand increases by 5%.",
-            "Substitute Goods",
-            "Complimentary Goods",
-            "• They refer to those goods which can be used in",
-            "• They refer to those goods which are used place of one another to satisfy a particular want. together to satisfy a particular want.",
-            "• They have a competitive demand.",
-            "• They have a joint demand.",
-            "• Price of one substitute good has positive",
-            "• Price of one complementary good has a negative relationship with quantity demanded of another relationship with the quantity demanded of substitute good. another complimentary good.",
-            "• E.g. Tea and Coffee, Coke and Pepsi.",
-            "• E.g. Tea and Sugar, Car and Petrol.",
-            "Marginal Product (MP)",
-            "• The additional output produced by employing one more unit of a factor of production (usually labour).",
-            "Marginal Cost (MC)",
-            "• The change in total cost from producing one additional unit.",
-            "Marginal Revenue (MR)",
-            "• The additional income from selling one more unit.",
-            "• Marginal Product (MP) = ΔTP ÷ ΔL · Marginal Cost (MC) = ΔTC ÷ ΔQ."
+            "• Cross-Price Elasticity Example: If the price of Pepsi rises by 10% and Coke's demand rises by 5%, cross-price elasticity is +0.5 (positive → substitutes).",
+            "• Note: For complementary goods (used jointly), the price of one has a negative relationship with quantity demanded of the other."
           ],
           "tables": [
             {
@@ -1405,23 +1177,23 @@
               "caption": "Marginal Concepts (MP, MC & MR)",
               "headers": [
                 "Term",
-                "Definition",
+                "Definition & Formula",
                 "Curve Shape"
               ],
               "rows": [
                 [
                   "Marginal Product (MP)",
-                  "Extra output from 1 more unit of input (labour)",
+                  "Extra output from 1 more unit of labour · MP = ΔTP ÷ ΔL",
                   "Rises, peaks, then falls / turns negative"
                 ],
                 [
                   "Marginal Cost (MC)",
-                  "Change in total cost from 1 extra unit of output",
+                  "Extra cost from 1 more unit of output · MC = ΔTC ÷ ΔQ",
                   "U-shaped curve"
                 ],
                 [
                   "Marginal Revenue (MR)",
-                  "Extra income from selling 1 additional unit",
+                  "Extra income from selling 1 additional unit · MR = ΔTR ÷ ΔQ",
                   "Falls as output rises (imperfect market)"
                 ]
               ]
@@ -1434,27 +1206,11 @@
         {
           "p": 22,
           "lines": [
-            "Costs:",
-            "• Fixed Cost: Costs that remain constant regardless of production volume, such as rent, license costs, and registration costs.",
-            "• Variable Cost: Costs that fluctuate directly with output, such as raw materials and shipping.",
-            "• Explicit Cost: A direct payment made to others in the course of running a business, such as wages, rent, and materials.",
-            "• Sunk Cost: Costs incurred in the past that cannot be recovered in the future, such as advertising expenses, legal fees, and accounting fees.",
-            "• Break Even Point of a Firm: The point where total revenue equals total expenditure (total cost), representing \"no profit, no loss\".",
-            "• Production Function of a Firm: The relationship between the inputs used and the output produced.",
-            "Average Fixed Cost and Average Variable Cost",
-            "Average Fixed Cost (AFC):",
-            "Average variable cost (₹)",
-            "Average fixed cost (₹)",
-            "• Total fixed costs (e.g. Rent) divided by output, which continuously decreases as output increases because fixed costs remain constant.",
-            "• (Graph: Rectangular hyperbola asymptotic to both axes)",
-            "Total fixed cost",
-            "No. of units",
-            "Average Variable Cost (AVC):",
-            "• Shows the relationship between a firm's variable costs (e.g. raw materials) and its output level in the short run. It is generally U-shaped.",
-            "Avg. variable cost = Total variable cost",
-            "No. of units",
-            "• Average Total Cost(ATC) = Average Variable Cost(AVC) + Average Fixed Cost(AFC)",
-            "• Formulas: AFC = TFC ÷ Q · AVC = TVC ÷ Q · ATC = AVC + AFC."
+            "• Break-Even Point of a Firm: Point where Total Revenue equals Total Cost — “no profit, no loss”.",
+            "• Production Function of a Firm: Relationship between inputs used and output produced.",
+            "• Average Fixed Cost (AFC = TFC ÷ Q): Fixed cost per unit; continuously falls as output rises (rectangular hyperbola asymptotic to both axes).",
+            "• Average Variable Cost (AVC = TVC ÷ Q): Variable cost per unit in the short run; generally U-shaped.",
+            "• Average Total Cost (ATC): ATC = AVC + AFC."
           ],
           "tables": [
             {
@@ -1495,19 +1251,10 @@
         {
           "p": 23,
           "lines": [
-            "Law of Diminishing Returns:",
-            "• After a certain level, additional inputs will lead to smaller gains in output.",
-            "• It is applicable in short run production (a time period where at least one factor of production (typically capital) is fixed, while others, such as labour and raw materials are variable).",
-            "Returns to scale",
-            "Profit concepts:",
-            "• Abnormal Profits: Profits earned by a business firm over and above the opportunity cost of the factor inputs.",
-            "• Optimum Profit: The maximum achievable profit a business can attain, occurring when marginal revenue (MR) equals marginal cost (MC).",
-            "• Regulated Profit: The maximum earnings, prices, or rate of return set by government authorities for specific industries to prevent monopoly abuses and ensure fair consumer pricing.",
-            "Social/market influences",
-            "• Bandwagon Effect (Demonstration Effect): An increase in the demand for a commodity because others are also consuming the commodity",
-            "• examples: Fatman book or a new phone that everyone else is buying.",
-            "• Snob Effect: A decrease in the demand for a commodity because others are also consuming it, making it the opposite of the bandwagon effect",
-            "• examples: buying a KTM bike, Limited-run luxury cars."
+            "Law of Diminishing Returns (Short Run)",
+            "• After a certain level, adding more variable inputs yields smaller gains in output.",
+            "• Applies in the short run, where at least one factor (typically capital) is fixed while labour and raw materials vary.",
+            "• Note: Returns to scale applies in the long run, when all inputs can be varied."
           ],
           "tables": [
             {
@@ -1553,40 +1300,11 @@
         {
           "p": 24,
           "lines": [
-            "TYPES OF MARKET:",
-            "Monopoly:",
-            "Monopolistic Competition",
-            "• One seller controls the entire market.",
-            "• Many sellers and many buyers for a product.",
-            "• No close substitutes for the product.",
-            "• Products are similar but not identical (differentiated).",
-            "• E.g. Indian railways",
-            "• Some control over price.",
-            "Oligopoly",
-            "• Easy entry and exit.",
-            "• A few large firms dominate the market.",
-            "• Highly Elastic (but not perfectly elastic).",
-            "• Products may be similar or differentiated.",
-            "• E.g. Toothpaste",
-            "• Many buyers for one product.",
-            "Perfect Competition",
-            "• No easy entry.",
-            "• Many buyers and sellers.",
-            "• E.g. Telecom sector, laptop market",
-            "• Products are identical (homogeneous).",
-            "• No barriers to entry.",
-            "• Price is determined by supply and demand.",
-            "• Price elasticity: Perfectly Elastic",
-            "• E.g. Agriculture products",
-            "Marginal Propensity to Consume (MPC):",
-            "• Marginal Propensity to Consume (MPC) refers to the portion of additional income that a person spends on consumption rather than saving. It measures how much consumption increases when income rises by one unit.",
-            "• MPC is dependent on the income level as it may vary with the income levels (MPC is lower at higher income levels).",
-            "• MPC Value: 0 < MPC < 1",
-            "• Example: If income rises by Rs. 10,000 and spending increases by Rs. 1,000, then:",
-            "1000",
-            "10000",
-            "• Saving + Consumption = Income",
-            "• MPS = 1 - MPC"
+            "Marginal Propensity to Consume (MPC)",
+            "• MPC measures the portion of additional income spent on consumption rather than saving (how much spending rises per extra unit of income).",
+            "• MPC varies by income level, being lower at higher income levels (range: 0 < MPC < 1).",
+            "• Worked Example: If income rises by ₹10,000 and spending rises by ₹1,000 → MPC = ΔC ÷ ΔY = 1,000 ÷ 10,000 = 0.1.",
+            "• Identities: Saving + Consumption = Income · MPS = 1 − MPC."
           ],
           "tables": [
             {
@@ -1635,17 +1353,11 @@
           "p": 25,
           "lines": [
             "Autonomous Expenditure",
-            "• It is the spending that occurs regardless of the level of income in an economy. It is independent of income.",
-            "• MPC =Marginal Propensity to consume",
-            "• MPS =Marginal Propensity to save",
-            "When is Total Revenue of a firm maximized ?",
-            "• In economic terms, this occurs under the following conditions:",
-            "1. Marginal Revenue is Zero (MR = 0): As long as selling an extra unit adds positive revenue (MR > 0), total revenue keeps increasing. Once MR = 0, selling more units stops increasing total revenue; if production goes past this point, MR becomes negative and total revenue starts to fall.",
-            "2. Unitary Price Elasticity (|e| = 1): Total revenue reaches its peak at the exact point on the demand curve where the price elasticity of demand is unit elastic.",
-            "• If demand is elastic (|e| > 1), lowering the price increases total revenue.",
-            "• If demand is inelastic (|e| < 1), raising the price increases total revenue.",
-            "• At unitary elasticity (|e| = 1), price changes do not change total revenue, marking the maximum point.",
-            "• Formulas: C = A + cY · Savings (MPS) = 1 − c · MPC + MPS = 1 · Multiplier (k) = 1 ÷ (1 − c) = 1 ÷ MPS."
+            "• Spending that occurs regardless of the level of income in an economy (independent of income).",
+            "When is Total Revenue (TR) Maximized?",
+            "• Marginal Revenue is Zero (MR = 0): While MR > 0, TR rises; beyond MR = 0, MR turns negative and TR falls.",
+            "• Unitary Price Elasticity (|e| = 1): TR peaks where elasticity is unitary.",
+            "• Elastic (|e| > 1): Lowering price raises TR · Inelastic (|e| < 1): Raising price raises TR · Unitary (|e| = 1): TR at maximum."
           ],
           "tables": [
             {
@@ -1766,35 +1478,12 @@
           "p": 28,
           "lines": [
             "NATIONAL INCOME",
-            "• National income is the total value of all goods and services produced by a country's residents in a given year. It is a \"Macroeconomic\" concept.",
-            "• For the first time, the concept of National Income was given by Dadabhai Naoroji.",
-            "• PC Mahalanobis headed the National Income Committee (1949).",
-            "• V.K.R.V. Rao used a scientific approach to calculate National Income.",
-            "• He also gave the two-sector economy classification.",
-            "1. Agricultural sector 2. Corporate sector (Non-agricultural sector)",
+            "• Total value of all goods and services produced by a country's residents in a given year (Macroeconomic concept).",
+            "• Earliest estimate of National Income in India: Dadabhai Naoroji.",
+            "• National Income Committee (1949): Headed by P. C. Mahalanobis.",
+            "• Scientific approach: V. K. R. V. Rao — also gave the two-sector economy classification: (1) Agricultural sector, (2) Corporate (Non-agricultural) sector.",
             "CIRCULAR FLOW OF INCOME",
-            "• The Circular Flow of Income is a model/concept often used to describe the continuous movement of goods, services, resources, and money in an economy.",
-            "• Households own land, labor, and capital. They provide these to firms in return for income (wages, rent, profits).",
-            "• Firms use these resources to produce goods and services and sell them to households.",
-            "• Households spend money to buy goods and services from firms (expenditure).",
-            "• Firms pay money to households for the resources they use (income).",
-            "• This cycle keeps the economy moving by maintaining a continuous flow.",
-            "Factors of Payment",
-            "Factors of Production",
-            "• Land",
-            "• Rent",
-            "• Labour",
-            "• Wages",
-            "• Capital",
-            "• Interest",
-            "• Entrepreneurs",
-            "• Profit",
-            "LEAKAGE (MONEY LEAVING THE ECONOMY)",
-            "• Leakages are funds that exit the circular flow, reducing total spending and slowing economic growth.",
-            "Example:",
-            "• Savings: When households save instead of spending their income.",
-            "• Taxes: When people pay taxes to the government.",
-            "• Imports: When people spend money on foreign-produced goods and services."
+            "• Continuous movement of goods, services, resources, and money between households (supply factors, buy goods) and firms (pay income, produce goods)."
           ],
           "tables": [
             {
@@ -1851,30 +1540,16 @@
         {
           "p": 29,
           "lines": [
-            "INJECTION (MONEY ENTERING THE ECONOMY)",
-            "• Injections are additional funds that enter the economy, increasing the total spending and income.",
-            "They help expand economic activity.",
-            "Example:",
-            "• Investment: When businesses spend money on capital goods like machinery or buildings to expand production.",
-            "• Government Spending: Public sector expenditure on goods and services like infrastructure, education, or defense.",
-            "• Exports: Sales of domestic goods and services to foreign buyers, bringing money into the domestic economy.",
-            "Real Flow:",
-            "• Real flow refers to the movement of goods, services, and factors of production (land, labour, capital, entrepreneurship) between households and firms in the economy.",
-            "Money Flow:",
-            "• Money flow refers to the movement of money (payments) between households and firms in exchange for goods, services, and factors of production",
-            "Two sector model",
-            "• This is the simplest model",
-            "• Households and firms",
-            "Three sector model",
-            "• This model introduces the government sector.",
-            "• Households, firms, government.",
-            "Four-sector model (open economy)",
-            "• Households, firms, Government and foreign trade",
-            "Economic model",
+            "INJECTION (Money Entering the Circular Flow)",
+            "• Additional funds entering the economy that expand total spending and income:",
+            "• Investment: Business spending on capital goods (machinery, buildings) to expand output.",
+            "• Government Spending: Public expenditure on infrastructure, education, or defence.",
+            "• Exports: Foreign spending on domestic goods/services, bringing money into the economy.",
+            "Flows Between Households & Firms",
+            "• Real Flow: Movement of goods, services, and factors of production (land, labour, capital, entrepreneurship).",
+            "• Money Flow: Movement of money payments in exchange for goods, services, and factors.",
             "Three Methods to Calculate National Income",
-            "1. Value Added Method / Production Method / Output Method",
-            "• It is a way to calculate the value of a product or service at each stage of production. It is also known as production method.",
-            "• Value added method = Output - Intermediate Input"
+            "• 1. Value Added / Production / Output Method: Calculates value added at each stage — Value Added = Output − Intermediate Input."
           ],
           "tables": [
             {
@@ -1907,26 +1582,17 @@
         {
           "p": 30,
           "lines": [
-            "Example: The cotton-to-shirt chain",
-            "• Logic: Adding total output at each stage (₹100 + ₹200 + ₹400 + ₹800 = ₹1,500) double-counts cotton.",
-            "• Correct calculation: Sum only value added at each stage (₹100 + ₹100 + ₹200 + ₹400 = ₹800).",
             "Gross Value Added (GVA)",
-            "• The value that producers add to goods and services they buy and sell.",
-            "• The Central Statistics Office (CSO) adopted the GVA in 2015",
-            "2. Expenditure Method",
-            "• This method measures a country's GDP by adding up the total expenditure incurred on goods and services in the economy. It is the most common method of measuring GDP.",
-            "GDP = Consumption (C) + Investment (I) + Government Spending (G) + Net Exports (X - M)",
-            "Components:",
-            "• C (Consumption Expenditure): Spending done by households on goods and services.",
-            "• I (Investment Expenditure): Spending done by businesses on capital goods (such as machinery, infrastructure).",
-            "• G (Government Spending): Public expenditure on goods and services (such as defense, roads, salaries).",
-            "• X - M (Net Exports):",
-            "• X (Exports): Spending done by foreigners on domestic goods.",
-            "• M (Imports): Spending done by residents on foreign goods (this is subtracted because this money goes out of the economy).",
+            "• Value producers add to goods and services they buy and sell: GVA = GVA₁ + GVA₂ + … + GVAₙ.",
+            "• The Central Statistics Office (CSO) adopted GVA in 2015.",
+            "2. Expenditure Method (Most Common)",
+            "• Measures GDP by adding total spending on final goods and services: GDP = C + I + G + (X − M).",
+            "• C (Consumption): Household spending on goods and services.",
+            "• I (Investment): Business spending on capital goods (machinery, infrastructure).",
+            "• G (Government Spending): Public expenditure (defence, roads, salaries).",
+            "• X − M (Net Exports): Exports (X: foreign spending on domestic goods) minus Imports (M: domestic spending on foreign goods).",
             "3. Income Method",
-            "• This method includes all the income generated by the factors of production that serve as inputs in the process of producing final goods or services across the entire economy.",
-            "National Income = Compensation of Employees + Operating Surplus + Mixed Income",
-            "• Formula: GVA = GVA₁ + GVA₂ + ... + GVAₙ (adopted by CSO in 2015) · Expenditure Method: GDP = C + I + G + (X − M)."
+            "• Sums all income generated by factors of production: National Income = Compensation of Employees + Operating Surplus + Mixed Income."
           ],
           "tables": [
             {
@@ -2077,24 +1743,10 @@
         {
           "p": 34,
           "lines": [
-            "NATIONAL INCOME",
-            "• Every economy faces three fundamental problems due to scarcity of resources:",
-            "• What to produce? (Resource Allocation): Under this, a decision is made on whether to use available limited resources to produce \"Consumer Goods\" for society's immediate needs or \"Capital Goods\" for future development.",
-            "• How to produce? (Choice of Technique): This involves choosing the appropriate method between \"Labor-intensive\" and \"Capital-intensive\" techniques to ensure efficiency in the production process.",
-            "• For whom to produce? (Distribution of Income): This problem determines the nature of the economy. A capitalist system solves it through the consumer's \"purchasing power\" (price mechanism), a socialist system through the state's \"central planning,\" and a mixed system through a \"coordination\" of both.",
-            "Consumer Goods",
-            "• Finished goods that are used directly by individuals for personal consumption and are not used for the production of other goods. Example: Clothes, food, smartphones.",
-            "Capital Goods",
-            "• Goods used by businesses to produce other goods and services. They assist in production and are not consumed immediately. Example: Machines used for making T-shirts, factory equipment, tools.",
-            "Intermediate Goods",
-            "• These are semi-finished products that will Final Goods undergo various economic process and",
-            "• These goods will not undergo any economic transformation to be converted to final process. products.",
-            "• Goods used by the consumer for personal consumption or Investment.",
-            "• Goods used as inputs for producing other goods and services and will get customised",
-            "• Direct consumption or capital investment. in the process.",
-            "• E.g. When you buy tea from a shop for",
-            "• Further processing or resale. personal consumption, it is a final good.",
-            "• E.g. When a tea shop or hotel buys tea to prepare and sell tea to customers, it becomes an intermediate good."
+            "NATIONAL INCOME — Three Fundamental Economic Problems",
+            "• What to produce? (Resource Allocation): Deciding between Consumer Goods (immediate needs) and Capital Goods (future development).",
+            "• How to produce? (Choice of Technique): Choosing between Labour-intensive and Capital-intensive methods for efficiency.",
+            "• For whom to produce? (Distribution of Income): Solved by purchasing power / price mechanism (capitalist), central planning (socialist), or both (mixed)."
           ],
           "tables": [
             {
@@ -2168,29 +1820,14 @@
         {
           "p": 36,
           "lines": [
-            "Stock vs Flow",
-            "Stock",
-            "Flow",
-            "Static in nature.",
-            "Dynamic in nature.",
-            "It is a quantity measured at a point of time.",
-            "It is a quantity measured over a period of time.",
-            "E.g. Wealth, loan, inventory, capital, Money",
-            "E.g. Income, expenditure, change in inventory, Supply. depreciation.",
-            "Inventory (Stock):",
-            "• It refers to the goods that a business keeps in stock for the purpose of sale or production. Depending on the type of business, this may include raw materials, work-in-progress goods, and finished goods.",
-            "• If the sale of goods increases, the stock decreases, and if the sale of goods decreases, the stock increases. This process can be either planned or unplanned.",
-            "• Example: Wood kept in the warehouse of a furniture manufacturing company (raw material), halfbuilt chairs kept for polishing (semi-finished), and sofas ready for sale in the showroom—all of these come under the 'inventory' of that business.",
-            "AGGREGATES OF NATIONAL INCOME",
+            "Inventory (Stock)",
+            "• Goods a business keeps in stock for sale or production: raw materials (wood in warehouse), work-in-progress (half-built chairs for polishing), and finished goods (showroom sofas). Changes may be planned or unplanned.",
             "Gross Domestic Product (GDP)",
-            "• GDP measures total value of all final goods and services produced within the territory of a country within a financial year (Financial Year = 1st April-31 March).",
-            "• In GDP second hand goods are never counted.",
-            "• While calculating GDP, value of only final goods is considered and not intermediate goods to avoid",
-            "Double Counting.",
-            "• GDP was developed by Russian-American Economist \"Simon Kuznets\" in 1934.",
-            "\"In Gross Domestic Product (GDP), the production of any foreign company (Foreign Business) operating within India's 'Domestic Territory' is mandatorily included.\"",
-            "Does GDP Reflect the Welfare of Society?",
-            "• Although GDP is an important indicator of economic growth and production, it does not fully reflect the welfare or well-being of society."
+            "• Total value of all final goods and services produced within a country's domestic territory in a financial year (1 April – 31 March).",
+            "• Second-hand goods are never counted; only final goods (not intermediate) are counted to avoid double counting.",
+            "• Developed by Russian-American economist Simon Kuznets in 1934.",
+            "• Production of any foreign company operating within India's domestic territory is mandatorily included in GDP.",
+            "• GDP does not fully reflect societal welfare or well-being (see limitations on p.37)."
           ],
           "tables": [
             {
@@ -2224,22 +1861,15 @@
           "p": 37,
           "lines": [
             "Limitations of GDP as a Measure of Welfare",
-            "• Ignores Income Distribution: GDP shows the total income of a country, but it does not indicate how that income is distributed among people. A country may have high GDP while many people are poor.",
-            "• Excludes Non-Market Activities: Activities such as household work, voluntary services, and caregiving contribute to welfare but are not included in GDP because they are not sold in the market.",
-            "• Ignores Environmental Damage: Production that causes pollution or environmental degradation increases GDP but may reduce the overall quality of life.",
-            "• Excludes Quality of Life Factors GDP does not consider health, education, leisure, safety, or happiness, which are important for social welfare.",
-            "• Underground Economy Not Included: Economic activities in the informal or black market are generally not counted in GDP.",
-            "Gross National Product (GNP)",
-            "• Total value of all final goods and services produced by the nationals of the country.",
-            "• GNP = GDP - Factor Income to Abroad + Factor Income from Abroad",
-            "• GNP = GDP + Net Factor Income from Abroad(NFIA)",
-            "Net Domestic Product (NDP)",
-            "• It is the measure of a country's economic output after adjusting for the depreciation (or consumption) of fixed capital.",
-            "• Monetary Value of an asset decreases over time due to various factors (E.g. wear & tear) and is called as Depreciation. It is seen in Capital Goods.",
-            "NDP = GDP - Depreciation",
-            "Net National Product (NNP)",
-            "• It is the monetary value of finished goods and services produced by a country's citizens in a given period.",
-            "NNP = GNP - Depreciation"
+            "• Ignores Income Distribution: High total GDP does not reveal how income is shared across citizens.",
+            "• Excludes Non-Market Activities: Household work, volunteering, and caregiving add welfare but are excluded.",
+            "• Ignores Environmental Damage: Polluting output raises GDP while lowering quality of life.",
+            "• Excludes Quality of Life: Health, education, leisure, safety, and happiness are omitted.",
+            "• Excludes Underground Economy: Informal and black-market activity is generally uncounted.",
+            "Key Definitions",
+            "• GNP: Total final goods and services produced by a country's nationals (regardless of location).",
+            "• NDP: Output after deducting Depreciation (wear and tear reducing the monetary value of capital goods over time).",
+            "• NNP: Monetary value of finished goods and services produced by citizens after depreciation (NNP at Factor Cost = National Income)."
           ],
           "tables": [
             {
@@ -2277,41 +1907,12 @@
         {
           "p": 38,
           "lines": [
-            "Market Price (MP)",
-            "Factor Cost (FC)",
-            "• The market price is the final value of the",
-            "• Factor cost is the cost of factors of product being sold, which includes indirect production, or total value of inputs, where taxes. indirect tax is not included.",
-            "• FC = MP - Indirect tax + Subsidy",
-            "• Basic price = FC + Net production tax",
-            "• FC = MP - (Indirect tax - subsidy)",
-            "• Net production tax = (production tax - subsidy)",
-            "• FC = MP - Net Indirect Tax",
-            "• FC represent Factor Cost",
-            "• MP represent Market Price",
-            "Subsidy",
-            "• A subsidy is financial aid, a grant, or a discount given by a government (or an organization) to an individual, business, or institution to lower the cost of a product, service, or activity.",
-            "To summarise:",
-            "• Gross से Net में जाना हो तो Depreciation subtract कर दो।",
-            "• Domestic से National में जाना हो तो NFIA add करो।",
-            "• MP से FC में जाना हो तो Net Indirect Tax को subtract करो।",
-            "NNP is called National Income",
-            "Calculation of income",
-            "• Nation's Territory = GDP",
-            "• Nation's People = GNP",
-            "• Total Income = Total Expenditure = Total value of goods and services",
-            "• In this, a base year is taken as reference.",
-            "• It is more than Real GDP due to Inflation.",
-            "• It is calculated on constant prices.",
-            "• It is calculated on current prices.",
-            "• It is inflation adjusted.",
-            "• Inflation is not adjusted here.",
-            "Example of Real GDP & Nominal GDP",
-            "Imagine a simple economy that produces only one product: pizzas.",
-            "Base Year (Year 1):",
-            "• Quantity of pizzas produced: 50,000",
-            "• Price per pizza (Base price): $10",
-            "• Nominal GDP (Year 1): 50,000 × $10 = $500,000",
-            "• Real GDP (Year 1): 50,000 × $10 = $500,000 (Nominal & real GDP are always equal in the base year)"
+            "Key Definitions",
+            "• Market Price (MP): Final selling value including indirect taxes. Factor Cost (FC): Total value of inputs, excluding indirect taxes. NNP at FC = National Income.",
+            "• Subsidy: Financial aid, grant, or discount by government to lower the cost of a product, service, or activity.",
+            "• Quick Identity: Nation's Territory = GDP · Nation's People = GNP · Total Income = Total Expenditure = Total Value of Goods & Services.",
+            "Example — Real vs Nominal GDP (Pizza Economy, Year 1 = Base Year)",
+            "• Quantity produced: 50,000 pizzas · Price (base): $10 → Nominal GDP = $500,000 · Real GDP = $500,000 (always equal in the base year)."
           ],
           "tables": [
             {
@@ -2332,6 +1933,10 @@
                 [
                   "Market Price (MP) → Factor Cost (FC)",
                   "Subtract Net Indirect Tax (FC = MP − Indirect Tax + Subsidy)"
+                ],
+                [
+                  "Factor Cost → Basic Price",
+                  "Basic Price = FC + Net Production Tax (Production Tax − Subsidy)"
                 ]
               ]
             },
@@ -2360,28 +1965,15 @@
         {
           "p": 39,
           "lines": [
-            "Year 2:",
-            "• Quantity of pizzas produced: 60,000 (a 20% increase in actual production)",
-            "• Price per pizza: $15 (inflation caused prices to rise)",
-            "• Nominal GDP (Year 2): 60,000 × $15 = $900,000",
-            "• Real GDP (Year 2): 60,000 x $10 (base year price) = $600,000",
-            "• Nominal GDP Growth: Rose from $500,000 in Year 1 to $900,000 in Year 2 — an 80% jump. Looking only at nominal numbers makes it look like the economy boomed drastically.",
-            "• Real GDP Growth: Rose from $500,000 in Year 1 to $600,000 in Year 2 — a 20% jump, which accurately reflects the actual physical increase in pizza production (from 50,000 to 60,000 units).",
-            "• GDP Deflator is also called \"Implicit Price Deflation\" and \"Price Index\".",
-            "• GDP of India is calculated by: National Statistical Office (NSO) under Ministry of Statistics and Programme Implementation (MoSPI)",
-            "• The base year is considered as: 2022-2023.",
-            "• The current base year for Indian GDP Calculation is 2022-2023, which officially replaced the previous 2011-2012 series in February 2026",
-            "Per Capita Income",
-            "• It is the average amount of money earned by each person in a specific area over a period of time.",
-            "Per Capita Income = National Income",
-            "Purchasing Power Parity",
-            "• Purchasing power is the services that can be bought with a specific amount of money. It can also be referred to as \"a common basket of goods\".",
-            "• IMF World Economic Outlook (Oct 2026): India ranks 6th by nominal GDP in 2026 ($4.06T, behind 4th Japan $4.34T & 5th UK $4.27T; projected 4th in 2027 at $4.52T) and 3rd by PPP after USA and China.",
-            "Example of PPP",
-            "Basket of Goods Example (Absolute PPP)",
-            "• Absolute PPP states that an identical basket of goods and services should cost the same in both",
-            "• Formula: GDP Deflator = (Nominal GDP ÷ Real GDP) × 100.",
-            "• Official Base Year: 2022–23 (replaced 2011–12 on 27 Feb 2026) · Compiled by NSO, MoSPI."
+            "Pizza Economy — Year 2",
+            "• Quantity: 60,000 pizzas (+20% real output) · Price: $15 (inflation). Base-year price = $10.",
+            "• Nominal GDP (Year 2): 60,000 × $15 = $900,000 (+80% jump — inflated by prices).",
+            "• Real GDP (Year 2): 60,000 × $10 = $600,000 (+20% jump — reflects true physical output growth).",
+            "• GDP Deflator is also called “Implicit Price Deflator” / “Price Index”.",
+            "• Per Capita Income: Average money earned per person in an area over a period (= National Income ÷ Population).",
+            "Purchasing Power Parity (PPP)",
+            "• Purchasing power refers to the basket of goods/services a unit of money can buy (“common basket of goods”).",
+            "• Absolute PPP: An identical basket of goods and services should cost the same in two countries once converted by the exchange rate."
           ],
           "tables": [
             {
@@ -2593,33 +2185,14 @@
         {
           "p": 44,
           "lines": [
-            "Presenter of the budget, the most time",
-            "1. Morarji Desai: 10 budgets (Record holder), 6 times in a row.",
-            "2. P. Chidambaram: 9 budgets.",
-            "3. Nirmala Sitharaman: 9 budgets (including consecutive budgets).",
-            "• She is the first woman to become a full-time finance minister",
-            "• Hold the record for presenting the highest number of consecutive budget",
-            "4. Pranab Mukherjee: 8 budgets.",
-            "5. Yashwant Sinha: 8 budgets.",
-            "• Gender Sensitive Budget was introduced in: 2005-06.",
-            "• Indira Gandhi is the 1st female Finance Minister of India (temporary).",
-            "Railway and General Budget",
-            "• Child Budgeting was introduced by the Govt in: 2008-09.",
-            "• In 1921, the Acworth Committee recommended separating the Railway Budget from the General",
-            "Budget.",
-            "• In 2016, based on the recommendations of the Bibek Debroy Committee, the Indian government decided to merge the Railway Budget with the General Budget.",
-            "• This merger was implemented from the 2017-18 financial year.",
-            "Functions of Budget",
-            "1. Allocation Functions: It refers to the process of dividing resources between public goods and private goods, essentially deciding which social services and infrastructure projects to fund.",
-            "2. Redistribution Functions: It aims to reduce income inequality by using progressive taxation (higher tax rates for higher earners) and providing social welfare programs like unemployment benefits.",
-            "3. Stabilisation Functions: It is aimed at maintaining economic stability by adjusting government spending and taxation to counter recession (by increasing spending) or inflation (by decreasing spending).",
-            "Assets and Liabilities",
-            "Liability",
-            "Asset",
-            "• An asset is a resource with economic value",
-            "• A liability represents the obligation or that an individual, a company, or a country responsibility to fulfill a debt or duty owns or controls with the expectation that to another party it will provide a future benefit",
-            "• E.g. Payment of loan",
-            "• E.g. Gold, Property."
+            "Budget Milestones",
+            "• Gender Sensitive Budget introduced: 2005–06. Child Budgeting introduced: 2008–09.",
+            "• Indira Gandhi: 1st female Finance Minister of India (temporary charge).",
+            "• Railway & General Budget: Separated in 1921 on Acworth Committee recommendation; merged back in 2016 (Bibek Debroy Committee), effective FY 2017–18.",
+            "Three Functions of Budget",
+            "• 1. Allocation: Dividing resources between public and private goods (social services & infrastructure).",
+            "• 2. Redistribution: Reducing income inequality via progressive taxation and welfare programs.",
+            "• 3. Stabilisation: Adjusting spending/taxes to counter recession (↑ spend) or inflation (↓ spend)."
           ],
           "tables": [
             {
@@ -2643,7 +2216,7 @@
                 [
                   "3",
                   "Nirmala Sitharaman",
-                  "9 budgets (most consecutive)"
+                  "9 budgets (1st full-time woman FM; record consecutive)"
                 ],
                 [
                   "4",
@@ -2682,65 +2255,7 @@
         {
           "p": 45,
           "lines": [
-            "Budget",
-            "Receipts Expenditure / Expenses",
-            "Revenue Receipts",
-            "Capital Receipts",
-            "Revenue Expenditure",
-            "Capital Expenditure",
-            "• Monthly salary",
-            "• Sale of property",
-            "• Ration / Grocery items",
-            "• Loan (repaying or giving)",
-            "• Rent",
-            "• Loan / Debt (taking)",
-            "• Interest / EMI",
-            "• Buying a car / bike",
-            "• Interest",
-            "• Sale of vehicle",
-            "• Electricity bill",
-            "• Loan repayment",
-            "• Bonus",
-            "• Purchase of gold / silver",
-            "(Recurring or (Rare or occasional (Recurring or (Rare or occasional repetitive in nature) in nature) repetitive in nature) in nature)",
-            "Revenue in Capital",
-            "Revenue and Capital",
-            "• The budget is divided into two heads: Revenue and Capital.",
-            "Government Budget",
-            "1. Revenue",
-            "2. Capital",
-            "• Recurring or frequent in nature",
-            "• Characteristics: Rare/occasional in nature",
-            "• Assets (No change), Liabilities (No change)",
-            "A. Receipts",
-            "B. Expenditure",
-            "A. Receipts",
-            "B. Expenditure",
-            "• Assets (Decrease)",
-            "• Assets (Increase)",
-            "• Salary / Wages",
-            "Liabilities (Increase)",
-            "Liabilities (Decrease)",
-            "Tax",
-            "Non-Tax",
-            "• Direct",
-            "• Interest",
-            "• Pension",
-            "• Examples:",
-            "• Indirect",
-            "• Profit/Dividend",
-            "• Subsidy / Financial",
-            "• Sale of assets",
-            "• Development work",
-            "Assistance",
-            "• Loans / Borrowings",
-            "• Roads",
-            "• Fees/Fines",
-            "• Interest",
-            "• Colleges / Universities",
-            "• Grants",
-            "• PSUs - Public Sector",
-            "• Giving loans"
+            "• Core Rule: Revenue items are recurring and leave government assets/liabilities unchanged. Capital items are occasional and always alter assets or liabilities."
           ],
           "tables": [
             {
@@ -2748,36 +2263,39 @@
               "headers": [
                 "Head",
                 "Frequency & Asset/Liability Effect",
-                "Household Analog",
+                "Personal / Household Analog",
                 "Govt Examples"
               ],
               "rows": [
                 [
                   "Revenue Receipts",
                   "Recurring · No asset/liability change",
-                  "Salary, rent, interest, bonus",
-                  "Tax (Direct & Indirect) · Non-tax (Interest, Dividend, Fees/Fines)"
+                  "Monthly salary, rent, interest, bonus",
+                  "Tax (Direct & Indirect) · Non-tax (Interest, Profit/Dividend, Fees/Fines)"
                 ],
                 [
                   "Capital Receipts",
-                  "Rare/occasional · ↓ Assets OR ↑ Liabilities",
-                  "Selling property/car, taking loan",
-                  "Borrowings/loans, disinvestment (sale of assets)"
+                  "Rare / occasional · ↓ Assets OR ↑ Liabilities",
+                  "Sale of property/vehicle, taking loan/debt",
+                  "Borrowings/loans, disinvestment (sale of assets), loan recoveries"
                 ],
                 [
                   "Revenue Expenditure",
                   "Recurring · No asset/liability change",
-                  "Ration, EMI interest, electricity bill",
-                  "Salaries, pensions, subsidies, interest paid, grants"
+                  "Ration/grocery, interest/EMI, electricity bill",
+                  "Salaries/wages, pensions, subsidies, interest paid, grants & financial assistance"
                 ],
                 [
                   "Capital Expenditure",
-                  "Rare/occasional · ↑ Assets OR ↓ Liabilities",
-                  "Buying car/gold, repaying loan",
-                  "Roads, universities, PSUs, giving loans, loan repayment"
+                  "Rare / occasional · ↑ Assets OR ↓ Liabilities",
+                  "Buying car/bike, gold/silver, repaying/giving loan",
+                  "Roads, colleges/universities, PSUs, development work, loan repayment, giving loans"
                 ]
               ]
             }
+          ],
+          "diagrams": [
+            "pg_e45_budget_tree"
           ]
         },
         {
@@ -2810,36 +2328,13 @@
         {
           "p": 47,
           "lines": [
-            "• Direct taxes are progressive in nature.",
-            "• Here, the marginal tax rate is greater than the average tax rate.",
-            "• E.g. Income tax, weaith tax, gift tax, capital gain tax, corporate tax.",
-            "Income Tax Slabs Under the Current New Tax Regime (According to the Union Budget):",
-            "• Up to ₹4 lakh (0 to ₹4 lakh): Nil",
-            "• ₹4 lakh to ₹8 lakh: 5%",
-            "• ₹8 lakh to ₹12 lakh: 10%",
-            "• ₹12 lakh to ₹16 lakh: 15%",
-            "• ₹16 lakh to ₹20 lakh: 20%",
-            "• ₹20 lakh to ₹24 lakh: 25%",
-            "• Above ₹24 lakh: 30%",
-            "Key Points:",
-            "• Rebate: Individuals with an annual income of up to ₹12 lakh do not have to pay any tax (rebate under Section 87A).",
-            "• Standard Deduction: A standard deduction of ₹75,000 is available for salaried employees, making income up to ₹12.75 lakh tax-free.",
-            "Indirect Tax",
-            "• These are indirectly payable to the government.",
-            "GST is not applicable on:",
-            "• It can be passed onto someone else.",
-            "• petrol",
-            "• Indirect taxes are regressive/proportional in nature.",
-            "• Alcohol",
-            "• E.g. GST, Excise Duty (petrol, diesel, aviation turbine fuel), Custom Duty.",
-            "Paper Tax",
-            "• Tax which carry their significance only on paper and have no significance in terms of revenue yield are called paper taxes.",
-            "• E.g. Wealth tax, gift tax, estate duty (not levied now)",
+            "Key Points — New Tax Regime",
+            "• Section 87A Rebate: Zero tax on annual income up to ₹12 lakh.",
+            "• Standard Deduction: ₹75,000 for salaried employees → income up to ₹12.75 lakh is effectively tax-free.",
+            "• Outside GST: Petrol and Alcohol (plus diesel, ATF, natural gas, crude oil).",
             "Laffer's Curve",
-            "• The Laffer curve is a graph that shows the relationship between the tax rates and government revenue.",
-            "• The curve suggests that increasing taxes beyond a certain point can actually decrease the revenue.",
-            "• This is because higher taxes can discourage investment and consumption, and workers may work less if they believe their extra efforts result in lower income.",
-            "• Bell-shaped curve"
+            "• Bell-shaped curve plotting tax rates against government revenue.",
+            "• Raising tax rates beyond an optimal point actually lowers revenue because higher taxes discourage work, investment, and consumption."
           ],
           "tables": [
             {
@@ -2853,12 +2348,12 @@
                 [
                   "Direct Tax",
                   "Paid directly; cannot shift · Progressive (MTR > ATR)",
-                  "Income tax, Corporate tax, Capital gains, Wealth/Gift"
+                  "Income tax, Corporate tax, Capital gains, Wealth & Gift tax"
                 ],
                 [
                   "Indirect Tax",
-                  "Collected indirectly; shifted to buyer · Regressive/prop.",
-                  "GST, Excise (petrol/diesel/ATF), Customs duty"
+                  "Collected indirectly; passed to buyer · Regressive/prop.",
+                  "GST, Excise (petrol, diesel, ATF), Customs duty"
                 ],
                 [
                   "Paper Tax",
@@ -3015,16 +2510,12 @@
           "p": 50,
           "lines": [
             "16th Finance Commission",
-            "• The Finance Commission is a constitutional body under Article 280 of the Constitution of India, constituted by the President every 5 years to recommend the distribution of tax revenues between the Centre and the States.",
-            "• The 16th Finance Commission was constituted on 31 December 2023 under Article 280(1) of the Constitution.",
-            "• The Chairman is Arvind Panagariya and the commission consists of 1 Chairman and 4 Members.",
-            "• Members (including the Chairman) of the Finance Commission are eligible for reappointment.",
-            "• Recommendations 1 Apr 2026 - 31 Mar 2031",
-            "Its functions include recommending:",
-            "• Vertical Devolution - It refers to the share of the total divisible pool of central taxes given to all states collectively. The Government has accepted the recommendation of the Finance Commission to retain the vertical share of devolution at 41%.",
-            "• Horizontal Devolution (split of the 41% pool among states): Income Distance (42.5%), Population 2011 (17.5%), Area (10%), Forest & Ecology (10%), Demographic Performance (10%), and Contribution to GDP (10%, newly added by the 16th FC).",
-            "• Grants in-aid to states from the Consolidated Fund of India under Article 275.",
-            "• Measures to improve finances of Panchayats and Municipalities."
+            "• Constitutional body under Article 280, constituted by the President every 5 years to recommend Centre–State tax revenue distribution.",
+            "• Constituted on 31 December 2023 under Article 280(1). Chairman: Arvind Panagariya (1 Chairman + 4 Members; eligible for reappointment).",
+            "• Award period: 1 April 2026 – 31 March 2031.",
+            "• Vertical Devolution: Retained at 41% of the divisible central tax pool for all states collectively.",
+            "• Horizontal Devolution weights (split among states) are shown in the table above.",
+            "• Grants-in-Aid to states from the Consolidated Fund of India under Article 275, plus measures to strengthen Panchayats and Municipalities."
           ],
           "diagrams": [
             "pg_e50_rupee_out"
@@ -3219,49 +2710,15 @@
           "p": 53,
           "lines": [
             "Fiscal Responsibility and Budget Management Act, 2003 (FRBM)",
-            "• The Fiscal Responsibility and Budget Management (FRBM) Act was enacted to ensure fiscal discipline and responsible financial management by the Government of India.",
-            "• The FRBM Act was passed in 2003 to reduce fiscal deficit and improve transparency in government finances. It aimed to limit fiscal deficit to around 3% of GDP and promote prudent management of public debt",
-            "FRBM Review Committee",
-            "• It was formed on May 2016 and headed by NK Singh. He gave few recommendation as below",
-            "• Debt-GDP Target: Total public debt should be 60% of GDP (40% for Centre + 20% for States).",
-            "• Fiscal Deficit Target: Reduce fiscal deficit to 2.5% of GDP in the medium term by 2023",
-            "• Escape Clause: Government can deviate from fiscal deficit target by 0.5% of GDP in exceptional situations like war, national security issues, natural disasters, or economic slowdown by 2023",
-            "• Fiscal Council: Recommended setting up an independent Fiscal Council to monitor fiscal discipline",
-            "• Medium Term Fiscal Policy Statement: This statement outlines a 3-year rolling target for key fiscal indicators, such as revenue and fiscal deficits etc.",
-            "• Fiscal Policy Strategy Statement: This outlines the government's financial goals and the methods it plans to use to achieve them.",
-            "• Macroeconomic Framework Statement: This provides an overview of the country's economic situation, including details like the GDP growth rate.",
-            "Deficit and debt targets (% of GDP)",
-            "Year",
-            "Fiscal Deficit",
-            "Revenue Deficit",
-            "Debt",
-            "2017–18",
-            "3.0%",
-            "2.1%",
-            "47.3%",
-            "2018–19",
-            "3.0%",
-            "1.8%",
-            "45.5%",
-            "2019–20",
-            "3.0%",
-            "1.6%",
-            "43.7%",
-            "2020–21",
-            "2.8%",
-            "1.3%",
-            "42.0%",
-            "2021–22",
-            "2.6%",
-            "1.1%",
-            "40.3%",
-            "2022–23",
-            "2.5%",
-            "0.8%",
-            "38.7%",
+            "• Enacted in 2003 to enforce fiscal discipline, improve transparency, limit fiscal deficit to ~3% of GDP, and promote prudent public debt management.",
+            "FRBM Review Committee (NK Singh, May 2016)",
+            "• Debt–GDP Target: Total public debt 60% of GDP (40% Centre + 20% States).",
+            "• Fiscal Deficit Target: Reduce to 2.5% of GDP in the medium term (by 2023).",
+            "• Escape Clause: Deviation up to 0.5% of GDP allowed for war, national security, natural disasters, or economic slowdown.",
+            "• Fiscal Council: Recommended an independent council to monitor fiscal discipline.",
+            "• Three Mandatory Statements: (1) Medium Term Fiscal Policy (3-year rolling targets), (2) Fiscal Policy Strategy (goals & methods), (3) Macroeconomic Framework (GDP growth overview).",
             "WMA, 1997 (Ways and Means Advances) Agreement",
-            "• As per the agreement, the Central Government would meet temporary mismatches between receipts and expenditure through Ways and Means Advances (WMA) provided by the RBI.",
-            "• Purpose: To manage temporary shortages in government cash flow, not a permanent source of finance."
+            "• Allows Central Government to meet temporary mismatches between receipts and expenditure via RBI advances — a short-term cash-flow tool, not permanent finance."
           ],
           "tables": [
             {
@@ -3447,27 +2904,16 @@
         {
           "p": 57,
           "lines": [
-            "INFLATION AND UNEMPLOYMENT",
-            "FUNDAMENTALS OF INFLATION",
-            "• Inflation is a sustained increase in the general price level of goods and services in an economy over a period of time.",
-            "• Purchasing Power: As prices rise, the purchasing power of money decreases (i.e., each unit of currency buys fewer goods than before).",
-            "• Value of Money: Inflation erodes the real value of money.",
+            "INFLATION AND UNEMPLOYMENT — Fundamentals of Inflation",
+            "• Inflation: Sustained increase in the general price level of goods and services over time.",
+            "• Purchasing Power & Real Value: Rising prices erode both purchasing power (each rupee buys fewer goods) and the real value of money.",
             "Impact on Borrowers and Lenders",
-            "• Example: If you borrow ₹10,000 today and repay it after a year during high inflation, the ₹10,000 you return cannot buy the same amount of goods it could when you borrowed it. Effectively, the value of the debt has shrunk.",
-            "• Debtors (Borrowers): Benefit. They repay loans with money that has less purchasing power than when they borrowed it.",
-            "• Creditors (Lenders): Lose. The money returned to them buys less than it would have at the time of lending.",
-            "• Remedy: Lenders must charge a Real Interest Rate to protect against this loss.",
-            "Formula: Real Interest Rate = Nominal Interest Rate - Inflation Fisher's Quantity Theory of Money",
-            "• Irving Fisher gave the Money Illusion concept.",
-            "• Fisher's Quantity Theory explains the relationship between money supply, velocity of money, price level, and transaction.",
-            "• Equation:- MV = PT",
-            "• The equation suggests that an increase in the money supply",
-            "Where:",
-            "M = Money Supply",
-            "(M) leads to an increase in the price level (P), assuming",
-            "V = Velocity of Money that the velocity of money (V) and the level of transactions",
-            "P = Price Level",
-            "(T) are constant. The theory also implies that changes in the T = Transaction money supply have a significant direct impact on inflation, as an increase in the money supply leads to an increase in the price level, which in turn reduces the purchasing power of consumers."
+            "• Example: Borrow ₹10,000 today and repay a year later during high inflation — the ₹10,000 repaid buys less, shrinking the real debt.",
+            "• Debtors (Borrowers) benefit; Creditors (Lenders) lose. Remedy: charge a Real Interest Rate.",
+            "• Formula: Real Interest Rate = Nominal Interest Rate − Inflation.",
+            "Fisher's Quantity Theory of Money",
+            "• Irving Fisher gave the Money Illusion concept and the equation MV = PT.",
+            "• Assuming velocity (V) and transactions (T) are constant, raising money supply (M) directly raises the price level (P), fueling inflation and cutting purchasing power."
           ],
           "tables": [
             {
@@ -3603,22 +3049,13 @@
           "p": 61,
           "lines": [
             "3. Stagflation",
-            "• Stagflation is a paradoxical situation characterized by high inflation and low economic growth",
-            "(stagnation).",
-            "• Stagflation = Stagnation + Inflation",
-            "• It leads to high unemployment as a direct consequence.",
-            "• Cause: When the production of goods and services in an economy slows down or declines. (Recessionary trend: GDP falls, Unemployment rises, Demand falls, while Inflation rises).",
-            "• Why it is unique: It defies the Phillips Curve (which suggests that high inflation usually comes with low unemployment). In stagflation, the economy is stagnant (not producing/growing), yet prices are still rising.",
-            "MEASUREMENT OF INFLATION",
-            "• Wholesale Price Index (WPI) and Consumer Price Index (CPI) are used to measure inflation.",
-            "• Inflation Rate Formula: To find the percentage rate of inflation between two years:",
-            "• Price Index Formula: To find the index value for a current year:",
+            "• Paradoxical combination of high inflation and low/stagnant economic growth (Stagnation + Inflation), driving high unemployment.",
+            "• Defies the Phillips Curve (which expects high inflation to pair with low unemployment).",
+            "Measurement of Inflation",
+            "• Tracked via Wholesale Price Index (WPI), Consumer Price Index (CPI), and GDP Deflator = (Nominal GDP ÷ Real GDP) × 100.",
             "Wholesale Price Index (WPI)",
-            "GDP Deflator = Nominal GDP",
-            "• WPI measures the average change in the prices of goods at x 100",
-            "Real GDP the wholesale level (before they reach the final consumer).",
-            "• Tracks prices of goods traded between corporations (bulk trading).",
-            "• Services: NOT included in WPI. It only tracks goods."
+            "• Measures average change in bulk/wholesale prices traded between businesses (before reaching consumers).",
+            "• Services are NOT included in WPI — it tracks goods only."
           ],
           "tables": [
             {
@@ -3654,45 +3091,18 @@
         {
           "p": 62,
           "lines": [
-            "• Published by: Office of Economic Adviser (OEA), under the Ministry of Commerce and Industry.",
-            "• Base Year: 2022-2023 (previously: 2011-12).",
-            "• Published: monthly (14th day of each month)",
-            "Weightage Distribution in WPI:",
-            "• The WPI basket is divided into three major groups. The weightage determines how much impact a price change in that category has on the overall index:",
-            "• Manufactured goods: 63.13 %",
-            "Cost of a fixed basket of goods in the current year",
-            "• Primary articles: 22.76 %",
-            "WPI = 100 x",
-            "Cost of fixed basket of goods in base year",
-            "• Fuel and power: 14.11%",
-            "Consumer Price Index (CPI)",
-            "• CPI measures the average change in prices of goods and services at the retail/consumer level.",
-            "• It reflects the cost of living for the common man.",
-            "• Focus: What the final consumer pays.",
-            "• Services: included (e.g., education, medical care, transport).",
-            "• Published by: National Statistical Office (NSO), under the Ministry of Statistics and Programme",
-            "Implementation (MoSPI).",
-            "• Base Year: 2023-24",
-            "• Frequency: Monthly (usually 12th day of each month)",
-            "• RBI uses CPI (Combined) for inflation targeting and formulating monetary policy.",
-            "Weightage Distribution in CPI:",
-            "• Food and Beverages: 45.8 % (Highest)",
-            "• Housing: 10 %",
-            "Cost of a fixed basket of goods and services in the current year",
-            "CPI = 100 x",
-            "• Fuel and power: 6.8 %",
-            "Cost of fixed basket of goods and services in base year",
-            "• Services also included here.",
-            "Inflation rate formula",
-            "Inflation rate = Current year index - previous year index x 100",
-            "Previous year index",
-            "Four Types of CPI",
-            "• The CPI is calculated for different segments of the population because their consumption baskets differ.",
-            "• Formulas: WPI = (Current-year basket cost ÷ Base-year basket cost) × 100 · CPI = (Current-year basket cost ÷ Base-year basket cost) × 100 (Base Year: 2024; WPI/IIP/GDP Base Year: 2022–23)."
+            "Wholesale Price Index (WPI) — Key Facts",
+            "• Published by: Office of Economic Adviser (OEA), DPIIT, Ministry of Commerce & Industry (14th of every month).",
+            "• Base Year: 2022–23 (expanded basket: 697 → 957 items; replaced 2011–12 in 2026; runs 5 yrs alongside PPI).",
+            "Consumer Price Index (CPI) — Key Facts",
+            "• Measures retail/consumer-level cost of living (includes services such as education, healthcare, transport).",
+            "• Published by: National Statistical Office (NSO), MoSPI (12th of every month).",
+            "• Base Year: 2024 = 100 (weights from HCES 2023–24 survey; replaced 2012 base from Feb 2026). RBI uses CPI (Combined) for inflation targeting.",
+            "• Formulas: Index = (Current-year basket cost ÷ Base-year basket cost) × 100 · Inflation Rate = ((Current Index − Previous Index) ÷ Previous Index) × 100."
           ],
           "tables": [
             {
-              "caption": "WPI vs CPI Basket Weightages (PDF p.62)",
+              "caption": "WPI vs CPI Basket Weightages (Updated 2026 Series)",
               "headers": [
                 "Index",
                 "Major Component",
@@ -3700,34 +3110,34 @@
               ],
               "rows": [
                 [
-                  "WPI",
+                  "WPI (2022–23 base)",
                   "Manufactured Goods",
                   "63.13%"
                 ],
                 [
-                  "WPI",
+                  "WPI (2022–23 base)",
                   "Primary Articles",
                   "22.76%"
                 ],
                 [
-                  "WPI",
+                  "WPI (2022–23 base)",
                   "Fuel & Power",
                   "14.11%"
                 ],
                 [
-                  "CPI (Combined)",
-                  "Food & Beverages (incl. services in CPI)",
-                  "45.8% (Highest)"
+                  "WPI Food Index",
+                  "Food Articles + Mfg. Food Products",
+                  "24.99%"
                 ],
                 [
-                  "CPI (Combined)",
-                  "Housing",
-                  "10.0%"
+                  "CPI Combined (2024 base)",
+                  "Food & Beverages (old 2012 base: 45.86%)",
+                  "34.77% (Highest)"
                 ],
                 [
-                  "CPI (Combined)",
-                  "Fuel & Power",
-                  "6.8%"
+                  "CPI Combined (2012 ref.)",
+                  "Housing · Fuel & Power",
+                  "10.0% · 6.8%"
                 ]
               ]
             }
@@ -3736,45 +3146,16 @@
         {
           "p": 63,
           "lines": [
-            "CPI Type",
-            "Target Group",
-            "Published By",
-            "Base Year",
-            "CPI - IW",
-            "Industrial Workers",
-            "Labour Bureau (Min. of Labour)",
-            "2016",
-            "CPI - AL",
-            "Agricultural Labourers",
-            "Labour Bureau (Min. of Labour)",
-            "1986-87 (2019)",
-            "CPI - RL",
-            "Rural Labourers",
-            "Labour Bureau (Min. of Labour)",
-            "1986-87 (2019)",
-            "CPI (Combined)",
-            "Rural + Urban (General)",
-            "NSO (MoSPI)",
-            "2012 (2024)",
-            "• CPI-AL, CPI-RL, CPI-IW released by the labour Bureau",
-            "• CPI combined with use by RBI for inflation, targeting and formulating monetary policy",
             "Producer Price Index (PPI)",
-            "• Measures the average change in selling prices received by domestic producers for their output.",
-            "• Perspective: Unlike CPI (buyer's perspective), PPI looks at inflation from the seller's perspective.",
-            "• Significance: It captures price changes at the \"factory gate\" before taxes and distribution costs are added.",
-            "• It is considered a leading indicator because cost increases here are usually passed on to consumers later.",
-            "• Stages Tracked: Raw materials, intermediate goods, and finished products.",
-            "Monetary policy framework agreement, MPFA",
-            "• It was signed between government and RBI in February 2015",
-            "• it mandates the RBI to maintain price stability while keeping growth in mindset with a goal to maintain CPI inflation at (4+/-2)",
-            "Core Inflation:",
-            "• Core inflation is a measure of inflation that excludes food and energy price. It’s calculated using the consumer price index, (CPI)",
-            "Core inflation = Headline inflation - Volatile inflation INDEX OF INDUSTRIAL PRODUCTION (IIP)",
-            "• While CPI/WPI measures prices, the IIP measures volume or growth in production.",
-            "• Definition: It is a statistical indicator that measures the growth of industrial production in a country over a specific period.",
-            "• Published by: National Statistical Organisation (NSO) under the Ministry of Statistics and Programme Implementation (MoSPI).",
-            "• Base Year: 2022-23",
-            "• Significance: It helps gauge the health of the industrial sector (Manufacturing, Mining, Electricity)."
+            "• Measures average change in selling prices received by domestic producers (“factory gate”, seller's perspective, excluding taxes & trade margins).",
+            "• Leading indicator across raw materials, intermediate goods, and finished products. India launched Output PPI, trial Input PPI & 7-service PPI (Base 2022–23) on 15 June 2026.",
+            "Monetary Policy Framework Agreement (MPFA)",
+            "• Signed between GOI and RBI in February 2015: mandates price stability while keeping growth in mind — CPI target 4% ± 2% (2%–6% band).",
+            "Core Inflation",
+            "• Excludes volatile food and energy prices from headline CPI: Core Inflation = Headline Inflation − Volatile Inflation.",
+            "Index of Industrial Production (IIP)",
+            "• Measures volume/growth of industrial output (unlike CPI/WPI, which measure prices) across Manufacturing, Mining, and Electricity.",
+            "• Published by: NSO under MoSPI · Base Year: 2022–23."
           ],
           "tables": [
             {
@@ -4013,94 +3394,25 @@
         {
           "p": 69,
           "lines": [
-            "Banking System part-1",
-            "Banking System:",
-            "Banking is a financial activity that involves managing money and providing financial services to individuals, businesses, and governments.",
-            "Core Activities: Banks accept deposits, lend money, and facilitate transactions.",
-            "RESERVE BANK OF INDIA (RBI)",
-            "• The RBI is the central bank of the country, often referred to as the \"Father of all Banks\" because it manages, controls, and regulates the entire banking system.",
-            "• History and Establishment:",
-            "• The Reserve Bank of India (RBI) was established as an independent body based on the recommendations of the Royal Commission on Indian Currency and Finance. It was chaired by Hilton Young in 1926.",
-            "• It was established under the Reserve Bank of India Act, 1934 (RBI Act, 1934).",
-            "• Establishment: The RBI commenced its operations on April 1, 1935, in Calcutta.",
-            "• Shifting of Headquarters: In 1937, its headquarters was permanently moved from Calcutta to Mumbai.",
-            "• Nationalization:",
-            "• The RBI was nationalized on January 1, 1949.",
-            "• Meaning: Nationalization means that the government acquired full shareholding/ownership from the private company.",
-            "• Act: Nationalization was executed through the RBI (Transfer to Public Ownership) Act, 1948.",
-            "• Key Personalities and Emblem:",
-            "• First Governor: Sir Osborne Smith",
-            "• RBI introduced Banking Ombudsman scheme in: 1995",
-            "• Fixed Rate Repo were announced by RBI in 1997",
-            "• First Indian Governor: Sir C.D. Deshmukh",
-            "• Current Governor: Sanjay Malhotra",
-            "• Emblem: The RBI emblem depicts a tiger and a palm tree.",
-            "1926",
-            "1934",
-            "1935",
-            "1937",
-            "1949",
-            "Hilton Young",
-            "RBI Act",
-            "Commencement",
-            "Shifting of",
-            "Nationalisation",
-            "Commission",
-            "Passed of Operations",
-            "Headquarters",
-            "(1 January)",
-            "(1 April)",
-            "(Mumbai)"
+            "Banking System (Part 1)",
+            "• Banking is a financial activity that manages money and provides services: accepting deposits, lending money, and facilitating transactions.",
+            "Reserve Bank of India (RBI · “Father of all Banks”)",
+            "• Recommended by the Royal Commission on Indian Currency and Finance (chaired by Hilton Young, 1926).",
+            "• Nationalisation (1949) meant full government acquisition of private shareholding under the RBI (Transfer to Public Ownership) Act, 1948.",
+            "• Key Governors: First Governor: Sir Osborne Smith · First Indian Governor: Sir C. D. Deshmukh · Current Governor: Sanjay Malhotra.",
+            "• Key Dates: Banking Ombudsman Scheme (1995) · Fixed Rate Repo (1997). Emblem: Tiger and Palm Tree."
           ],
-          "tables": [
-            {
-              "caption": "Reserve Bank of India (RBI) Founding Timeline (PDF p.69)",
-              "headers": [
-                "Year",
-                "Milestone"
-              ],
-              "rows": [
-                [
-                  "1926",
-                  "Hilton Young Commission recommended a central bank"
-                ],
-                [
-                  "1934",
-                  "RBI Act, 1934 passed"
-                ],
-                [
-                  "1935",
-                  "Commenced operations (1 April 1935, Calcutta)"
-                ],
-                [
-                  "1937",
-                  "Headquarters shifted permanently to Mumbai"
-                ],
-                [
-                  "1949",
-                  "Nationalised on 1 January 1949 (full govt ownership)"
-                ]
-              ]
-            }
+          "tables": [],
+          "diagrams": [
+            "pg_e69_rbi_timeline"
           ]
         },
         {
           "p": 70,
           "lines": [
-            "Central Board of Directors",
-            "• It is the apex governing body of the Reserve Bank of India (RBI), established under the RBI Act of 1934 to provide direction to the bank's affairs.",
-            "• It is Appointed by GOI for 4 years.",
-            "• It carries out the general superintendence and direction of all the major functions of the bank.",
-            "• It consists of a total of 21 members.",
-            "Appointment and Tenure of the RBI Governor:",
-            "• Appointment: The RBI Governor is appointed by the Central Government (with the approval of the Appointments Committee of the Cabinet - ACC, headed by the Prime Minister).",
-            "• Tenure: Under the RBI Act, 1934, the maximum tenure at one time can be up to 5 years. Generally, the initial appointment is for 3 years, which can be further extended (for 2 years or more) or reappointed by the Central Government.",
-            "• Difference between the Reserve Bank of India (RBI) and the Government:",
-            "• The Reserve Bank of India (RBI) and the Government of India are two separate entities.",
-            "Although the RBI is wholly owned by the government, it is an Autonomous Statutory Body that controls the country's Monetary Policy and inflation, whereas the government manages the economy through Fiscal Policy (budget, taxes, and government expenditure).",
-            "• RBI introduced the Banking Ombudsman Scheme in 1995:",
-            "• If a customer has a complaint related to a deficiency in a bank's services and the bank does not resolve it within 30 days, the customer can file a complaint with the Banking Ombudsman.",
-            "• Integrated Ombudsman Scheme (RB-IOS, 2021): Now, the RBI has merged the separate ombudsman schemes for banking, NBFCs, and digital transactions into a single scheme under 'One Nation, One Ombudsman'."
+            "Central Board of Directors (Apex Governing Body)",
+            "• Established under the RBI Act, 1934 to superintend and direct all major functions of the RBI.",
+            "• Composition: 21 members in total, appointed by the Government of India for a term of 4 years."
           ],
           "diagrams": [
             "pg_e70_rbi_board"
@@ -4140,26 +3452,14 @@
         {
           "p": 71,
           "lines": [
-            "FUNCTIONS OF RBI",
-            "1. Regulator of Banks",
-            "• RBI under the Banking Regulation Act of 1949, holds extensive authority to regulate the country's banking system and hence called as \"Bank of Banks\".",
-            "• Examples: It grants licenses to banking companies, ensuring they meet specific criteria before commencing operations,",
-            "• Regulation of Cash Reserve Ratio (CRR) and Statutory Liquidity Ratio (SLR), the RBI also influences interest rates through monetary policy instruments like the repo rate (the rate at which banks borrow from the RBI).",
-            "2. Monetary Authority",
-            "• Role: The RBI formulates and implements monetary policy to control inflation, manage money supply, and ensure adequate credit flow to various sectors of the economy.",
-            "• Tools: Uses instruments like the repo rate to influence interest rates in the economy. The repo rate is the rate at which banks borrow money from the RBI.",
-            "3. Lender of Last Resort",
-            "• The RBI is often referred to as the \"lender of last resort\" (it acts as the final source of funding for commercial banks when they are unable to secure loans from other sources during financial crises).",
-            "4. Currency Printing",
-            "• The RBI prints and manages currency in India, including banknotes (except for ₹1 note and coins issued under Ministry of Finance, GOI)",
-            "Coin Identification: Look at the tiny mark right below the year stamped on the coin:",
-            "• Diamond (◆): Minted in Mumbai.",
-            "• Star (5-point star): Minted in Hyderabad.",
-            "• No mark: Minted in Kolkata (Calcutta).",
-            "• Dot (●): Minted in Noida.",
-            "• Banknote Material: Indian Rupee notes are made of 100% cotton.",
-            "Limitations of the Barter System and the Evolution of Money",
-            "• In ancient times, the barter system was prevalent, whose biggest limitation was the double coincidence of wants—meaning that for trade to occur, it was essential for both parties to possess the goods needed by the other. To overcome this difficulty, money was developed, which simplified transactions by acting as a common medium of exchange."
+            "Functions of RBI",
+            "• 1. Regulator of Banks: Under the Banking Regulation Act, 1949 (“Bank of Banks”) — grants licences, enforces CRR/SLR, and steers interest rates via repo rate.",
+            "• 2. Monetary Authority: Formulates monetary policy to control inflation, manage money supply, and guide credit flow.",
+            "• 3. Lender of Last Resort: Final funding source for commercial banks during liquidity crises.",
+            "• 4. Currency Printing: Prints and manages banknotes (except ₹1 note and coins, issued by Ministry of Finance, GOI). Notes are made of 100% cotton.",
+            "• Tip: Identify a coin's mint from the tiny mark below the stamped year (see table above).",
+            "Barter System Limitation",
+            "• Required a “double coincidence of wants” (both parties needing what the other offered) — money solved this as a common medium of exchange."
           ],
           "tables": [
             {
@@ -4381,9 +3681,8 @@
         {
           "p": 76,
           "lines": [
-            "Nationalisation of Banks",
-            "• State Bank Of India was the only nationalised bank then, The 14 banks were nationalised through The",
-            "Banking Companies(Acquisition & Transfer Of Undertaking) Act, 1969 with total deposit of more than 50 crore, later on 6 banks (Andhra Bank, Corporation Bank, New Bank of India, Oriental Bank of Commerce, Punjab and Sind Bank, Vijaya Bank) were nationalised through, The Banking Companies (Acquisition & Transfer Of Undertaking) Act, 1980 with a deposit of more than 200 crore."
+            "• 1969 & 1980 Nationalisation Acts: Executed under the Banking Companies (Acquisition & Transfer of Undertakings) Acts of 1969 and 1980 (SBI was the sole nationalised bank prior to 1969).",
+            "• Six Banks Nationalised in 1980: Andhra Bank, Corporation Bank, New Bank of India, Oriental Bank of Commerce, Punjab & Sind Bank, and Vijaya Bank."
           ],
           "diagrams": [
             "pg_e76_banking_tree"
@@ -4484,33 +3783,59 @@
         {
           "p": 78,
           "lines": [
-            "Small Industries Development Bank of India (SIDBI)",
-            "• It was established on 2nd April 1990.",
-            "• Headquarter: Lucknow",
-            "Securities and Exchange Board of India (SEBI)",
-            "• It was established as a non-statutory body on 12th April 1988, and was given statutory power on 30th",
-            "January 1992 through the SEBI Act, 1992",
-            "• Headquarter: Mumbai",
-            "• Chairman: Tuhin Kanta Pandey",
-            "Functions of SEBI: It safeguard the interests of investors in the securities market.",
             "Functions of NABARD",
-            "• It offers loans and financial assistance to promote agriculture growth and rural development.",
-            "• It oversees and regulates the working of cooperative banks and RRBs to ensure their financial stability.",
-            "• Unlike commercial banks, NABARD does not provide loans or banking services to individuals (meaning: It does not deal directly with public).",
-            "• It provides various rural financing schemes through PMAY (Pradhan Mantri Grameen Awas Yojana), KCC (Kisan Credit Cards) RuPay Kisan Cards.",
-            "National Housing Bank",
-            "• It was established in 1988 through Act of 1987.",
-            "• Headquarter: New Delhi",
-            "Insurance Regulatory and Development Authority (IRDAI)",
-            "• It was established as a statutory body on April 2000 through IRDAI Act of 1999.",
-            "• Headquarter: Hyderabad",
-            "National Agricultural Co-Operative Marketing Federation Of India Limited (NAFED)",
-            "• It was established on 2 October 1958.",
-            "• It is an apex organisation of agricultural produce marketing cooperatives.",
-            "• Headquarter: New Delhi",
-            "Industrial Development Bank of India Limited (IDBI)",
-            "• It was established by GOI in 1964 as a subsidiary of the RBI. LIC (Life Insurance Corporation of India) later acquired 51% stake in the bank.",
-            "• Headquarter: Mumbai"
+            "• Provides loans/financial assistance for agriculture growth and rural development (does NOT lend directly to the public).",
+            "• Supervises and regulates cooperative banks and Regional Rural Banks (RRBs).",
+            "• Channels rural financing via PMAY-G, Kisan Credit Cards (KCC), and RuPay Kisan Cards."
+          ],
+          "tables": [
+            {
+              "caption": "Key Apex Financial Institutions & Regulators (PDF p.78)",
+              "headers": [
+                "Institution",
+                "Established / Act",
+                "HQ",
+                "Key Fact / Head"
+              ],
+              "rows": [
+                [
+                  "SIDBI",
+                  "2 Apr 1990",
+                  "Lucknow",
+                  "Small industries development financing"
+                ],
+                [
+                  "SEBI",
+                  "12 Apr 1988 (non-stat.) · Act 30 Jan 1992",
+                  "Mumbai",
+                  "Securities market regulator · Chair: Tuhin Kanta Pandey"
+                ],
+                [
+                  "NHB (National Housing Bank)",
+                  "1988 (Act 1987)",
+                  "New Delhi",
+                  "Apex housing finance institution"
+                ],
+                [
+                  "IRDAI",
+                  "Apr 2000 (Act 1999)",
+                  "Hyderabad",
+                  "Statutory insurance regulator"
+                ],
+                [
+                  "NAFED",
+                  "2 Oct 1958",
+                  "New Delhi",
+                  "Apex agricultural marketing cooperative"
+                ],
+                [
+                  "IDBI Bank Ltd.",
+                  "1964 (RBI subsidiary)",
+                  "Mumbai",
+                  "LIC later acquired 51% controlling stake"
+                ]
+              ]
+            }
           ]
         },
         {
@@ -4571,17 +3896,10 @@
         {
           "p": 80,
           "lines": [
-            "LEAD BANK SCHEME:",
-            "• Launched by the RBI in December 1969.",
-            "• It assigns a specific public or private sector bank to lead the development of banking and credit services in a particular district.",
-            "• It promotes an \"Area Approach\" to enhance rural credit, financial inclusion, and priority sector lending",
-            "(PSL).",
-            "PRIORITY SECTOR LENDING (PSL)",
-            "• The RBI mandates that banks allocate a specific portion of their lending to sectors that impact large segments of the population.",
-            "• Commercial Banks (Domestic & Foreign ): Must allocate 40% of ANBC",
-            "(Adjusted Net Bank Credit) to PSL.",
-            "• Regional Rural Banks (RRBs) Have a higher PSL target of 75% of ANBC, whereas Small Finance Banks (SFBs) have a target of 60% of ANBC (revised from 75% effective FY 2025–26).",
-            "• NBFCs: Generally, NBFCs do not have specific PSL targets like commercial banks."
+            "Lead Bank Scheme",
+            "• Launched by RBI in December 1969 — assigns a specific public/private bank to lead credit & banking development in each district (“Area Approach”).",
+            "Priority Sector Lending (PSL) — Note",
+            "• Mandates directed lending to underserved sectors; targets are in the table above. NBFCs generally do NOT have specific PSL targets like commercial banks."
           ],
           "tables": [
             {
@@ -4831,32 +4149,42 @@
         {
           "p": 87,
           "lines": [
-            "MONEY AGGREGATES",
-            "• Monetary aggregates (or Money Supply) refers to the amount of money in circulation in the economy at a given time. The Reserve Bank of India (RBI) measures it using different monetary aggregates (M0, M1, M2, M3, M4).",
-            "Types of Money Supply",
-            "• M0: Currency in circulation + Banker's deposit with RBI + Other deposits with RBI",
-            "• M1: Currency with public + Other deposits with RBI + Demand Deposits",
-            "• M2: M1 + Saving deposits with Post Office savings bank",
-            "• M3: M1 + Net time deposits of commercial banks",
-            "• M4: M3 + Total deposits with Post Office",
-            "Points to Note:",
-            "1. M0 is called as High Powered Money/Base Money/Reserve Money.",
-            "It is the total Amount of Money printed by RBI.",
-            "2. M1 is called as Narrow Money.",
-            "3. M3 is called as Broad Money and Aggregate Monetary Resource.",
-            "ASSETS",
-            "• Assets are resources owned by an individual or entity that hold economic value (reserve + loan).",
-            "Type of Assets",
-            "1. Regular Assets",
-            "• Regular Assets are financial assets that generate consistent returns over the long term. They typically include loans where both interest and principal are repaid on time.",
-            "2. Stressed Assets",
-            "• Stressed assets are loans that are not performing, or are in danger of not performing (when principal + interest is overdue for less than 90 days).",
-            "3. Non-performing Assets (NPAs)",
-            "• It is a loan or advance where the interest or principal payment is overdue for more than 90 days.",
-            "• Classified as:",
-            "• Substandard Assets: Loans that are overdue for more than 90 days but less than 12 months.",
-            "• Doubtful Assets: Loans that are overdue for more than 12 months.",
-            "• Loss Assets: Loans that are considered uncollectible and have no chance of recovery."
+            "• Monetary Aggregates measure total money in circulation at a given point in time (M0 to M4, see diagram above).",
+            "• Bank Assets are resources owned by a bank with economic value (reserves + loans). When loans stop earning repayments, they progress down the NPA ladder above."
+          ],
+          "tables": [
+            {
+              "caption": "Bank Asset Classification & NPA Norms (PDF p.87)",
+              "headers": [
+                "Asset Category",
+                "Overdue Period / Definition"
+              ],
+              "rows": [
+                [
+                  "Regular Asset",
+                  "Principal & interest repaid on time (consistent returns)"
+                ],
+                [
+                  "Stressed Asset",
+                  "Overdue < 90 days (at risk of turning NPA)"
+                ],
+                [
+                  "NPA — Substandard",
+                  "Overdue > 90 days and ≤ 12 months"
+                ],
+                [
+                  "NPA — Doubtful",
+                  "Overdue > 12 months"
+                ],
+                [
+                  "NPA — Loss Asset",
+                  "Uncollectible; negligible / zero chance of recovery"
+                ]
+              ]
+            }
+          ],
+          "diagrams": [
+            "pg_e87_money_aggregates"
           ]
         },
         {
@@ -4985,55 +4313,13 @@
         {
           "p": 91,
           "lines": [
-            "MONETARY POLICY",
-            "• Monetary Policy is a process by which RBI controls the supply of money in the economy.",
-            "• Two types of tools used by RBI: Quantitative Instruments and Qualitative Instruments.",
-            "• Quantitative Instruments deal with the Assets and Liabilities of the banks.",
-            "Balance Sheet",
-            "• It is a financial statement that gives a snapshot of the bank's financial health at a given point of time.",
-            "Structure of Balance Sheet",
-            "Liabilities Assets",
-            "Deposits (liability for the bank) Loans granted by bank",
-            "Demand deposits",
-            "Time/term Deposits",
-            "• Saving accounts",
-            "• Fixed deposits (FDs)",
-            "• Current accounts",
-            "• Recurring deposits (RDs)",
-            "NET DEMAND AND TIME LIABILITY (NDTL)",
-            "• It refers to the total demand and time liabilities (deposits) that a bank holds with the public and other banks, after deducting the deposits it holds with other banks.",
-            "• These are the reserves maintained by Banks.",
-            "NDTL Consist",
-            "• Demand Liabilities: Deposits that can be withdrawn on demand (e.g., Savings and Current Accounts).",
-            "• Time Liabilities: Deposits payable after a specific period (e.g., Fixed Deposits, Recurring Deposits).",
-            "Reserves Maintained by Banks",
-            "• These are the portion of NDTL that banks are mandated by the RBI to keep aside and cannot use for lending.",
-            "• These reserves are of two types:",
-            "Cash Reserve Ratio",
-            "Statutory Liquidity Ratio",
-            "• Portion of NDTL kept with RBI",
-            "• Portion of NDTL kept with bank itself",
-            "• Kept only in cash form",
-            "• Kept in form of cash, gold, or Govt. Securities (G-Sec)"
+            "Monetary Policy",
+            "• Process by which the RBI controls money supply using Quantitative Instruments (affecting bank assets & liabilities) and Qualitative Instruments.",
+            "• Balance Sheet: Financial snapshot of a bank's assets and liabilities at a specific point in time.",
+            "Net Demand and Time Liabilities (NDTL)",
+            "• Total demand + time deposits held with the public and other banks, minus deposits held with other banks. CRR and SLR are calculated as % of NDTL (see diagram & table above)."
           ],
           "tables": [
-            {
-              "caption": "Commercial Bank Balance Sheet Structure",
-              "headers": [
-                "Liabilities (Deposits)",
-                "Assets (Loans & Reserves)"
-              ],
-              "rows": [
-                [
-                  "Demand Deposits: Savings (SA) & Current (CA)",
-                  "Loans & Advances granted by bank"
-                ],
-                [
-                  "Time / Term Deposits: FDs & RDs",
-                  "Government Securities (G-Secs) & Investments"
-                ]
-              ]
-            },
             {
               "caption": "CRR vs SLR (Mandatory Reserves from NDTL)",
               "headers": [
@@ -5057,6 +4343,9 @@
                 ]
               ]
             }
+          ],
+          "diagrams": [
+            "pg_e91_balance_sheet"
           ]
         },
         {
@@ -5112,36 +4401,15 @@
           "p": 94,
           "lines": [
             "Collateral",
-            "• Collateral is something valuable that a borrower gives as a guarantee for a loan. If the borrower fails to repay, the lender can take the collateral to recover the money.",
+            "• Valuable asset pledged by a borrower as a loan guarantee; seized by lender upon default.",
             "5. Marginal Standing Facility (MSF)",
-            "• MSF is a way for banks to borrow money from the RBI in emergencies, when they don't have enough funds. It allows banks to get \"overnight loans\" but at a higher interest rate than the repo rate.",
-            "• \"If the bank fails to maintain the required CRR and SLR, it must pay a penal interest of 3% per annum above the Bank Rate on the shortfall amount for the first day of default, which increases to 5% per annum above the Bank Rate for each subsequent day of default.\"",
-            "• Under MSF, banks can use G-Secs within their SLR quota to borrow funds from RBI. Only scheduled commercial banks can access MSF.",
-            "• Limit: 2% of NDTL.",
-            "• Minimum rate below which banks are not allowed to lend money is called as Base Rate.",
-            "• Call Money Market: If banks face a temporary shortage of funds to meet CRR/SLR requirements, they borrow overnight (for 1 day) without collateral from other banks or Primary Dealers in the interbank call money market. (2–14 days is Notice Money; >14 days is Term Money).",
-            "• Call Money Rate: Determined by market demand and supply, but guided by the RBI's LAF",
-            "Corridor—bounded by the MSF Rate at the top (ceiling) and the SDF Rate (which replaced Reverse Repo in 2022) at the bottom (floor), with the Repo Rate as the operating target.",
-            "• Borrowing Limits: Scheduled Commercial Banks set their own board-approved limits. (Note: The 2% of NDTL limit applies to MSF borrowing from the RBI, not interbank call money).",
-            "Situation",
-            "RBI Action",
-            "Effects",
-            "Policy",
-            "• During inflation",
-            "Increase in CRR, SLR, BR,",
-            "Decrease in money supply",
-            "Contractionary/Tight/Dear",
-            "RRR, RR",
-            "/Hawkish Monetary Policy",
-            "Decrease in CRR, SLR, BR,",
-            "Expansionary/Easy/Dovish",
-            "• During deflation",
-            "Increase in money supply",
-            "RRR, RR",
-            "Monetary Policy",
-            "MCLR (Marginal Cost of Funds Based Lending Rate):",
-            "• MCLR is the minimum interest rate below which banks cannot lend, It was introduced by the Reserve Bank of India in April 2016 to make loan interest rates more transparent and responsive to policy rate changes.",
-            "• Latest RBI MPC 64th Meeting (4 Dec 2026): Repo Rate 6.00% · SDF 5.75% · MSF 6.25% (Governor: Sanjay Malhotra)."
+            "• Overnight emergency borrowing window for Scheduled Commercial Banks using G-Secs within their SLR quota (limit: 2% of NDTL; rate > Repo).",
+            "• Penal interest on CRR/SLR shortfall: 3% above Bank Rate on Day 1, rising to 5% above Bank Rate for each subsequent day.",
+            "Base Rate & MCLR",
+            "• Base Rate: Minimum interest rate below which banks cannot lend.",
+            "• MCLR (Marginal Cost of Funds Based Lending Rate): Introduced in April 2016 to make lending rates transparent and responsive to policy-rate shifts.",
+            "Call Money Market",
+            "• Uncollateralised interbank borrowing to meet short-term CRR/SLR needs: 1 day = Call Money · 2–14 days = Notice Money · >14 days = Term Money. Guided by the LAF Corridor above (board-approved bank limits; the 2% NDTL cap is for MSF only)."
           ],
           "tables": [
             {
@@ -5167,6 +4435,9 @@
                 ]
               ]
             }
+          ],
+          "diagrams": [
+            "pg_e94_laf_corridor"
           ]
         },
         {
@@ -5327,37 +4598,15 @@
         {
           "p": 100,
           "lines": [
-            "• Examples: Tea, coffee, machinery, etc.",
-            "2. Invisible Items (Trade in Services):",
-            "• It refers to the export and import of services (intangible items).",
-            "• Examples: Shipping, banking, IT services, tele-calling.",
-            "3. Transfer Payments (Unilateral Transfers):",
-            "• These are one-way transfers where no good or service is given in return.",
-            "• Components: Remittances, foreign aid, and grants.",
-            "Remittances: Money sent back to their home country by foreign workers.",
-            "• Global Ranking: India is currently the top remittance-receiving country in the world.",
-            "• Second Place: Mexico",
-            "Rank",
-            "Source Country",
-            "Share in Total Remittances (%)",
-            "United States of America (USA)",
-            "27.70%",
-            "United Arab Emirates (UAE)",
-            "19.20%",
-            "United Kingdom (UK)",
-            "10.80%",
-            "Saudi Arabia",
-            "6.70%",
-            "Singapore",
-            "6.60%",
+            "Current Account Components",
+            "• 1. Visible Items (Goods): Tea, coffee, machinery, etc.",
+            "• 2. Invisible Items (Services): Intangible trade — shipping, banking, IT services, tele-calling.",
+            "• 3. Transfer Payments (Unilateral): One-way transfers with no return good/service — remittances, foreign aid, grants.",
+            "• Remittances Global Rank: India #1 top remittance receiver in the world; Mexico #2.",
             "Capital Account",
-            "• This account records capital transactions, specifically the purchase and sale of assets (both financial and non-financial) such as land, property, and shares between a country and the rest of the world.",
-            "• It is mainly divided into the following categories:",
-            "1. Foreign Direct Investment (FDI):",
-            "• Definition: It refers to long-term investment made in the physical assets of a foreign country; it usually involves at least 10% equity ownership.",
-            "• Example: Walmart's acquisition of Flipkart is a prime example of FDI.",
-            "• In 2008, the Indian company Tata Motors acquired Jaguar Land Rover (JLR) from Ford Motor Company for approximately $2.3 billion USD; this is an example of Outward Foreign Direct",
-            "Investment (OFDI)."
+            "• Records purchase and sale of financial and non-financial assets (land, property, shares) between residents and the rest of the world.",
+            "• 1. Foreign Direct Investment (FDI): Long-term investment in physical assets (typically ≥10% equity). Example: Walmart acquiring Flipkart.",
+            "• Outward FDI (OFDI) Example: In 2008, Tata Motors acquired Jaguar Land Rover (JLR) from Ford for ~$2.3 billion."
           ],
           "tables": [
             {
@@ -5484,30 +4733,12 @@
         {
           "p": 103,
           "lines": [
-            "• Special Drawing Rights (SDR): This is also called \"Paper Gold.\"",
-            "• Reserve Tranche Position (RTP) in the IMF: Every country is required to maintain a minimum quota subscription with the IMF. The higher the quota in the IMF, the greater the voting power.",
-            "• SDR Basket of currency Includes: US Dollar, Euro, Yen (Japan), Yuan (China), Pound (Britain)",
-            "International Monetary Fund (IMF) and World Bank",
-            "• Headquarter: Washington D.C.",
-            "• The Bretton Woods Conference in 1944 (officially known as United Nations Monetary and Financial Conference) was a gathering of 44 nations with 730 delegates which resulted in the creation of IMF and World Bank (Twin Organisations).",
-            "• Bretton Woods system collapsed in 1971 when the U.S. suspended gold convertibility.",
-            "• It also resulted in creation of International Bank for Reconstruction and Development (IBRD) which is now a part of World Bank.",
-            "• India ranks 8th in voting power.",
-            "IMF major reports",
-            "Top Borrowers of IMF",
-            "World Economic Outlook",
-            "• 1st: Argentina, 2nd: Egypt, 3rd: Ukraine, 4th: Pakistan, 5th: Ecuador.",
-            "Global Financial Stability Report",
-            "Fiscal Monitor",
-            "• The Washington Consensus is a set of 10 free-market economic policy",
-            "External Sector Report prescriptions developed in 1989 by economist John Williamson for crisis-prone developing nations, particularly in Latin America. Promoted by the IMF, World Bank, and U.S. Treasury, it advocates for privatization, deregulation, trade liberalization, and fiscal discipline to foster growth.",
-            "NOSTRO and VOSTRO: A Nostro (\"our\") account refers to a bank account that a domestic bank holds in a foreign bank in foreign currency → \"Our account/money in your bank\". It is used for international transactions and trade.",
-            "Certain Terms to Understand",
-            "Depreciation",
-            "Appreciation",
-            "A decrease in the value of the domestic currency",
-            "An increase in the value of the domestic currency due to market forces (supply and demand in the due to market forces. This happens when the forex market). Exporters will benefit in case of demand for the domestic currency rises. depreciation.",
-            "• IMF Quota Update: India ranks 8th (2.75% quota; 2.63% voting share)."
+            "IMF & World Bank (Bretton Woods Twins)",
+            "• HQ: Washington, D.C. Created at the 1944 Bretton Woods Conference (44 nations, 730 delegates), which also created IBRD (now part of World Bank).",
+            "• Bretton Woods gold-convertibility system collapsed in 1971 when the US suspended gold convertibility.",
+            "• Special Drawing Rights (SDR): Also called “Paper Gold”. Higher IMF quota / Reserve Tranche Position (RTP) = greater voting power.",
+            "• IMF Quota Update: India ranks 8th (2.75% quota; 2.63% voting share).",
+            "• Washington Consensus (1989, John Williamson): 10 free-market prescriptions (privatisation, deregulation, trade liberalisation, fiscal discipline) promoted by IMF, World Bank & US Treasury for crisis-prone developing nations."
           ],
           "tables": [
             {
@@ -5573,32 +4804,13 @@
         {
           "p": 104,
           "lines": [
-            "• Both Depreciation and Appreciation occurs due to Floating Exchange Rate system (price of country's currency is determined by the market based on supply and demand).",
-            "Aspect/Parameter",
-            "Fixed Exchange Rate",
-            "Floating Exchange Rate",
-            "Meaning",
-            "It refers to rate sets and maintains by the It is the rate which changes with respect central bank (Government). to changes in the market.",
-            "Controlled by",
-            "Central government or central bank.",
-            "Demand and supply forces of the market.",
-            "Changes",
-            "When currency price increases, it is called",
-            "When currency price increases, it is called revaluation and when price decreases, it is appreciation and when price decreases, called devaluation. it is called depreciation.",
-            "Speculation",
-            "It might occur when there are chances of It is an integral part of this system and changes in policies of the government. occurs normally.",
-            "Devaluation",
-            "• A government-induced depreciation of the domestic currency under a fixed exchange rate system. Devaluation of currency will be more beneficial if prices of exports rise proportionately.",
-            "Revaluation",
-            "• A government-induced appreciation of the domestic currency under a fixed exchange rate system.",
+            "• Appreciation and depreciation arise under a Floating Exchange Rate system (market supply and demand).",
+            "• Devaluation: Government-induced fall in domestic currency under a fixed regime (most beneficial when exports respond strongly).",
+            "• Revaluation: Government-induced rise in domestic currency under a fixed regime.",
             "Convertibility of Rupee",
-            "• It means the freedom to convert Indian Rupee into foreign currency and vice-versa for international transactions.",
-            "Current Account Convertibility",
-            "• Freedom to convert rupee for trade transactions (imports, exports, remittances, travel, etc.)",
-            "• India adopted full current account convertibility in 1994 under IMF Article VIII.",
-            "Capital Account Convertibility",
-            "• Freedom to convert rupee for capital transactions such as foreign investment, loans, and purchase of assets abroad.",
-            "• In India it is partially convertible and regulated by the Reserve Bank of India."
+            "• Freedom to convert Indian Rupee into foreign currency and vice-versa for international transactions.",
+            "• Current Account Convertibility: Full convertibility for trade, remittances, travel — adopted in 1994 under IMF Article VIII.",
+            "• Capital Account Convertibility: Partial in India (regulated by RBI) for investments, loans, and foreign assets."
           ],
           "tables": [
             {
@@ -5708,12 +4920,9 @@
         {
           "p": 107,
           "lines": [
-            "In recent Financial Action Task Force (FATF) updates, countries are categorized into high-risk lists due to strategic deficiencies in anti-money laundering and counter-terrorist financing controls.",
-            "The FATF maintains distinct classifications for high-risk and monitored jurisdictions:",
-            "• Blacklisted (Call for Action): Includes North Korea, Iran, and Myanmar, which are subject to severe countermeasures.",
-            "• Grey-Listed (Increased Monitoring): Numerous jurisdictions actively work with the FATF to resolve strategic deficiencies; the complete and up-to-date roster of monitored countries can be verified",
-            "Three Stages of Money Laundering",
-            "• Three Stages of Money Laundering: 1. Placement → 2. Layering → 3. Integration."
+            "FATF High-Risk & Monitored Lists",
+            "• Blacklisted (Call for Action): North Korea, Iran, and Myanmar — subject to severe countermeasures.",
+            "• Grey-Listed (Increased Monitoring): Countries working actively with FATF to resolve strategic AML/CFT deficiencies (full rolling roster is published on the official FATF website)."
           ],
           "tables": [
             {
@@ -5844,20 +5053,10 @@
           "p": 110,
           "lines": [
             "FUNDAMENTALS OF POVERTY",
-            "Poverty is a state or condition in which an individual lacks the financial resources and essentials for a basic standard of living.",
-            "​It is not just about money; it can have diverse environmental, legal, social, economic, and political causes and effects.",
-            "Types of Poverty",
-            "1. Absolute Poverty",
-            "​A condition where individuals lack basic necessities like food, clean water, shelter, clothing, healthcare, and education.",
-            "2. Relative Poverty",
-            "​A condition where individuals have significantly lower income or resources compared to the average income level of their society.",
-            "3. Subjective Poverty",
-            "​A condition based on personal perceptions of economic well-being. Individuals feel poor, despite their income level, influenced by societal comparisons, personal expectations, and psychological factors.",
+            "• Poverty is lacking the financial resources and essentials for a basic standard of living — driven by environmental, legal, social, economic, and political factors.",
             "POVERTY ESTIMATION IN INDIA",
-            "In India, poverty is measured by checking a person's income or consumption level. If their income or consumption is less than a set minimum amount, they are considered",
-            "Below the Poverty Line (BPL).",
-            "Poverty estimation in India is carried out by NITI Aayog’s task force through the calculation of the poverty line based on data captured by the National Sample Survey",
-            "Office (NSSO) under the Ministry of Statistics and Programme Implementation (MoSPI)."
+            "• Measured via income or consumption below the Poverty Line (BPL).",
+            "• Conducted by NITI Aayog's task force using household data captured by the National Sample Survey Office (NSSO) under MoSPI."
           ],
           "tables": [
             {
@@ -5873,11 +5072,11 @@
                 ],
                 [
                   "2. Relative Poverty",
-                  "Significantly lower income/resources compared to society’s average income level"
+                  "Significantly lower income/resources compared to society's average income level"
                 ],
                 [
                   "3. Subjective Poverty",
-                  "Based on personal perception of well-being, social comparison & expectations"
+                  "Personal perception of well-being shaped by social comparisons, expectations & psychological factors"
                 ]
               ]
             }
@@ -5886,31 +5085,11 @@
         {
           "p": 111,
           "lines": [
-            "PRE-INDEPENDENCE ESTIMATION",
-            "Dadabhai Naoroji through his book, \"Poverty and Unbritish",
-            "Rule in India\" made the earliest estimation of poverty line",
-            "(₹16 to ₹35 per capita per year).",
-            "He was the first person to give estimation of National Income of India.",
-            "He used the concept of a \"Prisoner's Menu\" (cost of living in jail-basic flour, rice, dal) to calculate subsistence costs.",
-            "NATIONAL PLANNING COMMITTEE (1938)",
-            "It was set up by Subash Chandra Bose under the chairmanship of JL Nehru.",
-            "The National Planning Committee (NPC) of 1938 estimated the poverty line at ₹15 to ₹20 per capita per month.",
-            "This estimate was based on a minimum standard of living which implicitly included nutritional requirements.",
-            "THE BOMBAY PLAN (1944)",
-            "It was a set of proposals by influential business leaders in Bombay for the development of India.",
-            "Poverty line was suggested as: ₹75 per capita per year.",
-            "POST-INDEPENDENCE ESTIMATION",
-            "VM Dandekar and N Rath (1971)",
-            "It was the first systematic assessment of poverty in India, based on National Sample",
-            "Survey Office (NSSO) data.",
-            "It was an Expenditure based Poverty line estimation.",
-            "It is adequate to provide 2250 calories per day in rural and urban areas.",
-            "Alagh Committee (1979)",
-            "The Planning Committee constituted Alagh Committee under the chairmanship of YK",
-            "Alagh.",
-            "He constructed a poverty line for rural and urban areas on the basis of nutritional requirements and related consumption expenditure.",
-            "1. Rural: 2400 calories → Rs 49.09 per month",
-            "2. Urban: 2100 calories → Rs 56.64 per month"
+            "Pre- & Post-Independence Notes",
+            "• Dadabhai Naoroji: Book “Poverty and Un-British Rule in India”; also gave India's first National Income estimate. Used a “Prisoner's Menu” (basic flour, rice, dal cost in jail) to estimate subsistence.",
+            "• NPC (1938): Set up by Subhash Chandra Bose, chaired by J. L. Nehru (included implicit nutrition norms).",
+            "• Bombay Plan (1944): Proposals by influential Bombay business leaders.",
+            "• Dandekar & Rath (1971) and Alagh Committee (1979): See thresholds and calorie norms in the table above."
           ],
           "tables": [
             {
@@ -5953,37 +5132,9 @@
         {
           "p": 112,
           "lines": [
-            "Lakdawala Committee (1993)",
-            "This committee defined the poverty line on the basis of household per capita consumption expenditure.",
-            "The committee used Consumer Price Index-Industrial Workers (CPI-IW) and CPI-AL",
-            "(Consumer Price Index for Agricultural Laborers) for estimation of the poverty line.",
-            "It made few suggestions:",
-            "Consumption expenditure should be calculated based on calorie consumption as earlier.",
-            "State specific poverty lines should be constructed.",
-            "Tendulkar Committee (2005)",
-            "Tendulkar Committee was set up in 2005 to address the shortcomings of previous methods and submitted its report in 2009.",
-            "It computed poverty line based on Purchasing Power Parity in terms to ₹33 per day.",
-            "Recommendations:",
-            "1. It recommended to shift away from calorie based model and made poverty line broader.",
-            "2. Incorporation of private expenditure on health and education.",
-            "3.It replaced the uniform reference period (URP) with the mixed reference period",
-            "(MRP) to estimate poverty in India.",
-            "30 Days Recall: For food and frequent items.",
-            "​365 Days Recall: For infrequent non-food items (clothing, footwear, durables, etc.).",
-            "According to Tendulkar Committee, the poverty line for 2011-12 was set to:",
-            "1. Rural: ₹816 per capita per month.",
-            "2. Urban: ₹1,000 per capita per month.",
-            "According to Planning Commission, the % of people below poverty line is:",
-            "Rural Poverty: 25.7%",
-            "Urban Poverty: 13.7%",
-            "Overall Poverty: 21.9%",
-            "Rangarajan Committee (2012)",
-            "Rangarajan committee include three components in poverty baskets: food items, essential non-food items, and behaviorally determined non-food items.",
-            "In addition to calories intake it also include other nutrients like protein and fat.",
-            "It introduced Modified Mixed Reference Period (consumption and expenditure was computed on weekly, monthly, and yearly basis). The poverty line was recommended",
-            "(reports submitted in 2014) as:",
-            "1. Rural: ₹972 per capita per month.",
-            "2. Urban: ₹1407 per capita per month."
+            "• Replaced Uniform Reference Period (URP) with Mixed Reference Period (MRP, Tendulkar Committee): 30-day recall for food & frequent items; 365-day recall for infrequent non-food items (clothing, footwear, durables).",
+            "• Planning Commission 2011–12 BPL % (Tendulkar basis): Rural 25.7% · Urban 13.7% · Overall 21.9%.",
+            "• Rangarajan Basket (2012, report 2014): 3 components — food items, essential non-food items, and behaviourally determined non-food items (weekly, monthly & yearly recall)."
           ],
           "tables": [
             {
@@ -6020,21 +5171,7 @@
         {
           "p": 113,
           "lines": [
-            "TRENDS IN POVERTY REDUCTION",
-            "2004-2005: 407 million people were poor (37.2% in BPL )",
-            "→ Rural (41.8%) and Urban (25.7%)",
-            "2011-2012: 270 million people were poor.",
-            "1993-94 to 2004-2005: Poverty declined by 0.74% per year.",
-            "2004-2005 to 2011-2012: Poverty declined by 2.4% per year.",
-            "STATE-WISE POVERTY (2011-2012)",
-            "Highest Poverty Rate:",
-            "Lowest Poverty Rate:",
-            "1. Chhattisgarh (39.9%)",
-            "1. Goa (5.09%)",
-            "2. Jharkhand (37%)",
-            "2. Kerala (7.1%).",
-            "3. Bihar (33.7%).",
-            "TYPES OF POVERTY"
+            "• Wave diagram above compares Usually Poor, Churning Poor, and Occasionally Poor relative to the Poverty Line."
           ],
           "tables": [
             {
@@ -6101,23 +5238,11 @@
         {
           "p": 114,
           "lines": [
-            "MULTIDIMENSIONAL POVERTY INDEX (MPI)",
-            "The MPI concept was introduced in 2010 by United Nations Development Programme",
-            "(UNDP) and Oxford Poverty and Human Development Initiative (OPHI).",
-            "It uses 10 indicators across 3 key dimensions (Health, Education, and Standard of Living) to determine the incidence and intensity of poverty experienced by a population.",
-            "Structure of the Global Multidimensional Poverty Index",
-            "NITI AAYOG launched a report in November 2021 → National Multidimensional",
-            "Poverty Index (MPI), that measures poverty in India using 12 indicators.",
-            "Based on the National Family Health Survey (NFHS) data.",
-            "In recent scenario:",
-            "Multidimensional poverty in India has declined since 2005-2006 as measured by National MPI.",
-            "According to the NITI Aayog, 24.82 crore people have escaped multidimensional poverty in India in the last 9 years.",
-            "Uttar Pradesh: Largest number of people lifted out of poverty since 2005-2006.",
-            "Highest MPI (Most Poverty): Bihar.",
-            "Lowest MPI (Least Poverty): Kerala.",
-            "EXPORT PREPAREDNESS INDEX (EPI)",
-            "Publisher: NITI Aayog.",
-            "​Structure: 4 Pillars."
+            "Multidimensional Poverty Index (MPI)",
+            "• Introduced in 2010 by UNDP and Oxford Poverty & Human Development Initiative (OPHI) using 10 indicators across 3 equal dimensions (see Table 1).",
+            "• India's National MPI (NITI Aayog, Nov 2021): Uses 12 indicators based on NFHS data (findings in Table 2).",
+            "Export Preparedness Index (EPI)",
+            "• Publisher: NITI Aayog · Structure: 4 Pillars."
           ],
           "tables": [
             {
@@ -6211,20 +5336,10 @@
         {
           "p": 116,
           "lines": [
-            "HUMAN DEVELOPMENT INDEX (HDI)",
-            "Origins: Created in 1990 by Mahbub ul Haq (Pakistani Economist) and Amartya Sen",
-            "(Indian Economist).",
-            "First Indian economist to win the Nobel Prize in Economics (1998).",
-            "HEAD COUNT RATIO (HCR)",
-            "The head count ratio (HCR) is the percentage of a population that lives BPL.",
-            "It’s also known as the poverty headcount index.",
-            "THE SUSTAINABLE DEVELOPMENT GOALS (SDGs)",
-            "Before SDGs, the world followed the Millennium Development Goals (MDGs), which had a target deadline of 2015.",
-            "In 2015, member countries of the United Nations adopted the SDGs in New York.",
-            "Adopted: 2015.",
-            "​Effective From: 1st January 2016.",
-            "​Target Year: 2030.",
-            "​There are 17 Goals and 169 Targets aimed at ending poverty, protecting the planet, and ensuring prosperity."
+            "Human Development Index (HDI)",
+            "• Created in 1990 by Mahbub ul Haq (Pakistani economist) and Amartya Sen (Indian economist — 1st Indian Nobel laureate in Economics, 1998).",
+            "Head Count Ratio (HCR)",
+            "• Percentage of a population living below the poverty line (BPL) — also called the Poverty Headcount Index."
           ],
           "tables": [
             {
@@ -6255,16 +5370,9 @@
         {
           "p": 117,
           "lines": [
-            "MARGINAL PROPENSITY TO CONSUME (MPC)",
-            "Marginal Propensity to Consume (MPC) refers to the portion of additional income that a person spends on consumption rather than saving. It measures how much consumption increases when income rises by one unit.",
-            "MPC is dependent on the income level as it may vary with income levels (MPC is lower at higher income levels).",
-            "MPC value: 0-1",
-            "E.g. If income rises by Rs. 10,000 and spending increases by Rs. 1,000, then:",
-            "MPC = = 0.1",
-            "1000",
-            "10000",
-            "An MPC indicates that people are more likely to spend a larger portion of their additional income, leading to a greater increase in overall expenditure in the economy.",
-            "• Formula: MPC = ΔC ÷ ΔY (range 0 to 1) · Example: ΔIncome ₹10,000, ΔSpending ₹1,000 → MPC = 0.1."
+            "Marginal Propensity to Consume (MPC) — Quick Note",
+            "• Portion of extra income spent rather than saved (lower at higher income levels; range 0 to 1).",
+            "• Formula & Example: MPC = ΔC ÷ ΔY · If ΔIncome = ₹10,000 and ΔSpending = ₹1,000 → MPC = 1,000 ÷ 10,000 = 0.1 (higher MPC → bigger boost to total expenditure)."
           ],
           "tables": [
             {
@@ -6337,18 +5445,8 @@
         {
           "p": 118,
           "lines": [
-            "AUTONOMOUS EXPENDITURE",
-            "It is the spending that occurs regardless of the level of income in an economy.",
-            "It is independent of income.",
-            "SPECIAL ECONOMIC ZONES (SEZ)",
-            "To promote exports, attract investment, generate employment, and earn foreign exchange.",
-            "​Policy Announced: 2000.",
-            "​SEZ Act Enacted: 2005.",
-            "Asia’s first Export Processing Zone (EPZ) was set up in Kandla, Gujarat in 1965.",
-            "Challenges:",
-            "​MAT (Minimum Alternate Tax): Imposed on SEZ developers and units, reducing their attractiveness.",
-            "​Sunset Clause: Tax holidays (Section 10AA of Income Tax Act) are only available for units that started operations before April 1, 2020. Units set up after this date do not get these direct tax benefits.",
-            "• Formulas: C = A + cY · Savings = 1 − c · Multiplier = 1 ÷ (1 − c) · MPC + MPS = 1."
+            "• Autonomous Expenditure: Spending occurring regardless of income level.",
+            "• Special Economic Zones (SEZs): Boost exports, investment, jobs, and forex (see 6 objectives diagram & milestone table above)."
           ],
           "tables": [
             {
@@ -6615,30 +5713,15 @@
         {
           "p": 124,
           "lines": [
-            "• 2. Capital Buffers:",
-            "• Capital Conservation Buffer (CCB): 2.5% of RWA (held in CET1) built up during normal times to absorb losses during stress. Brings total effective CRAR in India to 11.5% (BCBS: 10.5%).",
-            "• Countercyclical Capital Buffer (CCyB): 0% to 2.5% of RWA; activated by the RBI only during periods of excessive credit growth to prevent bubbles.",
-            "• 3. Leverage Ratio (Non-Risk-Based Backstop):",
-            "• Leverage Ratio = Tier 1 Capital",
-            "• Prevents excessive debt buildup regardless of risk weights.",
-            "• RBI Requirement: Minimum 4% for Domestic Systemically Important Banks (D-SIBs: SBI, HDFC Bank, ICICI Bank) and 3.5% for other banks (BCBS baseline: 3%).",
-            "• 4. Liquidity Ratios:",
-            "• Liquidity Coverage Ratio (LCR): > 100% Requires banks to hold enough High-Quality Liquid Assets.",
-            "(HQLA) to survive an acute 30-day stress scenario.",
-            "• Net Stable Funding Ratio (NSFR): > 100% Ensures banks fund long-term assets with stable funding sources over a 1-year horizon.",
-            "INDUSTRIAL POLICY RESOLUTION",
-            "• Industrial Policy Resolutions (IPRs) are policy frameworks set by the Indian government to regulate industrial growth, define the role of the public and private sectors, and promote economic development.",
-            "1st IPR, 1948",
-            "• First official industrial policy of independent India.",
-            "• Led by: Dr. Shyama Prasad Mukherjee (Industry & Commerce Minister).",
-            "• It declared the Indian economy as Mixed Economy (socialism + capitalism)",
-            "Industries were divided into 4 categories:",
-            "• Strategic Industries (Public Sector): Railways, defense, atomic energy.",
-            "• Basic/Key Industries (Public-Cum-Private Sector): Coal, steel, aircraft, telecommunications.",
-            "• Industries Requiring Regulation and Control (Controlled Private Sector): Sugar, cement, textiles.",
-            "• Other Industries (Private and Cooperative Sector): Consumer goods and small-scale industries.",
-            "• The start of License Raj: Government control over industries through licensing.",
-            "• It laid the foundation for public sector dominance in key industries."
+            "Basel III — Buffers, Leverage & Liquidity",
+            "• Capital Conservation Buffer (CCB): 2.5% of RWA (in CET1) built in normal times → lifts effective CRAR in India to 11.5% (BCBS: 10.5%).",
+            "• Countercyclical Capital Buffer (CCyB): 0%–2.5% of RWA; activated by RBI during excessive credit booms.",
+            "• Leverage Ratio = Tier 1 Capital ÷ Total Exposure (non-risk-based backstop). RBI min: 4% for D-SIBs (SBI, HDFC Bank, ICICI Bank) · 3.5% for others · BCBS baseline: 3%.",
+            "• Liquidity Coverage Ratio (LCR): >100% — HQLA sufficient for an acute 30-day stress scenario.",
+            "• Net Stable Funding Ratio (NSFR): >100% — stable funding over a 1-year horizon.",
+            "1st Industrial Policy Resolution (IPR), 1948",
+            "• First official industrial policy of independent India, led by Dr. Shyama Prasad Mukherjee (Industry & Commerce Minister).",
+            "• Declared India a Mixed Economy, initiated the License Raj, and laid the foundation for public-sector dominance (4 categories in table above)."
           ],
           "tables": [
             {
@@ -6700,33 +5783,39 @@
         {
           "p": 126,
           "lines": [
-            "Navratna Companies (Total - 26)",
-            "• Definition: Mid-sized CPSEs with competitive advantages.",
-            "• Criteria: Must be a Miniratna Category I or Schedule A company and have a 'Navratna' score of 60 or more (out of 100)",
-            "• Autonomy: Can invest up to ₹1,000 crore or 15% of their net worth without government approval.",
-            "• Examples: BEL, Engineers India Limited (EIL)",
-            "Miniratna Companies (Total approx. - 58)",
-            "• Definition: Smaller, profitable CPSEs.",
-            "• Category I: Made profit for the last 3 years consecutively and a pre-tax profit of ₹30 crore or more in at least one of the three years.",
-            "• Category II: Made profits for the last 3 years continuously and have a positive net worth.",
-            "• Examples: Airport Authority of India, Bharat Dynamics Limited.",
-            "3rd IPR, 1977 (extension of 1956 Policy)",
-            "• Introduced by Morarji Desai Government (Janata Party).",
-            "Key Features:",
-            "1. It emphasised growth of Small-Scale Industries (SSI).",
-            "2. Introduced the \"Tiny Unit\" concept Small enterprises with investments below ₹1 lakh.",
-            "3. Restrictions on Multinational Corporations (MNCs) Focus on self-reliance.",
-            "4th IPR, 1980",
-            "• It was introduced by Indira Gandhi Government.",
-            "Key Features:",
-            "1. Shifted focus back to heavy industries.",
-            "2. Encouraged foreign technology transfer and investment FERA Act of 1973.",
-            "3. Monopolistic and Restrictive Trade Practices (MRTP) Act, 1969 was amended to remove the threshold limits of assets in respect to MRTP companies. (Replaced by Competition Act 2002)",
-            "4. Investment limit for tiny unit increased to ₹2 lakhs.",
-            "Industrial Policy Resolution (IPR), 1991 - Economic Liberalisation",
-            "• The Industrial Policy, 1991 marked a structural shift in India's economy from an inward-looking",
-            "(closed) system to an outward-oriented (open) economy.",
-            "• It was introduced under P. V. Narasimha Rao, with reforms led by Dr. Manmohan Singh, during the 1991 Balance of Payments crisis."
+            "3rd IPR, 1977 (Morarji Desai / Janata Party)",
+            "• Extension of 1956 policy: emphasised Small-Scale Industries (SSIs), introduced “Tiny Unit” (<₹1 lakh investment), restricted MNCs.",
+            "4th IPR, 1980 (Indira Gandhi)",
+            "• Back to heavy industries; encouraged foreign tech transfer & FERA 1973; removed asset threshold for MRTP 1969 (replaced by Competition Act 2002); Tiny Unit limit raised to ₹2 lakh.",
+            "IPR 1991 — Economic Liberalisation",
+            "• Shift from inward-looking closed economy to outward-oriented open economy under PM P. V. Narasimha Rao & FM Dr. Manmohan Singh during the 1991 BoP crisis."
+          ],
+          "tables": [
+            {
+              "caption": "CPSE Status — Navratna vs Miniratna (PDF p.126)",
+              "headers": [
+                "Category",
+                "Count / Criteria",
+                "Investment Autonomy / Examples"
+              ],
+              "rows": [
+                [
+                  "Navratna",
+                  "26 CPSEs · Miniratna-I / Sch. A + score ≥60/100",
+                  "Up to ₹1,000 Cr or 15% net worth · BEL, EIL"
+                ],
+                [
+                  "Miniratna Cat. I",
+                  "~58 total · 3 yrs consecutive profit + ≥₹30 Cr pre-tax profit (1 yr)",
+                  "AAI, Bharat Dynamics Ltd."
+                ],
+                [
+                  "Miniratna Cat. II",
+                  "3 yrs continuous profit + positive net worth",
+                  "Smaller profitable CPSEs"
+                ]
+              ]
+            }
           ]
         },
         {
@@ -6830,39 +5919,10 @@
         {
           "p": 131,
           "lines": [
-            "Key Measures",
-            "1. End of License Raj (except few industries)",
-            "2. Disinvestment in PSUs",
-            "3. FDI liberalisation (automatic route)",
-            "4. Reduction in public sector monopoly",
-            "5. Greater role of market forces",
-            "Important Macroeconomic Reforms",
-            "• Rupee Devaluation (1991) in two stages: 9% (July 1) + 11% (July 2)",
-            "• Fiscal Deficit (1990-91): ~10% of GDP",
-            "• Anti-Dumping Duty: Protects domestic industries",
-            "• HDFC Bank - First private sector bank after liberalisation",
-            "• Washington Consensus: John Williamson (1989) - set of economic principles (IMF & WB)",
-            "• Outcomes Increase in FDI inflows (major benefit of FDI for developing countries like India - Access to technology and employment).",
-            "Growth of private sector:",
-            "Liberalized Exchange Rate Management System",
-            "1. Rise in competition and efficiency.",
-            "(LERMS) was a transitional dual exchange rate",
-            "2. India moved from Import Substitution Industrialization mechanism introduced in India in March 1992",
-            "(ISI) to Export-Oriented Industrialization (EOI).",
-            "(and unified in March 1993) to move the Indian",
-            "3. Global economic integration.",
-            "Rupee from a fixed regime to a market-",
-            "4. Flow of capital, technology, and services. determined exchange rate.",
-            "5. Emergence of BPO (Business Process Outsourcing) sector.",
-            "6. India adopted Managed floating exchange rate.",
-            "Structural Changes in Economy",
-            "• India's service sector became the primary driver of GDP, with its share rising from around 39% in 1991-92 to over 55-60% in recent years.",
-            "• Share of agriculture in India's GDP has experienced a steady, long-term decline, dropping from nearly",
-            "30% in 1990-91 to around 15-18% in recent years.",
-            "• Manufacturing sector share in GDP has largely stagnated.",
-            "Joint Sector",
-            "• Joint Sector refers to a form of partnership between the public sector (government) and the private sector.",
-            "• Dutta Committee (1973) recommended the establishment of Joint Venture Sector in Indian Industry."
+            "• Washington Consensus: John Williamson (1989) — free-market policy principles (IMF & World Bank).",
+            "• FDI Benefit for Developing Countries: Access to modern technology and employment generation.",
+            "• LERMS (Liberalized Exchange Rate Management System): Transitional dual exchange-rate mechanism introduced in March 1992 (unified in March 1993) to move the rupee from a fixed to a market-determined rate.",
+            "• Joint Sector: Public–private partnership concept recommended by the Dutta Committee (1973)."
           ],
           "tables": [
             {
@@ -7147,33 +6207,12 @@
         {
           "p": 138,
           "lines": [
-            "Establishment of Various Institutes:",
-            "• Unit Trust of India (UTI): 1963 (by an Act of Parliament), Established on 1st February 1964",
-            "• Industrial Development Bank of India (IDBI): 1st July 1964",
-            "• Commission for Agricultural Costs & Prices (CACP): 1st January 1965",
-            "• Food Corporation of India (FCI): 14th January 1965",
-            "Plan Holiday",
-            "• A pause in the Five-Year Plans: From 1966–1969, due to economic stress caused by war, severe drought, and other factors.",
-            "• India focused on the \"New Agricultural Strategy\" or \"Green Revolution,\" which involved the widespread distribution and adoption of HYV (High-Yielding Variety) seeds.",
-            "1971: Bangladesh Liberation War",
-            "• The Green Revolution was carried out in 2 phases:",
-            "• First Phase (Mid-1960s to 1970s)",
-            "Fourth Five-Year Plan",
-            "• Second Phase (Mid-1970s)",
-            "• Duration: 1969-1974",
-            "• Presented by: PM Indira Gandhi",
-            "• Based on: Gadgil Formula / Rudra-Allen Model",
-            "• Target Growth Rate: 5.6%",
-            "• Achieved: 3.3% (Failure)",
-            "• Key Focus: Growth with stability and the move toward self-reliance.",
-            "Main Objectives:",
-            "• Family Planning Programme was introduced.",
-            "• 14 major banks were nationalised (1969).",
-            "• The Monopolies and Restrictive Trade Practices (MRTP) Act, 1969, was implemented.",
-            "• First Underground Nuclear Test conducted \"Smiling Buddha\" (1974). PM: Indira Gandhi, President: V. V. Giri",
-            "• Drought Prone Area Programme (1973-1974).",
-            "• India was the first country in the world to officially launch a National Family Planning Programme in the year 1952.",
-            "• To make this programme institutional and effective, a separate Department of Family Planning was established under the Ministry of Health in the year 1966."
+            "Plan Holiday (1966–1969)",
+            "• Pause in Five-Year Plans due to war, severe drought, and economic stress.",
+            "• Adopted the “New Agricultural Strategy” / Green Revolution (HYV seeds) in 2 phases: Phase 1 (mid-1960s to 1970s) and Phase 2 (mid-1970s).",
+            "Other Key Milestones (4th FYP Era)",
+            "• 1971: Bangladesh Liberation War.",
+            "• Family Planning Programme: India was the 1st country to launch it officially (1952); separate Department created under Health Ministry in 1966."
           ],
           "tables": [
             {
@@ -7260,40 +6299,11 @@
         {
           "p": 140,
           "lines": [
-            "Sixth Five-Year Plan",
-            "• With Indira Gandhi's return to power in 1980, the Rolling Plan was terminated and the Five-Year Plans were restarted",
-            "• Duration: 1980-1985",
-            "• Presented by: PM Indira Gandhi",
-            "• Target Growth Rate: 5.2%",
-            "• Hindu Rate of Growth (1978): Signifying low economic growth.",
-            "• Achieved: 5.7% (Successful)",
-            "• Concept given by: Prof. Raj Krishna.",
-            "Main Objectives:",
-            "• Increase in National Income.",
-            "• From 1960-1980, India experienced a slow economic growth rate.",
-            "• Modernisation of technology.",
-            "• Decrease in poverty and unemployment (schemes for transferring skills: TRYSEM - Training Rural Youth for Self-Employment; assets: IRDP - Integrated Rural Development Programme; and providing slack season employment: NREP - National Rural Employment Program).",
-            "• Establishment of NABARD (National Bank for Agriculture and Rural Development) in 1982.",
-            "• Rural Landless Labour Employment Guarantee Programme (RLEGP) was launched on 15 August 1983.",
-            "RLEGP vs. NREGA (MGNREGA): Differences",
-            "Basis",
-            "RLEGP (Rural Landless Employment NREGA / MGNREGA Guarantee Programme)",
-            "Launch Date",
-            "15 August 1983 (6th Five-Year Plan)",
-            "Act: 2005; Implemented: 2 February",
-            "2006 (Tenth Five-Year Plan)",
-            "Legal Status",
-            "It was only a government scheme",
-            "It is a legal right (Right to Work)",
-            "(no legal binding/obligation) granted by an Act of Parliament.",
-            "For at least one member of rural",
-            "For adult members of every rural",
-            "Target Group (Eligibility) landless families only. household (whether landless or not) willing to do unskilled manual labor.",
-            "Duration of Employment",
-            "Legal guarantee of at least 100 days Employment for up to 100 days per year. of employment in a financial year.",
-            "There was no legal provision for Legal right to receive unemployment",
-            "Unemployment Allowance unemployment allowance if work allowance if work is not provided within was not provided.",
-            "15 days of application."
+            "Sixth Five-Year Plan (1980–1985)",
+            "• With Indira Gandhi's return (1980), the Rolling Plan ended and FYPs resumed. Target: 5.2% · Achieved: 5.7% (Successful).",
+            "• Objectives: Raise National Income, modernise technology, reduce poverty/unemployment — TRYSEM (skills), IRDP (assets), NREP (slack-season jobs).",
+            "• NABARD established in 1982; RLEGP launched 15 Aug 1983.",
+            "• Hindu Rate of Growth (1978, Prof. Raj Krishna): Term describing India's slow economic growth phase during 1960–1980."
           ],
           "tables": [
             {
@@ -7328,6 +6338,11 @@
                   "Unemployment Allowance",
                   "None",
                   "Legal right if no work given within 15 days"
+                ],
+                [
+                  "Funding Split",
+                  "100% funded by Central Government",
+                  "100% unskilled wages (Centre); material: 75% Centre / 25% State"
                 ]
               ]
             }
@@ -7336,34 +6351,15 @@
         {
           "p": 141,
           "lines": [
-            "Funding",
-            "Funding: 100% funded by the Central",
-            "Government.",
-            "100% of unskilled wages by the Centre;",
-            "75% of material cost by the Centre and 25% by the State.",
-            "Seventh Five-Year Plan",
-            "• Duration: 1985-1990",
-            "• Presented by: PM Rajiv Gandhi",
-            "• Target Growth Rate: 5%",
-            "• Achieved: 6% (Successful)",
-            "Main Objectives:",
-            "• Accelerating food grain production — Food.",
-            "• Generating employment opportunities — Work.",
-            "• Increasing economic productivity through \"Social Justice\" — Productivity.",
-            "• Jawahar Rozgar Yojana was introduced in 1989 by merging NREP and RLEGP.",
-            "• Small and Cottage Industries received major attention for creating jobs.",
-            "• Department of Biotechnology was set up by GOI in Seventh FYP.",
-            "• Merger of RLEGP (1989): On 1 April 1989, RLEGP (1983) and NREP (National Rural Employment Programme, 1980) were merged to launch Jawahar Rozgar Yojana (JRY).",
-            "Annual Plans (1990-1992)",
-            "• No Five-Year Plan due to political uncertainty.",
-            "• Balance of Payments (BOP) Crisis (1991) that led to beginning of L (Liberalisation), P (Privatisation) and G (Globalisation) reforms.",
-            "Eighth Five-Year Plan",
-            "• Duration: 1992-1997",
-            "• Presented by: PM PV Narasimha Rao",
-            "• Target Growth Rate: 5.6%",
-            "• Achieved: 6.8% (Highly Successful)",
-            "Main Objectives:",
-            "• The 8th FYP initiated the structural adjustment policy / New Indicative Policy."
+            "Seventh Five-Year Plan (1985–1990)",
+            "• Presented by PM Rajiv Gandhi · Target: 5% · Achieved: 6% (Successful).",
+            "• Objectives: “Food, Work, and Productivity” with social justice; focus on small & cottage industries; Department of Biotechnology set up.",
+            "• 1 April 1989: RLEGP (1983) and NREP (1980) merged to launch Jawahar Rozgar Yojana (JRY).",
+            "Annual Plans (1990–1992)",
+            "• No FYP due to political uncertainty; 1991 BoP crisis triggered LPG reforms.",
+            "Eighth Five-Year Plan (1992–1997)",
+            "• Presented by PM P. V. Narasimha Rao · Target: 5.6% · Achieved: 6.8% (Highly Successful).",
+            "• Initiated Structural Adjustment Policy / New Indicative Planning."
           ]
         },
         {
@@ -7395,34 +6391,8 @@
         {
           "p": 143,
           "lines": [
-            "this. With this, India declared itself a nuclear-armed nation.",
-            "• International Opposition and Economic Sanctions: Immediately after the tests, America, Japan, and several Western countries strongly protested and imposed economic and technical sanctions on India— under which US aid, military sales, and non-humanitarian loans from institutions like the World Bank were halted.",
-            "Tenth Five-Year Plan",
-            "• Duration: 2002 – 2007",
-            "• Leadership: Atal Bihari Vajpayee and Manmohan Singh",
-            "• Target Growth Rate: 8%",
-            "• Actual Growth Rate: 7.6%",
-            "• Conclusion: Unsuccessful",
-            "Main Objectives:",
-            "• National Horticulture Mission (NHM) was promoted by the government.",
-            "• Jute Technology Mission was launched.",
-            "• Micro Irrigation Programme was started",
-            "Eleventh Five-Year Plan",
-            "• Duration: 2007 – 2012",
-            "• Leadership: Dr. Manmohan Singh (Prime Minister)",
-            "Performance:",
-            "Main Objectives:",
-            "• Target Growth Rate: 9%",
-            "• Towards faster and more inclusive growth.",
-            "• Actual Growth Rate: 8%",
-            "• The global financial crisis coincided with the 11th Five-Year Plans.",
-            "• Conclusion: Unsuccessful",
-            "Twelfth Five-Year Plan",
-            "• Duration: 2012 – 2017",
-            "• Leadership: Dr. Manmohan Singh (Prime Minister)",
-            "Main Objectives:",
-            "• Towards faster, more inclusive, and sustainable growth.",
-            "• Target Growth Rate: 8%"
+            "Aftermath of Pokhran-II Nuclear Tests (1998)",
+            "• India declared itself a nuclear-armed nation; US, Japan, and Western nations imposed economic & technical sanctions, halting US aid, military sales, and non-humanitarian World Bank loans."
           ],
           "tables": [
             {
@@ -7432,22 +6402,22 @@
                 "Period",
                 "Leadership",
                 "Target / Actual",
-                "Main Objective / Schemes"
+                "Main Objective / Outcome"
               ],
               "rows": [
                 [
                   "10th FYP",
                   "2002–2007",
                   "Vajpayee / Manmohan",
-                  "8% / 7.6%",
+                  "8% / 7.6% (Unsuccessful)",
                   "NHM, Jute Tech Mission, Micro Irrigation"
                 ],
                 [
                   "11th FYP",
                   "2007–2012",
                   "Dr. Manmohan Singh",
-                  "9% / 8%",
-                  "Faster & more inclusive growth (2008 crisis hit)"
+                  "9% / 8% (Unsuccessful)",
+                  "Faster & more inclusive growth (2008 global financial crisis)"
                 ],
                 [
                   "12th FYP",
@@ -7519,18 +6489,10 @@
         {
           "p": 145,
           "lines": [
-            "• Poverty Head Count Ratio (HCR) is the percentage of people living below the poverty line in the total population of a country or region. It is also known as the Poverty Ratio or Incidence of Poverty.",
-            "• Formula:",
-            "Poverty Head Count Ratio (HCR) = Population Below poverty line x 100",
+            "• Poverty Head Count Ratio (HCR / Incidence of Poverty): HCR = (Population Below Poverty Line ÷ Total Population) × 100.",
             "Human Development Index (HDI)",
-            "• Created in 1990 by Mahbub ul Haq (Pakistani economist) and Amartya Sen (Indian economist).",
-            "• Gave the Capability Approach.",
-            "• According to the latest Human Development Report (HDR) 2025 (based on 2023 data) by the United Nations Development Programme (UNDP), India ranks 130th out of 193 countries and falls under the Medium Human Development category.",
-            "• India's HDI value is 0.685.",
-            "• Top and Bottom Countries: Iceland (HDI: 0.972) is in first place, while South Sudan (HDI: 0.388) is in 193rd (last) place.",
-            "• There are mainly four popular approaches to understanding and measuring human development:",
-            "Income approach, Welfare approach, Basic needs approach (originally proposed by the International Labour Organization [ILO]), and Capability approach.",
-            "• HDR 2025 (2023 data, UNDP): India ranked 130th / 193 (HDI 0.685). Top: Iceland (0.972) · Bottom: South Sudan (0.388)."
+            "• Created in 1990 by Mahbub ul Haq (Pakistan) and Amartya Sen (India).",
+            "• HDR 2025 (2023 data, UNDP): India ranked 130th / 193 (HDI 0.685, Medium Human Development). Top: Iceland (0.972) · Bottom: South Sudan (0.388)."
           ],
           "tables": [
             {
@@ -7566,32 +6528,13 @@
         {
           "p": 146,
           "lines": [
-            "Financial Inclusion Index (FI Index)",
-            "• 2022 Findings",
-            "• India's Financial Inclusion Index has improved from 53.9 in 2021 to 56.4 in 2022.",
-            "• Initiatives for Financial Inclusion",
-            "• Pradhan Mantri Jan Dhan Yojana",
-            "• Digital Identity (Aadhaar)",
-            "• National Centre for Financial Education (NCFE)",
-            "• Centre for Financial Literacy (CFL) Project",
-            "• What is Financial Inclusion?",
-            "• Ensuring access to essential financial products and services for vulnerable and disadvantaged groups by institutional bodies in a transparent manner and at an affordable cost.",
-            "• In India, this concept was first introduced in 2005 by the Reserve Bank of India (RBI).",
-            "• The World Bank considers financial inclusion a key means to reduce extreme poverty and promote shared prosperity.",
-            "• Scale: Between 0 and 100",
-            "• 0 (Zero): Complete Financial Exclusion.",
-            "• 100 (Hundred): Full Financial Inclusion.",
-            "Measurement of Inequality: Lorenz Curve",
-            "• A graphical representation of income inequality or distribution of wealth.",
-            "• Line of Equality: A 45 diagonal line representing perfect",
-            "0 equality (where everyone has the exact same income).",
-            "• The Lorenz curve lies below the line of equality. The further this curve is from the diagonal line, the greater the inequality.",
-            "• Range (0–1):",
-            "• 0 (Perfect Equality): This means everyone has the exact same income.",
-            "• 1 (Perfect Inequality): This means only one person hold the entire income of the country.",
-            "• Gini Coefficient:",
-            "• It is derived from the Lorenz curve to give inequality a numerical value.",
-            "• RBI FI-Index Scores: Mar 2021: 53.9 → Mar 2022: 56.4 → Mar 2025: 67.0 → Mar 2026: 70.0 (no base year)."
+            "Financial Inclusion Index (FI-Index)",
+            "• Introduced by RBI in 2005 (concept) to provide transparent, affordable financial services to vulnerable groups; World Bank views it as key to reducing extreme poverty.",
+            "• Key Initiatives: PM Jan Dhan Yojana · Digital Identity (Aadhaar) · NCFE · CFL Project.",
+            "• RBI FI-Index Scores: Mar 2021: 53.9 → Mar 2022: 56.4 → Mar 2025: 67.0 → Mar 2026: 70.0 (no base year).",
+            "Inequality — Lorenz Curve & Gini Coefficient",
+            "• Graphical plot of income/wealth inequality below the 45° Line of Perfect Equality — farther curve = greater inequality.",
+            "• Gini Coefficient (0–1): 0 = Perfect Equality (equal income) · 1 = Perfect Inequality (1 person holds all income)."
           ],
           "tables": [
             {
