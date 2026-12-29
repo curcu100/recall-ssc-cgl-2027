@@ -1,4 +1,5 @@
 """Build script for Recall · SSC CGL 2027 — AMOLED Dark PWA (OnePlus Nord 5)."""
+import base64
 import hashlib
 import json
 import re
@@ -285,10 +286,60 @@ def chapter_maps(guide, lessons, subjects):
     return result
 
 
+def revision_sheets(guide):
+    """Stable PDF page order. A sheet can be associated with several chapters."""
+    books = {}
+    images = []
+    for slug, name, subject, links in [
+        ('polity', 'Polity', 0, [
+            '4-0', '4-0', '4-0', '4-1 14-0', '4-1 14-0', '4-3 14-14', '4-29 4-31',
+            '4-2 14-1', '4-4 14-3', '4-5', '4-6 14-4', '4-6 14-4', '4-6 14-4', '4-6 14-4',
+            '4-7 14-5', '4-8', '4-9 14-7', '4-9 14-7', '4-10 4-14 4-15 14-8',
+            '4-12 14-6', '4-12 14-6', '4-12 14-6', '4-12 14-6', '4-12 14-6',
+            '4-17 14-16', '4-17 14-16', '4-18 14-17', '4-11 14-9', '4-13 14-9',
+            '14-9', '4-20 14-10', '4-20 14-10', '4-22', '4-25 4-28 14-11', '4-24 4-26',
+            '4-16 14-12', '4-30 14-13', '4-30 14-13', '4-30 14-13', '14-2 4-0']),
+        ('economics', 'Economics', 3, [
+            '6-0 16-0', '6-0', '6-3', '6-5 16-3', '6-14', '6-14 16-7', '6-14 16-9',
+            '6-18 16-7', '6-18 16-7', '16-1', '6-2', '6-2', '6-2', '6-4 16-2',
+            '6-4 16-2', '6-1', '6-8 6-9 16-5', '6-12', '6-8 16-6', '6-6 16-4',
+            '6-3', '6-13 16-10', '6-7', '6-20 16-11', '6-19 6-24', '16-11', '16-1', '6-23']),
+        ('geography', 'Indian Geography', 2, [
+            '15-6 5-4', '5-26', '15-6', '5-21 15-7', '15-7 5-28', '15-9', '15-8', '15-9 5-27',
+            '5-9', '5-10 15-10', '5-11 15-10', '5-12 15-10', '5-13 15-10', '15-11',
+            '5-25 15-5', '5-25 15-5', '5-22 15-12', '5-20', '5-16 15-13', '15-17', '5-15',
+            '5-15', '5-17 15-14', '5-17 15-14', '5-19', '5-19', '15-18', '5-29 15-19',
+            '15-20', '15-15'])
+    ]:
+        pages = json.loads(read(ROOT / 'sheet_maps' / (slug + '.json')))
+        assert len(pages) == len(links), slug
+        for page, ids in zip(pages, links):
+            page['chapters'] = ids.split()
+            for link in page['chapters']:
+                p, j = map(int, link.split('-'))
+                assert guide[p][2][j][0]
+            assert page['title'] and page['blocks']
+            assert len(page['images']) == sum(b['kind'] == 'diagram' for b in page['blocks'])
+            for block in page['blocks']:
+                if 'lines' in block:
+                    assert all(s[3].strip() for s in block['lines'])
+                if 'rows' in block:
+                    start = int(block['kind'] == 'panel')
+                    indices = [i for row in block['rows'] for cell in row for i in cell]
+                    assert sorted(indices) == list(range(start, len(block['lines']))), page['title']
+            for filename in page['images']:
+                assert re.fullmatch(r'geography-\d+-\d+\.webp', filename)
+                images.append(filename)
+        books[slug] = dict(name=name, subject=subject, pages=pages)
+    print('Revision sheets:', sum(len(b['pages']) for b in books.values()), '| Figures:', len(images))
+    return books, images
+
+
 def build_pwa():
     subjects, lessons, links, guide, glossary, corrected, checks, examples, books, deep_notes = build_course_data()
 
     maps = chapter_maps(guide, lessons, subjects)
+    sheets, figures = revision_sheets(guide)
     additions = lesson_concepts(lessons)
     for pack_data in deep_notes.values():
         for chapter in pack_data['chapters']:
@@ -308,16 +359,25 @@ def build_pwa():
     (DIST / 'icons').mkdir(parents=True, exist_ok=True)
 
     # Copy PWA shell & scripts
-    for name in ['index.html', 'styles.css', 'art.js', 'diagrams.js', 'guide.js', 'path.js', 'papers.js', 'notes.js', 'vmind.js', 'maps.js', 'app.js', 'manifest.webmanifest', 'sw.js']:
+    for name in ['index.html', 'styles.css', 'art.js', 'diagrams.js', 'guide.js', 'path.js', 'papers.js', 'notes.js', 'vmind.js', 'sheets.js', 'maps.js', 'app.js', 'manifest.webmanifest', 'sw.js']:
         shutil.copy2(SRC / name, DIST / name)
     for ic in (SRC / 'icons').iterdir():
         if ic.is_file():
             shutil.copy2(ic, DIST / 'icons' / ic.name)
     (DIST / '.nojekyll').write_text('', encoding='utf-8')
 
+    inline_figures = {}
+    for filename in figures:
+        image = ROOT / 'sheet_maps' / filename
+        shutil.copy2(image, DIST / 'data' / filename)
+        inline_figures[filename] = 'data:image/webp;base64,' + base64.b64encode(image.read_bytes()).decode()
+    sw = read(SRC / 'sw.js').replace('/* sheet figures */',
+                                     ','.join(pack('./data/' + f) for f in figures))
+    (DIST / 'sw.js').write_text(sw, encoding='utf-8')
+
     # Write split JS data bundles
     core_js = (
-        f'const subjects={pack(subjects)},lessons={pack(lessons)},links={pack(links)},'
+        f'const sheetBooks={pack(sheets)},subjects={pack(subjects)},lessons={pack(lessons)},links={pack(links)},'
         f'guide={pack(guide)},chapterMaps={pack(maps)},lessonConcepts={pack(additions)},glossary={pack(glossary)},corrected={pack(corrected)},'
         f'checks={pack(checks)},examples={pack(examples)},deepNotes={pack(deep_notes)};\n'
     )
@@ -346,6 +406,8 @@ def build_pwa():
         + read(SRC / 'papers.js') + '\n'
         + read(SRC / 'notes.js') + '\n'
         + read(SRC / 'vmind.js') + '\n'
+        + f'const inlineFigures={pack(inline_figures)};\n'
+        + read(SRC / 'sheets.js') + '\n'
         + read(SRC / 'maps.js') + '\n'
         + read(SRC / 'app.js') + '\n</script>'
     )

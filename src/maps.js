@@ -2,7 +2,7 @@
 const mindMaps = (() => {
   let index, current, sheetIndex = 0, mode = 'study';
   let query = '', filter = '', scope = -1;
-  const types = {chapter: 'Chapters', note: 'Master Notes', lesson: 'Lessons'};
+  const types = {chapter: 'Chapters', sheets: 'Sheets', note: 'Master Notes', lesson: 'Lessons'};
 
   function catalogue() {
     if (index) return index;
@@ -119,7 +119,7 @@ const mindMaps = (() => {
     filter = kind;
     const local = subject >= 0;
     const entries = catalogue().filter(e => !local || e.subject === subject);
-    const tabs = Object.keys(types).filter(k => entries.some(e => e.kind === k));
+    const tabs = Object.keys(types).filter(k => k === 'sheets' ? revisionSheets.has(subject) : entries.some(e => e.kind === k));
     return before(local ? 'All mind maps' : 'Subjects', local ? 'go:maps' : 'go:subjects') +
       title(local ? subjects[scope] : 'Mind maps', local ? entries.length + ' mind maps' :
         'Explore chapters, Master Notes and lessons across all ' + subjects.length + ' subjects.') +
@@ -135,7 +135,7 @@ const mindMaps = (() => {
     const q = query.trim().toLowerCase();
     const entries = catalogue().filter(e => scope < 0 || e.subject === scope);
     if (!q && scope < 0) {
-      return '<div class="mm-subjects section">' + subjects.map((name, s) => {
+      return revisionSheets.shelf() + '<div class="mm-subjects section">' + subjects.map((name, s) => {
         const items = entries.filter(e => e.subject === s);
         const counts = Object.keys(types).map(k => {
           const n = items.filter(e => e.kind === k).length;
@@ -144,6 +144,7 @@ const mindMaps = (() => {
         return row(name, counts.join(' · '), 'go:maps/' + s, pic(s), 't' + s);
       }).join('') + '</div>';
     }
+    if (!q && filter === 'sheets') return revisionSheets.list(scope, '');
     const selected = filter || entries[0].kind;
     const groups = new Map();
     let count = 0;
@@ -169,9 +170,10 @@ const mindMaps = (() => {
       groups.get(key).push(row(highlight(e.title, q), detail ? highlight(detail, q) : '',
         'go:map/' + e.path + suffix, 'mind'));
     }
+    const sheetResults = q ? revisionSheets.list(scope, q) : '';
     const report = !q ? '' : '<p class="space muted fine" role="status">' +
-      (count ? count + ' matches across all collections' : 'No maps found. Try another topic or fact.') + '</p>';
-    return report + [...groups].map(([label, rows]) =>
+      (count || sheetResults ? 'Matches across all collections' : 'No maps found. Try another topic or fact.') + '</p>';
+    return report + sheetResults + [...groups].map(([label, rows]) =>
       '<h3 class="subhead">' + esc(label) + '</h3><div class="stack mm-list">' + rows.join('') + '</div>').join('');
   }
 
@@ -181,6 +183,7 @@ const mindMaps = (() => {
   }
 
   function reader(path) {
+    if (path.startsWith('sheet/')) return revisionSheets.reader(path, query.trim()) || library();
     const parts = path.split('/');
     const tab = parts.length === (parts[0] === 'note' ? 4 : 3) ? Number(parts.pop()) : 0;
     const base = parts.join('/');
@@ -235,8 +238,10 @@ const mindMaps = (() => {
   }
 
   function relatedTopics() {
-    if (current.sheets.length < 2 || mode === 'recall') return '';
-    return '<h3 class="subhead">Explore this map</h3><div class="stack mm-list">' +
+    if (mode === 'recall') return '';
+    const links = current.kind === 'chapter' ? revisionSheets.related(current.path.slice(8)) : '';
+    if (current.sheets.length < 2) return links;
+    return links + '<h3 class="subhead">Explore this map</h3><div class="stack mm-list">' +
       current.sheets.map((s,i) => i === sheetIndex ? '' :
         row(esc(topicName(s)), s.facts.length + (s.facts.length === 1 ? ' branch' : ' branches') +
           (s.page ? ' · p. ' + s.page : ''), 'mm-jump:' + i, 'mind')).join('') + '</div>';
@@ -381,6 +386,7 @@ const mindMaps = (() => {
   return {banner, reader, connect, action, catalogue, resolve,
     library: () => {
       const s = /^\d+$/.test(slugArg) && subjects[arg] ? arg : -1;
+      if (chapterSlug === 'sheets' && revisionSheets.has(s)) return library(s, 'sheets');
       const kind = catalogue().some(e => e.subject === s && e.kind === chapterSlug) ? chapterSlug : '';
       return library(s, kind);
     }};
