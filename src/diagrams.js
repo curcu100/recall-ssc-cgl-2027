@@ -1,4 +1,4 @@
-// Handcrafted, theme-aware SVG visual diagrams & schematic maps for Master Notes (v6.5.0 · 100 diagrams: 50 chapter + 9 Polity + 41 Economics page visuals).
+// Handcrafted, theme-aware SVG visual diagrams & schematic maps for Master Notes (v6.6.0 · 114 diagrams: 50 chapter + 9 Polity + 41 Economics + 14 Ancient History page visuals).
 // Adapts automatically to AMOLED Atlas Dark (#000000) and Warm Paper Atlas Light (#faf8f1).
 const STUDY_DIAGRAMS = {
   // ===== POLITY (23 Chapter + 9 PDF Page Diagrams) =====
@@ -3655,6 +3655,421 @@ const STUDY_DIAGRAMS = {
       <text x="554" y="125" text-anchor="middle" class="dg-micro">Emergency · max 2% NDTL</text>
 
       <text x="340" y="160" text-anchor="middle" class="dg-tiny">Symmetric width: ±25 bps around Repo  ·  Call Money (1d) · Notice (2–14d) · Term (&gt;14d)</text>
+    </svg>`
+  },
+
+  // ===== ANCIENT HISTORY (14 PDF Page Diagrams) =====
+  pg_a02_stone_timeline: {
+    title: 'Division of History & Prehistoric Ages (PDF p.2)',
+    caption: 'C. J. Thomsen’s Three-Age System divides Pre-history (Stone), Proto-history (Bronze/Copper), and History (Iron + deciphered writing).',
+    svg: `<svg viewBox="0 0 680 184" class="dg-svg" role="img" aria-label="Timeline showing Pre-history Stone Age, Proto-history Bronze Age, and History Iron Age">
+      <rect width="680" height="184" rx="16" fill="var(--dg-bg)"/>
+      <text x="340" y="23" text-anchor="middle" class="dg-kicker">C. J. THOMSEN’S THREE-AGE SYSTEM  ·  BCE COUNTS DOWNWARD</text>
+      <line x1="60" y1="62" x2="620" y2="62" stroke="var(--dg-green)" stroke-width="3" stroke-linecap="round"/>
+      ${[
+        [118, '1. STONE AGE', 'Pre-History', 'No written records', 'Excavation · Stone tools', 'Paleo → Meso → Neo', 'var(--dg-soft)', 'var(--dg-green)', 'dg-head-g'],
+        [340, '2. BRONZE AGE', 'Proto-History', 'Script undeciphered', 'Copper + Bronze (IVC)', '2500–1750 BCE', 'var(--dg-cream)', 'var(--dg-gold)', 'dg-head-y'],
+        [562, '3. IRON AGE', 'History', 'Deciphered writing', 'Vedic → Empires', '1500 BCE onwards', 'var(--dg-blue-soft)', 'var(--dg-blue)', 'dg-head-b']
+      ].map(([x, h, tag, l1, l2, l3, bg, br, hc]) => `
+        <circle cx="${x}" cy="62" r="9" fill="${br}" stroke="var(--dg-bg)" stroke-width="2.5"/>
+        <rect x="${x - 94}" y="78" width="188" height="90" rx="12" fill="${bg}" stroke="${br}" stroke-width="1.4"/>
+        <text x="${x}" y="99" text-anchor="middle" class="${hc}">${h}</text>
+        <text x="${x}" y="114" text-anchor="middle" class="dg-micro-dark">${tag}</text>
+        <text x="${x}" y="131" text-anchor="middle" class="dg-micro">${l1}</text>
+        <text x="${x}" y="145" text-anchor="middle" class="dg-micro">${l2}</text>
+        <text x="${x}" y="159" text-anchor="middle" class="dg-micro-b">${l3}</text>
+      `).join('')}
+      <text x="340" y="45" text-anchor="middle" class="dg-micro">8th c. BCE = 800–700 BCE  →  3rd c. CE = 200–300 CE  ·  Earth ≈ 4.5B yrs</text>
+    </svg>`
+  },
+
+  pg_a12_ivc_compass: {
+    title: 'IVC Cardinal Boundaries & Three Harappan Phases (PDF p.12)',
+    caption: 'Compass extremes of the Indus Valley Civilisation (2500–1750 BCE) alongside the Early, Mature, and Late Harappan phases.',
+    svg: `<svg viewBox="0 0 680 228" class="dg-svg" role="img" aria-label="IVC compass boundaries map with Manda North, Daimabad South, Alamgirpur East, Sutkagendor West">
+      <rect width="680" height="228" rx="16" fill="var(--dg-bg)"/>
+      <text x="200" y="23" text-anchor="middle" class="dg-kicker">FOUR CARDINAL BOUNDARIES</text>
+      <line x1="200" y1="62" x2="200" y2="178" stroke="var(--dg-gold)" stroke-width="2.5"/>
+      <line x1="94" y1="120" x2="306" y2="120" stroke="var(--dg-gold)" stroke-width="2.5"/>
+      <rect x="164" y="103" width="72" height="34" rx="8" fill="var(--dg-forest)"/>
+      <text x="200" y="124" text-anchor="middle" fill="#ffcf66" font-size="11.5" font-weight="800">IVC</text>
+
+      <circle cx="200" cy="60" r="6" fill="var(--dg-green)"/>
+      <text x="200" y="41" text-anchor="middle" class="dg-tiny-bold">Manda (J&amp;K)</text>
+      <text x="200" y="52" text-anchor="middle" class="dg-micro-g">NORTH · Chenab</text>
+
+      <circle cx="200" cy="180" r="6" fill="var(--dg-bad)"/>
+      <text x="200" y="198" text-anchor="middle" class="dg-tiny-bold">Daimabad (MH)</text>
+      <text x="200" y="211" text-anchor="middle" class="dg-micro-r">SOUTH · Pravara</text>
+
+      <circle cx="92" cy="120" r="6" fill="var(--dg-blue)"/>
+      <text x="80" y="108" text-anchor="end" class="dg-micro-dark">Sutkagendor</text>
+      <text x="80" y="121" text-anchor="end" class="dg-micro-b">WEST · Dasht</text>
+      <text x="80" y="133" text-anchor="end" class="dg-micro">Balochistan</text>
+
+      <circle cx="308" cy="120" r="6" fill="var(--dg-gold)"/>
+      <text x="318" y="108" text-anchor="start" class="dg-micro-dark">Alamgirpur</text>
+      <text x="318" y="121" text-anchor="start" class="dg-micro-y">EAST · Hindon</text>
+      <text x="318" y="133" text-anchor="start" class="dg-micro">Uttar Pradesh</text>
+
+      <line x1="406" y1="20" x2="406" y2="210" stroke="var(--dg-line)" stroke-dasharray="4 4"/>
+      <text x="540" y="23" text-anchor="middle" class="dg-kicker">THREE HARAPPAN PHASES</text>
+      ${[
+        [38, '1. Early Harappan', '3000–2600 BCE', 'Kot Diji · Amri-Nal · Siswal', 'var(--dg-blue-soft)', 'var(--dg-blue)'],
+        [98, '2. Mature Harappan', '2600–1900 BCE', 'Harappa · Mohenjodaro · Dholavira', 'var(--dg-soft)', 'var(--dg-green)'],
+        [158, '3. Late Harappan', '1900–1700 BCE', 'Rangpur · Daimabad · Mitathal', 'var(--dg-cream)', 'var(--dg-gold)']
+      ].map(([y, h, dt, sites, bg, br]) => `
+        <rect x="424" y="${y}" width="234" height="50" rx="11" fill="${bg}" stroke="${br}" stroke-width="1.4"/>
+        <text x="438" y="${y + 19}" class="dg-tiny-bold">${h}</text>
+        <text x="646" y="${y + 19}" text-anchor="end" class="dg-micro-b">${dt}</text>
+        <text x="438" y="${y + 37}" class="dg-micro">${sites}</text>
+      `).join('')}
+    </svg>`
+  },
+
+  pg_a22_vedas_tree: {
+    title: 'Four Vedas & Four Sub-Divisions (PDF p.22)',
+    caption: 'Rigveda belongs to the Early Vedic Age (1500–1000 BCE); Sama, Yajur & Atharva belong to the Later Vedic Age (1000–600 BCE).',
+    svg: `<svg viewBox="0 0 680 212" class="dg-svg" role="img" aria-label="Tree of the four Vedas and their four sub-divisions Samhita, Brahmanas, Aranyakas, Upanishads">
+      <rect width="680" height="212" rx="16" fill="var(--dg-bg)"/>
+      <rect x="200" y="14" width="280" height="36" rx="18" fill="var(--dg-forest)"/>
+      <text x="340" y="37" text-anchor="middle" fill="#fffceb" font-size="11.5" font-weight="800">VEDAS  (“Vid” = to know · Shruti)</text>
+      <path d="M340 50v12M94 62h492M94 62v12M258 62v12M422 62v12M586 62v12" stroke="var(--dg-line-strong)" stroke-width="1.8" fill="none"/>
+      ${[
+        [20, 'Rigveda', 'Early Vedic · Hymns', 'var(--dg-soft)', 'var(--dg-green)'],
+        [184, 'Samaveda', 'Later · Music/Chants', 'var(--dg-cream)', 'var(--dg-gold)'],
+        [348, 'Yajurveda', 'Later · Rituals', 'var(--dg-blue-soft)', 'var(--dg-blue)'],
+        [512, 'Atharvaveda', 'Later · Spells/Med.', 'var(--dg-pink)', 'var(--dg-bad)']
+      ].map(([x, h, sub, bg, br]) => `
+        <rect x="${x}" y="74" width="148" height="44" rx="10" fill="${bg}" stroke="${br}" stroke-width="1.4"/>
+        <text x="${x + 74}" y="93" text-anchor="middle" class="dg-tiny-bold">${h}</text>
+        <text x="${x + 74}" y="108" text-anchor="middle" class="dg-micro">${sub}</text>
+      `).join('')}
+      <line x1="20" y1="131" x2="660" y2="131" stroke="var(--dg-line)" stroke-dasharray="4 4"/>
+      <text x="340" y="148" text-anchor="middle" class="dg-kicker">FOUR SUB-DIVISIONS OF EACH VEDA</text>
+      ${[
+        [20, '1. Samhita', 'Hymns (Sukta)'],
+        [184, '2. Brahmanas', 'Sacrifices &amp; Rituals'],
+        [348, '3. Aranyakas', 'Forest / Hermit texts'],
+        [512, '4. Upanishads', 'Philosophy / Vedanta']
+      ].map(([x, h, sub]) => `
+        <rect x="${x}" y="157" width="148" height="42" rx="10" fill="var(--dg-card)" stroke="var(--dg-line-strong)"/>
+        <text x="${x + 74}" y="175" text-anchor="middle" class="dg-micro-dark">${h}</text>
+        <text x="${x + 74}" y="190" text-anchor="middle" class="dg-micro">${sub}</text>
+      `).join('')}
+    </svg>`
+  },
+
+  pg_a32_tirthankaras: {
+    title: 'Four Key Jain Tirthankaras & Symbols (PDF pp.32–33)',
+    caption: 'Out of 24 Tirthankaras, Rigveda mentions only Rishabhadev (1st) and Arishtanemi (22nd).',
+    svg: `<svg viewBox="0 0 680 156" class="dg-svg" role="img" aria-label="Four key Jain Tirthankaras with birthplaces and emblems">
+      <rect width="680" height="156" rx="16" fill="var(--dg-bg)"/>
+      <text x="340" y="23" text-anchor="middle" class="dg-kicker">JAINISM · 24 TIRTHANKARAS  (MOST EXAM-ASKED FOUR)</text>
+      ${[
+        [20, '1st', 'Rishabhadev', 'Ayodhya', 'Symbol: Bull', 'var(--dg-soft)', 'var(--dg-green)'],
+        [184, '22nd', 'Arishtanemi', 'Sauripura', 'Symbol: Shankh', 'var(--dg-blue-soft)', 'var(--dg-blue)'],
+        [348, '23rd', 'Parshvanath', 'Varanasi', 'Symbol: Serpent', 'var(--dg-cream)', 'var(--dg-gold)'],
+        [512, '24th', 'Mahavira', 'Kundagram', 'Symbol: Lion', 'var(--dg-pink)', 'var(--dg-bad)']
+      ].map(([x, n, nm, pl, sym, bg, br], i) => `
+        <rect x="${x}" y="36" width="148" height="104" rx="12" fill="${bg}" stroke="${br}" stroke-width="1.4"/>
+        <circle cx="${x + 74}" cy="58" r="14" fill="${br}"/>
+        <text x="${x + 74}" y="62" text-anchor="middle" fill="var(--dg-on-solid)" font-size="9.5" font-weight="800">${n}</text>
+        <text x="${x + 74}" y="86" text-anchor="middle" class="dg-tiny-bold">${nm}</text>
+        <text x="${x + 74}" y="102" text-anchor="middle" class="dg-micro">${pl}</text>
+        <rect x="${x + 20}" y="111" width="108" height="20" rx="10" fill="var(--dg-card)"/>
+        <text x="${x + 74}" y="124" text-anchor="middle" class="dg-micro-dark">${sym}</text>
+        ${i < 3 ? `<path d="M${x + 150} 88 h12 m-4-4 4 4-4 4" stroke="var(--dg-line-strong)" stroke-width="1.8" fill="none"/>` : ''}
+      `).join('')}
+    </svg>`
+  },
+
+  pg_a36_buddha_triratna: {
+    title: 'Three Jewels of Buddhism (Triratna) & Four Noble Truths (PDF p.36)',
+    caption: 'Buddha (teacher), Dhamma (teachings/wheel), and Sangha (monastic community) anchor Buddhist practice.',
+    svg: `<svg viewBox="0 0 680 182" class="dg-svg" role="img" aria-label="Three Jewels of Buddhism Triratna and Four Noble Truths">
+      <rect width="680" height="182" rx="16" fill="var(--dg-bg)"/>
+      <text x="340" y="23" text-anchor="middle" class="dg-kicker">TRIRATNA  ·  THREE JEWELS OF BUDDHISM</text>
+      <path d="M214 67h38M428 67h38" stroke="var(--dg-gold)" stroke-width="2.5" stroke-linecap="round"/>
+      ${[
+        [126, 'BUDDHA', 'Enlightened One', 'var(--dg-cream)', 'var(--dg-gold)', 'dg-head-y'],
+        [340, 'DHAMMA', 'Teachings · Wheel', 'var(--dg-soft)', 'var(--dg-green)', 'dg-head-g'],
+        [554, 'SANGHA', 'Monastic Order', 'var(--dg-blue-soft)', 'var(--dg-blue)', 'dg-head-b']
+      ].map(([cx, h, sub, bg, br, hc]) => `
+        <rect x="${cx - 88}" y="38" width="176" height="58" rx="29" fill="${bg}" stroke="${br}" stroke-width="1.6"/>
+        <text x="${cx}" y="64" text-anchor="middle" class="${hc}">${h}</text>
+        <text x="${cx}" y="81" text-anchor="middle" class="dg-micro-dark">${sub}</text>
+      `).join('')}
+      <text x="340" y="118" text-anchor="middle" class="dg-kicker">FOUR NOBLE TRUTHS  (CHATVARI ARYASATYANI)</text>
+      ${[
+        [20, '1. Dukkha', 'Life has suffering'],
+        [184, '2. Samudaya', 'Cause is desire'],
+        [348, '3. Nirodha', 'Suffering can end'],
+        [512, '4. Magga', 'Eightfold Path']
+      ].map(([x, h, sub]) => `
+        <rect x="${x}" y="128" width="148" height="40" rx="10" fill="var(--dg-card)" stroke="var(--dg-line-strong)"/>
+        <text x="${x + 74}" y="145" text-anchor="middle" class="dg-micro-g">${h}</text>
+        <text x="${x + 74}" y="159" text-anchor="middle" class="dg-micro">${sub}</text>
+      `).join('')}
+    </svg>`
+  },
+
+  pg_a56_mauryan_provinces: {
+    title: 'Five Mauryan Provinces & Administrative Layout (PDF p.56)',
+    caption: 'Central imperial capital at Pataliputra (Prachi) governed four frontier provinces under royal princes (Kumaras).',
+    svg: `<svg viewBox="0 0 680 212" class="dg-svg" role="img" aria-label="Compass layout of five Mauryan provinces and capitals centered on Pataliputra">
+      <rect width="680" height="212" rx="16" fill="var(--dg-bg)"/>
+      <text x="340" y="23" text-anchor="middle" class="dg-kicker">FIVE PROVINCES OF THE MAURYAN EMPIRE</text>
+      <path d="M340 78V88M340 144V158M212 116H248M432 116H468" stroke="var(--dg-line-strong)" stroke-width="2" stroke-dasharray="4 3"/>
+      <rect x="248" y="88" width="184" height="56" rx="14" fill="var(--dg-forest)"/>
+      <text x="340" y="110" text-anchor="middle" fill="#ffcf66" font-size="11" font-weight="800">PRACHI (CENTRAL)</text>
+      <text x="340" y="128" text-anchor="middle" fill="#fffceb" font-size="10">Pataliputra (UP + Bihar)</text>
+      ${[
+        [248, 34, 'UTTARAPATHA (N)', 'Capital: Taxila', 'var(--dg-blue-soft)', 'var(--dg-blue)'],
+        [248, 158, 'DAKSHINAPATHA (S)', 'Capital: Suvarnagiri', 'var(--dg-soft)', 'var(--dg-green)'],
+        [28, 88, 'AVANTIPATHA (W)', 'Capital: Ujjain', 'var(--dg-cream)', 'var(--dg-gold)'],
+        [468, 88, 'PRACHYAPATHA (E)', 'Capital: Tosali', 'var(--dg-pink)', 'var(--dg-bad)']
+      ].map(([x, y, h, cap, bg, br]) => `
+        <rect x="${x}" y="${y}" width="184" height="44" rx="11" fill="${bg}" stroke="${br}" stroke-width="1.4"/>
+        <text x="${x + 92}" y="${y + 19}" text-anchor="middle" class="dg-micro-dark">${h}</text>
+        <text x="${x + 92}" y="${y + 34}" text-anchor="middle" class="dg-micro-b">${cap}</text>
+      `).join('')}
+    </svg>`
+  },
+
+  pg_a70_tamilakam_map: {
+    title: 'Ancient Tamilakam: Muvendar — The Three Crowned Kings (PDF p.70)',
+    caption: 'Cheras (west coast), Cholas (Kaveri delta), and Pandyas (southern tip) dominated Sangam-era South India.',
+    svg: `<svg viewBox="0 0 680 182" class="dg-svg" role="img" aria-label="Three crowned kings of Ancient Tamilakam: Cheras, Cholas, and Pandyas with capitals, ports, and emblems">
+      <rect width="680" height="182" rx="16" fill="var(--dg-bg)"/>
+      <text x="340" y="23" text-anchor="middle" class="dg-kicker">MUVENDAR  ·  SOUTH OF KRISHNA–TUNGABHADRA</text>
+      ${[
+        [24, 'CHERAS', 'West · Kerala / TN', 'Emblem: Bow &amp; Arrow', 'Capital: Vanchi / Karur', 'Port: Muziris, Tondi', 'Senguttuvan (Red Chera)', 'var(--dg-blue-soft)', 'var(--dg-blue)', 'dg-head-b'],
+        [240, 'CHOLAS', 'East · Kaveri Delta', 'Emblem: Tiger', 'Capital: Uraiyur / Puhar', 'Port: Kaveripattinam', 'Karikala (Battle of Venni)', 'var(--dg-cream)', 'var(--dg-gold)', 'dg-head-y'],
+        [456, 'PANDYAS', 'South · Vaigai Basin', 'Emblem: Fish', 'Capital: Madurai', 'Port: Korkai (Pearls)', 'Patron of all 3 Sangams', 'var(--dg-soft)', 'var(--dg-green)', 'dg-head-g']
+      ].map(([x, h, reg, emb, cap, port, key, bg, br, hc]) => `
+        <rect x="${x}" y="38" width="200" height="128" rx="14" fill="${bg}" stroke="${br}" stroke-width="1.5"/>
+        <text x="${x + 100}" y="60" text-anchor="middle" class="${hc}">${h}</text>
+        <text x="${x + 100}" y="75" text-anchor="middle" class="dg-micro">${reg}</text>
+        <line x1="${x + 16}" y1="84" x2="${x + 184}" y2="84" stroke="var(--dg-line)"/>
+        <text x="${x + 100}" y="102" text-anchor="middle" class="dg-micro-dark">${emb}</text>
+        <text x="${x + 100}" y="118" text-anchor="middle" class="dg-micro">${cap}</text>
+        <text x="${x + 100}" y="134" text-anchor="middle" class="dg-micro">${port}</text>
+        <text x="${x + 100}" y="152" text-anchor="middle" class="dg-micro-b">${key}</text>
+      `).join('')}
+    </svg>`
+  },
+
+  pg_a71_sangam_lit: {
+    title: 'Sangam Literature Classification Tree (PDF p.71)',
+    caption: 'Surviving Tamil corpus splits into Melkannakku (18 major narrative works) and Kilkanakku (18 minor didactic Akam/Puram works).',
+    svg: `<svg viewBox="0 0 680 198" class="dg-svg" role="img" aria-label="Sangam literature classification tree splitting into Melkannakku and Kilkanakku">
+      <rect width="680" height="198" rx="16" fill="var(--dg-bg)"/>
+      <rect x="190" y="14" width="300" height="36" rx="18" fill="var(--dg-forest)"/>
+      <text x="340" y="37" text-anchor="middle" fill="#fffceb" font-size="11.5" font-weight="800">SANGAM LITERATURE (TAMIL)</text>
+      <path d="M340 50v14M176 64h328M176 64v12M504 64v12" stroke="var(--dg-line-strong)" stroke-width="2" fill="none"/>
+      <rect x="28" y="76" width="296" height="108" rx="14" fill="var(--dg-soft)" stroke="var(--dg-green)" stroke-width="1.5"/>
+      <text x="176" y="98" text-anchor="middle" class="dg-head-g">1. MELKANNAKKU (18 Major)</text>
+      <text x="176" y="113" text-anchor="middle" class="dg-micro">Narrative (Story) · Oldest surviving poems</text>
+      <rect x="44" y="124" width="128" height="46" rx="9" fill="var(--dg-card)" stroke="var(--dg-green)" stroke-width="1"/>
+      <text x="108" y="143" text-anchor="middle" class="dg-tiny-bold">Ettuthokai</text>
+      <text x="108" y="159" text-anchor="middle" class="dg-micro">8 anthologies (short)</text>
+      <rect x="180" y="124" width="128" height="46" rx="9" fill="var(--dg-card)" stroke="var(--dg-green)" stroke-width="1"/>
+      <text x="244" y="143" text-anchor="middle" class="dg-tiny-bold">Pattuppattu</text>
+      <text x="244" y="159" text-anchor="middle" class="dg-micro">10 long narrative songs</text>
+
+      <rect x="356" y="76" width="296" height="108" rx="14" fill="var(--dg-cream)" stroke="var(--dg-gold)" stroke-width="1.5"/>
+      <text x="504" y="98" text-anchor="middle" class="dg-head-y">2. KILKANAKKU (18 Minor)</text>
+      <text x="504" y="113" text-anchor="middle" class="dg-micro">Didactic (Poetic) · Akam (Love) &amp; Puram (War)</text>
+      <rect x="372" y="124" width="264" height="46" rx="9" fill="var(--dg-card)" stroke="var(--dg-gold)" stroke-width="1"/>
+      <text x="504" y="143" text-anchor="middle" class="dg-tiny-bold">Tirukkural · Naladiyar · Inna Narpathu</text>
+      <text x="504" y="159" text-anchor="middle" class="dg-micro">Grammar: Tolkappiyam (2nd Sangam)</text>
+    </svg>`
+  },
+
+  pg_a98_nagara_arch: {
+    title: 'Nagara Temple Architecture — Cross-Section (PDF p.98)',
+    caption: 'Key North Indian Nagara components: raised plinth (Jagati), curvilinear spire (Shikhara + Urushringas), Amalaka, Kalasha, and axial halls.',
+    svg: `<svg viewBox="0 0 680 226" class="dg-svg" role="img" aria-label="Cross-section schematic of a Nagara temple labeling Kalasha, Amalaka, Shikhara, Urushringa, Garbhagriha, Antarala, Mandapa, Jagati">
+      <rect width="680" height="226" rx="16" fill="var(--dg-bg)"/>
+      <text x="340" y="21" text-anchor="middle" class="dg-kicker">NAGARA STYLE · ELEVATION SCHEMATIC (5TH C. CE ONWARDS)</text>
+      <rect x="92" y="182" width="496" height="16" rx="4" fill="var(--dg-cream)" stroke="var(--dg-gold)" stroke-width="1.3"/>
+      <rect x="116" y="168" width="448" height="14" rx="2" fill="var(--dg-card)" stroke="var(--dg-line-strong)"/>
+      <!-- Entrance steps -->
+      <path d="M564 182 h24 v16 h-24 z M564 176 h14 v6 h-14 z" fill="var(--dg-line-strong)"/>
+      <!-- Main Shikhara -->
+      <path d="M150 168 L150 118 Q162 56 210 56 Q258 56 270 118 L270 168 Z" fill="var(--dg-soft)" stroke="var(--dg-green)" stroke-width="1.8"/>
+      <!-- Urushringas -->
+      <path d="M138 168 L138 128 Q148 92 162 98 L162 168 Z" fill="var(--dg-soft)" stroke="var(--dg-green)" stroke-width="1.1"/>
+      <path d="M258 168 L258 100 Q272 92 282 128 L282 168 Z" fill="var(--dg-soft)" stroke="var(--dg-green)" stroke-width="1.1"/>
+      <!-- Garbhagriha -->
+      <rect x="180" y="126" width="60" height="42" rx="4" fill="var(--dg-card)" stroke="var(--dg-green)" stroke-width="1.5"/>
+      <text x="210" y="151" text-anchor="middle" class="dg-micro-g">Deity</text>
+      <!-- Amalaka & Kalasha -->
+      <ellipse cx="210" cy="52" rx="22" ry="7" fill="var(--dg-cream)" stroke="var(--dg-gold)" stroke-width="1.5"/>
+      <path d="M203 45 L210 30 L217 45 Z" fill="var(--dg-gold)"/>
+      <!-- Antarala -->
+      <rect x="282" y="132" width="40" height="36" fill="var(--dg-blue-soft)" stroke="var(--dg-blue)" stroke-width="1.2"/>
+      <!-- Maha Mandapa -->
+      <path d="M322 168 L322 120 L382 88 L442 120 L442 168 Z" fill="var(--dg-blue-soft)" stroke="var(--dg-blue)" stroke-width="1.4"/>
+      <!-- Mandapa -->
+      <path d="M442 168 L442 132 L482 110 L522 132 L522 168 Z" fill="var(--dg-blue-soft)" stroke="var(--dg-blue)" stroke-width="1.3"/>
+      <!-- Ardha Mandapa -->
+      <path d="M522 168 L522 140 L544 126 L564 140 L564 168 Z" fill="var(--dg-blue-soft)" stroke="var(--dg-blue)" stroke-width="1.2"/>
+
+      <line x1="210" y1="30" x2="292" y2="30" stroke="var(--dg-line-strong)"/>
+      <text x="298" y="34" class="dg-micro-dark">Kalasha (Finial)</text>
+      <line x1="232" y1="52" x2="292" y2="52" stroke="var(--dg-line-strong)"/>
+      <text x="298" y="56" class="dg-micro-dark">Amalaka (Ribbed Disc)</text>
+      <line x1="166" y1="78" x2="108" y2="66" stroke="var(--dg-line-strong)"/>
+      <text x="104" y="69" text-anchor="end" class="dg-micro-dark">Shikhara</text>
+      <line x1="142" y1="112" x2="96" y2="108" stroke="var(--dg-line-strong)"/>
+      <text x="92" y="112" text-anchor="end" class="dg-micro">Urushringa</text>
+      <text x="210" y="214" text-anchor="middle" class="dg-micro-g">Garbhagriha (Sanctum)</text>
+      <text x="86" y="194" text-anchor="end" class="dg-micro-y">Jagati</text>
+      <text x="108" y="178" text-anchor="end" class="dg-micro">Adhisthana</text>
+      <text x="302" y="124" text-anchor="middle" class="dg-micro">Antarala</text>
+      <text x="382" y="80" text-anchor="middle" class="dg-micro-b">Maha Mandapa</text>
+      <text x="482" y="102" text-anchor="middle" class="dg-micro-b">Mandapa</text>
+      <text x="546" y="118" text-anchor="middle" class="dg-micro">Ardha Mandapa</text>
+      <text x="598" y="194" text-anchor="start" class="dg-micro">Steps</text>
+    </svg>`
+  },
+
+  pg_a100_kalinga_deula: {
+    title: 'Kalinga Architecture: Three Deula Types & Axial Plan (PDF p.100)',
+    caption: 'Odisha’s Kalinga school distinguishes Rekha (curvilinear), Pidha (stepped pyramid), and Khakhara (barrel-vaulted Devi shrine) towers.',
+    svg: `<svg viewBox="0 0 680 202" class="dg-svg" role="img" aria-label="Three Kalinga Deula tower types Rekha, Pidha, Khakhara and four axial chambers">
+      <rect width="680" height="202" rx="16" fill="var(--dg-bg)"/>
+      <text x="340" y="22" text-anchor="middle" class="dg-kicker">KALINGA STYLE  ·  THREE DEULA (TOWER) TYPES</text>
+      ${[
+        [24, 'REKHA DEULA', 'Curvilinear inward spire', 'Lingaraja · Jagannath', 'var(--dg-soft)', 'var(--dg-green)'],
+        [240, 'PIDHA DEULA', 'Stepped pyramid roof', 'Assembly hall (Jagamohana)', 'var(--dg-cream)', 'var(--dg-gold)'],
+        [456, 'KHAKHARA DEULA', 'Barrel-vaulted roof', 'Devi shrines (Vaital Deula)', 'var(--dg-pink)', 'var(--dg-bad)']
+      ].map(([x, h, d1, ex, bg, br], i) => `
+        <rect x="${x}" y="34" width="200" height="96" rx="12" fill="${bg}" stroke="${br}" stroke-width="1.4"/>
+        ${i === 0 ? `<path d="M${x+80} 76 L${x+80} 54 Q${x+92} 41 ${x+100} 41 Q${x+108} 41 ${x+120} 54 L${x+120} 76 Z" fill="var(--dg-card)" stroke="${br}" stroke-width="1.4"/>`
+        : i === 1 ? `<path d="M${x+64} 76 L${x+76} 66 L${x+81} 66 L${x+89} 55 L${x+94} 55 L${x+100} 44 L${x+106} 55 L${x+111} 55 L${x+119} 66 L${x+124} 66 L${x+136} 76 Z" fill="var(--dg-card)" stroke="${br}" stroke-width="1.4"/>`
+        : `<path d="M${x+68} 76 L${x+68} 58 Q${x+100} 39 ${x+132} 58 L${x+132} 76 Z" fill="var(--dg-card)" stroke="${br}" stroke-width="1.4"/>`}
+        <text x="${x + 100}" y="92" text-anchor="middle" class="dg-micro-dark">${h}</text>
+        <text x="${x + 100}" y="106" text-anchor="middle" class="dg-micro">${d1}</text>
+        <text x="${x + 100}" y="120" text-anchor="middle" class="dg-micro-b">${ex}</text>
+      `).join('')}
+      <text x="340" y="150" text-anchor="middle" class="dg-kicker">FOUR AXIAL CHAMBERS (INNER TO OUTER)</text>
+      ${[
+        [24, '1. Deula / Vimana', 'Sanctum (Garbhagriha)'],
+        [188, '2. Jagamohana', 'Assembly Hall'],
+        [352, '3. Natamandira', 'Dance / Festival Hall'],
+        [516, '4. Bhogamandapa', 'Food Offering Hall']
+      ].map(([x, h, sub], i) => `
+        <rect x="${x}" y="158" width="140" height="32" rx="8" fill="var(--dg-card)" stroke="var(--dg-line-strong)"/>
+        <text x="${x + 70}" y="172" text-anchor="middle" class="dg-micro-dark">${h}</text>
+        <text x="${x + 70}" y="184" text-anchor="middle" class="dg-micro">${sub}</text>
+        ${i < 3 ? `<path d="M${x + 142} 174 h20 m-5-4 5 4-5 4" stroke="var(--dg-gold)" stroke-width="1.6" fill="none"/>` : ''}
+      `).join('')}
+    </svg>`
+  },
+
+  pg_a104_pancha_rathas: {
+    title: 'Pancha Rathas of Mahabalipuram — Architectural Plans (PDF p.104)',
+    caption: 'Monolithic 7th c. CE granite chariots carved top-to-bottom under Pallava King Narasimhavarman I (UNESCO 1984).',
+    svg: `<svg viewBox="0 0 680 156" class="dg-svg" role="img" aria-label="Five Pancha Rathas of Mahabalipuram showing Draupadi, Arjuna, Bhima, Dharmaraja, and Nakula-Sahadeva plans">
+      <rect width="680" height="156" rx="16" fill="var(--dg-bg)"/>
+      <text x="340" y="22" text-anchor="middle" class="dg-kicker">FIVE MONOLITHIC CHARIOT TEMPLES  ·  PROTOTYPES OF DRAVIDA STYLE</text>
+      ${[
+        [18, '1. Draupadi', 'Smallest · Hut roof', 'Durga shrine', 'Square plan', 'var(--dg-pink)', 'var(--dg-bad)'],
+        [149, '2. Arjuna', 'Two-tiered', 'Square Vimana', 'Square plan', 'var(--dg-soft)', 'var(--dg-green)'],
+        [280, '3. Bhima', 'Barrel-vaulted', 'Inspired Gopuram', 'Oblong plan', 'var(--dg-blue-soft)', 'var(--dg-blue)'],
+        [411, '4. Dharmaraja', 'Largest &amp; tallest', '3-storey Vimana', 'Stepped square', 'var(--dg-cream)', 'var(--dg-gold)'],
+        [542, '5. Nakula-Sah.', 'Elephant-back', 'Stone elephant', 'Apsidal plan', 'var(--dg-pink)', 'var(--dg-bad)']
+      ].map(([x, nm, l1, l2, pl, bg, br]) => `
+        <rect x="${x}" y="36" width="120" height="106" rx="12" fill="${bg}" stroke="${br}" stroke-width="1.4"/>
+        <text x="${x + 60}" y="58" text-anchor="middle" class="dg-micro-dark">${nm}</text>
+        <line x1="${x + 12}" y1="66" x2="${x + 108}" y2="66" stroke="var(--dg-line)"/>
+        <text x="${x + 60}" y="84" text-anchor="middle" class="dg-micro">${l1}</text>
+        <text x="${x + 60}" y="99" text-anchor="middle" class="dg-micro">${l2}</text>
+        <rect x="${x + 12}" y="112" width="96" height="20" rx="10" fill="var(--dg-card)"/>
+        <text x="${x + 60}" y="125" text-anchor="middle" class="dg-micro-b">${pl}</text>
+      `).join('')}
+    </svg>`
+  },
+
+  pg_a112_tripartite: {
+    title: 'Tripartite Struggle for Kannauj (8th–10th c. CE, PDF p.112)',
+    caption: 'Three rival powers — Palas (East), Gurjara-Pratiharas (West/Central), and Rashtrakutas (Deccan) — fought over Kannauj.',
+    svg: `<svg viewBox="0 0 680 186" class="dg-svg" role="img" aria-label="Triangle diagram showing Palas, Gurjara-Pratiharas, and Rashtrakutas contesting Kannauj">
+      <rect width="680" height="186" rx="16" fill="var(--dg-bg)"/>
+      <text x="340" y="22" text-anchor="middle" class="dg-kicker">THREE-WAY IMPERIAL CONTEST  ·  8TH–10TH CENTURY CE</text>
+      <path d="M218 87H258M422 87H462M340 110V128" stroke="var(--dg-gold)" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+      <rect x="258" y="64" width="164" height="46" rx="23" fill="var(--dg-forest)"/>
+      <text x="340" y="85" text-anchor="middle" fill="#ffcf66" font-size="11.5" font-weight="800">KANNAUJ</text>
+      <text x="340" y="100" text-anchor="middle" fill="#fffceb" font-size="9">Symbol of Imperial Power</text>
+
+      <rect x="24" y="54" width="194" height="68" rx="13" fill="var(--dg-blue-soft)" stroke="var(--dg-blue)" stroke-width="1.5"/>
+      <text x="121" y="76" text-anchor="middle" class="dg-head-b">PRATIHARAS</text>
+      <text x="121" y="93" text-anchor="middle" class="dg-micro-dark">West &amp; Central India</text>
+      <text x="121" y="108" text-anchor="middle" class="dg-micro">Rajasthan · MP · Gujarat</text>
+
+      <rect x="462" y="54" width="194" height="68" rx="13" fill="var(--dg-soft)" stroke="var(--dg-green)" stroke-width="1.5"/>
+      <text x="559" y="76" text-anchor="middle" class="dg-head-g">PALAS</text>
+      <text x="559" y="93" text-anchor="middle" class="dg-micro-dark">East India · Mahayana</text>
+      <text x="559" y="108" text-anchor="middle" class="dg-micro">Bengal &amp; Bihar</text>
+
+      <rect x="220" y="128" width="240" height="46" rx="13" fill="var(--dg-cream)" stroke="var(--dg-gold)" stroke-width="1.5"/>
+      <text x="340" y="149" text-anchor="middle" class="dg-head-y">RASHTRAKUTAS (Deccan)</text>
+      <text x="340" y="164" text-anchor="middle" class="dg-micro">Maharashtra &amp; Karnataka</text>
+    </svg>`
+  },
+
+  pg_a120_chola_sabha: {
+    title: 'Chola Sabha Committees & Post-Chola Kingdoms (PDF p.120)',
+    caption: 'Uttiramerur inscriptions record Kudavolai (lottery) elections to 4 key Sabha Variyams (3-year term; property/land mandatory).',
+    svg: `<svg viewBox="0 0 680 186" class="dg-svg" role="img" aria-label="Four Chola Sabha committees and three kingdoms emerging after Chola rule">
+      <rect width="680" height="186" rx="16" fill="var(--dg-bg)"/>
+      <text x="340" y="22" text-anchor="middle" class="dg-kicker">CHOLA VILLAGE ASSEMBLY (SABHA)  ·  KUDAVOLAI LOTTERY</text>
+      ${[
+        [20, 'Eri Variyam', 'Tank &amp; irrigation', 'var(--dg-blue-soft)', 'var(--dg-blue)'],
+        [184, 'Tottavariyam', 'Gardens &amp; orchards', 'var(--dg-soft)', 'var(--dg-green)'],
+        [348, 'Pon Variyam', 'Gold &amp; finance', 'var(--dg-cream)', 'var(--dg-gold)'],
+        [512, 'Nyaya Variyam', 'Justice &amp; disputes', 'var(--dg-pink)', 'var(--dg-bad)']
+      ].map(([x, h, sub, bg, br]) => `
+        <rect x="${x}" y="34" width="148" height="54" rx="11" fill="${bg}" stroke="${br}" stroke-width="1.4"/>
+        <text x="${x + 74}" y="57" text-anchor="middle" class="dg-tiny-bold">${h}</text>
+        <text x="${x + 74}" y="74" text-anchor="middle" class="dg-micro">${sub}</text>
+      `).join('')}
+      <line x1="20" y1="104" x2="660" y2="104" stroke="var(--dg-line)" stroke-dasharray="4 4"/>
+      <text x="340" y="122" text-anchor="middle" class="dg-kicker">KINGDOMS EMERGING AFTER CHOLA RULE</text>
+      ${[
+        [24, 'Yadavas', 'Capital: Devagiri (MH)', 'Seuna dynasty'],
+        [240, 'Hoysalas', 'Capital: Halebidu (KA)', 'Star-shaped temples'],
+        [456, 'Kakatiyas', 'Capital: Warangal (TS)', 'Famous Toranas']
+      ].map(([x, h, cap, note]) => `
+        <rect x="${x}" y="132" width="200" height="42" rx="11" fill="var(--dg-card)" stroke="var(--dg-line-strong)"/>
+        <text x="${x + 100}" y="150" text-anchor="middle" class="dg-tiny-bold">${h}</text>
+        <text x="${x + 100}" y="165" text-anchor="middle" class="dg-micro">${cap} · ${note}</text>
+      `).join('')}
+    </svg>`
+  },
+
+  pg_a44_mahajanapadas: {
+    title: 'Seven Factors Behind the Rise of Mahajanapadas (PDF p.44)',
+    caption: 'Iron tools, fertile Ganga plains, trade routes, and permanent armies transformed tribal Janas into territorial empires (Magadha supreme).',
+    svg: `<svg viewBox="0 0 680 154" class="dg-svg" role="img" aria-label="Seven factors behind the rise of Mahajanapadas leading to Magadha supremacy">
+      <rect width="680" height="154" rx="16" fill="var(--dg-bg)"/>
+      <text x="340" y="22" text-anchor="middle" class="dg-kicker">RISE OF TERRITORIAL STATES  ·  KASI → KOSALA → MAGADHA</text>
+      ${[
+        [20, 36, '1. Iron Tools', 'Higher farm yield', 'var(--dg-soft)', 'var(--dg-green)'],
+        [184, 36, '2. Urbanisation', 'Rajgir · Ujjain · Taxila', 'var(--dg-blue-soft)', 'var(--dg-blue)'],
+        [348, 36, '3. Trade Routes', 'Merchant control', 'var(--dg-cream)', 'var(--dg-gold)'],
+        [512, 36, '4. Fixed Borders', 'End of tribal polity', 'var(--dg-pink)', 'var(--dg-bad)'],
+        [72, 92, '5. Organised Army', 'Fertile-land wars', 'var(--dg-cream)', 'var(--dg-gold)'],
+        [266, 92, '6. Varna Hierarchy', 'Kshatriya rulers', 'var(--dg-blue-soft)', 'var(--dg-blue)'],
+        [460, 92, '7. Ganga Alluvium', 'Rich agrarian base', 'var(--dg-soft)', 'var(--dg-green)']
+      ].map(([x, y, h, sub, bg, br]) => `
+        <rect x="${x}" y="${y}" width="148" height="46" rx="11" fill="${bg}" stroke="${br}" stroke-width="1.4"/>
+        <text x="${x + 74}" y="${y + 20}" text-anchor="middle" class="dg-micro-dark">${h}</text>
+        <text x="${x + 74}" y="${y + 35}" text-anchor="middle" class="dg-micro">${sub}</text>
+      `).join('')}
     </svg>`
   }
 };

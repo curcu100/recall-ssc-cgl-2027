@@ -99,9 +99,8 @@
         {
           "p": 2,
           "lines": [
-            "• BCE counts downward as time moves forward (e.g., 8th century BCE = 800–700 BCE; 3rd century CE = 200–300 CE). Earth is ~4.5 billion years old.",
-            "• Archaeology studies material remains without written records; History begins with deciphered written evidence.",
-            "• James Mill (The History of British India, 1817) famously divided Indian history into Hindu, Muslim & British periods."
+            "• Archaeology studies material remains obtained through excavation (no deciphered written records); History begins with deciphered written evidence.",
+            "• James Mill (“The History of British India”, 1817) famously divided Indian history into Hindu, Muslim & British periods."
           ],
           "tables": [
             {
@@ -154,6 +153,9 @@
                 ]
               ]
             }
+          ],
+          "diagrams": [
+            "pg_a02_stone_timeline"
           ]
         },
         {
@@ -275,11 +277,45 @@
         {
           "p": 7,
           "lines": [
-            "• Jorwe culture: Maharashtra",
-            "• Ahar Banas Gilund culture: Rajasthan",
-            "• Kayatha Malwa & Eran Culture: Madhya Pradesh (extending into part of Maharashtra",
-            "• Prabhash & Rangpur Cultures: Gujarat",
-            "1. Palaeolithic Sites"
+            "Regional Chalcolithic Cultures",
+            "• Jorwe (Maharashtra) · Ahar–Banas–Gilund (Rajasthan) · Kayatha, Malwa & Eran (Madhya Pradesh, extending into Maharashtra) · Prabhas & Rangpur (Gujarat)."
+          ],
+          "tables": [
+            {
+              "caption": "Key Prehistoric Sites from PDF Maps (Mesolithic, Neolithic & Chalcolithic · pp.8–9)",
+              "headers": [
+                "Period",
+                "Region",
+                "Major Sites"
+              ],
+              "rows": [
+                [
+                  "Mesolithic",
+                  "Rajasthan / MP / Gujarat",
+                  "Bagor (largest microlithic site), Tilwara · Bhimbetka, Adamgarh · Langhnaj"
+                ],
+                [
+                  "Mesolithic",
+                  "UP / East / South",
+                  "Damdama, Mahadaha, Sarai Nahar Rai, Chopani Mando · Birbhanpur · Sanganakallu, Renigunta, Teri"
+                ],
+                [
+                  "Neolithic",
+                  "NW / Kashmir / Bihar / NE",
+                  "Mehrgarh, Burzahom, Gufkral · Koldihwa, Mahagara, Lahuradeva, Chirand · Daojali Hading"
+                ],
+                [
+                  "Neolithic",
+                  "Deccan & South India",
+                  "Utnur, Piklihal, Maski, Hallur, Brahmagiri, Sanganakallu, Paiyampalli, Tekkalakota"
+                ],
+                [
+                  "Chalcolithic",
+                  "RJ / MP / MH / GJ / East",
+                  "Ahar/Banas, Gilund, Balathal, Ganeshwar · Kayatha, Navdatoli, Eran · Jorwe, Daimabad, Inamgaon, Nevasa · Rangpur, Prabhas Patan · Chirand, Pandu Rajar Dhibi"
+                ]
+              ]
+            }
           ]
         }
       ],
@@ -388,9 +424,10 @@
         {
           "p": 12,
           "lines": [
-            "• IVC (Bronze Age) named by John Marshall (ASI Director); 1st ASI Chairman: Alexander Cunningham (Father of Indian Archaeology, identified Taxila); 1st Female ASI Director: Debala Mitra.",
-            "• Harappa (1st site, 1921): Dayaram Sahni · Mohenjodaro (1922, “Oasis/Garden of IVC”): Rakhal Das Banerjee.",
-            "• Hakra river shift drove transition to Late Harappan; Cholistan sites (Bahawalpur, Pakistan) largely abandoned ~1800 BCE."
+            "• Indus Valley Civilisation (2500–1750 BCE, Bronze Age) named by John Marshall (Director, ASI).",
+            "• 1st ASI Chairman: Alexander Cunningham (Father of Indian Archaeology; identified ancient Taxila) · 1st Female ASI Director: Debala Mitra.",
+            "• Key Discoveries: Harappa (1st site, 1921, Dayaram Sahni) · Mohenjodaro (1922, Rakhal Das Banerjee; “Garden of IVC / Oasis of Sindh”).",
+            "• Hakra river shift drove transition from Mature to Late Harappan; Cholistan sites (Bahawalpur, Pakistan) largely abandoned ~1800 BCE."
           ],
           "tables": [
             {
@@ -417,70 +454,23 @@
                   "Mitathal, Rangpur, Jhukar, Amri, Desalpur, Daimabad, Ahar"
                 ]
               ]
-            },
-            {
-              "caption": "Four Cardinal Boundaries of IVC (PDF p.12)",
-              "headers": [
-                "Direction",
-                "Extreme Site",
-                "Modern Region"
-              ],
-              "rows": [
-                [
-                  "Northernmost",
-                  "Manda",
-                  "Jammu & Kashmir (Chenab)"
-                ],
-                [
-                  "Southernmost",
-                  "Daimabad",
-                  "Maharashtra (Pravara)"
-                ],
-                [
-                  "Easternmost",
-                  "Alamgirpur",
-                  "Uttar Pradesh (Hindon)"
-                ],
-                [
-                  "Westernmost",
-                  "Sutkagendor",
-                  "Makran / Balochistan (Dasht)"
-                ]
-              ]
             }
+          ],
+          "diagrams": [
+            "pg_a12_ivc_compass"
           ]
         },
         {
           "p": 13,
           "lines": [
-            "Agriculture",
-            "• Major Crops: Wheat, Barley, Cotton (Sindon), Lentil, Chickpea, Sesame, Millet, Rice, Garlic",
-            "• Agriculture Technologies",
-            "• Ploughed field found at Kalibangan (Rajasthan); Two sets of furrow were found at right angle different crops were grown together.",
-            "• Oxen/bulls were used for ploughing.",
-            "• Terracotta model of plough found at Cholistan and Banawali.",
-            "Animal Domestication:",
-            "• Cattle like sheep, goat, buffalo, pig, bull, ox were domesticated.",
-            "• Evidence of horse and cow are not found.",
-            "• A bone of horse was discovered from Surkotada (Gujarat).",
-            "• Bones of boar, gharial, deer, fish, and fowl were found, which indicates about their domestication.",
-            "Town Planning",
-            "• The most unique feature of Harappan Civilization was development of Urban Centres.",
-            "• They used burnt bricks for architectural purpose.",
-            "• Bricks of standardised ratio (1:2:4) were used.",
-            "• Water reservoir: Dholaviro",
-            "Citadel/Acropolis",
-            "• Smaller but higher town.",
-            "• It was walled (physically separated).",
-            "• Special public purposes.",
-            "Lower Town",
-            "• Large but lower town.",
-            "• It was also walled (fortified).",
-            "• Meant for residential buildings.",
-            "Citadel/Acropolis",
-            "• Both Citadel and Lower Town were Fortified (walled) and physically separated.",
-            "• The citadel in Harappa was a fortified, elevated area (typically to the west) used for administrative, religious, and ceremonial functions. It served as a secure hub for the ruling class, featuring important buildings like granaries for storage, assembly halls, and structures for public baths, while protecting them from floods and enemies.",
-            "Lower Town"
+            "Agriculture & Animal Domestication",
+            "• Major Crops: Wheat, Barley, Cotton (Sindon), Lentil, Chickpea, Sesame, Millet, Rice, Garlic.",
+            "• Ploughed field: Kalibangan (Rajasthan) — two right-angled furrow sets for multi-cropping; oxen/bulls used. Terracotta plough models: Cholistan & Banawali.",
+            "• Domesticated: Sheep, goat, buffalo, pig, bull, ox (plus boar, gharial, deer, fish, fowl bones). No conclusive evidence of cow; horse bone reported only at Surkotada (Gujarat).",
+            "Town Planning & Two-Part Urban Layout",
+            "• Standardised burnt bricks in ratio 1 : 2 : 4. Water reservoir: Dholavira (Gujarat).",
+            "• Citadel / Acropolis: Smaller, elevated western mound, fortified for administrative, religious & ceremonial structures (granaries, assembly halls, public baths) protecting ruling elites from floods & enemies.",
+            "• Lower Town: Larger, lower fortified area meant for residential buildings."
           ]
         },
         {
@@ -803,37 +793,16 @@
         {
           "p": 22,
           "lines": [
-            "• Vedic Period: 1500–500 BCE (Iron Age) — Early Vedic / Rigvedic (1500–1000 BCE, pastoral) & Later Vedic (1000–600 BCE).",
-            "• Boghazkoi Inscription (Türkiye): names Indra, Varuna, Mitra, Nasatya — supports Central Asian migration theory.",
-            "• Vedas (root “Vid” = to know): Apaurusheya (not man-made), passed orally (Shruti). Oldest related Aryan text: Zend-Avesta (Iran). Only Rigveda is Early Vedic; other three are Later Vedic.",
-            "• Bal Gangadhar Tilak wrote “The Arctic Home in the Vedas”."
+            "Vedic Age (1500–500 BCE · Iron Age)",
+            "• Early Vedic / Rigvedic (1500–1000 BCE): Pastoral community; only Rigveda compiled. Later Vedic (1000–600 BCE): Sama, Yajur & Atharva Vedas compiled.",
+            "• Boghazkoi Inscription (Türkiye): Mentions Indra, Varuna, Mitra & Nasatya — supports Central Asian migration theory (one branch toward Europe, one toward India).",
+            "• Language: Sanskrit. Oldest related Aryan text: Avesta / Zend-Avesta (Iran).",
+            "• Nature of Vedas: Derived from Sanskrit root “Vid” (to know); Apaurusheya (not man-made, divine); passed orally (Shruti) across generations.",
+            "• Bal Gangadhar Tilak: Authored “The Arctic Home in the Vedas” (argued Aryans originated near the Arctic; “all Indians were Aryans”)."
           ],
-          "tables": [
-            {
-              "caption": "Four Sub-Divisions of Each Veda (PDF p.22)",
-              "headers": [
-                "Sub-Division",
-                "Core Content"
-              ],
-              "rows": [
-                [
-                  "1. Samhita",
-                  "Collection of hymns (suktas / mantras)"
-                ],
-                [
-                  "2. Brahmanas",
-                  "Prose explanations of sacrifices & rituals"
-                ],
-                [
-                  "3. Aranyakas",
-                  "“Forest books” for hermits (transition to philosophy)"
-                ],
-                [
-                  "4. Upanishads",
-                  "Philosophical texts (Vedanta · Jnana & Bhakti Marg)"
-                ]
-              ]
-            }
+          "tables": [],
+          "diagrams": [
+            "pg_a22_vedas_tree"
           ]
         },
         {
@@ -913,8 +882,9 @@
         {
           "p": 25,
           "lines": [
-            "• Atharva Veda Upanishads: Mundaka (Satyameva Jayate — longer than Mandukya), Maha Upanishad Ch.6 (Vasudhaiva Kutumbakam), Mandukya.",
-            "• Early Vedic (Rig Veda) mentions Himvanta (Himalayas), Hindu Kush, and Sapta Sindhu (7 rivers)."
+            "• Atharva Veda Upanishads: Mundaka (source of “Satyameva Jayate”; longer than Mandukya), Maha Upanishad Ch. 6 (source of “Vasudhaiva Kutumbakam” — the whole world is one family), Mandukya.",
+            "• Upanishads (also known as Vedanta) hold the philosophical teachings of the Vedas; Vedangas are the 6 tools to understand Vedas.",
+            "• Rigveda Geography: Mentions Himvanta (Himalayas), Hindu Kush, and Sapta Sindhu (seven rivers)."
           ],
           "tables": [
             {
@@ -1073,9 +1043,10 @@
         {
           "p": 27,
           "lines": [
-            "• Rigvedic religion: Naturalistic polytheism; NO idols, NO animal worship; sacrificial prayers.",
-            "• Later Vedic (1000–600 BCE): Expansion from Punjab → Western UP (Kuru–Panchala) → Eastern UP using Iron (Krishna/Shyam Ayas) + horses.",
-            "• Ganga mentioned 1×, Yamuna 3×, Saraswati 50+× in Rigveda. Crops: Vrihi (rice), Godhuma (wheat), Yava (barley), Dhanya (grains)."
+            "• Rigvedic Religion: Naturalistic polytheism (nature worship); NO idol worship, NO animal worship; performed sacrificial prayers. Pottery: Ochre / Black-and-Red Ware.",
+            "• Later Vedic Expansion (1000–600 BCE): Punjab → Western UP (Upper: Kuru, Middle: Panchala) → Eastern UP Doab, driven by iron weapons (Krishna / Shyam Ayas — “Ayas” = metal) & horses.",
+            "• Rigvedic River Mentions: Ganga 1× · Yamuna 3× · Saraswati 50+×.",
+            "• Agriculture: Chief livelihood (even king did manual labour in the field). Terms: Vrihi (rice) · Godhuma (wheat) · Yava (barley) · Dhanya (grains & cereals)."
           ],
           "tables": [
             {
@@ -1331,54 +1302,62 @@
         {
           "p": 32,
           "lines": [
-            "• Origin of Heterodox (Nastika) sects: opposed Brahmanical dominance, costly Vedic animal sacrifices (harming agrarian economy), & birth-based Varna; punch-marked coins boosted Vaishya traders; Kshatriya founders (Mahavira & Buddha). Neither accepts a supreme creator God.",
-            "• Vardhamana Mahavira (24th, “Nayaputta”): b. 540 BCE Kundagram (Vaishali, Bihar) · d. 468 BCE Pavapuri (age 72) · Father Siddhartha (Jnatrika) · Mother Trishala (Licchavi) · Wife Yashoda · Daughter Priyadarshana (m. Jamali, 1st disciple). Left home at 30 with Makkhali Gosala."
+            "Vardhamana Mahavira (24th Tirthankara · “Nayaputta”)",
+            "• Birth: ~540 BCE, Kundagram (Vaishali, Bihar) · Death: 468 BCE, Pavapuri (Bihar, age 72).",
+            "• Family: Father Siddhartha (Jnatrika Kshatriya clan) · Mother Trishala (Licchavi princess) · Wife Yashoda · Daughter Priyadarshana (Anojja), married Jamali (Mahavira's 1st disciple).",
+            "• Renunciation: Left home at age 30 alongside Makkhali Gosala."
           ],
           "tables": [
             {
-              "caption": "Important Jain Tirthankaras (Total: 24)",
+              "caption": "Seven Reasons for Origin of Jainism & Buddhism (PDF p.32)",
               "headers": [
-                "Number",
-                "Name",
-                "Birthplace",
-                "Emblem / Symbol"
+                "Factor",
+                "Why Heterodox (Nastika) Sects Rose"
               ],
               "rows": [
                 [
-                  "1st",
-                  "Rishabh Dev (Adinatha)",
-                  "Ayodhya",
-                  "Bull"
+                  "Brahmanical Dominance",
+                  "Rejected ritualistic interpretation of the Vedas & Brahmanical supremacy"
                 ],
                 [
-                  "22nd",
-                  "Arishtanemi (Neminatha)",
-                  "Sauripura",
-                  "Shankh (Conch)"
+                  "Agrarian Economy & Coins",
+                  "Vedic animal sacrifices hurt farming; punch-marked coins enriched Vaishya traders who financed non-violent faiths"
                 ],
                 [
-                  "23rd",
-                  "Parshvanatha",
-                  "Varanasi",
-                  "Serpent (Hooded Snake)"
+                  "Varna System",
+                  "Rejected birth-based hierarchy & promoted equality (Jainism linked Varna to Karma/actions)"
                 ],
                 [
-                  "24th",
-                  "Vardhamana Mahavira",
-                  "Kundagram (Vaishali)",
-                  "Lion"
+                  "Ahimsa (Non-violence)",
+                  "Strict emphasis on non-violence across both philosophies"
+                ],
+                [
+                  "Kshatriya Leadership",
+                  "Both Mahavira & Buddha were Kshatriyas — reacting against Brahmanical supremacy"
+                ],
+                [
+                  "Heterodox (Nastika) Philosophy",
+                  "Unlike orthodox traditions, rejected the infallibility & authority of the Vedas"
+                ],
+                [
+                  "Concept of God",
+                  "Neither accepts a supreme creator God (Jainism: perfected souls; early Buddhism: agnostic)"
                 ]
               ]
             }
+          ],
+          "diagrams": [
+            "pg_a32_tirthankaras"
           ]
         },
         {
           "p": 33,
           "lines": [
-            "• Mahavira (24th Tirthankara): Enlightenment at 42 under a Sal tree at Jambhikagrama (Rijupalika river); 1st sermon at Pava; Rigveda mentions only Rishabh Dev (1st) & Arishtanemi (22nd).",
-            "• Ajivika Sect: founded by Makkhali Gosala (extreme fatalism & asceticism).",
+            "• Mahavira Enlightenment & 1st Sermon: At age 42 under a Sal tree at Jambhikagrama (Rijupalika river, Bihar); 1st sermon at Pava, Kushinagar (UP). Note: Rigveda mentions only Rishabhadev (1st) and Arishtanemi (22nd).",
+            "• Ajivika Sect: Founded by Makkhali Gosala — extreme fatalism (niyati/fate) and severe asceticism.",
             "• Jain Triratnas (3 Jewels to Moksha): Right Knowledge (Samyak Jnana) · Right Faith (Samyak Darshana) · Right Conduct (Samyak Charitra).",
-            "• Split (Digambara vs Shvetambara): Chandragupta Maurya & Bhadrabahu migrated to Shravanabelagola (Sallekhana fasting) → Digambaras (sky-clad); Sthulabhadra stayed in Magadha → Shvetambaras. Texts: Angas."
+            "• Fifth Vow Note: Mahavira added Brahmacharya (celibacy/fidelity) to the 4 vows (Chaturyama Dharma) taught by Parshvanath.",
+            "• Digambara vs Shvetambara Split: Severe Magadha famine led Chandragupta Maurya & Bhadrabahu to Shravanabelagola (Chandragiri hills, Karnataka — Sallekhana ritual fasting) → Digambaras (sky-clad); Sthulabhadra stayed in Magadha → Shvetambaras (white-clad). Core texts: Angas."
           ],
           "tables": [
             {
@@ -1566,10 +1545,57 @@
         {
           "p": 36,
           "lines": [
-            "• Four Noble Truths: (1) Suffering (Dukkha) · (2) Cause = Desire (Tanha) · (3) End of suffering (Nirodha) · (4) Path = Eightfold Path (Magga).",
-            "• Major Disciples: Sariputta, Upali, Moggallana, Ananda, Mahakasyapa, Subhuti · Three Jewels (Triratna): Buddha, Dhamma, Sangha."
+            "Major Disciples of Gautam Buddha",
+            "• Sariputta · Ananda · Upali · Mahakasyapa · Moggallana · Subhuti."
           ],
           "tables": [
+            {
+              "caption": "Six Mudras of Buddha — Guide to Enlightenment (PDF p.36)",
+              "headers": [
+                "#",
+                "Mudra",
+                "Literal Gesture",
+                "Meaning / Symbolism"
+              ],
+              "rows": [
+                [
+                  "1",
+                  "Dharmachakra",
+                  "“Teaching Wheel”",
+                  "Represents the Buddha's first sermon & teachings"
+                ],
+                [
+                  "2",
+                  "Abhaya",
+                  "“Fearless”",
+                  "Protection, peace & overcoming fear"
+                ],
+                [
+                  "3",
+                  "Bhumisparsha",
+                  "“Touching the Earth”",
+                  "Calls Earth to witness Buddha's enlightenment"
+                ],
+                [
+                  "4",
+                  "Varada",
+                  "“Generosity”",
+                  "Giving, charity & compassion"
+                ],
+                [
+                  "5",
+                  "Dhyana",
+                  "“Meditation”",
+                  "Contemplation, balance & inner peace"
+                ],
+                [
+                  "6",
+                  "Vitarka",
+                  "“Discussion / Teaching”",
+                  "Reasoned discussion & transmission of teachings"
+                ]
+              ]
+            },
             {
               "caption": "All Four Buddhist Councils — Chronological (PDF pp.36–37)",
               "headers": [
@@ -1610,13 +1636,20 @@
                 ]
               ]
             }
+          ],
+          "diagrams": [
+            "pg_a36_buddha_triratna"
           ]
         },
         {
           "p": 37,
           "lines": [
-            "• Tripitaka (“Three Baskets”): (1) Sutta Pitaka — teachings compiled by Ananda (5 Nikayas: Digha, Majjhima, Samyutta, Anguttara, Khuddaka) · (2) Vinaya Pitaka — monastic rules · (3) Abhidhamma Pitaka — philosophy.",
-            "• Pali Literature: Milindapanho (Menander & Nagasena) · Visuddhimagga (Buddhaghosa) · Nettipakarana · Dipavamsa (oldest Sri Lankan chronicle) · Mahavamsa (Mahanama, 5th c. CE)."
+            "Tripitaka (“Three Baskets” of Buddhist Texts)",
+            "• 1. Sutta Pitaka: Buddha's sermons & dialogues compiled by Ananda; 5 Nikayas (Digha, Majjhima, Samyutta, Anguttara, Khuddaka).",
+            "• 2. Vinaya Pitaka: Monastic codes and rules of discipline.",
+            "• 3. Abhidhamma Pitaka: Philosophical interpretation of the Sutta Pitaka.",
+            "Key Pali Literature",
+            "• Milindapanho (dialogue: Indo-Greek king Menander/Milinda & monk Nagasena) · Visuddhimagga (Buddhaghosa) · Nettipakarana · Dipavamsa (oldest Sri Lankan chronicle) · Mahavamsa (5th c. CE epic by monk Mahanama)."
           ],
           "tables": [
             {
@@ -1953,8 +1986,8 @@
         {
           "p": 44,
           "lines": [
-            "• Rise factors: Iron tools, urbanisation, trade routes, decline of tribal polity, armies, Varna stratification, fertile Ganga plains.",
-            "• Vajji was an 8-clan republic (Jnatrika, Videha, Lichchhavi). Early leader Kasi → Kosala → finally Magadha rose supreme."
+            "• Vajji Confederation: Composed of 8 clans — three most powerful were Jnatrika, Videha, and Lichchhavi.",
+            "• Power Shift: Kasi was earliest dominant Mahajanapada → followed by Kosala → finally Magadha rose supreme."
           ],
           "tables": [
             {
@@ -2064,6 +2097,9 @@
                 ]
               ]
             }
+          ],
+          "diagrams": [
+            "pg_a44_mahajanapadas"
           ]
         },
         {
@@ -2406,8 +2442,8 @@
         {
           "p": 55,
           "lines": [
-            "• Barabar Hill Caves (Ashoka) & Nagarjuni Caves (grandson Dasharatha Maurya) in Bihar: oldest surviving rock-cut caves — built for Ajivika monks [CORRECTED: PDF misprint said Buddhist monks], incl. Lomas Rishi Cave.",
-            "• Nigali Sagar (Nepal): Ashoka rebuilt Konagamana Stupa · Rummindei (Lumbini) Pillar: commemorates Buddha’s birthplace; reduced village tax (Bhaga) to ⅛."
+            "• Barabar Hill Caves (Ashoka) & Nagarjuni Caves (grandson Dasharatha Maurya) in Bihar: oldest surviving rock-cut caves in India, built for Ajivika monks (incl. Lomas Rishi Cave).",
+            "• Nigali Sagar Inscription (Nepal): Ashoka rebuilt the Konagamana / Kanakamuni Stupa · Rummindei (Lumbini) Pillar: commemorates Buddha's birthplace; Ashoka reduced local village tax (Bhaga) to ⅛."
           ],
           "tables": [
             {
@@ -2505,45 +2541,10 @@
         {
           "p": 56,
           "lines": [
-            "• Megasthenes (Indica): Municipal & Army each had 6 committees × 5 members. Kautilya’s Saptanga Theory: 7 limbs (King, Ministers, Territory, Forts, Treasury, Military, Allies).",
-            "• Megasthenes’ 7 social classes (PCS TWO C): Philosophers, Cultivators, Shepherds/Hunters, Traders, Warriors, Overseers (spies), Councillors."
+            "• Megasthenes (“Indica”): Municipal administration had 6 committees × 5 members; Army also had 6 committees × 5 members.",
+            "• Kautilya's Saptanga Theory: 7 limbs of state (King, Ministers, Territory, Forts, Treasury, Military, Allies — see p.55 table)."
           ],
           "tables": [
-            {
-              "caption": "Five Mauryan Provinces & Capitals",
-              "headers": [
-                "Province",
-                "Region",
-                "Capital"
-              ],
-              "rows": [
-                [
-                  "Prachyapatha",
-                  "East",
-                  "Tosali"
-                ],
-                [
-                  "Avantipatha",
-                  "West",
-                  "Ujjain"
-                ],
-                [
-                  "Uttarapatha",
-                  "North",
-                  "Taxila"
-                ],
-                [
-                  "Dakshinapatha",
-                  "South",
-                  "Suvarnagiri"
-                ],
-                [
-                  "Prachi",
-                  "UP + Bihar (Centre)",
-                  "Pataliputra"
-                ]
-              ]
-            },
             {
               "caption": "Key Mauryan Officers (PDF p.56)",
               "headers": [
@@ -2596,7 +2597,55 @@
                   "Created by Ashoka to spread Dhamma"
                 ]
               ]
+            },
+            {
+              "caption": "TRICK: PCS TWO C — Megasthenes’ 7 Classes of Mauryan Society (PDF p.56)",
+              "headers": [
+                "Letter",
+                "Social Class",
+                "Notes"
+              ],
+              "rows": [
+                [
+                  "P",
+                  "Philosophers",
+                  "Scholars & priests"
+                ],
+                [
+                  "C",
+                  "Cultivators / Farmers",
+                  "Largest class (agriculture)"
+                ],
+                [
+                  "S",
+                  "Shepherds & Hunters",
+                  "Pastoral & forest dwellers"
+                ],
+                [
+                  "T",
+                  "Traders",
+                  "Merchants & artisans"
+                ],
+                [
+                  "W",
+                  "Warriors",
+                  "Standing army / soldiers"
+                ],
+                [
+                  "O",
+                  "Overseers (Spies)",
+                  "Reported state affairs to king"
+                ],
+                [
+                  "C",
+                  "Councillors",
+                  "Advisers & high administrators"
+                ]
+              ]
             }
+          ],
+          "diagrams": [
+            "pg_a56_mauryan_provinces"
           ]
         },
         {
@@ -2795,8 +2844,13 @@
         {
           "p": 62,
           "lines": [
-            "• Satavahana/Ikshvaku art: Amaravati & Nagarjunakonda stupas (white limestone). Symbolic Hinayana phase vs anthropomorphic Mahayana phase (Mathura/Gandhara).",
-            "• Chedi Dynasty (Kalinga): King Kharavela · Hathigumpha inscription at Udayagiri–Khandagiri hills (Bhubaneswar, Odisha) · Capital: Kalinganagara."
+            "Satavahana & Ikshvaku Art",
+            "• Rock-cut Chaityas & Viharas in Maharashtra: Bhaja, Kanheri & Karla caves; initial excavation of Ajanta Caves began.",
+            "• Amaravati School of Art (Krishna–Godavari valley; Amaravati & Nagarjunakonda stupas, AP): white marble-like limestone with intricate narrative Jataka carvings.",
+            "• Symbolic Phase (Hinayana — Sanchi, Bharhut, early Amaravati): Buddha shown via empty throne, footprints, Bodhi tree, or Dharmachakra (no human form).",
+            "• Anthropomorphic Phase (Mahayana — Kushan / Kanishka era): First human-form Buddha statues in Mathura & Gandhara schools, later adopted at Amaravati.",
+            "Chedi Dynasty (Kalinga)",
+            "• King Kharavela · Hathigumpha inscription at Udayagiri–Khandagiri twin hills (Bhubaneswar, Odisha)."
           ],
           "tables": [
             {
@@ -2839,27 +2893,15 @@
         {
           "p": 63,
           "lines": [
-            "• Region: Kalinga (modern - day Odisha)",
-            "• Capital: Kalinganagara (near Sisupalgarh, Odisha) [CORRECTED — Shuktimati was the capital of the earlier Bundelkhand Chedi Mahajanapada, not Kharavela’s Kalinga Chedi/Mahameghavahana dynasty]",
-            "• Time Period: First century BCE (100 BCE - 1 BCE)",
-            "• Around 200 BCE, although no empire matched the Mauryas in size, this period was still significant for the growth of Indo-Central Asian contacts. During this era, invasions were carried out by several tribes located from the west of China to Iran.",
-            "• Reasons for the Invasions:",
-            "• Construction of the Great Wall of China.",
-            "• Weakening of the Seleucid Empire.",
+            "• Region: Kalinga (modern-day Odisha) · Capital: Kalinganagara (near Sisupalgarh, Odisha; note Shuktimati belonged to the earlier Bundelkhand Chedi Mahajanapada) · 1st century BCE.",
             "Invasions from Central Asia (2nd Century BCE Onwards)",
-            "Indo-Greeks",
-            "• The Greeks were the first to cross the Hindu Kush mountains.",
-            "• Bactrians are also known as Indo-Greeks.",
-            "• Most famous ruler: Menander / Milinda (who embraced Buddhism). The dialogue between Milinda and Nagasena (a Buddhist monk) is recorded in the \"Milindapanho\".",
-            "• Menander's capital was Sialkot.",
-            "• They were the first to introduce gold coins.",
-            "• They were the first to issue coins that could be definitely attributed to kings (the coins featured portraits of the kings).",
-            "• The Indo-Greek king Demetrius issued coins with bilingual inscriptions.",
-            "• They introduced Hellenistic art (which is visible in Gandhara art) in the north-western region.",
-            "• In the Gandhara style of art, the wavy/curly hair of Buddha and his calm, serene, and expressionless",
-            "(meditative) facial expression reflect the influence of the Greek god 'Apollo'.",
-            "Garuda Pillar Inscription",
-            "• Heliodorus, the ambassador of the Indo-Greek ruler Antialcidas of Taxila, erected the 'Garuda Pillar' (Garudadhvaja Stambha) in honor of Lord Vasudeva (Vishnu) at Vidisha (Besnagar, Madhya Pradesh) during the 14th year of the reign of the Shunga ruler Bhagabhadra."
+            "• Causes (~200 BCE): Construction of the Great Wall of China & weakening of the Seleucid Empire pushed nomadic tribes west of China toward Iran and India.",
+            "Indo-Greeks (Bactrians)",
+            "• First to cross the Hindu Kush mountains. Most famous ruler: Menander / Milinda (capital: Sialkot; embraced Buddhism; dialogue with monk Nagasena recorded in “Milindapanho”).",
+            "• Coins: First to issue gold coins & portrait coins attributable to specific kings; Demetrius issued bilingual-inscription coins.",
+            "• Hellenistic Art: Influenced Gandhara style (Apollo-like wavy hair & calm, meditative expression).",
+            "Garuda Pillar Inscription (Besnagar / Vidisha, MP)",
+            "• Erected by Heliodorus (ambassador of Indo-Greek ruler Antialcidas of Taxila) in honour of Lord Vasudeva (Vishnu) during the 14th regnal year of Shunga ruler Bhagabhadra."
           ]
         },
         {
@@ -3075,7 +3117,8 @@
         {
           "p": 70,
           "lines": [
-            "• South India Megalithic Age (Iron Age, ~2500–500 BCE): skipped a distinct Bronze Age; pastoralists with secondary agriculture; Black and Red Ware pottery; history begins with Chera, Pandya & Chola dynasties."
+            "• South India Megalithic Age (Iron Age, ~2500–500 BCE): Transitioned directly to Iron Age (no distinct Bronze Age) with large stone burials; pastoral community with secondary agriculture; Black-and-Red Ware pottery.",
+            "• Recorded history of South India begins with the Chera, Pandya & Chola dynasties (Muvendar — see overview diagram above)."
           ],
           "tables": [
             {
@@ -3099,14 +3142,17 @@
                 ]
               ]
             }
+          ],
+          "diagrams": [
+            "pg_a70_tamilakam_map"
           ]
         },
         {
           "p": 71,
           "lines": [
-            "• Sangam Age (3rd c. BCE – 3rd c. CE): Tamil assemblies (Muchchangam) patronised by Pandyas south of Krishna–Tungabhadra.",
-            "• Literature in Tamil: Melkannakku (18 narrative: Ettuthokai 8 anthologies, Pattupattu 10 long songs) & Kilkanakku (18 didactic: Tirukkural, Naladiyar). Tolkappiyam (2nd Sangam, grammar).",
-            "• Panini’s Ashtadhyayi (~400 BCE): oldest treatise on Sanskrit grammar."
+            "• Sangam Age (3rd c. BCE – 3rd c. CE): Tamil assemblies (Muchchangam) held south of Krishna & Tungabhadra rivers; all 3 patronised by the Pandyas.",
+            "• No texts survive from the 1st Sangam. Patinenmelkanakku preserves the oldest surviving Tamil poems; Tolkappiyam (by Tolkappiyar, 2nd Sangam) is the earliest Tamil grammar.",
+            "• Ashtadhyayi (~400 BCE, Maharishi Panini): Oldest and most authentic treatise on Sanskrit grammar (5th–4th c. BCE)."
           ],
           "tables": [
             {
@@ -3134,6 +3180,9 @@
                 ]
               ]
             }
+          ],
+          "diagrams": [
+            "pg_a71_sangam_lit"
           ]
         },
         {
@@ -3165,11 +3214,38 @@
         {
           "p": 73,
           "lines": [
-            "• Cheras (Kerala/TN): Capital Vanji/Karur · Ports Muziris & Tondi · Emblem Bow & Arrow · Greatest Senguttuvan (Red Chera, Pattini/Kannagi cult) · Pugalur inscr.",
-            "• Cholas (Cholamandalam): Capitals Puhar (Kaveripattinam port) & Uraiyur · Emblem Tiger · Earliest Elara · Greatest Karikala (Battle of Venni).",
-            "• Pandyas (TN): Capital Madurai (Vaigai river) · Port Korkai (pearls, Roman trade) · Emblem Fish."
+            "• Note: Karikala defeated the combined armies of the Cheras and Pandyas at the Battle of Venni along the Kaveri river. Uraiyur was famous for cotton cloth trade."
           ],
           "tables": [
+            {
+              "caption": "Cheras, Cholas & Pandyas — Sangam Kingdoms Compared (PDF p.73)",
+              "headers": [
+                "Kingdom",
+                "Capital & Port",
+                "Emblem",
+                "Key Rulers & Facts"
+              ],
+              "rows": [
+                [
+                  "Cheras (Kerala/TN)",
+                  "Vanji / Karur · Ports: Muziris, Tondi",
+                  "Bow & Arrow",
+                  "Senguttuvan (“Red Chera”, Kannagi / Pattini cult) · Pugalur inscr."
+                ],
+                [
+                  "Cholas (Cholamandalam)",
+                  "Uraiyur & Puhar (Kaveripattinam)",
+                  "Tiger",
+                  "Earliest: Elara · Greatest: Karikala (Battle of Venni) · Cotton trade & navy"
+                ],
+                [
+                  "Pandyas (TN)",
+                  "Madurai (Vaigai) · Port: Korkai",
+                  "Fish",
+                  "1st mentioned by Megasthenes (pearls) · Roman trade"
+                ]
+              ]
+            },
             {
               "caption": "Sangam Social Classes & Tamil Terms",
               "headers": [
@@ -3362,8 +3438,12 @@
         {
           "p": 78,
           "lines": [
-            "• Samudragupta (“Napoleon of India”, V. A. Smith): undefeated; titles Param Bhagavata, Kaviraja, Sarva-raj-ochchhetta, Anukampavan; Veena coins.",
-            "• Chandragupta II (380–415 CE): took power after defeating Ramagupta & Shakas."
+            "Samudragupta (Undefeated in Battle)",
+            "• Prayag Prashasti Campaigns: Two phases in Aryavarta (North India) — 1st defeated 3 rulers (Achyuta, Nagasena, Kotakulaja / Ganapatinaga); 2nd defeated 9 rulers. Also subdued Atavika (forest) kingdoms, frontier states, and republics.",
+            "• Titles & Coins: “Napoleon of India” (V. A. Smith), Param Bhagavata, Sarva-raj-ochchhetta (uprooter of all kings), Lichchhavi, Kaviraja; shown playing the Veena on coins.",
+            "• Diplomacy: Allowed Meghavarman (Buddhist king of Ceylon/Sri Lanka) to build a monastery at Bodh Gaya → called “Anukampavan” (Compassionate).",
+            "Chandragupta II (380–415 CE)",
+            "• Gained power after killing his brother Ramagupta and defeating the Shaka invader."
           ],
           "tables": [
             {
@@ -3785,25 +3865,40 @@
         {
           "p": 87,
           "lines": [
-            "Main Reasons for the decline of Gupta Empire",
-            "Main Reasons for the Decline of the Gupta Empire:",
-            "• Repeated invasions by the Hunas (a Central Asian nomadic tribe) and the declaration of independence by feudatories were the two biggest reasons for the decline of the Gupta Empire.",
-            "• Additionally, economic weakness (decline in trade) and incompetent successors after Skandagupta also accelerated this decline.",
-            "• Founder: Pushyabhuti",
-            "• They ruled in Thanesar (now in Haryana).",
-            "• Son: Prabhakaravardhana",
-            "• Prabhakaravardhana had two sons and one daughter:",
-            "1. Rajyavardhana (eldest)",
-            "2. Harshavardhana (youngest)",
-            "• Rajyashri (daughter), who was married to Grahavarman (who was a member of the Maukhari dynasty ruling over Kannauj).",
-            "• Grahavarman was killed by the combined army of Devagupta (ruler of Malwa) and Shashanka (ruler of Gauda). After this, Rajyavardhana was also killed. In revenge, Harshavardhana defeated Shashanka, the king of Gauda.",
-            "Pushyabhuti / Vardhana Dynasty",
-            "Harshavardhana (606 AD – 647 AD):",
-            "• Capital: Kannauj",
-            "• He defeated Dhruvasena II (ruler of the Maitraka dynasty) and then married his daughter to him to secure the western border.",
-            "• He was a Shaivite and patronized Buddhism.",
-            "• Harshavardhana was given the title of \"Sakalottarapathanatha\", which means the Lord of North India (mentioned in Chalukya inscriptions).",
-            "• Pulakeshin II, the Chalukya ruler of Badami, defeated Harshavardhana on the banks of the Narmada River around 618 AD. The primary evidence of this victory is found in the Aihole Prashasti (634 AD), composed by Pulakeshin II's court poet Ravikirti."
+            "Main Reasons for Decline of the Gupta Empire",
+            "• Repeated Huna (Central Asian nomadic) invasions and feudatories declaring independence were the two biggest causes.",
+            "• Economic weakness (declining trade) and weak successors after Skandagupta accelerated the collapse."
+          ],
+          "tables": [
+            {
+              "caption": "Pushyabhuti (Vardhana) Dynasty & Harshavardhana (PDF p.87)",
+              "headers": [
+                "Ruler / Event",
+                "Key Details"
+              ],
+              "rows": [
+                [
+                  "Founder & Base",
+                  "Pushyabhuti · Thanesar (Haryana)"
+                ],
+                [
+                  "Prabhakaravardhana",
+                  "Sons: Rajyavardhana (eldest), Harshavardhana · Daughter: Rajyashri (m. Grahavarman, Maukhari of Kannauj)"
+                ],
+                [
+                  "Kannauj Crisis",
+                  "Devagupta (Malwa) & Shashanka (Gauda) killed Grahavarman & Rajyavardhana; Harsha avenged by defeating Shashanka"
+                ],
+                [
+                  "Harshavardhana (606–647 CE)",
+                  "Capital: Kannauj · Shaivite & Buddhist patron · Title: “Sakalottarapathanatha” · Marriage alliance w/ Dhruvasena II (Maitraka)"
+                ],
+                [
+                  "Battle of Narmada (~618 CE)",
+                  "Pulakeshin II (Badami Chalukya) defeated Harsha (Aihole Prashasti, 634 CE by Ravikirti)"
+                ]
+              ]
+            }
           ]
         },
         {
@@ -3901,23 +3996,16 @@
         {
           "p": 91,
           "lines": [
-            "• Capital: Manyakheta (present-day Malkhed, Karnataka).",
-            "• Renowned for military power, literary patronage, and support for Jainism and Shaivism.",
-            "Rashtrakuta Dynasty (753 CE - 973 CE)",
-            "• Pallav Architecture — Each Ratha has a distinct plan, showcasing architectural diversity:",
-            "Dantidurga (735 AD - 756 AD):",
-            "• Established the Rashtrakuta dynasty by defeating the Badami Chalukyas.",
-            "• Titles assumed: Prithvivallabha, Rajadhiraja.",
-            "• Sanjan copper plate (Copper-plate inscription of Dantidurga): Records victories over Kalinga, Malava, Lata, Tanka, Koshala, and Gurjara king Nagabhata I.",
-            "• Performed the Hiranyagarbha (Golden womb) ritual in Ujjain to claim Kshatriya status.",
-            "• Defeated Kirtivarman II, the last ruler of the Badami Chalukyas.",
-            "Krishna I (756 AD - 774 AD):",
-            "• He was the successor and paternal uncle of Dantidurga.",
-            "• Patron of Shaivism. Continued military campaigns against Chalukyas and Pallavas.",
-            "• Built the Kailasanatha Temple at Ellora.",
-            "• Mughal ruler Aurangzeb once attempted to destroy the temple, but could not do so.",
-            "Govinda II:",
-            "• Son of Krishna I, a weak ruler with a short reign who achieved no significant victories."
+            "Rashtrakuta Dynasty (753–973 CE)",
+            "• Capital: Manyakheta (present-day Malkhed, Karnataka). Renowned for military power, literature, Jainism & Shaivism.",
+            "Dantidurga (735–756 CE)",
+            "• Founded the dynasty by defeating Kirtivarman II (last Badami Chalukya). Titles: Prithvivallabha, Rajadhiraja.",
+            "• Sanjan Copper Plate: Records victories over Kalinga, Malava, Lata, Tanka, Koshala & Gurjara king Nagabhata I.",
+            "• Performed Hiranyagarbha (“Golden Womb”) ritual at Ujjain to claim Kshatriya status.",
+            "Krishna I (756–774 CE)",
+            "• Uncle & successor of Dantidurga; patron of Shaivism; built Kailasanatha Temple at Ellora (Aurangzeb later failed to demolish it).",
+            "Govinda II",
+            "• Son of Krishna I; short, weak reign with no major victories."
           ]
         },
         {
@@ -3983,21 +4071,51 @@
         {
           "p": 94,
           "lines": [
-            "Dynasties That Emerged After the Rashtrakutas Dynasty Region Relation to Rashtrakutas Western Chalukyas (Kalyani) Karnataka Direct successors",
-            "Paramaras Malwa Former Feudatories",
-            "Kalachuris (Tripuri) Madhya Pradesh Regional beneficiaries",
-            "Yadavas (Seuna) Maharashtra Former Feudatories",
-            "Eastern Chalukyas Andhra Pradesh Strengthened & Expanded due to vacuum",
-            "Cholas Tamil Nadu",
-            "Chalukyas of Kalyani (Later Chalukyas)",
-            "Parmar Dynasty",
-            "• Region: Malwa",
-            "• Capital: Dhara",
-            "• Famous Ruler: Raja Bhoja",
-            "• Architecture: Malwa Nagara style",
-            "• Origin: Ex-feudatories of Rashtrakutas",
-            "• Statue of Raja Bhoja, a legendary Indian king from the 11th century.",
-            "• Location: The 32-foot-high bronze statue is located at the Upper Lake in Bhopal, Madhya Pradesh, India."
+            "Paramara (Parmar) Dynasty",
+            "• Region: Malwa · Capital: Dhara · Ex-feudatories of Rashtrakutas.",
+            "• Famous Ruler: Raja Bhoja (Malwa Nagara architecture; 32-ft bronze statue at Upper Lake, Bhopal, MP)."
+          ],
+          "tables": [
+            {
+              "caption": "Dynasties Emerging After the Rashtrakutas (PDF p.94)",
+              "headers": [
+                "Dynasty",
+                "Region",
+                "Relation to Rashtrakutas"
+              ],
+              "rows": [
+                [
+                  "Western Chalukyas (Kalyani)",
+                  "Karnataka",
+                  "Direct successors"
+                ],
+                [
+                  "Paramaras (Parmar)",
+                  "Malwa",
+                  "Former feudatories"
+                ],
+                [
+                  "Kalachuris (Tripuri)",
+                  "Madhya Pradesh",
+                  "Regional beneficiaries"
+                ],
+                [
+                  "Yadavas (Seuna)",
+                  "Maharashtra",
+                  "Former feudatories"
+                ],
+                [
+                  "Eastern Chalukyas",
+                  "Andhra Pradesh",
+                  "Strengthened & expanded into vacuum"
+                ],
+                [
+                  "Cholas",
+                  "Tamil Nadu",
+                  "Rose as southern imperial power"
+                ]
+              ]
+            }
           ]
         },
         {
@@ -4134,20 +4252,14 @@
         {
           "p": 98,
           "lines": [
-            "Temple Architecture",
-            "NAGARA STYLE OF TEMPLE ARCHITECTURE",
-            "• Emerged in the 5th century CE (Gupta Period); spread across North India (Himalayas to Vindhyas).",
-            "• Mandapa & Antarala: Pillared assembly hall (Mandapa) in front of the sanctum, connected by a narrow vestibule (Antarala).",
-            "• Garbhagriha: (sanctum sanctoram) Innermost sanctum housing the main deity, located directly beneath the tallest tower.",
-            "• Shikhara: Tall, curvilinear (beehive-shaped) tower curving inward at the top.",
-            "• Amalaka & Kalasha: A ribbed stone disc (Amalaka) placed atop the Shikhara, crowned by a pot- shaped finial (Kalasha).",
-            "• Urushringa (also spelled Urushringa or Uru-shringa) refers to the smaller, subsidiary miniature towers (spirelets) attached to the sides of the main Shikhara.",
-            "• Jagati: Raised stone platform/plinth with steps leading up to the temple.",
-            "Kandariya Mahadeva Temple",
-            "• Location: Khajuraho (Chhatarpur district, Madhya Pradesh), part of the Western Group of Temples.",
-            "• Built by the Chandela Dynasty (credited to King",
-            "Vidyadhara around 1025–1050 CE)",
-            "• Dedicated Deity: Lord Shiva (houses a marble Shiva Linga in the sanctum)."
+            "Temple Architecture — Nagara Style (5th c. CE, Himalayas to Vindhyas)",
+            "• Emerged in the Gupta period across North India (label diagram above shows Jagati, Adhisthana, Garbhagriha, Shikhara, Urushringa, Amalaka, Kalasha, Antarala & Mandapas).",
+            "• Key Terms: Garbhagriha (innermost deity sanctum) · Shikhara (curvilinear beehive spire) · Urushringa (miniature side spirelets) · Amalaka (ribbed stone disc) · Kalasha (pot finial) · Mandapa & Antarala (pillared hall & vestibule) · Jagati (raised stone plinth).",
+            "Kandariya Mahadeva Temple (Khajuraho, Chhatarpur, MP)",
+            "• Western Group · Built by Chandela King Vidyadhara (~1025–1050 CE) · Dedicated to Lord Shiva (marble Shiva Linga)."
+          ],
+          "diagrams": [
+            "pg_a98_nagara_arch"
           ]
         },
         {
@@ -4164,7 +4276,6 @@
             "• It is the only temple at Khajuraho that still preserves its complete Panchayatana layout (high Jagati platform + main shrine + all 4 corner subsidiary shrines intact).",
             "• Sanctum doorway depicts the Dashavatara (10 avatars of Vishnu) with Goddess Lakshmi on the lintel;",
             "plinth walls show battle, hunting, and royal processions.",
-            "Lakshmana Temple",
             "BHUMIJA STYLE OF TEMPLE ARCHITECTURE",
             "• Derived from Sanskrit meaning \"born from the earth\" or \"storeyed\".",
             "• Emerged in the 10th-11th century CE in Malwa (Madhya Pradesh) under the Paramara rulers (notably King Bhoja and King Udayaditya).",
@@ -4178,227 +4289,312 @@
         {
           "p": 100,
           "lines": [
-            "• Regional Spread: Spread from Malwa to Maharashtra, Rajasthan, Gujarat, and Chhattisgarh.",
-            "Examples",
-            "• Udayeshwara Temple (Udayapur, Madhya Pradesh): Built by Paramara King Udayaditya",
-            "• Ambarnath Shiva Temple (Thane, Maharashtra): Built by the Shilahara dynasty.",
-            "• Gondeshwar Temple (Sinnar, Maharashtra).",
-            "• Mahanaleshwar Temple (Menal, Rajasthan).",
-            "CHAUSATH YOGINI TEMPLE, MITAOLI (MORENA, MADHYA PRADESH)",
-            "• Also Known As: Ekattarso Mahadeva Temple.",
-            "• Dynasty & Builder: Built in the 11th century CE by King",
-            "Devapala of the Kachchhapaghata dynasty.",
-            "• Architecture: Circular plan atop a 100-foot hill with 65 chambers (64 for Yoginis + 1 for Devi) around an open courtyard and a central circular Shiva shrine.",
-            "• Widely cited as the architectural inspiration behind India's",
-            "Old Parliament House (Sansad Bhavan); also served as an ancient center for astrology and mathematics.",
-            "KALINGA STYLE OF TEMPLE ARCHITECTURE",
-            "• Three Deula (Tower) Types:",
-            "• Rekha Deula: Tall, curvilinear spire (Shikhara) rising vertically and curving sharply inward at the top over the sanctum (e.g., Lingaraja Temple, Jagannath Temple).",
-            "• Pidha Deula: Square building with a stepped, pyramid-shaped roof formed by horizontal tiers",
-            "(pidhas), used for outer assembly halls.",
-            "• Khakhara Deula: Rectangular building with a semi-cylindrical, barrel-vaulted roof resembling a Dravida Gopuram, built exclusively for Shakti/Devi shrines (e.g., Vaital Deula).",
-            "• Four Axial Chambers:",
-            "1. Deula / Vimana: Inner sanctum (Garbhagriha) housing the main deity.",
-            "2. Jagamohana: Pillared assembly hall (Mandapa) directly in front of the sanctum.",
-            "3. Natamandira: Festival and ritual dance hall.",
-            "4. Bhogamandapa: Hall of food offerings."
+            "Bhumija Style — Regional Spread & Examples",
+            "• Spread from Malwa to Maharashtra, Rajasthan, Gujarat & Chhattisgarh.",
+            "• Examples: Udayeshwara Temple (Udayapur, MP — Paramara King Udayaditya) · Ambarnath Shiva Temple (Thane, MH — Shilahara) · Gondeshwar Temple (Sinnar, MH) · Mahanaleshwar Temple (Menal, RJ).",
+            "Chausath Yogini Temple, Mitaoli (Morena, MP)",
+            "• Also called Ekattarso Mahadeva Temple · 11th c. CE by King Devapala (Kachchhapaghata dynasty).",
+            "• Circular open-courtyard plan atop a 100-ft hill with 65 chambers (64 Yoginis + 1 Devi) and central circular Shiva shrine; cited as inspiration for India's Old Parliament House (Sansad Bhavan) & centre for astrology/maths."
+          ],
+          "diagrams": [
+            "pg_a100_kalinga_deula"
           ]
         },
         {
           "p": 101,
           "lines": [
-            "PATRONAGE",
-            "• Somavamshi Dynasty (10th-11th Century CE):",
-            "• Lingaraja Temple (Bhubaneswar): Built by Yayati Kesari, finest Rekha Deula, dedicated to Harihara (combined form of Shiva and Vishnu).",
-            "• Mukteswara Temple (Bhubaneswar): Built by Yayati I, known as the \"Gem of Odisha Architecture\", famous for its free-standing arched gateway (Torana).",
-            "• Rajarani Temple (Bhubaneswar): Built of reddish-gold sandstone, unique because it has no presiding deity inside.",
-            "• Eastern Ganga Dynasty (12th-13th Century CE):",
-            "• Jagannath Temple (Puri): Built by Anantavarman Chodaganga Deva, called the \"White Pagoda\", part of the Char Dham.",
-            "• Konark Sun Temple (Puri district): Built by Narasimhadeva I, called the \"Black Pagoda\"",
-            "• Shaped like a gigantic stone chariot for Surya, featuring 24 intricately carved wheels (12 pairs, each ~10–12 ft wide) pulled by 7 spirited horses (4 on the south, 3 on the north).",
-            "• The 24 wheels symbolize the 24 hours of a day (or 12 months/fortnights), and each wheel functions as an accurate sundial whose spokes cast shadows showing the exact time of day.",
-            "• The 7 horses represent the 7 days of the week (and the 7 colors of sunlight).",
-            "• The original ~70-meter (229 ft) main sanctum tower (Rekha Deula) collapsed in the 19th century, leaving the 39-meter (128 ft) assembly hall (Jagamohana / Pidha Deula) and the detached Nata Mandir (dance hall) standing.",
-            "• Bhaumakara Dynasty (8th Century CE):",
-            "• Vaital (Baitala) Deula (Bhubaneswar): Prime example of Khakhara Deula architecture, dedicated to Goddess Chamunda.",
-            "Lingaraja Temple",
-            "Mukteswara Temple",
-            "Jagannath Temple"
+            "Konark Sun Temple — Chariot Symbolism",
+            "• 24 carved wheels (12 pairs, ~10–12 ft wide) pulled by 7 horses (4 south, 3 north) = 24 hours (each wheel acts as a sundial) and 7 days / 7 sunlight colours.",
+            "• Original ~70 m (229 ft) Rekha Deula collapsed in the 19th c., leaving the 39 m (128 ft) Jagamohana (Pidha Deula) & detached Nata Mandir."
+          ],
+          "tables": [
+            {
+              "caption": "Kalinga Temples & Royal Patronage (Odisha · PDF p.101)",
+              "headers": [
+                "Temple (Place)",
+                "Dynasty / Builder",
+                "Deula Type & Key Fact"
+              ],
+              "rows": [
+                [
+                  "Lingaraja (Bhubaneswar)",
+                  "Somavamshi · Yayati Kesari (10th–11th c.)",
+                  "Finest Rekha Deula · Harihara (Shiva + Vishnu)"
+                ],
+                [
+                  "Mukteswara (Bhubaneswar)",
+                  "Somavamshi · Yayati I",
+                  "“Gem of Odisha Architecture” · Arched Torana"
+                ],
+                [
+                  "Rajarani (Bhubaneswar)",
+                  "Somavamshi",
+                  "Reddish-gold sandstone · NO presiding deity"
+                ],
+                [
+                  "Jagannath (Puri)",
+                  "Eastern Ganga · Anantavarman Chodaganga Deva",
+                  "“White Pagoda” · Char Dham"
+                ],
+                [
+                  "Konark Sun (Puri dist.)",
+                  "Eastern Ganga · Narasimhadeva I (13th c.)",
+                  "“Black Pagoda” · 24 sundial wheels & 7 horses"
+                ],
+                [
+                  "Vaital / Baitala Deula",
+                  "Bhaumakara (8th c. CE)",
+                  "Khakhara Deula · Goddess Chamunda"
+                ]
+              ]
+            }
           ]
         },
         {
           "p": 102,
           "lines": [
-            "Konark Sun Temple",
-            "MARU-GURJARA STYLE OF TEMPLE ARCHITECTURE",
-            "• Western Indian regional school of Nagara architecture that flourished in Gujarat and Rajasthan between the 11th and 13th centuries CE under the Chaulukya (Solanki) dynasty.",
-            "• Name & Origin: Coined by art historian M. A. Dhaky by combining Maru (Marudesh / Rajasthan) and Gurjara (Gurjaratra / Gujarat), blending earlier Maha-Maru and Maha-Gurjara traditions.",
-            "Core Architecture features",
-            "• Stepped Temple Tank (Surya Kund / Vav): Massive rectangular stepped water tank right in front of the temple, featuring miniature shrines carved along its steps (an exception to standard Nagara style).",
-            "• Ornate Archways (Kirti-Toranas): Free-standing decorative arched gateways (Toranas) and multi- cusped flying arches (Andola) between pillars.",
-            "• Mandapas: Open pillared assembly halls (Sabha-mandapa / Ranga-mandapa) arranged in octagons with corbelled domical ceilings featuring intricate concentric rings and hanging lotus pendants (Padma-shila).",
-            "• Materials Used: Golden-brown sandstone, black basalt, and white marble (especially in Jain temples).",
-            "• Wall & Pillar Carvings: sanctum walls are noted for lacking dense erotic/figural carvings compared to Khajuraho, focusing instead on geometric/floral filigree and intricate interior ceilings.",
-            "• East-Facing Solar Alignment: Most temples face east so that during the equinoxes, the rising sun's rays fall directly onto the central deity.",
-            "Mary - Gurjara Monuments",
-            "• Modhera Sun Temple (Mehsana, Gujarat) — built by Bhima I (1026–27 CE); famous for Surya Kund.",
-            "• Dilwara Jain Temples (Mount Abu, Rajasthan) — white marble temples (Vimal Vasahi by Vimal Shah;",
-            "Luna Vasahi by Vastupala & Tejapala)."
+            "Maru-Gurjara Style of Temple Architecture (Gujarat & Rajasthan, 11th–13th c. CE)",
+            "• Regional western Nagara school under Chaulukya (Solanki) dynasty; name coined by art historian M. A. Dhaky (Maru / Rajasthan + Gurjara / Gujarat).",
+            "• Core Features: Stepped temple tank (Surya Kund / Vav) in front · Free-standing ornate Kirti-Toranas & flying Andola arches · Octagonal Sabha/Ranga-mandapas with concentric corbelled lotus ceilings (Padma-shila) · Golden-brown sandstone, black basalt & white marble · Geometric/floral filigree & east-facing equinoctial sun alignment."
           ]
         },
         {
           "p": 103,
           "lines": [
-            "Modhera Sun Temple (Mehsana, Gujarat)",
-            "Dilwara Jain Temples (Mount Abu, Rajasthan)",
-            "• Rani ki Vav (Patan, Gujarat) — 7-storeyed stepwell built by Queen Udayamati; UNESCO World Heritage",
-            "Site (2014) & featured on the ₹100 note.",
-            "• Ranakpur Jain Temple (Pali, Rajasthan) — marble temple famous for 1,444 carved pillars.",
-            "Martand Sun Temple (Anantnag, Jammu & Kashmir)",
-            "• Constructed in the 8th century CE by King Lalitaditya Muktapida of the Karkota dynasty, this monumental ruin showcases the distinct Kashmiri style—a fusion of Gandharan, Gupta, and Roman/Byzantine influences featuring trefoil arches, pyramidal roofs, and a massive pillared courtyard (peristyle)",
-            "Pallav Architecture"
+            "• Martand Sun Temple showcases the distinct Kashmiri style blending Gandharan, Gupta & Roman/Byzantine motifs."
+          ],
+          "tables": [
+            {
+              "caption": "Maru-Gurjara Monuments & Kashmiri Temple (PDF pp.102–103)",
+              "headers": [
+                "Monument (Place)",
+                "Builder / Dynasty",
+                "Signature Feature"
+              ],
+              "rows": [
+                [
+                  "Modhera Sun Temple (Mehsana, GJ)",
+                  "Bhima I (1026–27 CE)",
+                  "Famous stepped Surya Kund tank"
+                ],
+                [
+                  "Dilwara Jain Temples (Mt. Abu, RJ)",
+                  "Vimal Shah (Vimal Vasahi) · Vastupala & Tejapala (Luna Vasahi)",
+                  "Intricate white marble carvings"
+                ],
+                [
+                  "Rani ki Vav (Patan, GJ)",
+                  "Queen Udayamati",
+                  "7-storey stepwell · UNESCO 2014 · ₹100 note"
+                ],
+                [
+                  "Ranakpur Jain Temple (Pali, RJ)",
+                  "Maru-Gurjara / Jain",
+                  "Marble · 1,444 carved pillars"
+                ],
+                [
+                  "Martand Sun Temple (Anantnag, J&K)",
+                  "Lalitaditya Muktapida (Karkota, 8th c.)",
+                  "Kashmiri fusion: trefoil arches, pyramid roof, peristyle"
+                ]
+              ]
+            }
           ]
         },
         {
           "p": 104,
           "lines": [
-            "• Built by Pallava King Narasimhavarman I (Mamalla) in the 7th century CE (Mamalla group of Pallava architecture).",
-            "• Declared a UNESCO World Heritage Site in 1984.",
-            "• Monolithic rock-cut temples carved top-to-bottom out of a single pink granite rock in chariot shapes;",
-            "prototypes of Dravida style",
-            "• European sailors named the coast \"Seven Pagodas\" after seven visible spires; legend says six submerged under the sea, leaving only the Shore Temple standing.",
-            "• The 5 Main Rathas (Pancha Rathas):",
-            "• Dharmaraja Ratha: Largest & tallest (3-storeyed pyramidal Vimana).",
-            "• Bhima Ratha: Rectangular with a barrel-vaulted roof (inspired Dravida Gopurams).",
-            "• Arjuna Ratha: Two-tiered square shrine.",
-            "• Draupadi Ratha: Smallest (hut-shaped roof); dedicated to Goddess Durga.",
-            "• Nakula–Sahadeva Ratha: Apsidal (elephant-back) shape with a stone elephant beside it.",
             "Pallava Architectural Stages",
-            "1. Mahendra Group (Mahendravarman I):",
-            "Rock-cut pillared cave halls (Mandapas).",
-            "2. Narasimha Group (Narasimhavarman I):",
-            "Monolithic rock-cut temples at",
-            "Mahabalipuram",
-            "Seven Rathas :",
-            "• Location: Mahabalipuram Chengalpattu district, Tamil Nadu."
+            "• 1. Mahendra Group (Mahendravarman I): Rock-cut pillared cave halls (Mandapas).",
+            "• 2. Narasimha / Mamalla Group (Narasimhavarman I, 7th c. CE): Monolithic rock-cut chariot temples at Mahabalipuram (Chengalpattu, TN; UNESCO 1984).",
+            "• “Seven Pagodas”: Named by European sailors after seven visible spires; legend says six submerged beneath the sea leaving only the Shore Temple."
+          ],
+          "diagrams": [
+            "pg_a104_pancha_rathas"
           ]
         },
         {
           "p": 105,
           "lines": [
-            "Shore Temple",
-            "• Location: Mahabalipuram (Mamallapuram), Chengalpattu district, Tamil Nadu (on the Bay of Bengal coast).",
-            "• Built around 700–728 CE by Pallava King",
-            "Narasimhavarman II (Rajasimha) (Rajasimha group of Pallava architecture).",
-            "• UNESCO Status: Declared a UNESCO World Heritage Site in 1984.",
-            "• Architectural Style: Early Dravida style; one of the oldest surviving structural (free-standing) stone temples in South India, built of cut granite blocks with a five-storeyed stepped pyramidal Vimana.",
-            "• Deities (3 Shrines): Houses two Shiva shrines (east-facing Kshatriyasimhesvara and west-facing",
-            "Rajasimha Pallaveshvara) and a smaller reclining Vishnu shrine (Anantashayi Vishnu) in between.",
-            "Kailasanathar Temple",
-            "• Location: Kanchipuram, Tamil Nadu (oldest surviving structure in Kanchipuram).",
-            "• Dynasty & Builder: Built around 700–728 CE by Pallava King Narasimhavarman II (Rajasimha) (Rajasimha group of Pallava architecture); front shrine added by his son Mahendravarman III.",
-            "• Dedicated Deity: Lord Shiva (houses a 16-faceted black basalt Shiva Linga and a Somaskanda panel inside).",
-            "• Architectural Style: Early Dravida style; built of sandstone over a granite base, topped by a 4-storeyed pyramidal Vimana and an octagonal Shikhara.",
-            "Chola Architecture",
-            "• Also Known As: Rajarajesvaram / Peruvudaiyar Kovil.",
-            "• Location: Thanjavur, Tamil Nadu (on the southern bank of the Kaveri River).",
-            "• Built by Chola Emperor Rajaraja Chola I between 1003 and 1010 CE.",
-            "• Dedicated Deity: Lord Shiva (houses a colossal ~13 ft tall",
-            "Shiva Linga).",
-            "BRIHADISVARA TEMPLE"
+            "• See PDF p.106 for Chola (Brihadisvara) and Nayaka (Meenakshi Amman) masterpieces."
+          ],
+          "tables": [
+            {
+              "caption": "Pallava Structural Temples — Rajasimha Group (700–728 CE, PDF p.105)",
+              "headers": [
+                "Temple & Location",
+                "Builder & Style",
+                "Deities & Unique Feature"
+              ],
+              "rows": [
+                [
+                  "Shore Temple (Mahabalipuram, TN)",
+                  "Narasimhavarman II (Rajasimha) · UNESCO 1984 · Early Dravida granite",
+                  "3 shrines: 2 Shiva (Kshatriyasimhesvara & Rajasimha Pallaveshvara) + 1 reclining Vishnu (Anantashayi); 5-storey Vimana"
+                ],
+                [
+                  "Kailasanathar Temple (Kanchipuram, TN)",
+                  "Narasimhavarman II; front shrine by Mahendravarman III · Sandstone on granite",
+                  "Oldest surviving structure in Kanchipuram · 16-faceted black basalt Shiva Linga & Somaskanda panel · 4-storey Vimana, octagonal Shikhara"
+                ]
+              ]
+            }
           ]
         },
         {
           "p": 106,
           "lines": [
-            "• Declared a UNESCO World Heritage Site in 1987 (Brihadisvara Thanjavur inscribed 1987; Gangaikonda Cholapuram & Airavatesvara added in 2004 extension as the \"Great Living Chola Temples\" group alongside Gangaikonda Cholapuram and Airavatesvara Temple).",
-            "• Architectural Style & Material: Dravida style; constructed entirely of granite using dry interlocking masonry without mortar.",
-            "• Features a 216-ft (66 m), 13-storeyed stepped pyramidal Vimana topped by a single 80-ton monolithic stone cupola (Kumbam / Shikhara).",
-            "• Unlike later Dravida temples, the sanctum Vimana is much taller than the entrance Gopurams (Keralantakan and Rajarajan gates).",
-            "• Houses a giant monolithic Nandi statue (~25 tons) inside a Nayaka-era pavilion and rare 11th-century Chola frescoes on the inner sanctum walls.",
-            "Musical stairs",
-            "MEENAKSHI AMMAN TEMPLE",
-            "• Also Known As: Meenakshi Sundareswarar Temple.",
-            "• Location & River: Madurai, Tamil Nadu (on the southern bank of the Vaigai River).",
-            "• Dedicated Deities: Goddess Meenakshi (Parvati) and Lord",
-            "Sundareswarar (Shiva) in twin sanctums.",
-            "• Originally built by the Pandya dynasty (Kulasekara Pandya) and rebuilt/expanded to its present grand scale in the 16th-17th centuries CE by the Madurai Nayaka rulers (Vishwanatha Nayaka and Tirumala Nayaka).",
-            "• Architectural Style: Dravida style (Nayaka sub-school)",
-            "— marked by concentric enclosure walls (Prakaras), vast pillared halls (Mandapas), and giant gateway towers",
-            "(Gopurams) that dwarf the inner sanctum Vimanas.",
-            "• 14 Towering Gopurams: Covered with thousands of brightly painted stucco figures; the Southern Gopuram is the tallest (~52 m / 170 ft).",
-            "• Ayiram Kaal Mandapam (Hall of Thousand Pillars): Actually contains 985 carved granite pillars (built by Ariyanatha Mudaliar), along with famous musical pillars outside.",
-            "• Porthamarai Kulam (Golden Lotus Tank): Sacred temple pond associated with testing ancient Tamil",
-            "Sangam literature.",
-            "• Major Festival: Hosts the annual Chithirai Festival (Meenakshi Thirukalyanam).",
-            "Dedicated Deities: Shiva (in Karnataka — Chalukya/Pattadakal transitional examples)."
+            "• Contrast: In early Chola Dravida temples, the sanctum Vimana towers above the Gopurams; in later Nayaka temples, concentric Prakaras & towering Gopurams dwarf the inner Vimanas."
+          ],
+          "tables": [
+            {
+              "caption": "Brihadisvara (Chola) vs Meenakshi Amman (Nayaka) — PDF pp.105–106",
+              "headers": [
+                "Feature",
+                "Brihadisvara Temple (Thanjavur)",
+                "Meenakshi Amman Temple (Madurai)"
+              ],
+              "rows": [
+                [
+                  "Other Name & River",
+                  "Rajarajesvaram / Peruvudaiyar Kovil · Kaveri bank",
+                  "Meenakshi Sundareswarar · Vaigai bank"
+                ],
+                [
+                  "Dynasty & Builder",
+                  "Chola Emperor Rajaraja I (1003–1010 CE)",
+                  "Pandya origin (Kulasekara); expanded 16th–17th c. by Madurai Nayakas (Vishwanatha & Tirumala)"
+                ],
+                [
+                  "Deity",
+                  "Lord Shiva (~13 ft tall Linga)",
+                  "Goddess Meenakshi (Parvati) & Sundareswarar (Shiva) twin sanctums"
+                ],
+                [
+                  "Tower & Masonry",
+                  "216 ft (66 m) 13-storey Vimana · 80-ton monolithic cupola · Dry granite (no mortar)",
+                  "14 stucco Gopurams (Southern tallest ~52 m / 170 ft) dwarfing sanctum Vimanas"
+                ],
+                [
+                  "Highlights & UNESCO",
+                  "UNESCO 1987 (Great Living Chola Temples; 2004 ext.: Gangaikonda Cholapuram & Airavatesvara) · ~25-ton Nandi · 11th c. frescoes · Keralantakan & Rajarajan gates",
+                  "Ayiram Kaal Mandapam (985 pillars, Ariyanatha Mudaliar) · Musical pillars · Porthamarai Kulam · Chithirai Festival"
+                ]
+              ]
+            }
           ]
         },
         {
           "p": 108,
           "lines": [
-            "Durga Temple:",
-            "• 1: Example of Gaja-Prishta form of architecture",
-            "• 2: Originally dedicated to God 'Surya'",
-            "• 3: Located in 'Bagalkot', Karnataka, Known for its uniqu apical design.",
-            "• 4: Gaja-Prishta: Elliptical shaped formation seen in Dravid or Vesara form of Architecture.",
-            "Huchimalligudi Temple, Aihole",
-            "• it is a Shiva Temple built around the 7th century by the Early Chalukyas Virupaksha Temples",
-            "1. Virupaksha Temple, Pattadakal (Karnataka)",
-            "• Builder: Queen Lokamahadevi (c. 740 CE) for Chalukya King",
-            "Vikramaditya II’s victory over Pallavas.",
-            "• River & Style: Malaprabha River; Dravida / Vesara style (inspired by Kanchi Kailasanathar).",
-            "• UNESCO: 1987 (Pattadakal Group).",
-            "2. Virupaksha Temple, Hampi (Karnataka)",
-            "• Builder: Expanded by Krishnadevaraya (1510 CE, Vijayanagara Empire; built the 50m Eastern Gopuram).",
-            "• River & Style: Tungabhadra River; Vijayanagara / Dravida style.",
-            "• UNESCO: 1986 (Hampi Group)."
+            "• Gaja-Prishta (“elephant-back”) refers to the elliptical apsidal ground plan found in early Dravida and Vesara temples."
+          ],
+          "tables": [
+            {
+              "caption": "Early Chalukya & Virupaksha Temples (Karnataka · PDF p.108)",
+              "headers": [
+                "Temple & Place",
+                "Builder / Dynasty",
+                "Style, River & UNESCO"
+              ],
+              "rows": [
+                [
+                  "Durga Temple (Aihole, Bagalkot)",
+                  "Early Chalukyas · Originally Surya",
+                  "Gaja-Prishta (elliptical / unique apsidal design; Dravida/Vesara)"
+                ],
+                [
+                  "Huchimalligudi Temple (Aihole)",
+                  "Early Chalukyas (7th c. CE)",
+                  "Dedicated to Lord Shiva"
+                ],
+                [
+                  "Virupaksha Temple (Pattadakal)",
+                  "Queen Lokamahadevi (c. 740 CE, Vikramaditya II victory over Pallavas)",
+                  "Malaprabha river · Dravida/Vesara (inspired by Kanchi Kailasanathar) · UNESCO 1987"
+                ],
+                [
+                  "Virupaksha Temple (Hampi)",
+                  "Expanded by Krishnadevaraya (1510 CE, 50 m E. Gopuram)",
+                  "Tungabhadra river · Vijayanagara / Dravida · UNESCO 1986"
+                ]
+              ]
+            }
           ]
         },
         {
           "p": 109,
           "lines": [
-            "Meguti Jain Temple",
-            "• Location: Atop Meguti hill, Aihole (Karnataka) — only dated temple at Aihole.",
-            "• Builder: Ravikirti (court poet & general of Chalukya King",
-            "Pulakeshin II) in 634 CE.",
-            "• Deity & Style: Dedicated to Jain Tirthankara (Adinatha /",
-            "Jinendra); Early Chalukya / proto-Dravida style.",
-            "PATTADAKAL TEMPLES",
-            "• Bagalkot district, Karnataka (on the Malaprabha River).",
-            "• Dynasty: Badami Chalukya dynasty (7th-8th century CE); served as their royal coronation site.",
-            "• Declared a UNESCO World Heritage Site in 1987 (10 sandstone temples: 9 Hindu + 1 Jain).",
-            "• Architectural Style: Vesara style — blends North Indian Nagara and South Indian Dravida towers side by side.",
-            "• Top Temples:",
-            "• Virupaksha Temple (Largest): Dravida style; built by Queen Lokamahadevi (c. 740 CE) for Vikramaditya II's victory over Pallavas.",
-            "• Sangameshvara Temple (Oldest): Dravida style; built by King Vijayaditya.",
-            "• Papanatha Temple: Shows Nagara + Dravida fusion with Ramayana reliefs.",
-            "• Jain Narayana Temple: Built later in the 9th century CE by the Rashtrakuta dynasty.",
-            "Rashtrakuta Architecture",
-            "Ellora Caves",
-            "• Location: Charanandri Hills, Chhatrapati Sambhajinagar (Aurangabad), Maharashtra.",
-            "• UNESCO Status: 1983 (featured on the ₹20 banknote).",
-            "• 34 Caves & 3 Religions (6th–12th c. CE):",
-            "• Caves 1–12: Buddhist (Cave 10: Vishwakarma / Carpenter's",
-            "Cave — only Chaitya hall).",
-            "• Caves 13–29: Hindu (Cave 15: Dashavatara — Dantidurga inscription; Cave 29: Dhumar Lena).",
-            "• Caves 30–34: Jain (Cave 32: Indra Sabha — Digambara sect).",
-            "• Most Important Cave — Cave 16 (Kailasa Temple):"
+            "• Meguti Jain Temple (Aihole, Karnataka): Only dated temple at Aihole — built 634 CE by Ravikirti (poet & general of Pulakeshin II) for Jain Tirthankara Adinatha / Jinendra.",
+            "• Pattadakal (Malaprabha river, 7th–8th c. CE): Royal coronation site of Badami Chalukyas blending Nagara & Dravida towers (Vesara). Ellora sits in Charanandri Hills, Chhatrapati Sambhajinagar (Aurangabad), Maharashtra (6th–12th c. CE)."
+          ],
+          "tables": [
+            {
+              "caption": "Pattadakal Temples (Bagalkot, KA · Badami Chalukya · UNESCO 1987)",
+              "headers": [
+                "Temple",
+                "Style & Builder",
+                "Key Fact"
+              ],
+              "rows": [
+                [
+                  "Virupaksha (Largest)",
+                  "Dravida · Queen Lokamahadevi (c. 740 CE)",
+                  "Vikramaditya II victory over Pallavas"
+                ],
+                [
+                  "Sangameshvara (Oldest)",
+                  "Dravida · King Vijayaditya",
+                  "Early royal coronation complex"
+                ],
+                [
+                  "Papanatha",
+                  "Nagara + Dravida (Vesara fusion)",
+                  "Famous Ramayana narrative reliefs"
+                ],
+                [
+                  "Jain Narayana",
+                  "Rashtrakuta dynasty (9th c. CE)",
+                  "1 Jain temple among 10 sandstone shrines (9 Hindu + 1 Jain)"
+                ]
+              ]
+            },
+            {
+              "caption": "Ellora Caves — 34 Caves Across 3 Religions (UNESCO 1983 · ₹20 Note)",
+              "headers": [
+                "Cave Range",
+                "Religion",
+                "Signature Cave"
+              ],
+              "rows": [
+                [
+                  "Caves 1–12",
+                  "Buddhist",
+                  "Cave 10: Vishwakarma (Carpenter's Cave) — sole Chaitya hall"
+                ],
+                [
+                  "Caves 13–29",
+                  "Hindu",
+                  "Cave 15: Dashavatara (Dantidurga inscr.) · Cave 16: Kailasa (p.110) · Cave 29: Dhumar Lena"
+                ],
+                [
+                  "Caves 30–34",
+                  "Jain (Digambara)",
+                  "Cave 32: Indra Sabha"
+                ]
+              ]
+            }
           ]
         },
         {
           "p": 110,
           "lines": [
+            "Cave 16 — Kailasa Temple, Ellora (Rashtrakuta Architecture)",
             "• Built by Rashtrakuta King Krishna I (8th c. CE) in Dravida style.",
-            "• World’s largest single monolithic rock-cut structure, carved top-to-bottom out of basalt, famous for Ravana shaking Mount Kailash relief",
-            "Elephanta Caves",
-            "• Location: Gharapuri Island, Mumbai Harbour (Maharashtra) — named",
-            "Elephanta by the Portuguese after a stone elephant statue.",
-            "• UNESCO Status: 1987.",
-            "• 5th–8th century CE; mainly Kalachuri dynasty (King Krishnaraja) &",
-            "Rashtrakutas.",
-            "• 7 Basalt Caves: 5 Hindu (Shaiva) + 2 Buddhist.",
-            "• Main Highlight (Cave 1): 20-ft Trimurti (Sadashiva) sculpture (Shiva as Creator, Preserver, Destroyer), plus Nataraja & Ardhanarishvara panels."
+            "• World's largest single monolithic rock-cut structure, carved top-to-bottom out of basalt, famous for Ravana shaking Mount Kailash relief.",
+            "Elephanta Caves (Gharapuri Island, Mumbai Harbour, MH · UNESCO 1987)",
+            "• Named “Elephanta” by the Portuguese after a stone elephant statue. 5th–8th c. CE; mainly Kalachuri dynasty (King Krishnaraja) & Rashtrakutas.",
+            "• 7 Basalt Caves (5 Hindu Shaiva + 2 Buddhist). Cave 1 highlight: 20-ft Trimurti (Sadashiva — Creator, Preserver, Destroyer), plus Nataraja & Ardhanarishvara panels."
           ]
         }
       ],
@@ -4502,37 +4698,14 @@
         {
           "p": 112,
           "lines": [
-            "• Tripartite Struggle (8th–10th c. CE): fought over Kannauj (symbol of imperial legitimacy in North India).",
-            "• Pala Sequence: (1) Gopala → (2) Dharmapala → (3) Devapala → (4) Mahipala → (5) Ramapala (Mahayana Buddhists).",
-            "• Gopala (750–770 CE): elected founder; ended anarchy in Bengal; founded Odantapuri University.",
-            "• Dharmapala (770–810 CE, “Paramsaugat”): founded Vikramashila (Vajrayana, Bhagalpur) & Somapura Universities; defeated Indrayudha & installed Chakrayudha at Kannauj."
+            "Pala Dynasty (Followers of Mahayana Buddhism)",
+            "• Ruler Sequence: (1) Gopala → (2) Dharmapala → (3) Devapala → (4) Mahipala → (5) Ramapala.",
+            "• Gopala (750–770 CE): Elected by local leaders to end anarchy in Bengal; founded Odantapuri University.",
+            "• Dharmapala (770–810 CE, “Paramsaugat”): Most expansionist early Pala; founded Vikramashila (Vajrayana/Tantric Buddhism, Bhagalpur, Bihar) & Somapura Universities; defeated Indrayudha and installed Chakrayudha at Kannauj."
           ],
-          "tables": [
-            {
-              "caption": "Three Contenders in the Tripartite Struggle (PDF p.112)",
-              "headers": [
-                "Dynasty",
-                "Region",
-                "Core Base"
-              ],
-              "rows": [
-                [
-                  "Palas",
-                  "East India",
-                  "Bengal & Bihar"
-                ],
-                [
-                  "Gurjara-Pratiharas",
-                  "West & Central India",
-                  "Rajasthan, MP, Gujarat"
-                ],
-                [
-                  "Rashtrakutas",
-                  "Deccan",
-                  "Maharashtra & Karnataka"
-                ]
-              ]
-            }
+          "tables": [],
+          "diagrams": [
+            "pg_a112_tripartite"
           ]
         },
         {
@@ -4602,7 +4775,7 @@
           "p": 116,
           "lines": [
             "• Arab travelers like Suleiman described him as the \"Enemy of Islam\" and ranked him among the four greatest kings of the world in their view.",
-            "Gwalior Prashasti / Sagar Tal Inscription of Mihira Bhoja (9th c. CE) [NOTE: distinct from the 6th c. CE Gwalior Sun-Temple Inscription of Huna king Mihirakula]",
+            "Gwalior Prashasti / Sagar Tal Inscription of Mihira Bhoja (9th c. CE) (distinct from the 6th c. CE Gwalior Sun-Temple Inscription of Huna king Mihirakula)",
             "• Record defeat of Govinda III's army at Sagar Tal (though Rashtrakutas claim the opposite).",
             "• Proclaims Bhoja's power and victory in Madhya Bharat.",
             "• Defeated Devapala (Pala ruler) in battle. Reasserted Pratihara supremacy in the Kannauj region.",
@@ -4650,30 +4823,19 @@
         {
           "p": 118,
           "lines": [
-            "Aditya I (871 AD - 907 AD)",
-            "• Son of Vijayalaya.",
-            "• Defeated the Pallavas king Aparajita, which marked the decline of Pallava power and rise of Cholas.",
-            "• Extended Chola influence in the Kaveri Valley.",
-            "• After conquering the Madurai and Tirunelveli (Pandya Mandalam) regions, he assumed the title of conqueror of the Pallavas. [CORRECTED — \"Maduraikonda\" (Conqueror of Madurai) & \"Madhurantaka\" were titles of his son PARANTAKA I (907–955 CE), not Aditya I.]",
-            "Prantaka I (907 AD-955 AD)",
-            "• Defeated by Rashtrakuta ruler Krishna III at the Battle of Takkolam, who then built a victory pillar and the Krishneshwara temple at Rameswaram",
-            "• Parantaka I is mentioned in the Uttiramerur Inscription.",
-            "• Defeated the Pandyas at Vellore and temporarily occupied Sri Lanka.",
-            "• Title assumed: \"Maduraiyum Elamum Konda\" (Conqueror of Madurai and Lanka).",
-            "Raja Raja I (985 AD-1014AD)",
-            "• He was the real founder of Chola imperialism.",
-            "• Defeated the Cheras at Trivandrum and captured Madurai from the Pandyas.",
-            "• Conquered the Maldives and invaded Sri Lanka.",
-            "• Granted permission to the Shailendra ruler (Srivijaya dynasty, Southeast Asia) to construct the Buddhist monastery/shrine Chudamani Vihara at Nagapattinam (symbol of diplomacy and religious tolerance).",
-            "• Introduced a systematic land revenue survey and organized civil departments like Public Works (PWD).",
-            "• He was the son of Rajaraja I.",
-            "• Also hailed as the \"Napoleon of South India\".",
-            "• Mahmud of Ghazni was a contemporary of Rajaraja I and Rajendra I.",
-            "• Dispatched extensive naval expeditions to Sri Lanka, Burma, the Andaman Islands, and Srivijaya (Southeast Asia)",
-            "• Gained complete control over Anuradhapura, the capital of Sri Lanka (Ceylon).",
-            "• Crossed the Ganges, routed two regional kings in Bengal, took the title 'Gangaikondachola', and established the new capital city of Gangaikondacholapuram.",
-            "• Constructed the Chola Gangam Lake (Ponneri Lake) near Gangaikondacholapuram to commemorate his Northern expedition.",
-            "• Dispatched troops to the sacred river and brought back Ganges water in golden vessels."
+            "Aditya I (871–907 CE)",
+            "• Son of Vijayalaya; defeated Pallava king Aparajita (ending Pallava dominance & lifting the Cholas) and extended influence across the Kaveri Valley.",
+            "Parantaka I (907–955 CE)",
+            "• Conquered Madurai & Tirunelveli (Pandya Mandalam) and Vellore, temporarily occupying Sri Lanka; assumed titles “Maduraikonda”, “Madhurantaka”, and “Maduraiyum Elamum Konda” (Conqueror of Madurai & Lanka).",
+            "• Mentioned in the Uttiramerur Inscription. Defeated by Rashtrakuta ruler Krishna III at the Battle of Takkolam (who erected a victory pillar & Krishneshwara temple at Rameswaram).",
+            "Rajaraja I (985–1014 CE)",
+            "• Real founder of Chola imperialism. Defeated Cheras at Trivandrum, captured Madurai, conquered Maldives & invaded Sri Lanka.",
+            "• Granted permission to the Shailendra ruler (Srivijaya) to build the Buddhist Chudamani Vihara at Nagapattinam.",
+            "• Introduced systematic land-revenue survey and organised civil departments such as Public Works (PWD).",
+            "Rajendra I (1014–1044 CE)",
+            "• Son of Rajaraja I; hailed as the “Napoleon of South India” (contemporary of Mahmud of Ghazni alongside Rajaraja I).",
+            "• Dispatched naval expeditions to Sri Lanka (complete control of Anuradhapura), Burma, Andaman Islands & Srivijaya (Southeast Asia).",
+            "• Crossed the Ganges, routed two Bengal kings, took title “Gangaikondachola”, founded new capital Gangaikondacholapuram, brought Ganges water in golden vessels, and built Chola Gangam (Ponneri) Lake."
           ]
         },
         {
@@ -4709,9 +4871,14 @@
         {
           "p": 120,
           "lines": [
-            "• Chola village elections used Kudavolai (lottery) per Uttiramerur inscriptions; committee tenure = 3 years; land ownership mandatory.",
-            "• Taxes: Vetti (forced labour) & Kadamai (land revenue).",
-            "• Nataraja (Ananda Tandava inside Prabhamandala): Upper right hand Damaru (creation) · Upper left hand Agni (destruction/transformation)."
+            "Chola Local Governance & Taxes",
+            "• Committee members were elected via the Kudavolai system (lottery method), recorded in the Uttiramerur Inscriptions (Chingleput, Tamil Nadu).",
+            "• Property/land ownership was mandatory for participation; committee tenure = 3 years.",
+            "• Two Chola Taxes: Vetti (forced labour) · Kadamai (land revenue tax).",
+            "The Nataraja (Chola Bronze Iconography)",
+            "• Depicts Lord Shiva as the cosmic dancer performing the Ananda Tandava (Dance of Bliss) inside a flaming halo (Prabhamandala).",
+            "• Upper Right Hand (Damaru): Hourglass drum in damaru-hasta mudra — primordial sound & rhythm of creation.",
+            "• Upper Left Hand (Agni): Tongue of fire — destruction & transformation of the universe."
           ],
           "tables": [
             {
@@ -4743,6 +4910,9 @@
                 ]
               ]
             }
+          ],
+          "diagrams": [
+            "pg_a120_chola_sabha"
           ]
         },
         {
@@ -4761,5 +4931,6 @@
         "hist_chola_tripartite"
       ]
     }
-  ]
+  ],
+  "updated": "Dec 2026 · v6.6.0"
 }

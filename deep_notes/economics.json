@@ -188,12 +188,7 @@
             "• Government controls and makes decisions regarding production, exchange, and consumption of goods and services (e.g., USSR).",
             "• Concept of Socialism given by Karl Marx — radical form of socialism (Books: “Das Kapital”, “The Communist Manifesto”).",
             "Spillover Effect",
-            "• Macroeconomics considers the “spillover effect”, where an event in one part of the economy (or world) impacts others (e.g., the Great US Depression affecting other economies).",
-            "Adam Smith",
-            "• Known as: Father of Microeconomics · Key Work: The Wealth of Nations (1776).",
-            "• Invisible Hand: Markets regulate themselves through forces of demand and supply, leading to efficient outcomes.",
-            "• Market Economy: Individuals pursuing self-interest unintentionally promote overall economic welfare.",
-            "• Laissez-faire Policy: Advocated minimal government interference in economic activities."
+            "• Macroeconomics considers the “spillover effect”, where an event in one part of the economy (or world) impacts others (e.g., the Great US Depression affecting other economies)."
           ],
           "tables": [
             {
@@ -240,6 +235,31 @@
                   "USA",
                   "USSR, North Korea",
                   "India"
+                ]
+              ]
+            },
+            {
+              "caption": "Adam Smith — Father of Microeconomics & Core Ideas (PDF p.3)",
+              "headers": [
+                "Concept / Work",
+                "Meaning"
+              ],
+              "rows": [
+                [
+                  "Title & Key Book",
+                  "Father of Microeconomics · The Wealth of Nations (1776)"
+                ],
+                [
+                  "Invisible Hand",
+                  "Markets regulate themselves via demand & supply forces, yielding efficient outcomes"
+                ],
+                [
+                  "Market Economy",
+                  "Individuals pursuing self-interest unintentionally promote overall economic welfare"
+                ],
+                [
+                  "Laissez-faire Policy",
+                  "Advocated minimal government interference in economic activities"
                 ]
               ]
             }
