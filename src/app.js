@@ -5,7 +5,7 @@ const day=(d=new Date())=>[d.getFullYear(),pad(d.getMonth()+1),pad(d.getDate())]
 const dayIndex=()=>Math.round(Date.parse(day())/86400000);
 const shuffle=a=>{let r=a.slice();for(let i=r.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[r[i],r[j]]=[r[j],r[i]]}return r};
 const key='Recall.CGL.27.v1';
-const initial=()=>({version:1,one:false,goals:[4,15,10],theme:'dark',haptics:true,size:17,last:0,finished:{},activity:{},marks:{},saved:{},ratings:{},errors:{},logs:[],personal:[],daily:{},notes:{},noteRead:{},sessions:{},sourceMarks:{},position:{},checkpoints:{},subStats:{},correct:0,tries:0});
+const initial=()=>({version:1,one:false,goals:[4,15,10],theme:'dark',haptics:true,size:17,last:0,finished:{},activity:{},marks:{},saved:{},ratings:{},errors:{},logs:[],personal:[],daily:{},notes:{},noteRead:{},theoryRead:{},sessions:{},sourceMarks:{},position:{},checkpoints:{},subStats:{},correct:0,tries:0});
 let st=initial(),toastid,view,arg,subarg,slugArg='',chapterSlug='',active,visibleDay=day(),lastQuery='',showSource=false,searchLimit=30;
 let books=window.RECALL_BOOKS||null,booksLoading=null,booksLower=null,deferredInstall=null,installDismissed=false;
 const L=lessons,ids=L.map((_,i)=>i).sort((a,b)=>L[a].after-L[b].after||a-b),subjectIds=subjects.map((_,s)=>ids.filter(i=>L[i].s===s));
@@ -22,6 +22,7 @@ try{
     const base=initial();
     st={...base,...old};
     if(!st.noteRead||typeof st.noteRead!=='object'||Array.isArray(st.noteRead))st.noteRead={};
+    if(!st.theoryRead||typeof st.theoryRead!=='object'||Array.isArray(st.theoryRead))st.theoryRead={};
     if(!st.checkpoints||typeof st.checkpoints!=='object'||Array.isArray(st.checkpoints))st.checkpoints={};
     if(!st.subStats||typeof st.subStats!=='object'||Array.isArray(st.subStats))st.subStats={};
     if(typeof st.haptics!=='boolean')st.haptics=true;
@@ -185,7 +186,8 @@ function render(keep=false){
     maps:mindMaps.library,
     map:()=>mindMaps.reader(rawParts.slice(1).join('/')),
     notes:()=>notesView(slugArg||'polity'),
-    note:()=>noteChapterView(slugArg||'polity',chapterSlug)
+    note:()=>noteChapterView(slugArg||'polity',chapterSlug),
+    theory:()=>chapterSlug?theoryChapterView(slugArg||'polity',chapterSlug):theoryView(slugArg||'polity')
   };
   if(!Object.hasOwn(routes,view))view='today';
   frame();
@@ -237,8 +239,10 @@ function dailyBox(){
 function directory(){
   let n=Object.keys(st.finished).length;
   const packs=(typeof deepNotes==='object'&&deepNotes)?Object.values(deepNotes):[];
+  const tbooks=(typeof theoryBooks==='object'&&theoryBooks)?Object.values(theoryBooks):[];
   return title('Subjects',n+' of '+L.length+' lessons completed · '+pool.length.toLocaleString('en-IN')+' recall questions')+
     mindMaps.banner()+
+    (tbooks.length?'<div class="stack space" style="margin-bottom:12px">'+tbooks.map(b=>theoryPromoCard(b,false)).join('')+'</div>':'')+
     (packs.length?'<div class="stack space" style="margin-bottom:16px">'+packs.map(notePromoCard).join('')+'</div>':'')+
     '<div class="grid">'+subjects.map((_,s)=>tile(s)).join('')+'</div>'+
     '<div class="section grid">'+chapterLink()+wordLink()+row('Reference library','Read all 8 source books offline','go:library','subjects')+row('Search everything','Find a person, Article, date or note','go:search','search')+'</div>';
@@ -250,9 +254,11 @@ function lrow(i,t=L[i].t,desc=''){
 function subject(){
   let a=subjectIds[arg],n=a.filter(i=>st.finished[i]).length;
   const packs=deepNotesForSubject(arg);
+  const tbooks=(typeof theoryBooksForSubject==='function')?theoryBooksForSubject(arg):[];
   return before('All subjects','go:subjects')+
     '<div class="row gap">'+pic(arg)+'<div class="grow"><h1>'+subjects[arg]+'</h1><p class="muted">'+n+' of '+a.length+' lessons completed</p></div></div>'+
     bar(n,a.length)+
+    (tbooks.length?'<div class="space stack">'+tbooks.map(b=>theoryPromoCard(b,false)).join('')+'</div>':'')+
     '<div class="space">'+mindMaps.banner(arg)+'</div>'+
     '<div class="row wrap space">'+btn('Practice','drill:'+arg,'practice')+btn('Flashcards','startcards:sub:'+arg,'rev','secondary')+'</div>'+
     (packs.length?'<div class="section stack">'+packs.map(notePromoCard).join('')+'</div>':'')+
@@ -516,17 +522,24 @@ const noteSearchItems=(typeof deepNotes==='object'&&deepNotes)?Object.values(dee
   packId:pack.id,packTitle:pack.title,id:ch.id,title:ch.title,tag:ch.tag,summary:ch.summary,
   blob:JSON.stringify(ch).toLowerCase()
 }))):[];
+const theorySearchItems=(typeof theoryBooks==='object'&&theoryBooks)?Object.values(theoryBooks).flatMap(book=>book.chapters.map(ch=>({
+  bookId:book.id,bookTitle:book.title,id:ch.id,num:ch.num,title:ch.title,tagline:ch.tagline,
+  blob:JSON.stringify(ch).toLowerCase()
+}))):[];
 
 function updateSearch(){
   if(!$('matches'))return;
   let q=lastQuery.trim(),v=q.toLowerCase(),out='';
   if(!q){
     const packs=(typeof deepNotes==='object'&&deepNotes)?Object.values(deepNotes):[];
+    const tbooks=(typeof theoryBooks==='object'&&theoryBooks)?Object.values(theoryBooks):[];
     $('matches').innerHTML='<h3 class="subhead">Try a topic</h3><div class="tabs">'+['107th Amendment','GST 2.0','Repo Rate','Dholavira','Barabar','Harappa','Budget','Vitamin'].map(t=>btn(t,'find:'+t,'','')).join('')+'</div>'+
+      (tbooks.length?'<div class="stack space">'+tbooks.map(b=>theoryPromoCard(b,true)).join('')+'</div>':'')+
       (packs.length?'<div class="stack space">'+packs.map(notePromoCard).join('')+'</div>':'')+
       '<div class="space">'+row('Browse source books','Open the offline reference library','go:library','subjects')+'</div>';
     return;
   }
+  let theoryHits=theorySearchItems.filter(it=>it.blob.includes(v));
   let noteHits=noteSearchItems.filter(it=>it.blob.includes(v));
   let hits=ids.filter(i=>searchCache[i].includes(v)||(st.notes[i]||'').toLowerCase().includes(v)).sort((a,b)=>Number(L[b].t.toLowerCase().includes(v))-Number(L[a].t.toLowerCase().includes(v)));
   let refs=[];
@@ -542,10 +555,10 @@ function updateSearch(){
       }
     });
   }
-  if(!hits.length&&!noteHits.length&&refs.length)showSource=true;
-  if((hits.length||noteHits.length)&&!refs.length&&books)showSource=false;
+  if(!hits.length&&!noteHits.length&&!theoryHits.length&&refs.length)showSource=true;
+  if((hits.length||noteHits.length||theoryHits.length)&&!refs.length&&books)showSource=false;
   const bookLabel=books?'Book pages ('+refs.length+')':'Search book pages';
-  out='<div class="tabs"><button type="button" data-do="filter:0" class="'+(!showSource?'on':'')+'">Lessons & Notes ('+(hits.length+noteHits.length)+')</button><button type="button" data-do="filter:1" class="'+(showSource?'on':'')+'">'+bookLabel+'</button></div>';
+  out='<div class="tabs"><button type="button" data-do="filter:0" class="'+(!showSource?'on':'')+'">Theory, Notes &amp; Lessons ('+(theoryHits.length+hits.length+noteHits.length)+')</button><button type="button" data-do="filter:1" class="'+(!showSource?'':'on')+'">'+bookLabel+'</button></div>';
   if(showSource){
     if(!books){out+='<div class="box"><p class="muted">Loading offline book pages…</p></div>';$('matches').innerHTML=out;return}
     out+='<p class="muted fine" style="margin:0 0 12px">'+(v.length<2?'Type at least two characters for book search.':subjectWarning)+'</p>';
@@ -554,8 +567,11 @@ function updateSearch(){
   }else{
     let w=words.find(w=>w.terms.includes(plain(v)));
     if(w)out+='<div class="tip" style="margin-bottom:12px"><b>'+esc(w.label)+'</b><p class="lead" style="color:var(--ink)">'+esc(w.meaning)+'</p></div>';
+    if(theoryHits.length){
+      out+='<h3 class="subhead" style="margin-top:8px">Ultimate Theory</h3><div class="stack">'+theoryHits.map(it=>row(highlight('Ch '+it.num+' · '+it.title,q),'Ultimate Theory · '+highlight(it.tagline||it.bookTitle,q),'go:theory/'+esc(it.bookId)+'/'+esc(it.id),'book')).join('')+'</div>';
+    }
     if(noteHits.length){
-      out+='<h3 class="subhead" style="margin-top:8px">Master Notes</h3><div class="stack">'+noteHits.map(it=>row(highlight(it.title,q),'Master Note · '+esc(it.tag||it.packTitle),'go:note/'+esc(it.packId)+'/'+esc(it.id),'layers')).join('')+'</div>';
+      out+='<h3 class="subhead" style="margin-top:12px">Master Notes</h3><div class="stack">'+noteHits.map(it=>row(highlight(it.title,q),'Master Note · '+esc(it.tag||it.packTitle),'go:note/'+esc(it.packId)+'/'+esc(it.id),'layers')).join('')+'</div>';
     }
     if(hits.length){
       out+='<h3 class="subhead" style="margin-top:16px">Lessons</h3><div class="stack result">'+hits.slice(0,searchLimit).map(x=>{
@@ -563,7 +579,7 @@ function updateSearch(){
         return row(highlight(l.t,q),subjects[l.s]+' · '+highlight(r?r.filter(Boolean).join(' — '):l.hint.toLowerCase().includes(v)?l.hint:l.g,q),'go:lesson/'+x,l.s);
       }).join('')+(hits.length>searchLimit?btn('Show more','loadmore','','secondary wide'):'')+'</div>';
     }
-    if(!hits.length&&!noteHits.length&&!w)out+='<div class="box"><p>No matches in Lessons or Master Notes. Try the Book pages tab or a shorter keyword.</p></div>';
+    if(!hits.length&&!noteHits.length&&!theoryHits.length&&!w)out+='<div class="box"><p>No matches in Theory, Lessons or Master Notes. Try the Book pages tab or a shorter keyword.</p></div>';
   }
   $('matches').innerHTML=out;
 }
@@ -589,7 +605,7 @@ function settings(){
     row('Touch haptics',st.haptics?'On · Subtle vibration feedback':'Off','togglehaptics','bolt',st.haptics?'current':'')+
     (deferredInstall?row('Install app','Add Recall to your Android home screen','installpwa','download','current'):'')+
     '<div class="line" style="margin:4px 0"></div><h3>Progress backup</h3><p class="fine muted">Progress stays offline on this device. Export a JSON backup before clearing site data or moving phones.</p><div class="row">'+btn('Export','export','export','primary wide')+btn('Import','import','','secondary wide')+'</div><input id="importfile" type="file" accept=".json,application/json" style="display:none">'+
-    row('About & sources','v6.7.0 · Coverage, 2026 updates and exam pattern','about','info')+'</div>');
+    row('About & sources','v6.8.0 · Coverage, 2026 updates and exam pattern','about','info')+'</div>');
 }
 function sizeDialog(){modal('Reading size','<div class="tip lead">The Assembly adopted the Constitution on 26 November 1949.</div><div class="tabs">'+[15,16,17,19,21,23].map(n=>btn(n+' px','text:'+n,'',st.size===n?'on':'')).join('')+'</div>'+btn('Done','dismiss','tick','primary wide'))}
 function goalDialog(){modal('Daily goals','<form id="goalsform" class="stack"><p class="fine muted">2 lessons for a light day, 4 standard, 6 intensive. Keep room for flashcard revision.</p>'+['Lessons','Questions','Flashcards'].map((t,j)=>'<label>'+t+'<input type="number" inputmode="numeric" value="'+st.goals[j]+'" min="1" max="'+[L.length,500,500][j]+'" required></label>').join('')+'<button class="primary wide">Save goals</button></form>')}
@@ -636,10 +652,10 @@ async function restore(file){
   }catch{modal('Import failed','<p>Choose a valid Recall JSON backup. Your existing progress is unchanged.</p>')}
 }
 function about(){
-  modal('About Recall','<div class="stack"><p class="fine">Offline-first AMOLED Dark General Awareness PWA for SSC CGL 2027. Includes '+L.length+' lessons, '+pool.length.toLocaleString('en-IN')+' recall prompts, '+countEntries()+' indexed book chapters, and interactive mind maps for every chapter, lesson and Master Notes lecture.</p>'+
+  modal('About Recall','<div class="stack"><p class="fine">Offline-first AMOLED Dark General Awareness PWA for SSC CGL 2027. Includes '+L.length+' lessons, '+pool.length.toLocaleString('en-IN')+' recall prompts, '+countEntries()+' indexed book chapters, <b>Indian Polity Ultimate Theory</b> (25 unified chapters, 285 tables, 32 diagrams, 146 MCQs), and interactive mind maps for every chapter, lesson and Master Notes lecture.</p>'+
     '<div class="notice warm fine">'+subjectWarning+'</div>'+
     chapterLink()+row('Eight source PDFs','Browse the offline reference library','go:library','subjects')+
-    '<h3>Verified Dec 2026 updates</h3><p class="fine muted">Includes the 216-page Polity PDF (23 lectures, 114 tables, 32 visuals), 147-page Economics PDF (14 lectures, 119 pure pages, 128 tables, 56 unique visuals, zero table↔prose duplication), and 122-page Ancient History PDF (12 lectures, 95 pure pages, 73 tables, 26 unique visuals — incl. 14 inline page diagrams, 6 Mudras, PCS TWO C trick table, Chola Variyams &amp; Nagara/Kalinga/Pancha Ratha schematics; duplicate p.113 removed) — watermark-free &amp; offline searchable. Verified updates: 107th Constitutional Amendment Act (effective 12 Dec 2026: Lok Sabha cap 850, State Assembly cap 650, J&amp;K in Article 54, 1971 freeze to 2051, Women’s Reservation post-delimitation), Supreme Court 38 judges (22 Dec 2026), 53rd CJI Justice Surya Kant, 15th VP C. P. Radhakrishnan, 16th FC (2026–31: 41% &amp; 10% GDP, Arvind Panagariya, T. Rabi Sankar appt. Jun 2025), Art 246A(2) inter-state GST (Parliament exclusive), 1909 vs 1919 Acts, 105th Amendment, RBI MPC 64th Meeting (4 Dec 2026: Repo 6.00%, SDF 5.75%, MSF 6.25%; Gov. Sanjay Malhotra), RBI FI-Index 70.0 (Mar 2026), SFB PSL 60% (FY 2025–26), IMF WEO Oct 2026 (India 6th nominal $4.06T, proj. 4th in 2027, 3rd PPP), Sabka Bima Act 2025 (100% insurance FDI, Feb 2026), SEBI Chair Tuhin Kanta Pandey, GST 2.0 (0/5/18/40%), VB–G RAM G (125 days from 1 Jul 2026), GDP/WPI/IIP 2022–23 &amp; CPI 2024 (HCES 2023–24, Food 34.77%) + PPI (Jun 2026), Budget 2026–27 (4.3% FD), Dholavira UN Tourism Best Tourism Village 2026, Pali &amp; Prakrit Classical Languages (Oct 2024), Barabar Caves (Ajivika monks), Kharavela capital (Kalinganagara), Parantaka I “Maduraikonda”, Great Living Chola Temples (1987/2004), Padma Awards 2026, Men’s T20 WC 2026, and BNS/BNSS/BSA.</p>'+
+    '<h3>Verified Dec 2026 updates</h3><p class="fine muted">Includes the <b>Indian Polity Ultimate Theory</b> (all 4 Polity sources combined with zero orphans — Book 0 61p, Book 4 42p, Parmar 23 lectures &amp; Repeaters 40 sheets → 25 chapters, ~97K words, 285 tables, 32 visuals, 146 MCQs), the 216-page Polity PDF (23 lectures, 114 tables, 32 visuals), 147-page Economics PDF (14 lectures, 119 pure pages, 128 tables, 56 unique visuals, zero table↔prose duplication), and 122-page Ancient History PDF (12 lectures, 95 pure pages, 73 tables, 26 unique visuals — incl. 14 inline page diagrams, 6 Mudras, PCS TWO C trick table, Chola Variyams &amp; Nagara/Kalinga/Pancha Ratha schematics; duplicate p.113 removed) — watermark-free &amp; offline searchable. Verified updates: 107th Constitutional Amendment Act (effective 12 Dec 2026: Lok Sabha cap 850, State Assembly cap 650, J&amp;K in Article 54, 1971 freeze to 2051, Women’s Reservation post-delimitation), 106th CA (in force 16 Apr 2026), Kerala → Keralam Act 2026, Harish Rana v. UoI (2026 INSC 222), Dr. Balram Singh v. UoI (2024 INSC 893), Supreme Court 38 judges (22 Dec 2026), 53rd CJI Justice Surya Kant, 15th VP C. P. Radhakrishnan, 16th FC (2026–31: 41% &amp; 10% GDP, Arvind Panagariya, T. Rabi Sankar appt. Jun 2025), 26th CEC Gyanesh Kumar, 15th CAG K. Sanjay Murthy, 16th AG R. Venkataramani, NHRC J. V. Ramasubramanian, Lokpal J. A. M. Khanwilkar, CIC Raj Kumar Goyal, 23rd Law Comm. J. Dinesh Maheshwari, Manipur 11× President’s Rule, 11 Classical Languages, DPDP Act 2023 (Rules 2025), Art 246A(2) inter-state GST (Parliament exclusive), 1909 vs 1919 Acts, 105th Amendment, RBI MPC 64th Meeting (4 Dec 2026: Repo 6.00%, SDF 5.75%, MSF 6.25%; Gov. Sanjay Malhotra), RBI FI-Index 70.0 (Mar 2026), SFB PSL 60% (FY 2025–26), IMF WEO Oct 2026 (India 6th nominal $4.06T, proj. 4th in 2027, 3rd PPP), Sabka Bima Act 2025 (100% insurance FDI, Feb 2026), SEBI Chair Tuhin Kanta Pandey, GST 2.0 (0/5/18/40%), VB–G RAM G (125 days from 1 Jul 2026), GDP/WPI/IIP 2022–23 &amp; CPI 2024 (HCES 2023–24, Food 34.77%) + PPI (Jun 2026), Budget 2026–27 (4.3% FD), Dholavira UN Tourism Best Tourism Village 2026, Barabar Caves (Ajivika monks), Kharavela capital (Kalinganagara), Parantaka I “Maduraikonda”, Great Living Chola Temples (1987/2004), Padma Awards 2026, Men’s T20 WC 2026, and BNS/BNSS (Sec. 530)/BSA (1 Jul 2024).</p>'+
     Object.keys(links).slice(0,8).map(ext).join('')+'</div>');
 }
 
@@ -663,6 +679,7 @@ document.addEventListener('change',ev=>{if(ev.target.id==='importfile')restore(e
 document.addEventListener('input',ev=>{
   if(ev.target.id==='find'){lastQuery=ev.target.value.trim();clearTimeout(findTimer);searchLimit=30;findTimer=setTimeout(updateSearch,140)}
   if(ev.target.id==='pdfFilter'){noteFilterText=ev.target.value;updatePdfFilter()}
+  if(ev.target.id==='theoryFilter'){theoryFilterText=ev.target.value;updateTheoryFilter()}
 });
 document.addEventListener('click',ev=>{
   const el=ev.target.closest('[data-do]');if(!el)return;
@@ -670,6 +687,7 @@ document.addEventListener('click',ev=>{
   if(z?.tier&&z.end<=Date.now()){tick();return}
   if(a.startsWith('rs-'))return revisionSheets.action(el,a,x);
   if(a.startsWith('mm-'))return mindMaps.action(el,a,x);
+  if(a.startsWith('th-')||a==='cleartheoryfilter')return theoryAction(el,a,parts);
   switch(a){
     case 'go':{
       if(dlg.open)dlg.close();

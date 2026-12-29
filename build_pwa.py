@@ -186,7 +186,16 @@ def build_course_data():
         deep_notes[d['id']] = d
         print(f'Loaded Deep Notes pack: {d["id"]} ({len(d["chapters"])} chapters)')
 
-    return subjects, lessons, links, guide, glossary, corrected, checks, examples, books, deep_notes
+    # Load all Ultimate Theory textbooks (theory/*.json)
+    theory_dir = ROOT / 'theory'
+    theory_books = {}
+    if theory_dir.exists():
+        for p in sorted(theory_dir.glob('*.json'), key=order_key):
+            tb = json.loads(p.read_text(encoding='utf-8'))
+            theory_books[tb['id']] = tb
+            print(f'Loaded Ultimate Theory book: {tb["id"]} ({len(tb["chapters"])} chapters)')
+
+    return subjects, lessons, links, guide, glossary, corrected, checks, examples, books, deep_notes, theory_books
 
 def concept_pair(text):
     # Keep equations such as P = F/A inside the explanation.
@@ -336,7 +345,7 @@ def revision_sheets(guide):
 
 
 def build_pwa():
-    subjects, lessons, links, guide, glossary, corrected, checks, examples, books, deep_notes = build_course_data()
+    subjects, lessons, links, guide, glossary, corrected, checks, examples, books, deep_notes, theory_books = build_course_data()
 
     maps = chapter_maps(guide, lessons, subjects)
     sheets, figures = revision_sheets(guide)
@@ -359,7 +368,7 @@ def build_pwa():
     (DIST / 'icons').mkdir(parents=True, exist_ok=True)
 
     # Copy PWA shell & scripts
-    for name in ['index.html', 'styles.css', 'art.js', 'diagrams.js', 'guide.js', 'path.js', 'papers.js', 'notes.js', 'vmind.js', 'sheets.js', 'maps.js', 'app.js', 'manifest.webmanifest', 'sw.js']:
+    for name in ['index.html', 'styles.css', 'art.js', 'diagrams.js', 'guide.js', 'path.js', 'papers.js', 'notes.js', 'theory.js', 'vmind.js', 'sheets.js', 'maps.js', 'app.js', 'manifest.webmanifest', 'sw.js']:
         shutil.copy2(SRC / name, DIST / name)
     for ic in (SRC / 'icons').iterdir():
         if ic.is_file():
@@ -379,7 +388,7 @@ def build_pwa():
     core_js = (
         f'const sheetBooks={pack(sheets)},subjects={pack(subjects)},lessons={pack(lessons)},links={pack(links)},'
         f'guide={pack(guide)},chapterMaps={pack(maps)},lessonConcepts={pack(additions)},glossary={pack(glossary)},corrected={pack(corrected)},'
-        f'checks={pack(checks)},examples={pack(examples)},deepNotes={pack(deep_notes)};\n'
+        f'checks={pack(checks)},examples={pack(examples)},deepNotes={pack(deep_notes)},theoryBooks={pack(theory_books)};\n'
     )
     books_js = f'window.RECALL_BOOKS={pack(books)};\n'
     (DIST / 'data' / 'core.js').write_text(core_js, encoding='utf-8')
@@ -405,6 +414,7 @@ def build_pwa():
         + read(SRC / 'path.js') + '\n'
         + read(SRC / 'papers.js') + '\n'
         + read(SRC / 'notes.js') + '\n'
+        + read(SRC / 'theory.js') + '\n'
         + read(SRC / 'vmind.js') + '\n'
         + f'const inlineFigures={pack(inline_figures)};\n'
         + read(SRC / 'sheets.js') + '\n'

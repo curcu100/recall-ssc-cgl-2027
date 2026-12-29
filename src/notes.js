@@ -95,7 +95,7 @@ function notesView(slug) {
     '<div class="row wrap">' + btn('Practice ' + esc(subjects[pack.subjectIndex]), 'drill:' + pack.subjectIndex, 'practice', 'primary') + btn('Flashcards', 'startcards:sub:' + pack.subjectIndex, 'rev', 'secondary') + '</div></div>';
 }
 
-function renderNoteTable(tbl, q = '') {
+function renderNoteTable(tbl, q = '', customFmt = null) {
   const rowCount = tbl.rows ? tbl.rows.length : 0;
   const colCount = tbl.headers ? tbl.headers.length : 0;
   const isTwo = colCount === 2;
@@ -104,7 +104,7 @@ function renderNoteTable(tbl, q = '') {
   const cardCls = 'tbl-card' + (isTwo ? ' cols-2' : '');
   const tblCls = 'note-table' + (isTwo ? ' cols-2' : isThree ? ' cols-3' : '') + (isIdx ? ' has-idx' : '');
   const qStr = (typeof q === 'string') ? q : '';
-  const fmt = s => qStr ? highlight(s, qStr) : esc(s);
+  const fmt = customFmt ? customFmt : (s => qStr ? highlight(s, qStr) : esc(s));
   const head = tbl.caption
     ? '<div class="tbl-head between"><span class="tbl-title">' + fmt(tbl.caption) + '</span><span class="tbl-rows tnum">' + rowCount + ' rows</span></div>'
     : '';
