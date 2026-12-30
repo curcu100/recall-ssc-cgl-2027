@@ -116,14 +116,26 @@ function renderTheoryBlock(b, q) {
 function renderTheorySourceChips(book, ch) {
   const chips = [];
   const s = ch.sources || {};
+  const fmtRange = arr => {
+    const a = [...new Set(arr)].sort((x, y) => x - y);
+    const out = [];
+    for (let i = 0; i < a.length; ) {
+      let j = i;
+      while (j + 1 < a.length && a[j + 1] === a[j] + 1) j++;
+      out.push(j > i ? a[i] + '–' + a[j] : String(a[i]));
+      i = j + 1;
+    }
+    return out.join(', ');
+  };
   if (s.b0?.length) {
-    const first = s.b0[0];
-    chips.push('<button type="button" class="th-src-chip" data-do="go:reader/0/' + first + '">' + I('book', 12) + 'GS Book p.' + s.b0[0] + (s.b0.length > 1 ? '–' + s.b0[s.b0.length - 1] : '') + '</button>');
+    chips.push('<button type="button" class="th-src-chip" data-do="go:reader/0/' + s.b0[0] + '">' + I('book', 12) + 'GS Book p.' + fmtRange(s.b0) + '</button>');
   }
-  if (s.b4?.length) {
-    const first = s.b4[0];
-    chips.push('<button type="button" class="th-src-chip" data-do="go:reader/4/' + first + '">' + I('note', 12) + 'Polity Note p.' + s.b4[0] + (s.b4.length > 1 ? '–' + s.b4[s.b4.length - 1] : '') + '</button>');
-  }
+  const noteBooks = [['b4', 4, 'Polity Note'], ['b6', 6, 'Econ Note']];
+  noteBooks.forEach(([key, idx, label]) => {
+    if (s[key]?.length) {
+      chips.push('<button type="button" class="th-src-chip" data-do="go:reader/' + idx + '/' + s[key][0] + '">' + I('note', 12) + label + ' p.' + fmtRange(s[key]) + '</button>');
+    }
+  });
   if (s.parmar?.length) {
     s.parmar.forEach(lid => {
       const label = lid.replace(/^([a-z]\d+).*/, (_, m) => m.toUpperCase());
