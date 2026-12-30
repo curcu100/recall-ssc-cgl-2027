@@ -1,14 +1,24 @@
 # Recall · SSC CGL 2027 (AMOLED Dark Offline PWA)
 
-Offline-first General Awareness study companion built for the **OnePlus Nord 5** (true `#000000` **AMOLED Atlas Dark** by default, plus a 1-tap toggle to **Warm Paper Atlas Light** inspired by handcrafted Indian heritage atlases).
+An offline General Awareness study companion for the **OnePlus Nord 5**. Switch between AMOLED Dark and Warm Paper in the header, or follow your device theme in Settings.
 
 ## Live App (GitHub Pages)
 https://curcu100.github.io/recall-ssc-cgl-2027/
 
 ## Install on OnePlus Nord 5 (Android)
 1. Open the live URL above in **Google Chrome** while online.
-2. Wait ~2 seconds for the Service Worker (`recall-cgl27-v6.8.0`) to precache offline assets.
+2. Allow the service worker (`recall-cgl27-v7.0.0`) to precache offline assets.
 3. Tap **⋮ → Install app** (or the in-app **Install Recall** banner). After that, it runs fullscreen with **zero internet required**.
+
+## Getting around
+
+- **Today** shows your next task. Resume a quiz, review due cards or pick up an unfinished lesson. Tap the pencil next to Daily goals to adjust your targets.
+- **Subjects** opens the eight courses. Expand a topic to see its lessons. Open Study aids inside a lesson for memory cues and definitions.
+- **Subjects → Library** holds Ultimate Theory, Master Notes, Chapter finder and the source books. Each subject also has a Library tab.
+- **Practice** offers short quizzes, timed mocks, past papers and recent results.
+- **Revise** holds flashcards, mistakes, bookmarks, your notes and the current affairs notebook.
+- **Progress** tracks lesson completion, accuracy and weekly activity. The seven-day accuracy view uses submitted quizzes from the last 30 saved reports. All-time accuracy includes daily questions and practice answers.
+- **Settings → Progress backup** lets you export and import a backup. Progress stays in the current browser on this device.
 
 ## Mind maps
 
@@ -35,7 +45,7 @@ Chapter selections live in `map_topics.txt` in Chapter finder order. A bare less
 
 After building, run `python3 scripts/check_mind_maps.py` for optional browser checks with Python Playwright and Chromium. The standard build still needs only Python.
 
-## Current Content & Design (v6.8.0 · Dec 2026)
+## Current Content & Design (v7.0.0)
 - **Indian Polity Ultimate Theory (v6.8.0):** Synthesized **all 4 Polity sources** — *GS Theory 2026–27* (Book 0, `61/61` pp.), *Indian Polity Notes* (Book 4, `42/42` pp.), *Parmar Polity Complete Notes* (`23/23` lectures, `169` pp.), and *The Repeaters Revision Sheets* (`40/40` sheets) — with **zero orphans** into **25 unified textbook chapters** (`theory/polity.json`, `src/theory.js`): **285 tables** (all mnemonics inside tables), **32 inline SVG diagrams**, **146 interactive MCQs**, **~97,472 words**, zero lazy duplication, zero watermarks/emojis/meta-notes. Audited against live Dec 2026 ground truth (107th CA eff. 12 Dec 2026, 106th CA eff. 16 Apr 2026, *Kerala → Keralam* Act 2026, *Harish Rana v. UoI* 2026 INSC 222, *Dr. Balram Singh v. UoI* 2024 INSC 893, *ADR* 15 Feb 2024, SC 38 judges / 53rd CJI Surya Kant, 15th VP C. P. Radhakrishnan, 16th FC 41% + 10% GDP, 26th CEC Gyanesh Kumar, 15th CAG K. Sanjay Murthy, 16th AG R. Venkataramani, NHRC J. V. Ramasubramanian, Lokpal J. A. M. Khanwilkar, CIC Raj Kumar Goyal, CVC interim A. S. Rajeev, 23rd Law Comm. J. Dinesh Maheshwari, Manipur 11× President's Rule, 11 Classical Languages, enacted BNS/BNSS/BSA mappings, DPDP Act 2023 + Rules 2025). Open via **Subjects → Ultimate Theory** or **Indian Polity → Ultimate Theory**.
 - **Ancient History Full Audit, Tables & Diagrams (v6.7.0):** Audited all **122** original PDF pages (`scripts/polish_ancient_history_v66.py`) against `ancient_history.json` (`95` pure pages; confirmed skipped `p.8–9` maps preserved in a new table on `p.7`, promo/divider/dup `p.113` correctly skipped). Added **14 handcrafted inline SVG page diagrams** (`100 → 114` total: `pg_a02_stone_timeline`, `pg_a12_ivc_compass`, `pg_a22_vedas_tree`, `pg_a32_tirthankaras`, `pg_a36_buddha_triratna`, `pg_a44_mahajanapadas`, `pg_a56_mauryan_provinces`, `pg_a70_tamilakam_map`, `pg_a71_sangam_lit`, `pg_a98_nagara_arch`, `pg_a100_kalinga_deula`, `pg_a104_pancha_rathas`, `pg_a112_tripartite`, `pg_a120_chola_sabha`), rebuilt/added **tables across `a01`, `a04`, `a06`, `a08`, `a10` & `a11`** (`64 → 73` Ancient History tables / **`315`** total — incl. previously missing **6 Mudras of Buddha** with Vitarka corrected, all **7 Reasons** on `p.32`, **TRICK `PCS TWO C`**, **Chera/Chola/Pandya**, **Kalinga Temples**, **Maru-Gurjara**, **Pallava/Chola/Nayaka**, **Chalukya/Pattadakal/Ellora**, **Post-Rashtrakuta Dynasties**), restored missing facts (`p.13, 25, 27, 33, 37, 62, 63, 78, 118` incl. `Rajendra I` heading & Aditya I / Parantaka I fix), removed **all** `[CORRECTED]`/`[NOTE:]` meta-notes, stranded photo captions, leaked cross-page lines & typos (`Dholaviro`, `Mary - Gurjara`, `uniqu apical`, `Prantaka I`, `Pallav`), widened `cols-2` table key column (`36% → 40%`) so long titles like `Samsthadhyaksha` stay intact on Nord 5, and framed **Adam Smith** (`Economics p.3`) in its own titled table (`128` Economics tables).
 - **Revision Sheets (v6.6.0):** Added 98 zoomable offline Polity (40), Economics (28) & Indian Geography (30) revision sheets (`sheet_maps/`, `src/sheets.js`, 156 tables, 26 WebP geographic figures).
@@ -43,7 +53,7 @@ After building, run `python3 scripts/check_mind_maps.py` for optional browser ch
 - **Economics Full-Fidelity Restoration (v6.4.0):** Compared every single one of the **147** original PDF pages word-for-word against `economics.json` — restored unabridged PDF text on **69** previously condensed pages, removed the stray Lecture-10 cover poster (`p.109`), added **6 inline SVG page diagrams**, plus **5 extra tables**, keeping verified Dec 2026 facts.
 - **Economics Exhaustive Audit (v6.3.0):** Added **15 inline SVG diagrams** (PPC, Isoquant/Budget/Demand, 4 Elasticity Curves, Income/Cross-Price Curves, Diminishing Returns/Returns to Scale, Laffer Curve, Union Budget 2026–27 donuts, Shrinkflation, Disinflation, RBI Board 21 members, Banking Hierarchy, Liquidity Trap, BoP Structure, NIP ₹111L Cr), fixed every blank/broken formula (`MRT`, `GDP Deflator × 100`, `Per Capita Income`, `Green GDP`, `CDR`, `MM = 1÷CRR`, `CRAR`, `Leverage Ratio`, `HCR`, `M_s`), converted raw text tables (**GST Slabs**, **Demand-Pull vs Cost-Push**, **Demonetization 1978 vs 2016**, **Basel I/II/III**), fixed all stranded headings, and updated **IMF WEO Oct 2026 (India 6th nominal $4.06T / proj. 4th 2027 / 3rd PPP)**, **Sabka Bima Act 100% insurance FDI**, and **SFB PSL 60% FY26**.
 - **Polity Subject-Wise Deep Polish (v5.4.0–v5.4.2):** Re-audited **48** Indian Polity PDF pages directly against the original 216-page PDF — fixed **12 scrambled multi-column Article-ordering pages**, put **every PDF trick/mnemonic inside structured tables**, added **9 inline SVG page diagrams**, removed all stray emojis/dingbats and `"typo corrected"` meta-notes (`0` hits), fixed **Art 246A(2)**, **Art 96(2)**, **Bombay HC** (`p.154`), **Central Govt** water tribunals (`p.174`), `p.213` **1909/1919** heading split, and 16th FC (**T. Rabi Sankar**). Upgraded `sw.js` to network-first navigation + `cache: 'reload'` precache + auto-reload once on updates.
-- **Heritage Atlas UI:** Deep forest India Gate sunset hero + gold CTA, 8 bespoke multi-color monument subject tiles, illustrated Master Notes shelf, 7-day study calendar strip, dedicated **Progress** tab (`7 days / All time` accuracy + 7-day bar chart + per-subject mastery), distraction-free quiz sheet with circular `A/B/C/D` badges, warm gold streak pill, and 1-tap Sun/Moon theme toggle.
+- **Offline design** with original SVG artwork and two locally bundled variable fonts, [Manrope](src/fonts/manrope-OFL.txt) and [Lora](src/fonts/lora-OFL.txt). The Latin font files come from Fontsource packages @fontsource-variable/manrope 6.0.0 and @fontsource-variable/lora 6.0.1. The standalone HTML includes both fonts and their SIL Open Font licences.
 - **689 active-recall lessons** · **5,838 recall questions** · **1,195 indexed book pages** · **49 Master Note lectures** · **315 structured tables** · **114 SVG diagrams**
 - **Indian Polity Complete Master Notes** — Full 216-page PDF integrated (23 lectures, 169 cleaned pages, 69 reconstructed in-page tables / 114 total tables, 23 unique ch + 9 inline page diagrams = 32 visuals, 10 extra lessons IDs `661–670`, watermark-free, Dec 2026 updates including 107th Amendment, SC 38 judges, CJI Surya Kant, 15th VP C. P. Radhakrishnan, 16th FC w/ T. Rabi Sankar, Art 246A(2) & p.213 1909/1919 fixes)
 - **Indian Economics Complete Master Notes** — Full 147-page PDF integrated (14 lectures, 119 pure content pages — cover p.109 & promo p.121 removed, single-source-of-truth with **0** table↔prose dumps, **99** reconstructed in-page tables / **128** total tables incl. Adam Smith table on `p.3`, **15** ch + **41** unique inline SVG visuals [43 slots] = **56** unique visuals, 8 extra lessons IDs `671–678`, watermark-free, Dec 2026 updates including RBI Repo `6.00%` / SDF `5.75%` / MSF `6.25%`, FI-Index `70.0` Mar 2026, SFB PSL `60%`, IMF Oct 2026 `6th nominal / 3rd PPP`, Sabka Bima Act `100%` insurance FDI, GST 2.0, CPI base `2024` [Food `34.77%`], GDP/WPI/IIP/PPI `2022–23`, SEBI Chair Tuhin Kanta Pandey, VB–G RAM G `125 days`)
@@ -54,4 +64,12 @@ After building, run `python3 scripts/check_mind_maps.py` for optional browser ch
 python3 build_pwa.py        # generates dist/ and Recall-SSC-CGL-2027-AMOLED.html
 python3 build_pwa.py --zip  # also generates Recall-PWA-Nord5.zip
 ```
+After building, run the optional Playwright checks with Chromium installed.
+
+```bash
+python3 scripts/check_study_ui.py
+python3 scripts/check_mind_maps.py
+python3 scripts/check_revision_sheets.py
+```
+
 See [`AGENTS.md`](AGENTS.md) for the full architecture, invariants, and step-by-step instructions for integrating new subject PDFs. Pushing source changes to `main` triggers automatic GitHub Pages deployment via GitHub Actions.

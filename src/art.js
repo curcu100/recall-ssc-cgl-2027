@@ -46,8 +46,8 @@ function I(id,size=19,fill=false){
   return '<svg aria-hidden="true" width="'+size+'" height="'+size+'" viewBox="0 0 24 24" fill="'+(fill?'currentColor':'none')+'" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="'+(glyphs[id]||glyphs.book)+'"/></svg>';
 }
 
-// Compass-star Heritage Atlas emblem
-const logo='<svg viewBox="0 0 44 44" width="34" height="34" aria-hidden="true"><circle cx="22" cy="22" r="21" fill="#12483c"/><circle cx="22" cy="22" r="15.8" fill="none" stroke="#f8da91" stroke-width=".85"/><path fill="#ffce64" d="m22 2.5 3 15.6 15 3.9-15 3-3 16.5-3-16.5-15.5-3 15.5-3.9Z"/><path fill="#fff9e5" d="m33 10.5-6.8 11.5 4.8 9.8-9.5-5.8-10.5 6.8 6.5-10.8-5.5-10.5 10.5 5.8Z"/><circle cx="22" cy="22" r="3.6" fill="#123e34"/></svg>';
+// A four-point compass in the course colours.
+const logo='<svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="17" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M20 0Q22 17 40 20Q22 22 20 40Q18 22 0 20Q18 17 20 0" fill="currentColor"/><circle cx="20" cy="20" r="4" fill="var(--bg)"/><path d="M32 0v12M26 6h12" stroke="var(--bg)" stroke-width="3"/><circle cx="32" cy="6" r="3" fill="#f9a968"/></svg>';
 
 const rep=(n,f)=>Array.from({length:n},(_,i)=>f(i)).join('');
 const draw=(d,c)=>'<path d="'+d+'" fill="'+c+'"/>';
@@ -55,64 +55,66 @@ const disk=(x,y,r,c)=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+c+'"/>';
 const box=(x,y,w,h,c)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" fill="'+c+'"/>';
 const oval=(x,y,rx,ry,c,rot=0)=>'<ellipse cx="'+x+'" cy="'+y+'" rx="'+rx+'" ry="'+ry+'" fill="'+c+'" transform="rotate('+rot+' '+x+' '+y+')"/>';
 
-// Handcrafted India Gate sunset illustration (adapted from GK Atlas for Recall's Hero card)
-function gateArt(){
-  const star=(x,y,s)=>'<path transform="translate('+x+' '+y+') scale('+s+')" d="M0-6 1-1 5 0 1 1 0 6-1 1-5 0-1-1Z" fill="#fce1a0"/>';
-  const bush=(x,y,s,c)=>'<g transform="translate('+x+' '+y+') scale('+s+')" fill="'+c+'"><path d="M-31 0Q-36-8-28-10Q-30-17-22-16Q-22-23-14-21Q-10-32-3-27Q5-35 9-26Q16-28 17-21Q28-21 25-14Q33-12 28-8Q35-4 30 0Z"/></g>';
-  const bird=(x,y,s,c)=>'<path d="M-12-4Q-5-5 0 0Q4-6 12-5Q5-4 0 4Q-6-3-12-4" transform="translate('+x+' '+y+') scale('+s+')" fill="'+c+'"/>';
-  const tower=(x,y,s)=>'<g fill="#498271" transform="translate('+x+' '+y+') scale('+s+')"><path d="M-20 49V5H-22V2H-16Q-20-11-2-25L0-37 2-25Q20-11 16 2H22V5H20V49ZM-32 48V0H-35L-29-14-23 0H-26V48M26 48V0H23L29-14 35 0H32V48"/></g>';
-  const tree=(x,y,s,c,b)=>'<g transform="translate('+x+' '+y+') scale('+s+')">'+draw('M-6 5Q2-50-26-85L-4-64-6-110 3-67 35-89Q-1-62 6 5',c)+bush(-28,-77,1.05,c)+bush(27,-80,1.25,c)+bush(0,-97,1.4,c)+bush(-25,-86,.97,b)+bush(14,-94,1.1,b)+bush(-1,-108,.95,b)+'</g>';
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 610 300" class="scene" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
-<defs>
-<radialGradient id="gSky" cx="76%" cy="71%" r="60%"><stop stop-color="#fbd695"/><stop offset=".33" stop-color="#6ea58b"/><stop offset=".73" stop-color="#246254"/><stop offset="1" stop-color="#124438"/></radialGradient>
-<linearGradient id="gFade"><stop stop-color="#124438"/><stop offset=".64" stop-color="#124438" stop-opacity="0"/></linearGradient>
-<linearGradient id="gSun" x2="0" y2="1"><stop stop-color="#ffe28b"/><stop offset="1" stop-color="#f19a48"/></linearGradient>
-<linearGradient id="gArch" x2="0" y2="1"><stop stop-color="#f9d795"/><stop offset="1" stop-color="#c78759"/></linearGradient>
-<pattern id="gBricks" width="22" height="13" patternUnits="userSpaceOnUse"><path d="M0 0H22M0 6.5H22M6 0V6.5M17 6.5V13" fill="none" stroke="#9c613f" opacity=".48" stroke-width=".6"/></pattern>
-<path id="gFront" d="M346 252V126H474V252H436V184a26 32 0 0 0-52 0V252Z"/>
-</defs>
-<rect width="610" height="300" fill="url(#gSky)"/>
-<circle cx="472" cy="132" r="100" fill="url(#gSun)"/>
-<g fill="#ffe9b3" opacity=".48"><path d="M483 83h135v-8h-49q-13-12-30 0h-31Zm-204 31h101l-35-5-17-3-15 4ZM423 102h123l-48-3-21 1-18-2ZM506 132h114v-7h-47l-27 4Z"/></g>
-${star(287,62,1)}${star(334,87,.6)}${star(257,118,.63)}${star(545,22,.7)}
-${bird(396,49,.81,'#ffe3a0')}${bird(364,36,.56,'#ffe3a0')}${bird(380,61,.43,'#ffe3a0')}${bird(508,64,.81,'#443d2a')}${bird(492,77,.49,'#443d2a')}${bird(525,78,.42,'#443d2a')}
-<path d="M216 196 294 180 344 192 388 177 420 190 512 163 558 168 611 150V281H200Z" fill="#92ad81"/>
-${tower(312,197,.82)}${tower(518,191,.8)}${tower(554,188,.54)}${tower(421,204,.53)}
-<path d="M202 215 610 207V278H202Z" fill="#498271"/>
-${rep(21,i=>bush(216+21*i,231,.6+.26*Math.cos(5*i),'#285c4a'))}
-${tree(302,241,.59,'#205744','#306b54')}${tree(344,231,.37,'#1b5144','#39705b')}${tree(524,236,.54,'#174c41','#316653')}
-<path d="M202 230H610V300H202Z" fill="#43755c"/><path d="M397 232H424L530 300H310Z" fill="#f8c177"/>
-<g stroke-linejoin="round">
-<path fill="#8c5037" d="M346 128 330 121V242L346 252H375V181a32 35 0 0 1 54-27l-16-11Z"/>
-<path d="M346 126H474V252H436V184a26 32 0 0 0-52 0V252H346Z" fill="url(#gArch)"/>
-<path d="M384 252V184a26 32 0 0 1 52 0V252H426V185a19 28 0 0 0-42 0Z" fill="#794835"/>
-<use href="#gFront" fill="url(#gBricks)"/>
-<path fill="none" stroke="#f6d190" stroke-width="4.5" d="M380 250V184a30 36 0 0 1 60 0V250"/>
-<path fill="none" stroke="#ab6842" stroke-width="1.5" d="M378 238V184a32 38 0 0 1 64 0V238"/>
-<path fill="#a45e41" d="M343 129 327 123V116L331 112V103L337 98V90L343 88V83L357 79V74L374 74V69H401V106L357 122Z"/>
-<path fill="#ffe3ac" d="M342 124H478V114H472V99H466V88H434V80H428V74H392V80H385V88H355V99H347V114H342Z"/>
-<path fill="#d49158" d="M354 91H466V98H354ZM346 103H473V114H346ZM340 118H480V122H340Z"/>
-<path d="M340 122H480L474 132H346Z" fill="#ae6e4b"/>
-<path d="M327 116 340 122H480V118L468 113H342Z" fill="#ffe6ae"/>
-<path d="M328 117V121L340 127V122Z" fill="#8f593f"/>
-<path d="M348 106H472M352 110H468M345 128H474M355 94H465M358 85H462M379 78H440" stroke="#f6c683" stroke-width="2"/>
-<path fill="#d99058" d="M383 87H437L428 80H392Z"/><path fill="#94593b" d="m390 74-4-5h48l-4 5Z"/>
-<path d="M392 144H428V132H392Z" fill="#f6d59b"/><text x="410" y="141" font-size="8" font-family="Georgia,serif" text-anchor="middle" letter-spacing="1.6" fill="#76482f">INDIA</text>
-${[346,439].map(x=>`<g transform="translate(${x} 0)"><circle cx="17" cy="148" r="9.5" fill="#edbc7b" stroke="#b8784b" stroke-width="1.5"/><circle cx="17" cy="148" r="7.4" fill="#f4cd91"/><path d="M-2 160H36V167H-2ZM-3 224H37V232H-3ZM-4 234H38V246H-4Z" fill="#f6cf8a"/><path d="M-1 167H34V170H-1ZM-2 231H35V235H-2ZM-6 245H39V252H-6Z" fill="#a36240"/><path d="M3 171V222H31V171Z" fill="none" stroke="#eeb873" stroke-width="2"/><path d="M-4 163H36M-3 228H37M3 217H30M4 177H30M-3 241H37" stroke="#af7045" stroke-width="1"/>${rep(8,i=>box(7,181+4*i,19,1,'#b3774d'))}</g>`).join('')}
-<path d="M329 229H342V245H355V253H330ZM326 156 344 160V167L326 163Z" fill="#955c3e"/>
-<path d="M322 252H490V257H500V263H315V257H322Z" fill="#af7850"/><path d="M320 255H492M315 261H502" stroke="#f7d289" stroke-width="2"/>
-</g>
-<path d="M276 265H537L610 300H205Z" fill="#2a5947"/>
-<path d="M364 265H464L573 300H277Z" fill="#eaae68"/>
-<path d="M385 266 340 300H289ZM416 265H450L544 300H495Z" fill="#f8d78e"/>
-${tree(575,239,1.16,'#154b3c','#225744')}${tree(612,210,1.52,'#103b32','#194b3c')}${tree(245,251,1.1,'#174a3d','#2b6351')}
-${rep(10,i=>bush(116+i*25,275,1.6-i*.1,'#163f36'))}
-${rep(6,i=>bush(490+i*26,268,.74+i*.22,'#235342'))}
-<path d="M0 230Q293 253 357 282L206 300H0ZM480 277 610 229V300H554Z" fill="#103c33"/>
-${rep(8,i=>bush(512+i*18,293,.9+i*.16,'#0c392f'))}
-${rep(18,i=>`<path d="m0 0q-10-10-3-22Q4-11 0 0" fill="${i%2?'#987e42':'#c8a352'}" transform="translate(${548+4*i} ${273-18*Math.sin(i*.16)}) rotate(${i*137%110-55})"/>`)}
-<rect width="610" height="300" fill="url(#gFade)"/>
-</svg>`;
+// An evening in the foothills. Keep the foreground at the right edge as
+// the lesson title wraps. No network images or random changes on re-render.
+function summit(){
+  const pine=(x,y,h,ink)=>'<path transform="translate('+x+' '+y+') scale('+h/100+')" fill="'+ink+'" d="M0-100l-10 29 5-3-12 24 7-3-13 26 8-4-15 26 27-4v12h6V-9l26 4-15-26 9 4-13-26 7 3L5-74l5 3Z"/>';
+  const woods=(x,y,n,w,h,c,slope)=>rep(n,i=>pine(x+w*i/n,y-i*slope+Math.sin(i*2)*4,h*(.5+(i*37%29)/43),c));
+  return '<svg class="scene" viewBox="0 0 480 276" preserveAspectRatio="none" aria-hidden="true">'+
+  '<defs>'+
+    '<linearGradient id="sky" x2=".08" y2="1"><stop stop-color="#292761"/><stop offset=".31" stop-color="#7066bb"/><stop offset=".54" stop-color="#e7a6ae"/><stop offset=".66" stop-color="#ffcc93"/><stop offset="1" stop-color="#7164ba"/></linearGradient>'+
+    '<radialGradient id="glow"><stop stop-color="#ffdc9c"/><stop offset=".53" stop-color="#ffd59a" stop-opacity=".36"/><stop offset="1" stop-color="#ffa692" stop-opacity="0"/></radialGradient>'+
+    '<linearGradient id="water" x2=".05" y2="1"><stop stop-color="#ffcead"/><stop offset=".36" stop-color="#b791d0"/><stop offset="1" stop-color="#504790"/></linearGradient>'+
+    '<linearGradient id="haze"><stop stop-color="#201e46"/><stop offset=".25" stop-color="#24204d" stop-opacity=".97"/><stop offset=".48" stop-color="#292253" stop-opacity=".86"/><stop offset=".72" stop-color="#302760" stop-opacity="0"/></linearGradient>'+
+  '</defs>'+
+  box(0,0,480,276,'url(#sky)')+disk(373,100,123,'url(#glow)')+disk(373,99,40,'#ffedbf')+
+  rep(54,i=>disk(145+(i*87%337),5+(i*43%77),i%7===0?1.3:.65,'#ffefd7'))+
+  [[288,32,1],[339,48,.65],[458,28,.7],[243,61,.65],[424,63,.46]].map(([x,y,z])=>'<path transform="translate('+x+' '+y+') scale('+z+')" fill="#fff9de" d="M0-6 1-1 5 0 1 1 0 6-1 1-5 0-1-1Z"/>').join('')+
+  draw('M264 93q24-4 36-3l17 1q15 0 38 3zm143-21 35-3 11 2 27-1v3zm-92 40 33-2 24 2-10 2-43 1z','#ffdcb880')+
+  draw('M0 148l166-32 53 17 30-10 18 1 25-11 23 18 14-6 17 12 10-3 14 7 20-13 8 1 16-14 11 5 37-25 18 9v110H0Z','#a876ac')+
+  draw('M0 181l223-48 34-26 17 16 14 6 9 11 17-3 29 18 18-4 10 5 36-12 33-14 40-5v94H0Z','#7862a4')+
+  draw('M0 168l205-21 36-14 31 5 40 25 27 3 24 12 20-9 23-1 39-27 35-6v75H0Z','#504889')+
+  draw('M187 180l69-16 44 8 19 10 25 2 14 5 31-5 26 6 65-4v17H187Z','#393673')+
+  box(0,193,480,83,'url(#water)')+
+  rep(27,i=>box(374-(i%6)*3+Math.cos(i*18)*8,193+i*2.7,4+(i*41%23),1.3,'#ffe4b9b0'))+
+  rep(25,i=>box(230+i*47%230,197+i*23%68,5+i*31%29,.9,'#6256ad70'))+
+  draw('M0 152Q188 140 241 172L271 179 313 196 321 202 338 204 0 210Z','#2d2a61')+
+  woods(221,170,30,101,22,'#2d2a61',-1.22)+
+  draw('M395 202l12-16 8-4 13-19 52-13v75l-86-8-19-5z','#2b285b')+
+  woods(410,179,18,75,26,'#2b285b',1)+
+  // Lookout on the far shore
+  '<g transform="translate(431 157)">'+
+    draw('M-12 13l5-41h14l6 38z','#191943')+
+    draw('M-9 8l4-35h4L-3 8z','#be7992')+
+    box(-11,-31,22,4,'#1c1a46')+box(-8,-42,16,11,'#31224c')+
+    box(-6,-41,5,9,'#ffe0a1')+box(1,-41,5,9,'#ffb881')+
+    draw('M-13-41l12-10 1-11 1 11 12 10z','#1f1d4b')+box(-2,-16,3,5,'#ffbe7d')+
+  '</g>'+
+  draw('M303 92q7-1 10 3 4-6 12-5-7 1-12 8-3-4-10-6m20-12q4 0 7 2 3-4 8-3-3 0-8 5-3-3-7-4m11 18q4 0 6 2 3-4 9-3-5 0-9 6-3-3-6-5','#372960')+
+  draw('M0 182L187 173Q247 199 264 212L310 225 340 235 322 240 236 248 351 276H0ZM480 186l-38 25-16 13-47 11 43 6-73 12-56 23h187z','#201e4a')+
+  woods(198,197,18,113,42,'#201e4a',-1.95)+woods(424,229,16,60,43,'#201e4a',1.45)+
+  draw('M0 199L210 223 260 248 317 260 341 276H0Zm378 77 102-51v51Z','#13152f')+
+  woods(187,224,21,120,49,'#13152f',-2.24)+pine(251,251,92,'#13152f')+pine(272,262,73,'#13152f')+
+  woods(395,278,16,86,46,'#13152f',2.1)+pine(465,247,111,'#13152f')+pine(442,262,68,'#13152f')+
+  box(0,0,480,276,'url(#haze)')+'</svg>';
+}
+const summitArt=summit();
+
+function studyArt(kind){
+  const art={
+    mind:'<path d="M33 26h-8q-6 0-6-6V10H8m25 16H19v15H8m26-15h13V10h11M34 26h13v15h11" stroke="#9d8be7" fill="none" stroke-width="3.5"/>'+
+      [[9,10],[9,41],[57,10],[57,41]].map(([x,y],i)=>disk(x,y,6,['#c5b4ff','#9483df','#9988ef','#c5b4ff'][i])).join('')+
+      disk(33,26,11,'#afa0ff')+draw('M33 18q0 7 7 8-7 0-7 8-1-7-7-8 6-1 7-8','#fff9ea'),
+    bolt:'<g transform="rotate(-10 33 26)"><rect x="15" y="7" width="38" height="40" rx="9" fill="#d48144"/><rect x="12" y="4" width="38" height="40" rx="9" fill="#ffc478"/>'+
+      draw('M35 8 19 27h11l-3 13 16-20H32Z','#fff8e2')+'</g>'+draw('M54 7h9l-7 4zm1 9 7 4-8-1','#ffbe64'),
+    route:draw('M4 14l17-6 20 7 17-6 4 33-18 6-21-6-16 6z','#88d9bc')+draw('M21 8l20 7 3 33-21-6z','#58ae9a')+
+      '<path d="M13 37q1-14 12-5t17-6" stroke="#235c55" stroke-width="2.3" fill="none" stroke-dasharray="3 3"/>'+
+      draw('M43 30Q24 11 37 4C49-3 61 10 43 30','#f0fff8')+disk(43,12,4,'#47a388'),
+    rev:'<rect x="9" y="5" width="32" height="39" rx="5" transform="rotate(-15 25 24)" fill="#80c5b6"/><g transform="rotate(12 39 26)"><rect x="22" y="4" width="33" height="42" rx="5" fill="#bff6e3"/><path d="m30 23 6 6 11-12" stroke="#39756b" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>',
+    practice:'<g transform="rotate(-8 29 25)"><rect x="11" y="5" width="36" height="42" rx="5" fill="#c4baff"/><path d="M18 15h20M18 23h13M18 31h8" stroke="#766ab9" stroke-width="3" stroke-linecap="round"/></g>'+
+      draw('M32 40l3-11 21-24 7 6-20 25z','#ffbc71')+draw('M32 40l3-11 8 7z','#fff6dc')+draw('M32 40l1-5 4 3z','#b87251')
+  };
+  return '<svg viewBox="0 0 66 52" aria-hidden="true">'+art[kind]+'</svg>';
 }
 
 // Multi-color bespoke SVG artwork for ALL 8 Recall subjects:
@@ -143,6 +145,3 @@ function tileArt(n){
 function pic(n){
   return '<span class="pic p'+n+'">'+tileArt(n)+'</span>';
 }
-
-const heroGateArt = gateArt();
-function getArt(){return heroGateArt;}

@@ -95,24 +95,6 @@ const mindMaps = (() => {
     return sheet.title || 'Overview';
   }
 
-  function banner(subject) {
-    const local = Number.isInteger(subject);
-    const count = local ? catalogue().filter(e => e.subject === subject).length : countEntries();
-    const description = local ? count + ' maps · Study or test yourself' :
-      subjects.length + ' subjects · ' + count + ' chapters';
-    return '<button type="button" class="mm-banner" data-do="go:maps' + (local ? '/' + subject : '') + '">' +
-      '<svg viewBox="0 0 104 64" width="96" height="60" fill="none" aria-hidden="true">' +
-      '<g stroke-width="2.4"><path stroke="#86dcb6" d="M53 32C32 32 43 10 19 10M53 32H12"/>' +
-      '<path stroke="#ffad82" d="M53 32C32 32 43 54 19 54M53 32H92"/>' +
-      '<path stroke="#99c6fa" d="M53 32C74 32 61 10 85 10M53 32C74 32 61 54 85 54"/></g>' +
-      '<rect x="5" y="6" width="24" height="8" rx="4" fill="#86dcb6"/><circle cx="12" cy="32" r="5" fill="#86dcb6"/>' +
-      '<rect x="75" y="6" width="24" height="8" rx="4" fill="#99c6fa"/><circle cx="92" cy="32" r="5" fill="#ffad82"/>' +
-      '<rect x="5" y="50" width="24" height="8" rx="4" fill="#ffad82"/><rect x="75" y="50" width="24" height="8" rx="4" fill="#99c6fa"/>' +
-      '<circle cx="52" cy="32" r="15" fill="#ffcf66" stroke="#0d382f" stroke-width="3"/>' +
-      '<path d="m52 22 2.5 7.5L62 32l-7.5 2.5L52 42l-2.5-7.5L42 32l7.5-2.5Z" fill="#124438"/></svg>' +
-      '<span class="grow"><b>Mind maps</b><small>' + description + '</small></span>' + I('right') + '</button>';
-  }
-
   function library(subject = -1, kind = '') {
     if (scope !== subject || filter !== kind) query = '';
     scope = subject;
@@ -120,9 +102,8 @@ const mindMaps = (() => {
     const local = subject >= 0;
     const entries = catalogue().filter(e => !local || e.subject === subject);
     const tabs = Object.keys(types).filter(k => k === 'sheets' ? revisionSheets.has(subject) : entries.some(e => e.kind === k));
-    return before(local ? 'All mind maps' : 'Subjects', local ? 'go:maps' : 'go:subjects') +
-      title(local ? subjects[scope] : 'Mind maps', local ? entries.length + ' mind maps' :
-        'Explore chapters, Master Notes and lessons across all ' + subjects.length + ' subjects.') +
+    return (local ? before('All mind maps', 'go:maps') + title(subjects[scope], 'Mind maps') :
+      title('Mind maps') + collectionSwitch(null, 'maps')) +
       '<input type="search" id="mm-search" value="' + esc(query) + '" aria-label="Search mind maps" ' +
       'placeholder="Search maps by topic or fact" maxlength="85">' +
       (local && tabs.length > 1 ? '<nav class="mm-tabs" aria-label="Map collections"' + (query.trim() ? ' hidden' : '') + '>' +
@@ -135,13 +116,9 @@ const mindMaps = (() => {
     const q = query.trim().toLowerCase();
     const entries = catalogue().filter(e => scope < 0 || e.subject === scope);
     if (!q && scope < 0) {
-      return revisionSheets.shelf() + '<div class="mm-subjects section">' + subjects.map((name, s) => {
+      return revisionSheets.shelf() + '<h3 class="subhead">By subject</h3><div class="box flat-list mm-subjects">' + subjects.map((name, s) => {
         const items = entries.filter(e => e.subject === s);
-        const counts = Object.keys(types).map(k => {
-          const n = items.filter(e => e.kind === k).length;
-          return n ? n + ' ' + types[k].toLowerCase() : '';
-        }).filter(Boolean);
-        return row(name, counts.join(' · '), 'go:maps/' + s, pic(s), 't' + s);
+        return row(name, items.length + ' maps', 'go:maps/' + s, pic(s), 't' + s);
       }).join('') + '</div>';
     }
     if (!q && filter === 'sheets') return revisionSheets.list(scope, '');
@@ -174,7 +151,7 @@ const mindMaps = (() => {
     const report = !q ? '' : '<p class="space muted fine" role="status">' +
       (count || sheetResults ? 'Matches across all collections' : 'No maps found. Try another topic or fact.') + '</p>';
     return report + sheetResults + [...groups].map(([label, rows]) =>
-      '<h3 class="subhead">' + esc(label) + '</h3><div class="stack mm-list">' + rows.join('') + '</div>').join('');
+      '<h3 class="subhead">' + esc(label) + '</h3><div class="box flat-list mm-list">' + rows.join('') + '</div>').join('');
   }
 
   function lines(f) {
@@ -241,7 +218,7 @@ const mindMaps = (() => {
     if (mode === 'recall') return '';
     const links = current.kind === 'chapter' ? revisionSheets.related(current.path.slice(8)) : '';
     if (current.sheets.length < 2) return links;
-    return links + '<h3 class="subhead">Explore this map</h3><div class="stack mm-list">' +
+    return links + '<h3 class="subhead">Explore this map</h3><div class="box flat-list mm-list">' +
       current.sheets.map((s,i) => i === sheetIndex ? '' :
         row(esc(topicName(s)), s.facts.length + (s.facts.length === 1 ? ' branch' : ' branches') +
           (s.page ? ' · p. ' + s.page : ''), 'mm-jump:' + i, 'mind')).join('') + '</div>';
@@ -383,7 +360,7 @@ const mindMaps = (() => {
     $('mm-results').innerHTML = results();
     main.querySelector('.mm-tabs')?.toggleAttribute('hidden', !!query.trim());
   });
-  return {banner, reader, connect, action, catalogue, resolve,
+  return {reader, connect, action, catalogue, resolve,
     library: () => {
       const s = /^\d+$/.test(slugArg) && subjects[arg] ? arg : -1;
       if (chapterSlug === 'sheets' && revisionSheets.has(s)) return library(s, 'sheets');

@@ -7,16 +7,22 @@ function afterLesson(i){
  const arr=subjectIds[L[i].s];return arr[arr.indexOf(i)+1]
 }
 function subjectList(s){
- let a=subjectIds[s],groups=[...new Set(a.map(i=>L[i].g))],current=groupPick[s]||'';
- let top=groups.length<2?'':'<div class="section"><select id="groupPick" aria-label="Filter by lesson group"><option value="">All topics ('+a.length+')</option>'+groups.map(g=>'<option value="'+esc(g)+'" '+(g===current?'selected':'')+'>'+esc(g)+' ('+a.filter(i=>L[i].g===g).length+')</option>').join('')+'</select></div>';
- return top+groups.filter(g=>!current||g===current).map(g=>'<h3 class="subhead">'+esc(g)+'</h3><div class="stack">'+a.filter(i=>L[i].g===g).map(i=>lrow(i)).join('')+'</div>').join('')
+ const a=subjectIds[s],groups=[...new Set(a.map(i=>L[i].g))];
+ const next=a.find(i=>!st.finished[i]);
+ const current=groupPick[s]??L[next]?.g??groups[0];
+ return '<div class="stack">'+groups.map(g=>{
+   const members=a.filter(i=>L[i].g===g),done=members.filter(i=>st.finished[i]).length;
+   return '<details class="fold topic-group" '+(g===current?'open':'')+'>'+
+     '<summary><span class="grow">'+esc(g)+'</span><small>'+done+' / '+members.length+'</small></summary>'+
+     '<div class="box flat-list">'+members.map((i,j)=>lrow(i,L[i].t,'',j+1)).join('')+'</div></details>';
+ }).join('')+'</div>';
 }
 function plain(s){return s.normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/['’]/g,'').replace(/[^a-z0-9]+/g,' ').trim()}
 function chapters(){
  lastPart=guide[arg]?arg:0;
  const picker=guide.map(([b,t,items],p)=>'<option value="'+p+'" '+(p===lastPart&&!plain(chapterQuery)?'selected':'')+'>'+(b?'Notes · ':'Theory · ')+esc(t)+' ('+items.length+')</option>');
  let n=guide.filter(p=>!p[0]).length;
- return before('Subjects','go:subjects')+title('Chapter finder','Browse a book or search across all '+countEntries()+' entries. Tap a heading to see the lessons that teach it.')+
+ return before('Study library','go:subjects/library')+title('Chapter finder','Browse a book or search across all '+countEntries()+' entries. Tap a heading to see the lessons that teach it.')+
  '<div class="stack"><input type="search" id="chapterFind" maxlength="85" value="'+esc(chapterQuery)+'" placeholder="Search chapters and lessons" aria-label="Search all chapters"><select id="chapterPart" aria-label="Choose a book or section"><option disabled value="-1" '+(plain(chapterQuery)?'selected':'')+'>All books · Search results</option><optgroup label="GS Theory 2026–27">'+picker.slice(0,n).join('')+'</optgroup><optgroup label="Subject notes">'+picker.slice(n).join('')+'</optgroup></select></div><div id="chapterResults" class="section">'+chapterList()+'</div>'
 }
 function chapterList(){
@@ -99,7 +105,6 @@ function wordResults(query,i){
  (v&&(a.length>6||f.length>20)?'<p class="muted fine">Showing closest matches. Add a word to narrow the list.</p>':'');
 }
 document.addEventListener('change',ev=>{
- if(ev.target.id==='groupPick'){groupPick[arg]=ev.target.value;render(true)}
  if(ev.target.id==='chapterPart'){chapterQuery='';guideOpen='';lastPart=+ev.target.value;go('chapters/'+lastPart)}
 });
 document.addEventListener('input',ev=>{
@@ -107,6 +112,9 @@ document.addEventListener('input',ev=>{
  if(ev.target.id==='wordFind')wordResults(ev.target.value,Number($('wordResults').dataset.from||-1))
 });
 document.addEventListener('toggle',ev=>{
+ if(ev.target.matches?.('details.topic-group')&&ev.target.open&&view==='subject'){
+  groupPick[arg]=ev.target.querySelector('summary .grow').textContent;
+ }
  if(ev.target.matches?.('details.topic')){
   if(ev.target.open)guideOpen=ev.target.dataset.topic;
   else if(guideOpen===ev.target.dataset.topic)guideOpen='';

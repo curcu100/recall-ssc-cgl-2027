@@ -36,8 +36,11 @@ function courseStatus(){
  const now=st.activity[day()]||[0,0,0],todo=st.goals.map((n,j)=>Math.max(0,n-now[j]));
  return {pending,next,stage,checkpoint,count,now,todo}
 }
+function suggestedLesson(c){
+ return st.marks[st.last]&&c.pending.includes(st.last)?st.last:c.next;
+}
 function pathAction(c=courseStatus()){
- const {next:i,todo,stage,checkpoint}=c,q=st.sessions.quiz,f=st.sessions.cards;
+ const i=suggestedLesson(c),{todo,stage,checkpoint}=c,q=st.sessions.quiz,f=st.sessions.cards;
  if(q)return ['Resume quiz',q.title,(q.items.length-Object.keys(q.answers).length)+' left · '+q.items.length+' questions','go:quiz','Practice'];
  if(f)return ['Resume review',f.title,(f.keys.length-f.at)+' cards left','go:cards','Revision'];
  if(todo[2]&&due().length)return ['Review cards','Recall before reading',Math.min(30,todo[2],due().length)+' due · Flip, then rate','pathcards','Revision'];
@@ -49,7 +52,7 @@ function pathAction(c=courseStatus()){
  }
  if(todo[1]&&c.count)return ['Start quiz','Check today’s learning',Math.min(todo[1],20,studiedKeys().length)+' questions · Covered topics','pathquiz','Practice'];
  if(todo[2]&&c.count)return ['Start recall','Recall without looking',Math.min(todo[2],30,studiedKeys().length)+' cards · Covered topics','pathcards','Flashcards'];
- return [i==null?'Review progress':'Preview next day','Daily goals met',i==null?'All stages complete':'Next up · '+stage.name,i==null?'go:revision':'go:roadmap','Well done']
+ return [i==null?'Review progress':'Preview next day','Daily goals met',i==null?'All stages complete':'Next up · '+stage.name,i==null?'go:progress':'go:roadmap','Well done']
 }
 function studiedKeys(){return pool.filter(k=>st.finished[all[k].i])}
 function studySelection(keys,n){
@@ -94,101 +97,73 @@ function pathResult(z){
 function planLink(label='What’s next?'){return btn(label,'go:today','arrow','secondary')}
 function stageOf(i){return stages.find(x=>x.a.includes(i))}
 function planRun(c){
- let [label,name,d,act,eyebrow]=pathAction(c);
- return '<section class="hero">'+getArt()+'<div class="hero-copy"><div class="stamp">'+I('sparkle',14)+esc(eyebrow)+'</div><h2 class="'+(name.length>28?'long':'')+'">'+esc(name)+'</h2><div class="row meta">'+I('clock',14)+esc(d)+'</div>'+btn(label,act,'arrow','primary gold')+'</div></section>'
+ const [label,name,meta,act,topic]=pathAction(c);
+ return '<section class="hero">'+summitArt+
+   '<div class="hero-copy"><div class="stamp">'+I('book',16)+esc(topic)+'</div>'+
+   '<h2 class="'+(name.length>30?'long':'')+'">'+esc(name)+'</h2>'+
+   '<div class="row meta">'+I('clock',15)+esc(meta)+'</div>'+
+   btn(label,act,'arrow','primary')+'</div></section>';
 }
 function dayOffsetKey(off){
  const d=new Date();d.setHours(12,0,0,0);d.setDate(d.getDate()+off);
  return [d.getFullYear(),pad(d.getMonth()+1),pad(d.getDate())].join('-');
 }
 function dayChecklist(c){
- let [l,q,f]=c.todo,ds=due().length;
- const steps=[
-  ['Learn',l&&c.pending.length?Math.min(l,c.pending.length)+' lesson'+(Math.min(l,c.pending.length)===1?'':'s')+' left':'Done',l&&c.pending.length?'go:lesson/'+c.next:'go:roadmap',l===0||!c.pending.length],
-  ['Practise',q?q+' left':'Done',c.count||st.sessions.quiz?'pathquiz':'needlesson',!q],
-  ['Recall',f?Math.min(f,ds||f)+(ds?' due':' cards'):'Done',ds||c.count||st.sessions.cards?'pathcards':'needlesson',!f]
+ const ds=due().length;
+ const goals=[
+  ['Lessons','book',c.next==null?'go:roadmap':'go:lesson/'+suggestedLesson(c)],
+  ['Questions','practice',c.count||st.sessions.quiz?'pathquiz':'go:practice'],
+  ['Flashcards','rev',ds||c.count||st.sessions.cards?'pathcards':'go:revision']
  ];
- if(ds&&f)steps.unshift(steps.pop());
- const qDone=(st.activity[day()]||[0,0,0])[1],qGoal=st.goals[1]||15;
- const pct=Math.min(100,Math.round(qDone*100/(qGoal||1)));
- const doneCount=steps.filter(s=>s[3]).length;
- const weekRow=Array.from({length:7},(_,i)=>{
-  const d=new Date();d.setHours(12,0,0,0);
-  const off=i-((d.getDay()+6)%7);
-  const wd=new Date(d);wd.setDate(d.getDate()+off);
-  const k=dayOffsetKey(off);
-  const studied=!!st.activity[k];
-  const isToday=off===0;
-  return '<div class="'+(isToday?'today ':'')+(studied?'studied':'')+'"><small>'+'MTWTFSS'[i]+'</small><span>'+(studied?I('tick',14):wd.getDate())+'</span></div>';
- }).join('');
- return '<section class="box goal-card">'+
-  '<div class="between goal-head"><h2>Daily goal</h2>'+icon('edit','goals','Edit daily goal')+'</div>'+
-  '<div class="between goal-score"><div class="goalnum"><strong>'+qDone+'</strong><span>/ '+qGoal+' <small>questions</small></span></div><button type="button" class="goal-pct tnum" data-do="go:progress">'+(qDone>=qGoal?I('tick',14)+' Goal met':doneCount+'/3 tasks · '+pct+'%')+'</button></div>'+
-  bar(qDone,qGoal)+
-  '<div class="week" aria-label="This week study activity">'+weekRow+'</div>'+
-  '<div class="steps-mini">'+steps.map(([t,d,a,done],i)=>'<button type="button" class="row mini-step" data-do="'+a+'"><span class="stepnum '+(done?'yes':'')+'">'+(done?I('tick',13):i+1)+'</span><span class="grow">'+t+'</span><small>'+d+'</small></button>').join('')+'</div>'+
- '</section>';
+ return '<section class="goals"><div class="between"><h2>Daily goals</h2>'+icon('edit','goals','Edit daily goals')+'</div>'+
+   '<div class="goal-list">'+goals.map(([label,ic,act],j)=>{
+     const value=c.now[j],target=st.goals[j],met=value>=target;
+     return '<button type="button" class="daily-goal" data-do="'+act+'"><span class="sq">'+I(met?'tick':ic,19)+'</span>'+
+       '<span>'+label+'</span>'+bar(value,target)+
+       '<span class="tnum"><b>'+value+'</b> / '+target+'</span>'+I('right',15)+'</button>';
+   }).join('')+'</div></section>';
 }
-function quickRevisionCard(){
- const e=cleanKeys(st.errors).length,s=cleanKeys(st.saved).length,d=due().length;
- return '<section class="box shortcuts"><h3>Quick revision</h3>'+
-  '<button type="button" class="shortcut" data-do="go:revision"><span class="sq sq-sage">'+I('rev',18)+'</span><span class="grow">Flashcards due</span><span class="count tnum">'+d+'</span>'+I('right',15)+'</button>'+
-  '<button type="button" class="shortcut" data-do="mistakes"><span class="sq sq-terra">'+I('again',18)+'</span><span class="grow">Mistakes</span><span class="count tnum">'+e+'</span>'+I('right',15)+'</button>'+
-  '<button type="button" class="shortcut" data-do="startcards:saved"><span class="sq sq-gold">'+I('save',18)+'</span><span class="grow">Saved facts</span><span class="count tnum">'+s+'</span>'+I('right',15)+'</button>'+
-  '<button type="button" class="shortcut" data-do="go:roadmap"><span class="sq sq-slate">'+I('goal',18)+'</span><span class="grow">12-stage roadmap</span><span class="count tnum">'+Object.keys(st.finished).length+'/'+L.length+'</span>'+I('right',15)+'</button>'+
- '</section>';
-}
-function mapPreview(c){
- let x=c.checkpoint||c.stage,a=x.a.filter(i=>st.finished[i]).length,done=!c.pending.length&&!c.checkpoint;
- let upcoming=c.pending.slice(0,Math.min(3,c.todo[0]||st.goals[0]));
- return '<section class="box preview"><div class="between"><div class="eyebrow">Stage '+pad(x.p+1)+' of '+stages.length+'</div>'+btn('Roadmap','go:roadmap','right','link')+'</div><h2>'+x.name+'</h2><p class="muted fine">'+a+' of '+x.a.length+' lessons complete</p>'+bar(a,x.a.length)+
- (c.checkpoint?btn('Stage checkpoint','checkpoint:'+x.p,'practice','secondary wide space'):upcoming.length?'<div class="upnext">'+upcoming.map(i=>'<button class="between" data-do="go:lesson/'+i+'"><span class="grow">'+esc(L[i].t)+'</span><small>'+minutes(i)+' min</small>'+I('right',15)+'</button>').join('')+'</div>':btn('Practise mistakes','mistakes','again','secondary wide space'))+'</section>'
-}
-let progPeriod=7;
+let progPeriod=0;
 function progressView(){
- const days7=Array.from({length:7},(_,i)=>{const k=dayOffsetKey(i-6);const a=st.activity[k]||[0,0,0];const d=new Date();d.setHours(12,0,0,0);d.setDate(d.getDate()+i-6);return {k,lbl:d.toLocaleDateString('en',{weekday:'short'}),q:a[1],l:a[0],f:a[2],today:i===6}});
- const sum7=days7.reduce((s,x)=>s+x.q,0);
- const logRows=st.logs.filter(r=>!progPeriod||r.date>=dayOffsetKey(1-progPeriod));
- const logRight=logRows.reduce((s,r)=>s+(r.right||0),0);
- const logTries=logRows.reduce((s,r)=>s+(r.right||0)+(r.bad||0),0);
- const dispRight=progPeriod?logRight:(st.correct||logRight);
- const dispTries=progPeriod?logTries:(st.tries||logTries);
- const acc=dispTries?Math.round(dispRight*100/dispTries):0;
- const maxB=Math.max(1,...days7.map(x=>x.q));
- const finishedN=Object.keys(st.finished).length;
- const sCount=streak();
- return '<div class="between wrap topline"><div><div class="atlas-eyebrow">SSC CGL <span>•</span> General Awareness</div><h1>Your progress</h1></div>'+
-  '<div class="switches period" role="group" aria-label="Time range"><button type="button" data-do="progperiod:7" class="'+(progPeriod?'chosen':'')+'">7 days</button><button type="button" data-do="progperiod:0" class="'+(!progPeriod?'chosen':'')+'">All time</button></div></div>'+
-  '<div class="prog-grid"><div class="stack">'+
-   '<section class="resultcard"><div class="stamp">'+(progPeriod?'Last 7 days':'All time')+'</div><h2>'+(dispTries?acc+'% accuracy':'Ready to begin?')+'</h2><p>'+(dispTries?dispRight+' correct out of '+dispTries+' answered':'Check an answer in Today or Practice to start tracking accuracy.')+'</p>'+
-    '<div class="rc-stats"><span><b>'+finishedN+'/'+L.length+'</b><small>lessons</small></span><span><b>'+sCount+'d</b><small>streak</small></span><span><b>'+sum7+'</b><small>7-day Qs</small></span></div>'+
-    (dispTries?'':btn('Start practicing','go:practice','arrow','primary gold'))+'</section>'+
-   '<section class="box chart-card"><h2>Questions answered</h2><p class="muted fine">Last 7 days</p>'+
-    '<div class="bars" aria-label="Questions answered in the last 7 days">'+days7.map(d=>'<div class="'+(d.today?'is-today':'')+'"><b class="tnum">'+d.q+'</b><i style="height:'+Math.max(d.q?8:3,Math.round(d.q/maxB*92))+'px"></i><span>'+d.lbl+'</span></div>').join('')+'</div></section>'+
-  '</div>'+
-  '<section class="box breakdown"><h2>Accuracy &amp; mastery by subject</h2><p class="muted fine">Quiz accuracy when attempted, alongside lesson progress.</p>'+
-   subjects.map((t,i)=>{
-    const ss=st.subStats?.[i];const tries=ss?ss[1]:0,ok=ss?ss[0]:0;
-    const subAcc=tries?Math.round(ok*100/tries):null;
-    const doneL=subjectIds[i].filter(j=>st.finished[j]).length;
-    const pctL=Math.round(doneL*100/(subjectIds[i].length||1));
-    const shown=subAcc!==null?subAcc:pctL;
-    return '<button type="button" class="part" data-do="go:subject/'+i+'"><div class="between"><b>'+esc(t)+'</b><small class="tnum">'+(subAcc!==null?subAcc+'% acc · ':'')+doneL+'/'+subjectIds[i].length+' lessons</small>'+I('right',14)+'</div>'+bar(shown,100)+'</button>';
-   }).join('')+
-   '<div class="section">'+btn('Open 12-stage roadmap','go:roadmap','arrow','secondary wide')+'</div>'+
+ const week=Array.from({length:7},(_,i)=>{
+   const k=dayOffsetKey(i-6),tasks=st.activity[k]||[0,0,0];
+   return {day:new Date(k+'T12:00:00').toLocaleDateString('en',{weekday:'short'}),questions:tasks[1],studied:tasks.some(Boolean)};
+ });
+ const max=Math.max(1,...week.map(d=>d.questions));
+ const total=week.reduce((n,d)=>n+d.questions,0);
+ const reports=st.logs.filter(r=>r.date>=dayOffsetKey(-6));
+ const correct=progPeriod?reports.reduce((n,r)=>n+r.right,0):st.correct;
+ const tries=progPeriod?reports.reduce((n,r)=>n+r.right+r.bad,0):st.tries;
+ const range=[[0,'All time'],[7,'7 days']].map(([value,label])=>'<button type="button" data-do="progperiod:'+value+'" aria-pressed="'+(progPeriod===value)+'" class="'+(progPeriod===value?'chosen':'')+'">'+label+'</button>').join('');
+ const complete=courseStatus().count;
+ return title('Progress')+'<div class="prog-grid"><div class="stack">'+
+   '<section class="box accuracy"><div class="between wrap"><h2>Accuracy</h2><div class="switches" role="group" aria-label="Accuracy range">'+range+'</div></div>'+
+   '<strong>'+(tries?Math.round(100*correct/tries)+'%':'—')+'</strong>'+
+   '<p>'+(tries?correct+' correct out of '+tries+(progPeriod?' in recent submitted quizzes':' answers'):progPeriod?'No submitted quizzes in the last week.':'Answer a question to see your accuracy.')+'</p>'+
+   (tries?'':btn('Start practice','go:practice','arrow','link'))+'</section>'+
+   '<section class="box chart-card"><h2>Last 7 days</h2><p class="muted fine">'+total+' questions · '+week.filter(d=>d.studied).length+' active days · '+streak()+' day streak</p>'+
+   '<div class="bars" aria-label="Questions answered per day">'+week.map((d,j)=>'<div class="'+(j===6?'is-today':'')+'"><b>'+d.questions+'</b><i style="height:'+Math.max(3,Math.round(d.questions/max*82))+'px"></i><span>'+d.day+'</span></div>').join('')+'</div></section>'+
+   row('Study roadmap',complete+' of '+L.length+' lessons complete','go:roadmap','goal')+
+  '</div><section class="box breakdown"><h2>By subject</h2><p class="muted fine">Lessons completed and quiz accuracy</p>'+
+    subjects.map((t,i)=>{
+     const [right,attempts]=st.subStats?.[i]||[0,0],a=subjectIds[i],done=a.filter(j=>st.finished[j]).length;
+     return '<button type="button" class="part" data-do="go:subject/'+i+'"><div class="between"><b>'+esc(t)+'</b><small class="tnum">'+done+' / '+a.length+(attempts?' · '+Math.round(right*100/attempts)+'% correct':'')+'</small>'+I('right',14)+'</div>'+bar(done,a.length)+'</button>';
+    }).join('')+
   '</section></div>';
 }
 function today(){
- const c=courseStatus(),todayName=new Date().toLocaleDateString('en-IN',{weekday:'short',day:'numeric',month:'short'});
- const packs=(typeof deepNotes==='object'&&deepNotes)?Object.values(deepNotes):[];
- return installBanner()+
-  '<div class="between topline"><div><div class="atlas-eyebrow">SSC CGL <span>•</span> General Awareness</div><h1>Today’s plan</h1></div><div class="row date">'+I('cal',15)+todayName+'</div></div>'+
-  '<div class="atlas-dash">'+
-   planRun(c)+
-   dayChecklist(c)+
-   '<section class="atlas-topics"><div class="between title"><h2>Explore subjects</h2>'+btn('All &amp; books','go:subjects','right','link')+'</div><div class="grid">'+subjects.map((_,s)=>tile(s)).join('')+'</div>'+mindMaps.banner()+noteShelf(packs)+'</section>'+
-   '<aside class="atlas-side">'+quickRevisionCard()+mapPreview(c)+'<div class="box quizbox" id="qd">'+dailyBox()+'</div></aside>'+
-  '</div>';
+ const c=courseStatus(),streakDays=streak();
+ const date=new Date().toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'});
+ const answered=dailyData().o.includes(st.daily[day()]);
+ return '<div class="between topline"><div><p class="date">'+date+'</p><h1>Today</h1></div>'+
+   '<button type="button" class="streak-pill tnum" data-do="go:progress" aria-label="Study streak, '+streakDays+' days. View progress">'+
+   I('fire',17,true)+streakDays+' day streak</button></div>'+
+   '<div class="plan">'+planRun(c)+dayChecklist(c)+'</div>'+
+   '<section class="launch"><h2>Quick access</h2><div class="launch-grid">'+
+   [['Mind maps','maps','mind'],[answered?'Daily answer':'Daily question','daily','bolt'],['Roadmap','roadmap','route']]
+    .map(([label,target,ic])=>'<button type="button" class="launch-tile '+(target==='maps'?'mm-banner':'')+'" data-do="go:'+target+'">'+
+      studyArt(ic)+'<span>'+label+'</span>'+I('right',17)+'</button>').join('')+
+   '</div></section>'+installBanner();
 }
 function describePace(c){
  const days=Math.ceil(c.pending.length/st.goals[0]);
@@ -206,13 +181,13 @@ function nextWeek(c){
  }
  if(!days.length)return '';
  const n=days.length;
- return '<details class="space schedule" '+(!first&&!c.checkpoint?'open':'')+'><summary>'+(n===1?(first?'Today’s lessons':'Next study day'):'Your next '+n+' study days')+'</summary><p class="fine muted">This list updates as you finish lessons. Use Today for quizzes and reviews too.</p>'+days.join('')+'<p class="fine">Once this week, redo wrong answers and add new current affairs. Keep the date and source with each fact.</p><div class="row wrap">'+btn('Review mistakes','mistakes','again','link')+btn('Add news','go:notebook','note','link')+'</div></details>'
+ return '<details class="fold space schedule" '+(!first&&!c.checkpoint?'open':'')+'><summary>'+(n===1?(first?'Today’s lessons':'Next study day'):'Your next '+n+' study days')+'</summary><p class="fine muted">This list updates as you finish lessons. Use Today for quizzes and reviews too.</p>'+days.join('')+'<p class="fine">Once this week, redo wrong answers and add new current affairs. Keep the date and source with each fact.</p><div class="row wrap">'+btn('Review mistakes','mistakes','again','link')+btn('Add news','go:notebook','note','link')+'</div></details>'
 }
 function roadmap(){
  let c=courseStatus(),[label,name,,act]=pathAction(c),active=(c.checkpoint||c.stage).p;
- return title('Study roadmap','Start on Today and follow the main action button. Lessons you finish anywhere count here.')+
+ return before('Today','go:today')+title('Study roadmap')+
  '<section class="box overview"><div class="between"><h3>'+c.count+' of '+L.length+' lessons</h3>'+btn('Edit pace','goals','settings','link')+'</div>'+bar(c.count,L.length)+'<p class="muted fine">'+describePace(c)+'</p><div class="row wrap"><button class="primary" data-do="'+(act==='go:roadmap'?'go:today':act)+'">'+(act==='go:roadmap'?'Today':label)+I('arrow',17)+'</button><b class="grow">'+esc(name)+'</b></div></section>'+
- '<details class="space routine"><summary>How to study each day</summary><ol><li>All 12 stages work without the reference library. Begin on Today. Finish any open quiz or flashcards, then review cards that are due.</li><li>Read the suggested lesson line by line. Cover the answer, say it aloud and check the memory cue.</li><li>Tap Complete &amp; take quiz. Read the explanations and retry the misses. Quiz answers count towards your daily goal.</li><li>Return to Today after each task. Stop at Daily goals met. Extra study is optional.</li><li>After every stage, take its 15-question checkpoint. Aim for 12 correct. If you fall short, practise mistakes and try again.</li><li>Once a week, revise your errors, solve past SSC questions and add dated news to your notebook. During the final month, prioritise timed practice and weak topics.</li></ol>'+btn('Current affairs notebook','go:notebook','note','secondary wide')+'</details>'+
+ '<details class="fold space routine"><summary>How to study each day</summary><ol><li>All 12 stages work without the reference library. Begin on Today. Finish any open quiz or flashcards, then review cards that are due.</li><li>Read the suggested lesson line by line. Cover the answer, say it aloud and check the memory cue in Study aids.</li><li>Tap Complete &amp; take quiz. Read the explanations and retry the misses. Quiz answers count towards your daily goal.</li><li>Return to Today after each task. Stop at Daily goals met. Extra study is optional.</li><li>After every stage, take its 15-question checkpoint. Aim for 12 correct. If you fall short, practise mistakes and try again.</li><li>Once a week, revise your errors, solve past SSC questions and add dated news to your notebook. During the final month, prioritise timed practice and weak topics.</li></ol>'+btn('Current affairs notebook','go:notebook','note','secondary wide')+'</details>'+
  nextWeek(c)+'<div class="pathway">'+stages.map(x=>{
   const n=x.a.filter(i=>st.finished[i]).length,p=x.p,r=resultOf(p),first=x.a.find(i=>!st.finished[i]),complete=n===x.a.length&&r;
   return '<div class="stop '+(complete?'passed':p===active?'currentstop':'')+'"><div class="pin">'+(complete?I('tick',18):pad(p+1))+'</div><details '+(p===active&&!complete?'open':'')+'><summary><span class="grow">'+(p===active&&!complete?'<span class="eyebrow">Current stage</span>':'')+'<b>'+x.name+'</b><small>'+n+' / '+x.a.length+' lessons'+(r?' · Best '+r[0]+'/15':'')+'</small></span>'+I('right',17)+'</summary>'+bar(n,x.a.length)+'<p class="pathwhy">'+x.why+'</p>'+

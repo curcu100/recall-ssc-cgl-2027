@@ -16,39 +16,16 @@ function deepNoteForSubject(subjectIdx) {
   return deepNotesForSubject(subjectIdx)[0] || null;
 }
 
-function notePromoCard(pack, compact = false) {
-  if (!pack) return '';
-  const isCompact = compact === true;
-  const total = pack.chapters.length;
-  const doneCount = pack.chapters.filter(ch => st.noteRead?.[pack.id + ':' + ch.id]).length;
-  const pct = total ? Math.round((doneCount / total) * 100) : 0;
-  const sIdx = Number.isInteger(pack.subjectIndex) ? pack.subjectIndex : 2;
-  const pages = pack.chapters.reduce((n, ch) => n + (ch.fullPages?.length || 0), 0);
-  const tblCount = pack.chapters.reduce((n, ch) => n + (ch.tables?.length || 0) + (ch.fullPages || []).reduce((m, pg) => m + (pg.tables?.length || 0), 0), 0);
-  const dgCount = new Set(pack.chapters.flatMap(ch => [...(ch.diagrams || []), ...(ch.fullPages || []).flatMap(pg => pg.diagrams || [])])).size;
-  const shortTitle = isCompact ? pack.title.replace(/\s*·\s*Complete Master Notes$/i, '') : pack.title;
-  const subLabel = isCompact
-    ? (total + ' lectures' + (tblCount ? ' · ' + tblCount + ' tables' : '') + (dgCount ? ' · ' + dgCount + ' visuals' : ''))
-    : (total + ' lectures · ' + tblCount + ' tables · ' + dgCount + ' diagrams' + (pages ? ' · ' + pages + ' pp.' : ''));
-  return '<button class="notes-banner ' + (isCompact ? 'shelf-card' : 'wide') + ' t' + sIdx + '" data-sub="' + sIdx + '" type="button" data-do="go:notes/' + esc(pack.id) + '">' +
-    '<span class="nb-body">' +
-      '<span class="nb-meta">' + esc(subjects[sIdx] || 'Master Notes') + (doneCount ? ' · ' + doneCount + '/' + total : (pages ? ' · Visual PDF' : '')) + '</span>' +
-      '<h3>' + esc(shortTitle) + '</h3>' +
-      '<p>' + esc(subLabel) + '</p>' +
-      '<span class="nb-bar" aria-hidden="true"><i style="width:' + pct + '%"></i></span>' +
-    '</span>' +
-    '<span class="nb-art" aria-hidden="true">' + tileArt(sIdx) + '</span>' +
-    '<span class="nb-go" aria-hidden="true">' + I('arrowne', 15) + '</span>' +
-  '</button>';
+function noteName(pack) {
+  return pack.title.replace(/\s*·\s*Complete Master Notes$/i, '');
 }
 
-function noteShelf(packs) {
-  if (!packs || !packs.length) return '';
-  return '<section class="notes-shelf-wrap" aria-label="Master Notes handbooks">' +
-    '<div class="between shelf-head"><h3 class="row"><span>' + I('layers', 16) + '</span>Master Notes</h3>' +
-    '<button type="button" class="link" data-do="go:subjects">All (' + packs.length + ')' + I('right', 14) + '</button></div>' +
-    '<div class="notes-shelf">' + packs.map(p => notePromoCard(p, true)).join('') + '</div>' +
-  '</section>';
+function notePromoCard(pack) {
+  if (!pack) return '';
+  const done = pack.chapters.filter(ch => st.noteRead?.[pack.id + ':' + ch.id]).length;
+  const sub = pack.subjectIndex;
+  return row(esc(noteName(pack)), pack.chapters.length + ' lectures' + (done ? ' · ' + done + ' read' : ''),
+    'go:notes/' + pack.id, pic(sub), 't' + sub);
 }
 
 function notesView(slug) {
@@ -59,40 +36,20 @@ function notesView(slug) {
   const totalPages = pack.chapters.reduce((n, ch) => n + (ch.fullPages?.length || 0), 0);
   const totalTables = pack.chapters.reduce((n, ch) => n + (ch.tables?.length || 0) + (ch.fullPages || []).reduce((m, pg) => m + (pg.tables?.length || 0), 0), 0);
   const totalDiagrams = new Set(pack.chapters.flatMap(ch => [...(ch.diagrams || []), ...(ch.fullPages || []).flatMap(pg => pg.diagrams || [])])).size;
-  const pdfNotice = pack.pdfIntegrated
-    ? '<div class="tip pack-callout space" data-sub="' + sIdx + '"><div class="eyebrow">' + I('tick', 14) + esc(pack.badge || 'PDF Integrated') + '</div><p class="fine" style="color:var(--ink-2);margin-top:6px">' + esc(pack.note || 'All chapters from the source PDF are built in for offline reading.') + '</p></div>'
-    : '<div class="notice warm space"><div class="eyebrow" style="color:var(--gold-ink)">' + I('alert', 14) + 'Ready for PDF</div><p class="fine" style="margin-top:4px">' + esc(pack.note || '') + '</p></div>';
-  return before(subjects[pack.subjectIndex] || 'Subjects', 'go:subject/' + pack.subjectIndex) +
-    '<div class="notes-header" data-sub="' + sIdx + '">' +
-    '<div class="between wrap gap" style="align-items:flex-end"><div><div class="eyebrow" style="color:var(--pack-fg,var(--green))">' + I('layers', 14) + 'Visual Offline Master Handbook</div><h1 style="margin-top:6px">' + esc(pack.title) + '</h1></div>' +
-    '<span class="pill tnum" style="color:var(--pack-fg,var(--green));background:var(--pack-icon,var(--soft))">' + doneCount + ' / ' + pack.chapters.length + ' read</span></div>' +
-    '<p class="muted space" style="line-height:1.58">' + esc(pack.subtitle) + '</p>' +
-    '<div class="bar"><i style="width:' + (pack.chapters.length ? Math.round((doneCount / pack.chapters.length) * 100) : 0) + '%;background:var(--pack-fg,var(--green))"></i></div>' +
-    '</div>' +
-    pdfNotice +
-    '<div class="row wrap space">' +
-      '<span class="pill">' + pack.chapters.length + ' lectures</span>' +
-      (totalTables ? '<span class="pill">' + totalTables + ' structured tables</span>' : '') +
-      (totalDiagrams ? '<span class="pill warm">' + totalDiagrams + ' visual diagrams</span>' : '') +
-      (totalPages ? '<span class="pill cyan">' + totalPages + ' cleaned pages</span>' : '') +
-      '<span class="pill">Updated Dec 2026</span>' +
-    '</div>' +
-    '<div class="stack section">' +
+  return before('Study library', 'go:subject/' + sIdx + '/library') +
+    '<div class="eyebrow">Master Notes</div>' + title(esc(noteName(pack)), doneCount + ' of ' + pack.chapters.length + ' lectures read') +
+    bar(doneCount, pack.chapters.length) +
+    '<details class="fold space"><summary>About these notes</summary><p>' + esc(pack.subtitle) + '</p><p>' + esc(pack.note) + '</p>' +
+    '<p class="muted">' + totalPages + ' pages · ' + totalTables + ' tables · ' + totalDiagrams + ' diagrams</p></details>' +
+    '<div class="box flat-list section">' +
     pack.chapters.map((ch, idx) => {
       const read = !!st.noteRead?.[pack.id + ':' + ch.id];
-      const chTbl = (ch.tables?.length || 0) + (ch.fullPages || []).reduce((m, pg) => m + (pg.tables?.length || 0), 0);
-      const chDg = (ch.diagrams?.length || 0) + (ch.fullPages || []).reduce((m, pg) => m + (pg.diagrams?.length || 0), 0);
-      return '<button class="action ' + (read ? '' : idx === 0 ? 'current' : '') + '" type="button" data-do="go:note/' + esc(pack.id) + '/' + esc(ch.id) + '">' +
-        '<span class="badge ' + (read ? 'done' : '') + '">' + (read ? I('tick', 17) : esc(ch.num || pad(idx + 1))) + '</span>' +
-        '<span class="grow"><b>' + esc(ch.title) + '</b><small>' + esc(ch.pdfRange ? ch.pdfRange + ' · ' : '') +
-          (chTbl ? chTbl + ' table' + (chTbl > 1 ? 's' : '') : esc(ch.tag || 'Chapter')) +
-          (chDg ? ' · ' + chDg + ' visual' + (chDg > 1 ? 's' : '') : '') +
-          (ch.checks?.length ? ' · ' + ch.checks.length + ' MCQ' + (ch.checks.length > 1 ? 's' : '') : '') +
-          (read ? ' · Read' : '') + '</small></span>' + I('right', 17) + '</button>';
+      return row(esc(ch.title), esc(ch.pdfRange || ch.tag) + (read ? ' · Read' : ''),
+        'go:note/' + pack.id + '/' + ch.id, '<span class="badge ' + (read ? 'done' : '') + '">' +
+        (read ? I('tick', 17) : esc(ch.num || pad(idx + 1))) + '</span>');
     }).join('') +
     '</div>' +
-    '<div class="box stack space"><h3>Lock it into memory</h3><p class="fine muted">Jump straight into ' + esc(subjects[pack.subjectIndex]) + ' drills (including active-recall lessons built from this PDF) or swipe flashcards.</p>' +
-    '<div class="row wrap">' + btn('Practice ' + esc(subjects[pack.subjectIndex]), 'drill:' + pack.subjectIndex, 'practice', 'primary') + btn('Flashcards', 'startcards:sub:' + pack.subjectIndex, 'rev', 'secondary') + '</div></div>';
+    subjectActions(sIdx);
 }
 
 function renderNoteTable(tbl, q = '', customFmt = null) {
@@ -302,14 +259,12 @@ function noteChapterView(slug, chId) {
     : '';
 
   return '<article class="lesson">' +
-    '<div class="between">' + before(pack.title, 'go:notes/' + esc(pack.id)) + btn('Aa', 'size', '', 'link') + '</div>' +
-    '<div class="row wrap" style="margin-top:4px"><span class="eyebrow">' + I('layers', 14) + 'Lecture ' + esc(ch.num || pad(idx + 1)) + '</span>' +
-      (ch.pdfRange ? '<span class="pill cyan">' + esc(ch.pdfRange) + '</span>' : '') +
-      (ch.tag ? '<span class="pill">' + esc(ch.tag) + '</span>' : '') + '</div>' +
+    '<div class="between">' + before(noteName(pack), 'go:notes/' + esc(pack.id)) + btn('Aa', 'size', '', 'link') + '</div>' +
+    '<div class="eyebrow">Lecture ' + esc(ch.num || pad(idx + 1)) + (ch.pdfRange ? ' · ' + esc(ch.pdfRange) : '') + '</div>' +
     '<h1>' + esc(ch.title) + '</h1>' +
+    '<p class="lead">' + esc(ch.summary) + '</p>' +
     btn('Mind map', 'go:map/note/' + esc(pack.id) + '/' + esc(ch.id), 'mind', 'link') +
     jumpBar +
-    '<div class="tip"><div class="eyebrow">' + I('bulb', 16) + 'Core idea</div><p class="lead">' + esc(ch.summary) + '</p></div>' +
     (ch.mnemonic ? '<div class="memo"><span class="eyebrow">' + I('bolt', 15) + 'Memory cue</span><p>' + esc(ch.mnemonic) + '</p></div>' : '') +
     (ch.traps?.length ? '<div class="trap"><span class="eyebrow">' + I('alert', 15) + 'SSC CGL 2027 exam traps & updates</span><ul>' + ch.traps.map(t => '<li>' + esc(t) + '</li>').join('') + '</ul></div>' : '') +
     diagramsHtml +

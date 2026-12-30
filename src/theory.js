@@ -25,24 +25,12 @@ function theoryInlineHighlight(s, q) {
   return highlight(plain, q);
 }
 
-function theoryPromoCard(book, compact = false) {
+function theoryPromoCard(book) {
   if (!book) return '';
-  const total = book.chapters.length;
-  const doneCount = book.chapters.filter(ch => st.theoryRead?.[book.id + ':' + ch.id]).length;
-  const pct = total ? Math.round((doneCount / total) * 100) : 0;
-  const sIdx = Number.isInteger(book.subjectIndex) ? book.subjectIndex : 0;
-  const tblCount = book.chapters.reduce((n, ch) => n + ch.sections.reduce((m, s) => m + s.blocks.filter(b => b.type === 'table').length, 0), 0);
-  const dgCount = new Set(book.chapters.flatMap(ch => ch.sections.flatMap(s => s.blocks.filter(b => b.type === 'diagram').map(b => b.id)))).size;
-  const sub = total + ' chapters · ' + tblCount + ' tables · ' + dgCount + ' diagrams · 4 sources combined';
-  return '<button class="theory-banner' + (compact ? ' compact' : '') + ' t' + sIdx + '" data-sub="' + sIdx + '" type="button" data-do="go:theory/' + esc(book.id) + '">' +
-    '<span class="tb-body">' +
-      '<span class="tb-meta">' + I('book', 13) + ' Ultimate Theory' + (doneCount ? ' · ' + doneCount + '/' + total + ' read' : ' · Dec 2026') + '</span>' +
-      '<h3>' + esc(book.title) + '</h3>' +
-      '<p>' + esc(sub) + '</p>' +
-      '<span class="nb-bar" aria-hidden="true"><i style="width:' + pct + '%"></i></span>' +
-    '</span>' +
-    '<span class="tb-go" aria-hidden="true">' + I('arrowne', 16) + '</span>' +
-  '</button>';
+  const done = book.chapters.filter(ch => st.theoryRead?.[book.id + ':' + ch.id]).length;
+  const sub = book.subjectIndex;
+  return row(esc(subjects[sub]), book.chapters.length + ' chapters' + (done ? ' · ' + done + ' read' : ''),
+    'go:theory/' + book.id, pic(sub), 't' + sub);
 }
 
 function theoryView(slug) {
@@ -56,38 +44,21 @@ function theoryView(slug) {
   const totalMcq = book.chapters.reduce((n, ch) => n + (ch.checks?.length || 0), 0);
   const totalMin = book.chapters.reduce((n, ch) => n + (ch.readMin || 8), 0);
 
-  return before(subjects[sIdx] || 'Subjects', 'go:subject/' + sIdx) +
-    '<div class="notes-header theory-header" data-sub="' + sIdx + '">' +
-      '<div class="between wrap gap" style="align-items:flex-end">' +
-        '<div><div class="eyebrow" style="color:var(--pack-fg,var(--green))">' + I('book', 14) + 'All-in-One Exam Textbook</div>' +
-        '<h1 style="margin-top:6px">' + esc(book.title) + '</h1></div>' +
-        '<span class="pill tnum" style="color:var(--pack-fg,var(--green));background:var(--pack-icon,var(--soft))">' + doneCount + ' / ' + total + ' read</span>' +
-      '</div>' +
-      '<p class="muted space" style="line-height:1.58">' + esc(book.subtitle) + '</p>' +
-      '<div class="bar"><i style="width:' + (total ? Math.round((doneCount / total) * 100) : 0) + '%;background:var(--pack-fg,var(--green))"></i></div>' +
-    '</div>' +
-    '<div class="tip pack-callout space" data-sub="' + sIdx + '">' +
-      '<div class="eyebrow">' + I('tick', 14) + esc(book.badge) + '</div>' +
-      '<p class="fine" style="color:var(--ink-2);margin-top:6px">' + esc(book.note) + '</p>' +
-      '<div class="theory-src-grid space">' +
-        (book.sources || []).map(sr => '<div class="theory-src-item"><b>' + esc(sr.label) + '</b><span>' + esc(sr.detail) + '</span></div>').join('') +
-      '</div>' +
-    '</div>' +
-    '<div class="row wrap space">' +
-      '<span class="pill">' + total + ' chapters</span>' +
-      '<span class="pill">' + totalTables + ' tables</span>' +
-      '<span class="pill warm">' + totalDg + ' diagrams</span>' +
-      '<span class="pill cyan">' + totalMcq + ' MCQs</span>' +
-      '<span class="pill">' + Math.round(totalMin / 60 * 10) / 10 + ' hrs</span>' +
-    '</div>' +
+  return before('Study library', 'go:subject/' + sIdx + '/library') +
+    '<div class="eyebrow">Ultimate Theory</div>' + title(esc(subjects[sIdx]), doneCount + ' of ' + total + ' chapters read') +
+    bar(doneCount, total) +
+    '<details class="fold space"><summary>About this textbook</summary><p>' + esc(book.subtitle) + '</p><p>' + esc(book.note) + '</p>' +
+    '<p class="muted">' + totalTables + ' tables · ' + totalDg + ' diagrams · ' + totalMcq + ' MCQs · ' + Math.round(totalMin / 60) + ' hrs</p>' +
+    '<div class="theory-src-grid space">' +
+      (book.sources || []).map(sr => '<div class="theory-src-item"><b>' + esc(sr.label) + '</b><span>' + esc(sr.detail) + '</span></div>').join('') +
+    '</div></details>' +
     '<div class="searchbar space">' + I('search', 18) +
-      '<input id="theoryFilter" type="text" maxlength="80" autocomplete="off" placeholder="Filter chapters by topic, Article, amendment, case…" value="' + esc(theoryFilterText) + '">' +
+      '<input id="theoryFilter" type="text" maxlength="80" autocomplete="off" aria-label="Filter chapters" placeholder="Find a chapter or topic" value="' + esc(theoryFilterText) + '">' +
       (theoryFilterText ? icon('close', 'cleartheoryfilter', 'Clear filter') : '') +
     '</div>' +
-    '<div id="theoryList" class="stack space">' + theoryChapterListHtml(book, theoryFilterText) + '</div>' +
-    '<div class="box stack space"><h3>Lock it into memory</h3><p class="fine muted">Pair each theory chapter with ' + esc(subjects[sIdx]) + ' drills, flashcards, Master Notes, and Revision Sheets.</p>' +
-      '<div class="row wrap">' + btn('Practice ' + esc(subjects[sIdx]), 'drill:' + sIdx, 'practice', 'primary') + btn('Flashcards', 'startcards:sub:' + sIdx, 'rev', 'secondary') + (deepNoteForSubject(sIdx) ? btn('Master Notes', 'go:notes/' + deepNoteForSubject(sIdx).id, 'layers', 'secondary') : '') + '</div>' +
-    '</div>';
+    '<div id="theoryList" class="box flat-list space">' + theoryChapterListHtml(book, theoryFilterText) + '</div>' +
+    subjectActions(sIdx) +
+    (deepNoteForSubject(sIdx) ? btn('Master Notes', 'go:notes/' + deepNoteForSubject(sIdx).id, 'layers', 'secondary wide') : '');
 }
 
 function theoryChapterListHtml(book, qRaw) {
@@ -96,14 +67,9 @@ function theoryChapterListHtml(book, qRaw) {
   if (!list.length) return '<div class="box"><p class="muted">No theory chapters match “' + esc(qRaw) + '”.</p></div>';
   return list.map((ch, idx) => {
     const read = !!st.theoryRead?.[book.id + ':' + ch.id];
-    const tbls = ch.sections.reduce((m, s) => m + s.blocks.filter(b => b.type === 'table').length, 0);
-    const dgs = ch.sections.reduce((m, s) => m + s.blocks.filter(b => b.type === 'diagram').length, 0);
-    return '<button class="action theory-ch-row' + (read ? '' : idx === 0 && !q ? ' current' : '') + '" type="button" data-do="go:theory/' + esc(book.id) + '/' + esc(ch.id) + '">' +
-      '<span class="badge ' + (read ? 'done' : '') + '">' + (read ? I('tick', 17) : esc(ch.num)) + '</span>' +
-      '<span class="grow">' +
-        '<b>' + esc(ch.title) + '</b>' +
-        '<small>' + esc(ch.weightage || '') + ' · ' + (ch.readMin || 10) + ' min · ' + tbls + ' tbl' + (dgs ? ' · ' + dgs + ' dg' : '') + (ch.checks?.length ? ' · ' + ch.checks.length + ' MCQ' : '') + (read ? ' · Read' : '') + '</small>' +
-      '</span>' + I('right', 17) + '</button>';
+    return row(esc(ch.title), (ch.readMin || 10) + ' min' + (read ? ' · Read' : ''),
+      'go:theory/' + book.id + '/' + ch.id, '<span class="badge ' + (read ? 'done' : '') + '">' +
+      (read ? I('tick', 17) : esc(ch.num)) + '</span>', 'theory-ch-row');
   }).join('');
 }
 
@@ -213,12 +179,10 @@ function theoryChapterView(slug, chId) {
     '<div class="eyebrow" style="color:var(--pack-fg,var(--green))">Chapter ' + esc(ch.num) + ' · ' + esc(ch.weightage || 'SSC CGL Core') + ' · ' + (ch.readMin || 10) + ' min read</div>' +
     '<h1>' + esc(ch.title) + '</h1>' +
     '<p class="muted" style="margin-top:4px;line-height:1.5">' + esc(ch.tagline) + '</p>' +
-    renderTheorySourceChips(book, ch) +
-    '<div class="tip pack-callout space" data-sub="' + sIdx + '">' +
-      '<div class="eyebrow">' + I('bulb', 14) + 'The Big Idea</div>' +
-      '<p class="lead" style="margin-top:6px;color:var(--ink)">' + theoryInline(ch.bigIdea) + '</p>' +
+    '<p class="lead space">' + theoryInline(ch.bigIdea) + '</p>' +
+    '<details class="fold space"><summary>Key terms and sources</summary>' +
       (ch.anchors?.length ? '<div class="th-anchors">' + ch.anchors.map(a => '<span class="pill">' + esc(a) + '</span>').join('') + '</div>' : '') +
-    '</div>' +
+      renderTheorySourceChips(book, ch) + '</details>' +
     '<details class="th-toc space"><summary>Jump to section (' + ch.sections.length + ')</summary><div class="th-toc-links">' +
       ch.sections.map(s => '<button type="button" class="th-toc-btn" data-do="th-jump:' + esc(s.id) + '">' + esc(s.heading) + '</button>').join('') +
       (ch.traps?.length ? '<button type="button" class="th-toc-btn" data-do="th-jump:th-traps">Exam Traps &amp; Confusions</button>' : '') +

@@ -12,7 +12,7 @@ const keyIssue=x=>['error','wording','open'].includes(x.kind);
 const held=reviewed.filter(x=>keyIssue(x.r[4])).length;
 const lessonButtons=ids=>[...new Set(ids)].map(i=>btn(esc(L[i].t),'go:lesson/'+i,'arrow','link')).join('');
 function paperEntry(){
- return '<div class="space">'+row('Past paper coverage','Review the 72 questions and see the fresh shift results','go:papers','chart')+'</div>'
+ return row('Past papers','Review 72 questions and shift results','go:papers','chart')
 }
 function newGroup(round){
  const ps=checks.filter(p=>p.fresh===round);

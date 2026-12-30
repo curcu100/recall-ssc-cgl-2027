@@ -367,6 +367,7 @@ def build_pwa():
     (DIST / 'data').mkdir(parents=True, exist_ok=True)
     (DIST / 'icons').mkdir(parents=True, exist_ok=True)
 
+    shutil.copytree(SRC / 'fonts', DIST / 'fonts')
     # Copy PWA shell & scripts
     for name in ['index.html', 'styles.css', 'art.js', 'diagrams.js', 'guide.js', 'path.js', 'papers.js', 'notes.js', 'theory.js', 'vmind.js', 'sheets.js', 'maps.js', 'app.js', 'manifest.webmanifest', 'sw.js']:
         shutil.copy2(SRC / name, DIST / name)
@@ -401,9 +402,16 @@ def build_pwa():
     # Also build standalone single-file HTML fallback!
     html = read(SRC / 'index.html')
     inline_css = f'<style>\n{read(SRC / "styles.css")}\n</style>'
+    # Keep both the type and its licences with the offline single-file build.
+    for font in sorted((SRC / 'fonts').glob('*.woff2')):
+        data = base64.b64encode(font.read_bytes()).decode('ascii')
+        inline_css = inline_css.replace(f'./fonts/{font.name}', f'data:font/woff2;base64,{data}')
+        inline_css += '\n<!-- ' + read(font.with_name(font.stem + '-OFL.txt')) + ' -->'
     html = html.replace('<link rel="stylesheet" href="./styles.css">', inline_css)
     # Remove manifest/external links that would 404 from file://
-    html = re.sub(r'<link rel="manifest"[^>]*>\n?', '', html)
+    html = re.sub(r'<link rel="(?:manifest|icon|apple-touch-icon)"[^>]*>\n?', '', html)
+    icon = base64.b64encode((SRC / 'icons/icon.svg').read_bytes()).decode('ascii')
+    html = html.replace('</head>', f'<link rel="icon" href="data:image/svg+xml;base64,{icon}">\n</head>')
     inline_scripts = (
         '<script>\n"use strict";\n'
         + core_js
