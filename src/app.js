@@ -203,6 +203,9 @@ function render(keep=false){
     if(elem){elem.scrollIntoView({block:'center'});elem.animate?.([{backgroundColor:'rgba(251,191,36,0.28)'},{backgroundColor:'transparent'}],{duration:2000})}
     active=null;
   }
+  if(view==='roadmap'&&slugArg==='stages'&&chapterSlug&&!keep){
+    main.querySelector('.stop>details[open]')?.scrollIntoView({block:'start'});
+  }
   if(view==='chapters'&&!keep)main.querySelector('.topic[open]')?.scrollIntoView({block:'center'});
   if(view==='search'){
     updateSearch();
@@ -289,7 +292,7 @@ function lesson(){
   return '<article class="lesson"><div class="between">'+before(subjects[l.s],'go:subject/'+l.s)+'<div class="row" style="margin-top:-10px">'+icon('note','note:'+i,'Lesson notes',!!st.notes[i])+btn('Aa','size','','link')+'</div></div>'+
     '<div class="eyebrow">'+esc(l.g)+' · '+minutes(i)+' min</div><h1>'+esc(l.t)+'</h1>'+
     '<p class="lead">'+esc(l.intro)+'</p>'+
-    '<div class="lesson-tools row">'+btn('Mind map','go:map/lesson/'+i,'mind','link')+btn('Study aids','aids:'+i,'bulb','link')+'</div>'+
+    '<div class="lesson-tools row">'+btn('Mind map','go:map/lesson/'+i,'mind','link')+btn('Study aids','aids:'+i,'bulb','link')+btn('Study unit','go:roadmap/unit/'+course.byLesson.get(i).id,'layers','link')+'</div>'+
     '<div class="between subhead"><h3>'+l.f.length+' key facts</h3>'+btn('Test recall','startcards:lesson:'+i,'rev','link')+'</div>'+
     lineControls(i)+
     '<div class="box facts" '+(st.one?'hidden':'')+'>'+packs[i].map((k,j)=>{let f=all[k];return '<div class="fact" data-line="'+j+'" id="f'+j+'"><span class="badge">'+(j+1)+'</span><div class="grow"><h3>'+esc(f.a)+'</h3><p>'+esc(f.c)+'</p>'+(f.e?'<p class="aside">'+esc(f.e)+'</p>':'')+'</div>'+bookmark(k)+'</div>'}).join('')+'</div>'+
@@ -350,11 +353,12 @@ function mixed(n,s){
   for(let k of keys){if(out.length>=n)break;if(!taken.has(all[k].i))use(k)}
   return shuffle(out.concat(keys.filter(k=>!out.includes(k)).slice(0,n-out.length)));
 }
-function run(keys,t,tier=0,mode='both',force=false){
+function run(keys,t,tier=0,mode='both',force=false,unitId){
   if(!keys.length){toast('No questions available yet');return}
-  if(st.sessions.quiz&&!force){confirmBox('Replace active practice?','The unfinished set will close. Checked answers stay in your daily progress.',()=>run(keys,t,tier,mode,true));return}
+  if(st.sessions.quiz&&!force){confirmBox('Replace active practice?','The unfinished set will close. Checked answers stay in your daily progress.',()=>run(keys,t,tier,mode,true,unitId));return}
   let items=keys.map((k,i)=>({k,o:shuffle([k,...shuffle(choices(k)).slice(0,3)]),rev:mode==='reverse'||(mode==='both'&&i%5===2),match:mode==='pairs'||(mode==='both'&&i%5===3),order:shuffle([0,1,2,3,4,5])}));
   st.sessions.quiz={title:t,lesson:keys.length&&keys.every(k=>all[k].i===all[keys[0]].i)&&t===L[all[keys[0]].i].t?all[keys[0]].i:null,items,at:0,tier,answers:{},flags:{},end:tier?Date.now()+(tier===1?15:20)*60000:0};
+  if(unitId!=null)st.sessions.quiz.unitId=unitId;
   save();go('quiz');
 }
 function qtime(q){let n=Math.max(0,Math.ceil((q.end-Date.now())/1000));return {txt:pad(Math.floor(n/60))+':'+pad(n%60),low:n<=120}}
@@ -386,7 +390,7 @@ function tick(){
     if(q.end<=Date.now())submit(true);
     else if($('timer')){const tm=qtime(q);$('timer').className='timer pill warm'+(tm.low?' low':'');$('timer').innerHTML=I('clock',16)+tm.txt}
   }
-  if(visibleDay!==day()){visibleDay=day();if(view==='today'||view==='daily')render()}
+  if(visibleDay!==day()){visibleDay=day();if(view==='today'||view==='daily'||view==='roadmap'&&!slugArg)render(true)}
 }
 function stat(items){return '<div class="stats">'+items.map(([v,l])=>'<div><b>'+v+'</b><small>'+l+'</small></div>').join('')+'</div>'}
 function report(){
@@ -425,7 +429,8 @@ function revision(){
     '<details class="fold space"><summary>How flashcards work</summary><p>Say the answer, then flip the card. Swipe left for “Again” or right for “I knew it”. Correct answers return after 1, 3, 7, 14 and 30 days.</p></details>';
 }
 function startCards(type,n,force=false){
-  let [keys,t]=({due:[due().slice(0,30),'Due today'],saved:[cleanKeys(st.saved),'Saved facts'],random:[mixed(10,-1),'Mixed recall'],lesson:[packs[n]||[],L[n]?.t],sub:[shuffle(pool.filter(k=>all[k].s===n)).slice(0,20),subjects[n]],user:[st.personal.map(p=>p.k),'My current affairs']})[type];
+  const unit=type==='unit'&&course.byLesson.get(n);
+  let [keys,t]=unit?[unitKeys(unit),unit.name]:({due:[due().slice(0,30),'Due today'],saved:[cleanKeys(st.saved),'Saved facts'],random:[mixed(10,-1),'Mixed recall'],lesson:[packs[n]||[],L[n]?.t],sub:[shuffle(pool.filter(k=>all[k].s===n)).slice(0,20),subjects[n]],user:[st.personal.map(p=>p.k),'My current affairs']})[type];
   if(!keys.length){toast('No cards here yet');return}
   if(st.sessions.cards&&!force){confirmBox('Start a fresh set?','Your previous ratings are saved. The open flashcard set will close.',()=>startCards(type,n,true));return}
   st.sessions.cards={keys:shuffle(keys),at:0,title:t,open:false,again:0};save();go('cards');
@@ -626,7 +631,7 @@ function settings(){
     row('Touch haptics',st.haptics?'On · Subtle vibration feedback':'Off','togglehaptics','bolt',st.haptics?'current':'')+
     (deferredInstall?row('Install app','Add Recall to your Android home screen','installpwa','download','current'):'')+
     '<details class="fold"><summary>Progress backup</summary><p class="fine muted">Progress stays offline on this device. Export a JSON backup before clearing site data or moving phones.</p><div class="row">'+btn('Export','export','export','primary wide')+btn('Import','import','','secondary wide')+'</div><input id="importfile" type="file" accept=".json,application/json" style="display:none"></details>'+
-    row('About & sources','Recall · SSC CGL 2027 · v7.1.0','about','info')+'</div>');
+    row('About & sources','Recall · SSC CGL 2027 · v7.2.0','about','info')+'</div>');
 }
 function sizeDialog(){modal('Reading size','<div class="tip lead">The Assembly adopted the Constitution on 26 November 1949.</div><div class="tabs">'+[15,16,17,19,21,23].map(n=>btn(n+' px','text:'+n,'',st.size===n?'on':'')).join('')+'</div>'+btn('Done','dismiss','tick','primary wide'))}
 function goalDialog(){modal('Daily goals','<form id="goalsform" class="stack"><p class="fine muted">2 lessons for a light day, 4 standard, 6 intensive. Keep room for flashcard revision.</p>'+['Lessons','Questions','Flashcards'].map((t,j)=>'<label>'+t+'<input type="number" inputmode="numeric" value="'+st.goals[j]+'" min="1" max="'+[L.length,500,500][j]+'" required></label>').join('')+'<button class="primary wide">Save goals</button></form>')}
@@ -814,6 +819,11 @@ document.addEventListener('click',ev=>{
     case 'at':z.at=n;save();render();return;
     case 'submit':{let count=z.items.length-Object.keys(z.answers).length;if(count||z.tier)confirmBox('Submit this set?',count+' unanswered. Skipped questions score zero.',()=>submit(),'Submit');else submit();return}
     case 'checkpoint':testStage(n);return;
+    case 'unitquiz':{
+      const unit=course.byLesson.get(n);
+      if(unit)run(unitKeys(unit),unit.name,0,'both',false,unit.id);
+      return;
+    }
     case 'filtergaps':paperFilter(el);return;
     case 'reviewtype':filterReview(el);return;
     case 'pathquiz':pathQuiz();return;

@@ -7,7 +7,7 @@ https://curcu100.github.io/recall-ssc-cgl-2027/
 
 ## Install on OnePlus Nord 5 (Android)
 1. Open the live URL above in **Google Chrome** while online.
-2. Allow the service worker (`recall-cgl27-v7.1.0`) to precache offline assets.
+2. Allow the service worker (`recall-cgl27-v7.2.0`) to precache offline assets.
 3. Tap **⋮ → Install app** (or the in-app **Install Recall** banner). After that, it runs fullscreen with **zero internet required**.
 
 ## Getting around
@@ -19,6 +19,17 @@ https://curcu100.github.io/recall-ssc-cgl-2027/
 - **Revise** holds flashcards, mistakes, bookmarks, your notes and the current affairs notebook.
 - **Progress** tracks lesson completion, accuracy and weekly activity. The seven-day accuracy view uses submitted quizzes from the last 30 saved reports. All-time accuracy includes daily questions and practice answers.
 - **Settings → Progress backup** lets you export and import a backup. Progress stays in the current browser on this device.
+
+## Study roadmap
+
+Open [Today → Roadmap](https://curcu100.github.io/recall-ssc-cgl-2027/#roadmap) or use **Progress → Study roadmap**. The plan covers all eight General Awareness subjects in the app. It uses your saved progress on this device.
+
+1. **Set a daily pace in My week.** The default is 4 lessons, 15 questions and 10 flashcards. Try 2 lessons on busy days or 6 when you have more time. The next seven study days adjust as you finish lessons. Time estimates cover the lessons alone.
+2. **Open the first unit.** Read the goal, preview a map or read the relevant section of Ultimate Theory. Use Master Notes for extra examples. Use **Line by line** to recall each fact, then select **Complete & take quiz**. On your next visit, start from **Today** to resume unfinished work and review due cards.
+3. **Finish one unit at a time.** Draw its map from memory and check the branches in Recall mode. Work through any linked revision sheets. Take the unit quiz, explain mistakes in your own words and review the flashcards. Every lesson has a **Study unit** link back to its guide.
+4. **Use [12 stages](https://curcu100.github.io/recall-ssc-cgl-2027/#roadmap/stages) to see the full sequence.** The 99 units cover 689 lessons, starting with 24 foundation lessons. Each stage ends with a 15-question checkpoint. Aim for 12 correct. A lower score appears in **Exam prep** for a retry and you can keep studying. The best score is saved.
+5. **Check the Reading list for deeper study.** It tracks 43 Ultimate Theory chapters and 49 Master Notes lectures separately from lessons. Mark a reading once, even if it appears in several units. The unit guides also link all 425 chapter maps, 98 revision sheets and the lesson and lecture maps.
+6. **Use [Exam prep](https://curcu100.github.io/recall-ssc-cgl-2027/#roadmap/exam) from week one.** Every week, revisit errors, study past questions, add dated events with sources to the current affairs notebook and pick a weak subject using Progress. In your final weeks, repeat the seven-day cycle of weak-topic revision, timed Tier I and II General Awareness mocks, corrections and light recall.
 
 ## Mind maps
 
@@ -45,7 +56,7 @@ Chapter selections live in `map_topics.txt` in Chapter finder order. A bare less
 
 After building, run `python3 scripts/check_mind_maps.py` for optional browser checks with Python Playwright and Chromium. The standard build still needs only Python.
 
-## Current Content & Design (v7.1.0)
+## Current Content & Design (v7.2.0)
 - **Indian Economics Ultimate Theory (v7.1.0):** Synthesized **all 4 Economics sources** — *GS Theory 2026–27* (Book 0, `pp. 462–521`), *Indian Economics Notes* (Book 6, `pp. 3–90`), *Parmar Economics Complete Notes* (`14/14` lectures, `119` pure pp.), and *The Repeaters Revision Sheets* (`28/28` sheets) — with **zero orphans** into **18 unified textbook chapters** (`theory/economics.json`, `src/theory.js`): **155 tables** (all mnemonics inside tables), **55 unique inline SVG diagrams**, **108 interactive MCQs**, **46,570 prose/table/MCQ words**, zero lazy duplication, zero backticks/HTML/emojis/watermarks/meta-notes. Audited against live Dec 2026 ground truth (RBI 64th MPC 4 Dec 2026 Repo `6.00%` / SDF `5.75%` / MSF `6.25%` / Gov. Sanjay Malhotra, CPI `2024 = 100` [Food & Beverages `36.75%`], WPI/PPI `2022–23` [`957` items], GDP `2022–23` [FY26 PE `7.7%`], IIP & **Nine Core Industries** [`20 Jul 2026`, Iron Ore `4.9%`], IMF WEO Oct 2026 [`$4.06T` 6th nominal / 3rd PPP], Budget `2026–27` [FD `4.3%`, Income-Tax Act `2025`], 16th FC [`41%` + `10%` GDP], GST `2.0` [`0/5/18/40%`], Angel Tax abolished, NITI Aayog VC **Dr. Ashok Kumar Lahiri** & CEO **Anurag Jain**, **15th Maharatna IRFC** [`10 Dec 2026`] & **28 Navratnas**, MSME `1 Apr 2025` limits, **India–EU FTA** [`16 Dec 2026`], **BRICS 2026** [`11` members, India Chair], **UNDP HDR 2026** [`127/193`, HDI `0.700` High], **GHI 2026** [`100/122`, `24.1`], **WHR 2026** [`116/147`, `4.536`], **World Bank Oct 2026** [`$3/day 2.6%`, Gini `23.0`], **RBI FI-Index `70.0`** [launched Aug `2021`], **VB–G RAM G Act `2025`** [`125` days], **Economics Nobel 2026** [Hall & Woodford], SIDBI CMD Manoj Mittal, SAT Presiding Officer Justice P. S. Dinesh Kumar, MSP `2026–27` / `2027–28`). Open via **Subjects → Library → Ultimate Theory** or **Economics → Library → Ultimate Theory**.
 - **Indian Polity Ultimate Theory (v6.8.0):** Synthesized **all 4 Polity sources** — *GS Theory 2026–27* (Book 0, `61/61` pp.), *Indian Polity Notes* (Book 4, `42/42` pp.), *Parmar Polity Complete Notes* (`23/23` lectures, `169` pp.), and *The Repeaters Revision Sheets* (`40/40` sheets) — with **zero orphans** into **25 unified textbook chapters** (`theory/polity.json`, `src/theory.js`): **285 tables** (all mnemonics inside tables), **32 inline SVG diagrams**, **146 interactive MCQs**, **~97,472 words**, zero lazy duplication, zero watermarks/emojis/meta-notes. Audited against live Dec 2026 ground truth (107th CA eff. 12 Dec 2026, 106th CA eff. 16 Apr 2026, *Kerala → Keralam* Act 2026, *Harish Rana v. UoI* 2026 INSC 222, *Dr. Balram Singh v. UoI* 2024 INSC 893, *ADR* 15 Feb 2024, SC 38 judges / 53rd CJI Surya Kant, 15th VP C. P. Radhakrishnan, 16th FC 41% + 10% GDP, 26th CEC Gyanesh Kumar, 15th CAG K. Sanjay Murthy, 16th AG R. Venkataramani, NHRC J. V. Ramasubramanian, Lokpal J. A. M. Khanwilkar, CIC Raj Kumar Goyal, CVC interim A. S. Rajeev, 23rd Law Comm. J. Dinesh Maheshwari, Manipur 11× President's Rule, 11 Classical Languages, enacted BNS/BNSS/BSA mappings, DPDP Act 2023 + Rules 2025). Open via **Subjects → Library → Ultimate Theory** or **Indian Polity → Library → Ultimate Theory**.
 - **Ancient History Full Audit, Tables & Diagrams (v6.7.0):** Audited all **122** original PDF pages (`scripts/polish_ancient_history_v66.py`) against `ancient_history.json` (`95` pure pages; confirmed skipped `p.8–9` maps preserved in a new table on `p.7`, promo/divider/dup `p.113` correctly skipped). Added **14 handcrafted inline SVG page diagrams** (`100 → 114` total: `pg_a02_stone_timeline`, `pg_a12_ivc_compass`, `pg_a22_vedas_tree`, `pg_a32_tirthankaras`, `pg_a36_buddha_triratna`, `pg_a44_mahajanapadas`, `pg_a56_mauryan_provinces`, `pg_a70_tamilakam_map`, `pg_a71_sangam_lit`, `pg_a98_nagara_arch`, `pg_a100_kalinga_deula`, `pg_a104_pancha_rathas`, `pg_a112_tripartite`, `pg_a120_chola_sabha`), rebuilt/added **tables across `a01`, `a04`, `a06`, `a08`, `a10` & `a11`** (`64 → 73` Ancient History tables / **`315`** total — incl. previously missing **6 Mudras of Buddha** with Vitarka corrected, all **7 Reasons** on `p.32`, **TRICK `PCS TWO C`**, **Chera/Chola/Pandya**, **Kalinga Temples**, **Maru-Gurjara**, **Pallava/Chola/Nayaka**, **Chalukya/Pattadakal/Ellora**, **Post-Rashtrakuta Dynasties**), restored missing facts (`p.13, 25, 27, 33, 37, 62, 63, 78, 118` incl. `Rajendra I` heading & Aditya I / Parantaka I fix), removed **all** `[CORRECTED]`/`[NOTE:]` meta-notes, stranded photo captions, leaked cross-page lines & typos (`Dholaviro`, `Mary - Gurjara`, `uniqu apical`, `Prantaka I`, `Pallav`), widened `cols-2` table key column (`36% → 40%`) so long titles like `Samsthadhyaksha` stay intact on Nord 5, and framed **Adam Smith** (`Economics p.3`) in its own titled table (`128` Economics tables).
@@ -69,6 +80,7 @@ After building, run the optional Playwright checks with Chromium installed.
 
 ```bash
 python3 scripts/check_study_ui.py
+python3 scripts/check_roadmap.py
 python3 scripts/check_mind_maps.py
 python3 scripts/check_revision_sheets.py
 ```

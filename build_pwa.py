@@ -369,7 +369,7 @@ def build_pwa():
 
     shutil.copytree(SRC / 'fonts', DIST / 'fonts')
     # Copy PWA shell & scripts
-    for name in ['index.html', 'styles.css', 'art.js', 'diagrams.js', 'guide.js', 'path.js', 'papers.js', 'notes.js', 'theory.js', 'vmind.js', 'sheets.js', 'maps.js', 'app.js', 'manifest.webmanifest', 'sw.js']:
+    for name in ['index.html', 'styles.css', 'art.js', 'diagrams.js', 'guide.js', 'path.js', 'roadmap.js', 'papers.js', 'notes.js', 'theory.js', 'vmind.js', 'sheets.js', 'maps.js', 'app.js', 'manifest.webmanifest', 'sw.js']:
         shutil.copy2(SRC / name, DIST / name)
     for ic in (SRC / 'icons').iterdir():
         if ic.is_file():
@@ -420,6 +420,7 @@ def build_pwa():
         + read(SRC / 'diagrams.js') + '\n'
         + read(SRC / 'guide.js') + '\n'
         + read(SRC / 'path.js') + '\n'
+        + read(SRC / 'roadmap.js') + '\n'
         + read(SRC / 'papers.js') + '\n'
         + read(SRC / 'notes.js') + '\n'
         + read(SRC / 'theory.js') + '\n'

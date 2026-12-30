@@ -551,8 +551,8 @@ html[data-theme=light] .collections [aria-current]{background:var(--surface);box
 .quizbox h1{margin:3px 0 22px}
 .quizbox .eyebrow{margin:0 0 7px}
 .quizbox h4{font:600 1.25rem/1.4 var(--serif);margin:12px 0 22px}
-.lesson-tools{border-bottom:1px solid var(--line);margin-top:9px;padding-bottom:12px;gap:19px}
-.lesson-tools .link{padding-left:0;gap:7px;min-height:44px}
+.lesson-tools{border-bottom:1px solid var(--line);margin-top:9px;padding-bottom:12px;gap:3px 12px;flex-wrap:wrap}
+.lesson-tools .link{padding-inline:0;gap:6px;min-height:44px}
 .eyebrow+.paneltitle{margin-top:6px}
 .lesson .lead{color:var(--ink-2)}
 .lesson h1,.quizbox h1{font-family:var(--serif);font-weight:600;line-height:1.21;text-wrap:pretty}
@@ -1079,8 +1079,52 @@ details .action{background:var(--surface-2);border:0;border-radius:12px;padding:
 .topics .stack{gap:8px}
 
 /* Roadmap */
-.overview{display:grid;gap:10px}
-.overview h3{font-family:var(--serif);font-size:1.25rem}
+[data-view=roadmap]{overflow-wrap:anywhere}
+.road-status{margin:16px 0 9px;font-size:.85rem;font-weight:600;color:var(--ink-2)}
+.road-note,.unit-step p,.final-cycle p,.next-task p{
+  color:var(--ink-2);font-size:.9rem;line-height:1.56;margin:8px 0 0;
+}
+.next-task{background:linear-gradient(118deg,var(--surface) 25%,color-mix(in srgb,var(--green) 16%,var(--surface)))}
+.next-task h2{font:600 clamp(1.3rem,5.3vw,1.6rem)/1.22 var(--serif);margin-top:10px;text-wrap:pretty}
+.next-task .between>svg{width:min(22%,90px)}
+.next-task .primary{margin-top:18px}
+.next-task .eyebrow{letter-spacing:.09em}
+.routine .action small,.final-cycle .action small{font-size:.83rem;line-height:1.5}
+.schedule{display:grid;gap:10px;margin:16px 0}
+.study-day>summary small{display:block;font-size:.8rem;font-weight:500;margin-top:4px;line-height:1.45}
+.study-day>summary b{font-size:.96rem}
+.day-load{font-size:.83rem;text-align:right}
+.day-unit{color:var(--green);width:100%;padding:12px 0;border-top:1px solid var(--line);font-size:.91rem;text-align:left}
+.study-day .upnext{margin:0 0 4px 9px;padding-left:12px;border-left:2px solid var(--soft)}
+.checkpoint-hint{font-size:.82rem;color:var(--gold-ink);margin:10px 0}
+.reading-progress{margin:0 0 16px}
+.unit-step{margin-top:26px}
+.unit-step .materials,.unit-lessons{margin-top:12px}
+.unit-step .link,.final-cycle .link{padding-left:0;margin-top:6px}
+.unit-step .unit-lessons{padding:3px 10px 3px 16px}
+.unit-lessons .between+.between,.unit-list button+button{border-top:1px solid var(--line)}
+.unit-lessons .between,.unit-lessons .action{gap:8px}
+.unit-lessons .action{padding:15px 0;background:none;border:0;box-shadow:none;min-width:0}
+.unit-lessons .action .badge{width:30px;height:30px;font-size:.72rem;border-radius:9px}
+.unit-lessons .action>svg{display:none}
+.unit-lessons .icon{width:42px;height:44px;color:var(--green)}
+.unit-test{margin-top:14px}
+.unit-test button{padding:10px 6px;gap:6px}
+.unit-list button{padding:12px 0;min-height:52px;text-align:left;font-size:.9rem;width:100%}
+.unit-list button:not(:disabled):hover,.unit-lessons .action:hover{color:var(--green)}
+.unit-list>button>svg{color:var(--low)}
+.unit-list .unit-no{font-size:.77rem;color:var(--green);width:17px}
+.unit-list small{font-variant-numeric:tabular-nums}
+.final-cycle h3:not(:first-child){border-top:1px solid var(--line);padding-top:18px;margin-top:18px}
+.final-cycle .box.flat-list{padding:0;margin-top:6px;border:none}
+@media(max-width:380px){
+  .road-status{font-size:.76rem}
+  .lesson-tools{gap:8px}
+  .lesson-tools .link{font-size:.77rem;gap:3px}
+  .lesson-tools svg{width:15px}
+  .unit-lessons .action .badge{display:none}
+  .unit-test button{font-size:.82rem}
+}
 .pathwhy{font-size:0.9rem;line-height:1.56;margin:12px 0;color:var(--ink-2)}
 .pathway{padding-top:18px}
 .stop{position:relative;padding-left:44px;padding-bottom:14px;min-width:0}
@@ -1099,13 +1143,6 @@ details .action{background:var(--surface-2);border:0;border-radius:12px;padding:
 .stop>details[open]>summary>svg{transform:rotate(90deg)}
 .stop summary .eyebrow{margin-bottom:4px}
 .stop small{display:block;font-weight:450;margin-top:3px}
-.stageList{padding:0;border:0;background:transparent;margin:6px 0 -8px;box-shadow:none}
-.stageList summary{font-size:0.875rem;color:var(--green);padding:10px 0}
-.stageList .badge{display:none}
-.schedule .studyDay{margin-top:10px;padding:0 0 0 13px;border:0;border-left:3px solid var(--line);border-radius:0;background:transparent;box-shadow:none}
-.schedule .studyDay[open]{border-color:var(--green)}
-.studyDay summary{font-size:0.94rem;padding:6px 0;display:block}
-.studyDay small{display:block;font-size:0.78rem;font-weight:450;color:var(--low)}
 
 /* Past papers & review */
 .examlist details{padding:0 15px}
