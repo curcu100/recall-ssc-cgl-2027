@@ -40,12 +40,14 @@ def check(page, base):
     assert page.locator('[data-do="go:daily"]').inner_text() == 'Daily answer'
 
     click('go:subjects')
+    page.wait_for_selector('.course-grid .tile')
     tiles = page.locator('.course-grid .tile')
     assert tiles.count() == 8
     last = tiles.last.bounding_box()
     assert last['y'] + last['height'] < page.locator('#mobile').bounding_box()['y']
     click('go:subjects/library')
     click('go:theory/polity')
+    page.wait_for_selector('#theoryList button')
     assert page.locator('#theoryList button').count() == 25
     page.locator('#theoryList button').first.click()
     page.locator('.th-checks .opt').first.click()
@@ -90,6 +92,7 @@ def check(page, base):
     click('answer:' + str(page.evaluate('st.sessions.quiz.items[0].o.indexOf(st.sessions.quiz.items[0].k)')))
     page.wait_for_selector('.quiz-sheet .feedback')
     page.locator('.quiz-sheet [data-do="go:practice"]').click()
+    page.wait_for_selector('[data-view=practice]')
     assert page.locator('.activity [data-do="go:quiz"]').is_visible()
     visit('today')
     assert page.locator('.hero button').get_attribute('data-do') == 'go:quiz'

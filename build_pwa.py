@@ -295,6 +295,42 @@ def chapter_maps(guide, lessons, subjects):
     return result
 
 
+def add_map_guides(maps):
+    # Resolve stable card IDs / supplementary terms to compact per-map indices.
+    # Reordering the overview in map_topics.txt must never move a fact between groups.
+    guides = {}
+
+    def unique_entries(pairs):
+        for key, value in pairs:
+            if key in guides:
+                raise ValueError(f'Duplicate map guide {key}')
+            guides[key] = value
+
+    for path in sorted((ROOT / 'map_guides').glob('*.json')):
+        json.loads(read(path), object_pairs_hook=unique_entries)
+    count = 0
+    for p, part in enumerate(maps):
+        for j, item in enumerate(part['items']):
+            key = f'{p}-{j}'
+            if key not in guides:
+                raise ValueError(f'Missing map guide {key}')
+            lead, groups = guides.pop(key)
+            if not lead.strip() or not 2 <= len(groups) <= 4:
+                raise ValueError(f'Invalid map guide {key}')
+            refs = [r if isinstance(r, str) else r[0] for r in item['refs']]
+            used = [ref for _, *members in groups for ref in members]
+            labels = [group[0].strip().casefold() for group in groups if len(group) > 1]
+            if (sorted(refs) != sorted(used) or len(set(used)) != len(refs)
+                    or len(set(labels)) != len(groups) or '' in labels):
+                raise ValueError(f'Check group labels and fact coverage in map guide {key}')
+            item['intro'] = lead
+            item['groups'] = [[label, *[refs.index(ref) for ref in members]] for label, *members in groups]
+            count += len(groups)
+    if guides:
+        raise ValueError(f'Unknown map guides {list(guides)}')
+    print(f'Verified {count} named branches in {sum(len(p["items"]) for p in maps)} chapter maps')
+
+
 def revision_sheets(guide):
     """Stable PDF page order. A sheet can be associated with several chapters."""
     books = {}
@@ -348,6 +384,7 @@ def build_pwa():
     subjects, lessons, links, guide, glossary, corrected, checks, examples, books, deep_notes, theory_books = build_course_data()
 
     maps = chapter_maps(guide, lessons, subjects)
+    add_map_guides(maps)
     sheets, figures = revision_sheets(guide)
     additions = lesson_concepts(lessons)
     for pack_data in deep_notes.values():
@@ -369,7 +406,7 @@ def build_pwa():
 
     shutil.copytree(SRC / 'fonts', DIST / 'fonts')
     # Copy PWA shell & scripts
-    for name in ['index.html', 'styles.css', 'vault.css', 'vault-art.js', 'vault-graph.js', 'vault-data.js', 'vault.js', 'art.js', 'diagrams.js', 'guide.js', 'path.js', 'roadmap.js', 'papers.js', 'notes.js', 'theory.js', 'vmind.js', 'sheets.js', 'maps.js', 'app.js', 'manifest.webmanifest', 'sw.js']:
+    for name in ['index.html', 'styles.css', 'vault.css', 'vault-art.js', 'vault-graph.js', 'vault-data.js', 'vault.js', 'art.js', 'diagrams.js', 'guide.js', 'path.js', 'roadmap.js', 'papers.js', 'notes.js', 'theory.js', 'vmind.js', 'sheets.js', 'map-labs.js', 'maps.js', 'app.js', 'manifest.webmanifest', 'sw.js']:
         shutil.copy2(SRC / name, DIST / name)
     for ic in (SRC / 'icons').iterdir():
         if ic.is_file():
@@ -431,6 +468,7 @@ def build_pwa():
         + read(SRC / 'vmind.js') + '\n'
         + f'const inlineFigures={pack(inline_figures)};\n'
         + read(SRC / 'sheets.js') + '\n'
+        + read(SRC / 'map-labs.js') + '\n'
         + read(SRC / 'maps.js') + '\n'
         + read(SRC / 'vault-art.js') + '\n'
         + read(SRC / 'vault-graph.js') + '\n'

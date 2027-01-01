@@ -14,11 +14,14 @@ function exportVMind(map) {
   }
 
   const sheets = map.sheets.map(sheet => {
-    const branches = sheet.facts.map(f => {
+    const facts = sheet.facts.map(f => {
       const detail = f.lines.map(([label, value]) => node(label ? label + ' · ' + value : value));
       if (f.extra) detail.push(node(f.extra));
       return node(f.term, detail);
     });
+    const branches = sheet.groups
+      ? sheet.groups.map(([name, ...indices]) => node(name, indices.map(i => facts[i])))
+      : facts;
     if (sheet.context) branches.unshift(node(sheet.context));
     if (sheet.intro) branches.push(node('Key idea', [node(sheet.intro)]));
     if (sheet.traps?.length) branches.push(node('Exam traps', sheet.traps.map(t => node(t))));

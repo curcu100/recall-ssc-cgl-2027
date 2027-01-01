@@ -177,6 +177,7 @@ const revisionSheets = (() => {
       '<button data-do="rs-zoom:1" aria-label="Zoom in">+</button></div></div>'+
       '<div class="rs-frame" tabindex="0" aria-label="Zoomable sheet. Full text follows.">'+overview(entry)+'</div>'+
       '<p class="fine muted rs-help">Tap any box for larger text. Use + to zoom and drag to pan.</p>'+
+      btn('Explore the ideas', 'rs-guide:'+page.chapters.join(','), 'mind', 'secondary wide')+
       '<div class="rs-reading"><div class="between rs-jumps"><select id="rs-select" aria-label="Jump to section">'+
       '<option value="">Jump to section</option>'+page.blocks.map((b,i) =>
         ['heading','branch','diagram','panel'].includes(b.kind) ?
@@ -199,6 +200,14 @@ const revisionSheets = (() => {
   }
 
   function action(el, command, value) {
+    if (command === 'rs-guide') {
+      modal('Related ideas', '<div class="stack">' + value.split(',').map(link => {
+        const [p,j] = link.split('-');
+        return '<section><h3>' + esc(guide[p][2][j][0]) + '</h3><p class="space">' +
+          esc(chapterMaps[p].items[j].intro) + '</p>' +
+          btn('Open guided map', 'go:map/chapter/' + link, 'arrow', 'link') + '</section>';
+      }).join('') + '</div>');
+    }
     if (command === 'rs-jump') jump(value);
     if (command === 'rs-top') {
       $('rs-select').value = '';

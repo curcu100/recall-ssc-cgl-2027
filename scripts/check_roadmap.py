@@ -106,6 +106,7 @@ def check(page, base):
     page.locator('#study-day-0 summary').click()
     assert page.locator('#study-day-0 .upnext button').count() == 2
     page.locator('.next-task button').click()
+    page.wait_for_selector('.unit-lessons .action')
     assert page.locator('.unit-lessons .action').count() == 4
     page.locator('.materials summary').first.click()
     page.locator('.materials [data-do^="go:theory/"]').first.click()
