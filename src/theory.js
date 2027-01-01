@@ -47,6 +47,7 @@ function theoryView(slug) {
   return before('Study library', 'go:subject/' + sIdx + '/library') +
     '<div class="eyebrow">Ultimate Theory</div>' + title(esc(subjects[sIdx]), doneCount + ' of ' + total + ' chapters read') +
     bar(doneCount, total) +
+    vaultEntry(sIdx) +
     '<details class="fold space"><summary>About this textbook</summary><p>' + esc(book.subtitle) + '</p><p>' + esc(book.note) + '</p>' +
     '<p class="muted">' + totalTables + ' tables · ' + totalDg + ' diagrams · ' + totalMcq + ' MCQs · ' + Math.round(totalMin / 60) + ' hrs</p>' +
     '<div class="theory-src-grid space">' +
@@ -184,7 +185,7 @@ function theoryChapterView(slug, chId) {
 
   return '<article class="lesson theory-article" data-sub="' + sIdx + '">' +
     '<div class="between">' + before('All ' + book.chapters.length + ' chapters', 'go:theory/' + book.id) +
-      '<div class="row" style="margin-top:-10px">' + btn('Aa', 'size', '', 'link') +
+      '<div class="row" style="margin-top:-10px">' + icon('vault','go:vault/theory/'+book.id+'/'+ch.id,'Open in Theory vault') + btn('Aa', 'size', '', 'link') +
         '<button type="button" class="pill ' + (read ? 'th-read-on' : '') + '" data-do="th-read:' + esc(book.id) + ':' + esc(ch.id) + '">' + (read ? I('tick', 13) + ' Read' : 'Mark read') + '</button>' +
       '</div>' +
     '</div>' +
@@ -201,7 +202,18 @@ function theoryChapterView(slug, chId) {
       (ch.factsChecklist?.length ? '<button type="button" class="th-toc-btn" data-do="th-jump:th-checklist">Fact-Retention Checklist</button>' : '') +
       (ch.checks?.length ? '<button type="button" class="th-toc-btn" data-do="th-jump:th-checks">Self-Check MCQs</button>' : '') +
     '</div></details>' +
-    '<div class="th-body">' +
+    theoryContent(book,ch) +
+    '<div class="box stack space"><div class="between wrap gap"><button type="button" class="primary" data-do="th-read:' + esc(book.id) + ':' + esc(ch.id) + '">' + (read ? I('tick', 15) + ' Marked Read' : 'Mark Chapter Read') + '</button>' +
+      btn('Practice ' + esc(subjects[sIdx]), 'drill:' + sIdx, 'practice', 'secondary') + '</div></div>' +
+    '<div class="th-pager space">' +
+      (prev ? '<button type="button" class="secondary th-prev" data-do="go:theory/' + esc(book.id) + '/' + esc(prev.id) + '">' + I('left', 15) + '<span><small>Previous</small><b>' + esc(prev.num + '. ' + prev.title) + '</b></span></button>' : '<span></span>') +
+      (next ? '<button type="button" class="secondary th-next" data-do="go:theory/' + esc(book.id) + '/' + esc(next.id) + '"><span><small>Next Chapter</small><b>' + esc(next.num + '. ' + next.title) + '</b></span>' + I('right', 15) + '</button>' : '') +
+    '</div>' +
+  '</article>';
+}
+
+function theoryContent(book,ch) {
+  return '<div class="th-body">' +
       ch.sections.map(s =>
         '<section class="th-sec" id="th-sec-' + esc(s.id) + '">' +
           '<h2 class="th-h2">' + esc(s.heading) + '</h2>' +
@@ -211,14 +223,7 @@ function theoryChapterView(slug, chId) {
     '</div>' +
     (ch.traps?.length ? '<section class="th-callout th-trap space" id="th-sec-th-traps"><div class="th-callout-head">' + I('alert', 15) + '<span>Exam Traps &amp; Common Confusions</span></div><ul class="th-ul" style="margin-top:8px">' + ch.traps.map(t => '<li>' + theoryInline(t) + '</li>').join('') + '</ul></section>' : '') +
     (ch.factsChecklist?.length ? '<details class="th-check-card space" id="th-sec-th-checklist" open><summary>Fact-Retention Checklist (' + ch.factsChecklist.length + ' anchors)</summary><ul class="th-check-ul">' + ch.factsChecklist.map(f => '<li>' + theoryInline(f) + '</li>').join('') + '</ul></details>' : '') +
-    '<div id="th-sec-th-checks">' + renderTheoryChecks(book.id, ch) + '</div>' +
-    '<div class="box stack space"><div class="between wrap gap"><button type="button" class="primary" data-do="th-read:' + esc(book.id) + ':' + esc(ch.id) + '">' + (read ? I('tick', 15) + ' Marked Read' : 'Mark Chapter Read') + '</button>' +
-      btn('Practice ' + esc(subjects[sIdx]), 'drill:' + sIdx, 'practice', 'secondary') + '</div></div>' +
-    '<div class="th-pager space">' +
-      (prev ? '<button type="button" class="secondary th-prev" data-do="go:theory/' + esc(book.id) + '/' + esc(prev.id) + '">' + I('left', 15) + '<span><small>Previous</small><b>' + esc(prev.num + '. ' + prev.title) + '</b></span></button>' : '<span></span>') +
-      (next ? '<button type="button" class="secondary th-next" data-do="go:theory/' + esc(book.id) + '/' + esc(next.id) + '"><span><small>Next Chapter</small><b>' + esc(next.num + '. ' + next.title) + '</b></span>' + I('right', 15) + '</button>' : '') +
-    '</div>' +
-  '</article>';
+    '<div id="th-sec-th-checks">' + renderTheoryChecks(book.id, ch) + '</div>' ;
 }
 
 function theoryAction(el, a, parts) {

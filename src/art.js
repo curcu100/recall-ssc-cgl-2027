@@ -1,4 +1,14 @@
 const glyphs={
+vault:'M4 4v16m4-16v16M12 4l3-1 6 16-3 1z',
+file:'M14 3H5v18h14V8zm0 0v6h5M8 13h8m-8 4h5',
+folder:'M3 6a2 2 0 0 1 2-2h5l2 3h7a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z',
+outline:'M4 6h.1M9 6h11M4 12h.1M9 12h11M4 18h.1M9 18h11',
+panel:'M3 4h18v16H3zM10 4v16',
+focus:'M9 3H3v6m12-6h6v6M3 15v6h6m12-6v6h-6',
+shrink:'M3 9h6V3m6 0v6h6M3 15h6v6m6 0v-6h6',
+network:'M7 7l6 4m-6 6 6-4m3-3 2-4m-2 8 2 4M7 5a2 2 0 1 1-4 0 2 2 0 0 1 4 0Zm0 14a2 2 0 1 1-4 0 2 2 0 0 1 4 0Zm10-7a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0Zm4-8a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0Zm0 16a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0Z',
+chain:'m10 14 4-4m-3-3 2.5-2.5a4.25 4.25 0 1 1 6 6L17 13m-4 4-2.5 2.5a4.25 4.25 0 1 1-6-6L7 11',
+collapse:'m7 4 5 5 5-5M7 20l5-5 5 5',
 mind:'M9 10h6v4H9zM9 12H5q-2 0-2-2V7m6 5H5q-2 0-2 2v3m12-5h4q2 0 2-2V7m-6 5h4q2 0 2 2v3M1 3h4v4H1zM19 3h4v4h-4zM1 17h4v4H1zM19 17h4v4h-4z',
 home:'M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5.2v-6.6H9.2V21H4a1 1 0 0 1-1-1Z',
 book:'M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14',
@@ -102,6 +112,10 @@ const summitArt=summit();
 
 function studyArt(kind){
   const art={
+    vault:'<g stroke-linecap="round" stroke-linejoin="round">'+
+      draw('M7 9h13v36H7z','#8792fa')+draw('M22 5h13v40H22z','#c4b9ff')+
+      draw('m36 10 12-3 10 34-12 4z','#efafce')+
+      '<path d="M10 16h7m-7 22h7m8-26h7m-7 27h7m9-23 6-2m1 23 6-2" stroke="#fff8f8" stroke-width="2"/></g>',
     mind:'<path d="M33 26h-8q-6 0-6-6V10H8m25 16H19v15H8m26-15h13V10h11M34 26h13v15h11" stroke="#9d8be7" fill="none" stroke-width="3.5"/>'+
       [[9,10],[9,41],[57,10],[57,41]].map(([x,y],i)=>disk(x,y,6,['#c5b4ff','#9483df','#9988ef','#c5b4ff'][i])).join('')+
       disk(33,26,11,'#afa0ff')+draw('M33 18q0 7 7 8-7 0-7 8-1-7-7-8 6-1 7-8','#fff9ea'),

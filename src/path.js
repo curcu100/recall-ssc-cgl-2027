@@ -168,7 +168,7 @@ function today(){
    I('fire',17,true)+streakDays+' day streak</button></div>'+
    '<div class="plan">'+planRun(c)+dayChecklist(c)+'</div>'+
    '<section class="launch"><h2>Quick access</h2><div class="launch-grid">'+
-   [['Mind maps','maps','mind'],[answered?'Daily answer':'Daily question','daily','bolt'],['Roadmap','roadmap','route']]
+   [['Theory vault','vault','vault'],['Mind maps','maps','mind'],[answered?'Daily answer':'Daily question','daily','bolt'],['Roadmap','roadmap','route']]
     .map(([label,target,ic])=>'<button type="button" class="launch-tile '+(target==='maps'?'mm-banner':'')+'" data-do="go:'+target+'">'+
       studyArt(ic)+'<span>'+label+'</span>'+I('right',17)+'</button>').join('')+
    '</div></section>'+installBanner();

@@ -369,7 +369,7 @@ def build_pwa():
 
     shutil.copytree(SRC / 'fonts', DIST / 'fonts')
     # Copy PWA shell & scripts
-    for name in ['index.html', 'styles.css', 'art.js', 'diagrams.js', 'guide.js', 'path.js', 'roadmap.js', 'papers.js', 'notes.js', 'theory.js', 'vmind.js', 'sheets.js', 'maps.js', 'app.js', 'manifest.webmanifest', 'sw.js']:
+    for name in ['index.html', 'styles.css', 'vault.css', 'vault-art.js', 'vault-graph.js', 'vault-data.js', 'vault.js', 'art.js', 'diagrams.js', 'guide.js', 'path.js', 'roadmap.js', 'papers.js', 'notes.js', 'theory.js', 'vmind.js', 'sheets.js', 'maps.js', 'app.js', 'manifest.webmanifest', 'sw.js']:
         shutil.copy2(SRC / name, DIST / name)
     for ic in (SRC / 'icons').iterdir():
         if ic.is_file():
@@ -386,7 +386,10 @@ def build_pwa():
     (DIST / 'sw.js').write_text(sw, encoding='utf-8')
 
     # Write split JS data bundles
+    # The vault indexes reference pages without loading the full texts until needed.
+    book_index = [dict(name=b['name'], idx=b['idx'], pages=list(map(int, b['pages']))) for b in books]
     core_js = (
+        f'const bookIndex={pack(book_index)};\n'
         f'const sheetBooks={pack(sheets)},subjects={pack(subjects)},lessons={pack(lessons)},links={pack(links)},'
         f'guide={pack(guide)},chapterMaps={pack(maps)},lessonConcepts={pack(additions)},glossary={pack(glossary)},corrected={pack(corrected)},'
         f'checks={pack(checks)},examples={pack(examples)},deepNotes={pack(deep_notes)},theoryBooks={pack(theory_books)};\n'
@@ -401,13 +404,14 @@ def build_pwa():
 
     # Also build standalone single-file HTML fallback!
     html = read(SRC / 'index.html')
-    inline_css = f'<style>\n{read(SRC / "styles.css")}\n</style>'
+    inline_css = f'<style>\n{read(SRC / "styles.css")}\n{read(SRC / "vault.css")}\n</style>'
     # Keep both the type and its licences with the offline single-file build.
     for font in sorted((SRC / 'fonts').glob('*.woff2')):
         data = base64.b64encode(font.read_bytes()).decode('ascii')
         inline_css = inline_css.replace(f'./fonts/{font.name}', f'data:font/woff2;base64,{data}')
         inline_css += '\n<!-- ' + read(font.with_name(font.stem + '-OFL.txt')) + ' -->'
     html = html.replace('<link rel="stylesheet" href="./styles.css">', inline_css)
+    html = html.replace('<link rel="stylesheet" href="./vault.css">', '')
     # Remove manifest/external links that would 404 from file://
     html = re.sub(r'<link rel="(?:manifest|icon|apple-touch-icon)"[^>]*>\n?', '', html)
     icon = base64.b64encode((SRC / 'icons/icon.svg').read_bytes()).decode('ascii')
@@ -428,6 +432,10 @@ def build_pwa():
         + f'const inlineFigures={pack(inline_figures)};\n'
         + read(SRC / 'sheets.js') + '\n'
         + read(SRC / 'maps.js') + '\n'
+        + read(SRC / 'vault-art.js') + '\n'
+        + read(SRC / 'vault-graph.js') + '\n'
+        + read(SRC / 'vault-data.js') + '\n'
+        + read(SRC / 'vault.js') + '\n'
         + read(SRC / 'app.js') + '\n</script>'
     )
     script_block_re = re.compile(r'<script src="\./data/core\.js"></script>.*?<script src="\./app\.js"></script>', re.S)

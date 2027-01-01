@@ -202,7 +202,7 @@ function renderPdfPages(ch) {
 }
 
 function updatePdfFilter() {
-  const ch = deepNotePack(slugArg)?.chapters.find(c => c.id === chapterSlug);
+  const ch = view==='vault' ? theoryVault.active().ch : deepNotePack(slugArg)?.chapters.find(c => c.id === chapterSlug);
   const el = $('pdfPagesList');
   if (!ch || !el) return;
   const q = noteFilterText.trim();
@@ -210,7 +210,7 @@ function updatePdfFilter() {
   el.innerHTML = renderPageCardsHtml(filtered, q);
 }
 
-function noteChapterView(slug, chId) {
+function noteChapterView(slug, chId, inVault = false) {
   const pack = deepNotePack(slug);
   if (!pack) return notesView('polity');
   const idx = pack.chapters.findIndex(c => c.id === chId);
@@ -258,19 +258,22 @@ function noteChapterView(slug, chId) {
     ? '<nav class="jump-bar" aria-label="Jump to section">' + jumps.map(([lbl, sid]) => '<button type="button" data-do="jumpsec:' + sid + '">' + esc(lbl) + '</button>').join('') + '</nav>'
     : '';
 
+  const content = (ch.mnemonic ? '<div class="memo"><span class="eyebrow">' + I('bolt', 15) + 'Memory cue</span><p>' + esc(ch.mnemonic) + '</p></div>' : '') +
+    (ch.traps?.length ? '<div class="trap"><span class="eyebrow">' + I('alert', 15) + 'SSC CGL 2027 exam traps & updates</span><ul>' + ch.traps.map(t => '<li>' + esc(t) + '</li>').join('') + '</ul></div>' : '') +
+    diagramsHtml +
+    tablesHtml +
+    checksHtml +
+    renderPdfPages(ch) ;
+  if (inVault) return content;
+
   return '<article class="lesson">' +
-    '<div class="between">' + before(noteName(pack), 'go:notes/' + esc(pack.id)) + btn('Aa', 'size', '', 'link') + '</div>' +
+    '<div class="between">' + before(noteName(pack), 'go:notes/' + esc(pack.id)) + '<div class="row">' + icon('vault','go:vault/note/'+pack.id+'/'+ch.id,'Open in Theory vault') + btn('Aa', 'size', '', 'link') + '</div></div>' +
     '<div class="eyebrow">Lecture ' + esc(ch.num || pad(idx + 1)) + (ch.pdfRange ? ' · ' + esc(ch.pdfRange) : '') + '</div>' +
     '<h1>' + esc(ch.title) + '</h1>' +
     '<p class="lead">' + esc(ch.summary) + '</p>' +
     btn('Mind map', 'go:map/note/' + esc(pack.id) + '/' + esc(ch.id), 'mind', 'link') +
     jumpBar +
-    (ch.mnemonic ? '<div class="memo"><span class="eyebrow">' + I('bolt', 15) + 'Memory cue</span><p>' + esc(ch.mnemonic) + '</p></div>' : '') +
-    (ch.traps?.length ? '<div class="trap"><span class="eyebrow">' + I('alert', 15) + 'SSC CGL 2027 exam traps & updates</span><ul>' + ch.traps.map(t => '<li>' + esc(t) + '</li>').join('') + '</ul></div>' : '') +
-    diagramsHtml +
-    tablesHtml +
-    checksHtml +
-    renderPdfPages(ch) +
+    content +
     '<div class="box stack section">' +
       btn(isRead ? 'Lecture marked as read' : 'Mark lecture as read', 'togglenote:' + esc(readKey), 'tick', isRead ? 'secondary wide' : 'primary wide') +
       '<div class="between wrap gap">' +

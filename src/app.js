@@ -143,19 +143,21 @@ function streak(){let d=dayIndex(),v=0;if(!st.activity[day()])d--;while(st.activ
 function go(s){if(location.hash==='#'+s){render();return}location.hash=s}
 
 function updateReadProgress(){
-  const fill=$('readProgress')?.firstElementChild;
+  const fill=$(view==='vault'?'vt-progress':'readProgress')?.firstElementChild;
   if(!fill)return;
-  if(!(['lesson','note','reader'].includes(view)||view==='theory'&&chapterSlug)){fill.style.width='0%';return}
+  if(!(['lesson','note','reader','vault'].includes(view)||view==='theory'&&chapterSlug)){fill.style.width='0%';return}
   const h=document.documentElement;
   const max=h.scrollHeight-h.clientHeight;
   fill.style.width=(max>40?Math.min(100,Math.max(0,(window.scrollY/max)*100)):0)+'%';
 }
 
 function frame(){
-  let cur=({theory:'subjects',daily:'today',maps:'subjects',map:'subjects',subject:'subjects',lesson:'subjects',reader:'subjects',chapters:'subjects',library:'subjects',notes:'subjects',note:'subjects',quiz:'practice',cards:'revision',report:'practice',papers:'practice',paper:'practice',review72:'practice',notebook:'revision',roadmap:'today'})[view]||view;
+  document.body.classList.toggle('in-vault',view==='vault');
+  let cur=({vault:'subjects',theory:'subjects',daily:'today',maps:'subjects',map:'subjects',subject:'subjects',lesson:'subjects',reader:'subjects',chapters:'subjects',library:'subjects',notes:'subjects',note:'subjects',quiz:'practice',cards:'revision',report:'practice',papers:'practice',paper:'practice',review72:'practice',notebook:'revision',roadmap:'today'})[view]||view;
   let tabs=[['today','Today','home'],['subjects','Subjects','subjects'],['practice','Practice','practice'],['revision','Revise','rev'],['progress','Progress','progress']];
   let nav=tabs.map(([id,lbl,ic])=>'<button type="button" data-do="go:'+id+'" '+(cur===id?'aria-current="page" class="on"':'')+'>'+I(ic,20)+lbl+'</button>').join('');
-  if($('desktopNav'))$('desktopNav').innerHTML=nav;
+  if($('desktopNav'))$('desktopNav').innerHTML=nav+
+    '<button type="button" data-do="go:vault">'+I('vault',20)+'Vault</button>';
   const eff=resolvedTheme();
   if($('headerTools'))$('headerTools').innerHTML=icon('search','go:search','Search')+icon(eff==='dark'?'sun':'moon','fliptheme',eff==='dark'?'Switch to warm paper light mode':'Switch to AMOLED dark mode')+icon('settings','settings','Settings and backups');
   $('mobile').className='nav';$('mobile').innerHTML=nav;
@@ -166,6 +168,7 @@ function frame(){
 function render(keep=false){
   if(dlg.open)dlg.close();
   const y=window.scrollY;
+  if(view==='vault')theoryVault.leave(keep);
   const expanded=keep?[...main.querySelectorAll('details.fold[open][id]')].map(el=>el.id):[];
   const rawParts=location.hash.slice(1).split('/');
   view=rawParts[0]||'today';
@@ -184,6 +187,7 @@ function render(keep=false){
     today,daily:()=>before('Today','go:today')+'<article id="qd" class="box quizbox">'+dailyBox()+'</article>',roadmap,chapters,subjects:directory,subject,lesson,library,reader,search,
     practice,papers,paper,review72,revision,progress:progressView,quiz,cards,report,notebook,
     maps:mindMaps.library,
+    vault:()=>theoryVault.page(rawParts.slice(1).join('/')),
     map:()=>mindMaps.reader(rawParts.slice(1).join('/')),
     notes:()=>notesView(slugArg||'polity'),
     note:()=>noteChapterView(slugArg||'polity',chapterSlug),
@@ -192,11 +196,12 @@ function render(keep=false){
   if(!Object.hasOwn(routes,view))view='today';
   frame();
   main.dataset.view=view;
-  main.className=(['today','subjects','progress','map'].includes(view)&&!(view==='subjects'&&slugArg==='library'))?'':view==='quiz'?'test-shell':'narrow';
+  main.className=view==='vault'?'vt-shell':(['today','subjects','progress','map'].includes(view)&&!(view==='subjects'&&slugArg==='library'))?'':view==='quiz'?'test-shell':'narrow';
   main.innerHTML=routes[view]();
   for(const id of expanded){const d=$(id);if(d)d.open=true}
   mindMaps.connect();
   if(!keep){window.scrollTo(0,0);main.focus({preventScroll:true})}else window.scrollTo(0,y);
+  if(view==='vault')theoryVault.connect(keep);
   if(view==='lesson'&&active?.i===arg){
     let elem=active.j<0?main.querySelector('.reason'):st.one?$('focus'):$('f'+active.j);
     if(active.j<0&&elem&&elem.querySelector('details'))elem.querySelector('details').open=true;
@@ -251,7 +256,7 @@ function shelf(s){
   const books=local?theoryBooksForSubject(s):Object.values(theoryBooks);
   const notes=local?deepNotesForSubject(s):Object.values(deepNotes);
   const section=(label,rows)=>rows.length?'<section class="shelf"><h2>'+label+'</h2><div class="box flat-list">'+rows.join('')+'</div></section>':'';
-  return section('Ultimate Theory',books.map(b=>theoryPromoCard(b)))+
+  return vaultEntry(s)+section('Ultimate Theory',books.map(b=>theoryPromoCard(b)))+
     section('Master Notes',notes.map(p=>notePromoCard(p)))+
     section('Reference',[chapterLink(),wordLink(),row('Source books','Read the original books offline','go:library','subjects')]);
 }
@@ -511,8 +516,21 @@ function reader(){
   }
   let b=books[arg],p=subarg;
   if(!b?.pages[p])return library();
-  let k=arg+'/'+p,s=b.pages[p],t=b.idx.filter(([n])=>n<=p).at(-1)[1],lo=b.idx[0][0],hi=Number(Object.keys(b.pages).at(-1));
+  let k=arg+'/'+p,t=b.idx.filter(([n])=>n<=p).at(-1)[1],lo=b.idx[0][0],hi=Number(Object.keys(b.pages).at(-1));
   let ctrl='<div class="between"><div>'+(p>lo?btn('Previous','go:reader/'+arg+'/'+(p-1),'','secondary'):'')+'</div><span class="small tnum">Page '+p+' / '+hi+'</span><div>'+(p<hi?btn('Next','go:reader/'+arg+'/'+(p+1),'arrow','secondary'):'')+'</div></div>';
+  const upgradedPack=({1:'ancient-history',4:'polity',6:'economics'})[arg];
+  const upgradeBanner=upgradedPack&&deepNotePack(upgradedPack)
+    ? '<div class="space">'+notePromoCard(deepNotePack(upgradedPack))+'</div>'
+    : '';
+  return '<div class="between">'+before('Library','go:library')+'<div class="row" style="margin-top:-10px">'+icon('save','refmark','Save reference page',!!st.sourceMarks[k])+icon('search','refsearch','Search all pages')+btn('Aa','size','','link')+'</div></div>'+
+    '<div class="eyebrow">'+b.name+'</div><h1 style="margin:6px 0 14px">'+t+'</h1><div class="stickytools">'+ctrl+'</div>'+
+    upgradeBanner+
+    referenceContent(arg,p,lastQuery)+
+    '<div class="space">'+ctrl+'</div><form id="pageform" class="row space"><input type="number" aria-label="PDF page" inputmode="numeric" min="'+lo+'" max="'+hi+'" placeholder="Page '+lo+'–'+hi+'" required><button class="secondary">Go</button></form>';
+}
+
+function referenceContent(arg,p,query='',inVault=false){
+  const k=arg+'/'+p,s=books[arg].pages[p];
   let updates=[];
   if((arg===0&&p===472)||(arg===6&&p===17))updates.push({text:'The GDP series released in February 2026 uses 2022–23 as its base year (replacing 2011–12).',refs:['gdp']});
   if((arg===0&&(p===188||p===512))||(arg===6&&(p===85||p===86))||(arg===7&&p===169))updates.push({text:'Under VB–G RAM G (effective 1 July 2026, replacing MGNREGA), guaranteed work rose from 100 to 125 days.',refs:['rural']});
@@ -523,22 +541,14 @@ function reader(){
   if(arg===0&&p===335)updates.push({text:'Article 155 covers Governor appointment; Article 156(1) covers President’s pleasure; Article 310 concerns specified services.',refs:['constitution26']});
   if(arg===0&&p===393)updates.push({text:'Article 341 specifies Scheduled Castes; Article 342 specifies Scheduled Tribes.',refs:['constitution']});
   if(arg===0&&p===204)updates.push({text:'Rakhigarhi is inland in Hisar; remember Lothal for the dockyard and Dholavira for water storage.',refs:['dholavira']});
-  const upgradedPack=({1:'ancient-history',4:'polity',6:'economics'})[arg];
-  const upgradeBanner=upgradedPack&&deepNotePack(upgradedPack)
-    ? '<div class="space">'+notePromoCard(deepNotePack(upgradedPack))+'</div>'
-    : '';
   const rawLines=s.split('\n').map(x=>x.replace(/^[▸◦◆] /,'• '));
   const bodyHtml=(typeof formatPdfLinesStructured==='function')
-    ? formatPdfLinesStructured(rawLines,lastQuery)
-    : rawLines.map(x=>{const h=x.length<75&&x===x.toUpperCase()&&/[A-Z]{3}/.test(x);return '<'+(h?'h3':'p')+'>'+highlight(x,lastQuery)+'</'+(h?'h3':'p')+'>'}).join('');
-  return '<div class="between">'+before('Library','go:library')+'<div class="row" style="margin-top:-10px">'+icon('save','refmark','Save reference page',!!st.sourceMarks[k])+icon('search','refsearch','Search all pages')+btn('Aa','size','','link')+'</div></div>'+
-    '<div class="eyebrow">'+b.name+'</div><h1 style="margin:6px 0 14px">'+t+'</h1><div class="stickytools">'+ctrl+'</div>'+
-    upgradeBanner+
-    (corrected[k]?'<details class="space"><summary>Corrected study text · Official refs</summary>'+corrected[k].map(ext).join('')+'</details>':'')+
+    ? formatPdfLinesStructured(rawLines,query)
+    : rawLines.map(x=>{const h=x.length<75&&x===x.toUpperCase()&&/[A-Z]{3}/.test(x);return '<'+(h?'h3':'p')+'>'+highlight(x,query)+'</'+(h?'h3':'p')+'>'}).join('');
+  return (corrected[k]?'<details class="space"><summary>Corrected study text · Official refs</summary>'+corrected[k].map(ext).join('')+'</details>':'')+
     updates.map(u=>'<div class="tip stack space"><b>Study correction</b><p style="color:var(--ink)">'+u.text+'</p>'+u.refs.map(ext).join('')+'</div>').join('')+
-    '<div class="notice warm fine space">'+subjectWarning+'</div>'+linkedPage(arg,p)+
-    '<article class="box reading space">'+bodyHtml+'</article>'+
-    '<div class="space">'+ctrl+'</div><form id="pageform" class="row space"><input type="number" aria-label="PDF page" inputmode="numeric" min="'+lo+'" max="'+hi+'" placeholder="Page '+lo+'–'+hi+'" required><button class="secondary">Go</button></form>';
+    '<div class="notice warm fine space">'+subjectWarning+'</div>'+(inVault?'':linkedPage(arg,p))+
+    '<article class="box reading space">'+bodyHtml+'</article>';
 }
 
 let findTimer;
@@ -631,7 +641,7 @@ function settings(){
     row('Touch haptics',st.haptics?'On · Subtle vibration feedback':'Off','togglehaptics','bolt',st.haptics?'current':'')+
     (deferredInstall?row('Install app','Add Recall to your Android home screen','installpwa','download','current'):'')+
     '<details class="fold"><summary>Progress backup</summary><p class="fine muted">Progress stays offline on this device. Export a JSON backup before clearing site data or moving phones.</p><div class="row">'+btn('Export','export','export','primary wide')+btn('Import','import','','secondary wide')+'</div><input id="importfile" type="file" accept=".json,application/json" style="display:none"></details>'+
-    row('About & sources','Recall · SSC CGL 2027 · v7.2.0','about','info')+'</div>');
+    row('About & sources','Recall · SSC CGL 2027 · v7.3.0','about','info')+'</div>');
 }
 function sizeDialog(){modal('Reading size','<div class="tip lead">The Assembly adopted the Constitution on 26 November 1949.</div><div class="tabs">'+[15,16,17,19,21,23].map(n=>btn(n+' px','text:'+n,'',st.size===n?'on':'')).join('')+'</div>'+btn('Done','dismiss','tick','primary wide'))}
 function goalDialog(){modal('Daily goals','<form id="goalsform" class="stack"><p class="fine muted">2 lessons for a light day, 4 standard, 6 intensive. Keep room for flashcard revision.</p>'+['Lessons','Questions','Flashcards'].map((t,j)=>'<label>'+t+'<input type="number" inputmode="numeric" value="'+st.goals[j]+'" min="1" max="'+[L.length,500,500][j]+'" required></label>').join('')+'<button class="primary wide">Save goals</button></form>')}
@@ -712,6 +722,7 @@ document.addEventListener('click',ev=>{
   const el=ev.target.closest('[data-do]');if(!el)return;
   const parts=el.dataset.do.split(':'),a=parts[0],x=parts[1],v=parts[2],n=Number(x),z=st.sessions.quiz;
   if(z?.tier&&z.end<=Date.now()){tick();return}
+  if(a.startsWith('vt-'))return theoryVault.action(el,a,x);
   if(a.startsWith('rs-'))return revisionSheets.action(el,a,x);
   if(a.startsWith('mm-'))return mindMaps.action(el,a,x);
   if(a.startsWith('th-')||a==='cleartheoryfilter')return theoryAction(el,a,parts);
@@ -838,6 +849,7 @@ document.addEventListener('click',ev=>{
 let scrollId;
 window.addEventListener('scroll',()=>{
   updateReadProgress();
+  if(view==='vault')theoryVault.scroll();
   if(view!=='lesson'||st.finished[arg]||st.one)return;
   clearTimeout(scrollId);let i=arg;
   scrollId=setTimeout(()=>{
@@ -853,6 +865,7 @@ if('scrollRestoration' in history)history.scrollRestoration='manual';
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)tick()});
 document.addEventListener('keydown',ev=>{
   if(dlg.open||/INPUT|SELECT|TEXTAREA/.test(ev.target.tagName)||ev.ctrlKey||ev.altKey||ev.metaKey)return;
+  if(view==='vault')return;
   if(ev.key==='/'){ev.preventDefault();go('search')}
   if(view==='quiz'&&'1234'.includes(ev.key))main.querySelectorAll('.opt')[+ev.key-1]?.click();
 });
