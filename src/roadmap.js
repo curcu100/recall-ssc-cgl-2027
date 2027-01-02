@@ -94,25 +94,25 @@ const unitGuide = {
   154: ['Pollution, energy and treaties', 'Match a pollutant to its source and a treaty to the issue it addresses.', {10:[1,3,4]}],
 
   // Static GK and current affairs
-  309: ['Classical dance', 'Identify each form from a gesture or costume, then recall a performer and region.', {0:[0,1,2],17:[3]}],
-  126: ['Folk dance, theatre and puppets', 'Match a performance to its community, state and occasion.', {0:[0,8]}],
-  127: ['Instruments and musicians', 'Group instruments by what vibrates, then name a performer for each.', {0:[5],17:[1]}],
-  128: ['Songs and musical traditions', 'Distinguish schools of music using a composer, a style and a regional song.', {0:[6]}],
-  316: ['Festivals and fairs', 'Place a festival on a calendar and a map. Recall its community and main ritual.', {0:[3,4,37],17:[0]}],
-  132: ['Painting, languages and crafts', 'Match paintings, textiles and dishes with regions. Give a visual clue for each.', {0:[7,8,9,10,11,60]}],
-  133: ['Temples, forts and monuments', 'Recognise a monument from its plan, patron and location.', {0:[12,13,15,16,18],17:[2]}],
-  135: ['Buddhist art and heritage', 'Distinguish a stupa from a monastery and a physical site from a living tradition.', {0:[14,17,19,45]}],
-  136: ['Trophies and grounds', 'Name the sport from its trophy or ground, then reverse the pair.', {0:[25,26],17:[6]}],
-  137: ['Sports rules and players', 'Recognise a sport from its court, score, equipment or technical term.', {0:[20,21,22,23,24]}],
-  139: ['Games and sporting milestones', 'Pair the edition and host with the event and athlete. Check which record the question asks for.', {0:[28]}],
-  140: ['Awards and honours', 'Connect the award, field, recipient and year. Separate civilian and sporting honours.', {0:[27,36],17:[7]}],
-  141: ['Books, authors and firsts', 'Match titles with authors, languages and translators. Check the category behind each first.', {0:[29,30,35,64],17:[8]}],
-  143: ['Organisations and headquarters', 'Give the location, purpose and membership of each organisation.', {0:[34],17:[5]}],
-  144: ['Important days', 'Distinguish a recurring date from the theme chosen for a particular year.', {0:[31]}],
-  145: ['Space, research and defence', 'Match missions to launch vehicles, discoveries to researchers and exercises to participating countries.', {0:[63,66,67,68,69],17:[9]}],
-  147: ['Schemes and beneficiaries', 'For each scheme recall the launch year, ministry, target group and benefit.', {0:[65],17:[10,11]}],
-  157: ['Dated data and public policy', 'Build a dated list of economic and census updates. Distinguish a reference year from a release date.', {5:[29],6:[6]}],
-  162: ['Recent events and final review', 'Date each event and record its source. Recheck changing facts before your exam.', {0:[28,36,45,68]}]
+  309: ['Classical dance', 'Identify each form from a gesture or costume, then recall a performer and region.', {0:[0,1,2],17:[3]}, {static:[1]}],
+  126: ['Folk dance, theatre and puppets', 'Match a performance to its community, state and occasion.', {0:[0,8]}, {static:[2]}],
+  127: ['Instruments and musicians', 'Group instruments by what vibrates, then name a performer for each.', {0:[5],17:[1]}, {static:[3]}],
+  128: ['Songs and musical traditions', 'Distinguish schools of music using a composer, a style and a regional song.', {0:[6]}, {static:[4,5,6]}],
+  316: ['Festivals and fairs', 'Place a festival on a calendar and a map. Recall its community and main ritual.', {0:[3,4,37],17:[0]}, {static:[7,8]}],
+  132: ['Painting, languages and crafts', 'Match paintings, textiles and dishes with regions. Give a visual clue for each.', {0:[7,8,9,10,11,60]}, {static:[9,24,31]}],
+  133: ['Temples, forts and monuments', 'Recognise a monument from its plan, patron and location.', {0:[12,13,15,16,18],17:[2]}, {static:[10]}],
+  135: ['Buddhist art and heritage', 'Distinguish a stupa from a monastery and a physical site from a living tradition.', {0:[14,17,19,45]}, {static:[10]}],
+  136: ['Trophies and grounds', 'Name the sport from its trophy or ground, then reverse the pair.', {0:[25,26],17:[6]}, {static:[20]}],
+  137: ['Sports rules and players', 'Recognise a sport from its court, score, equipment or technical term.', {0:[20,21,22,23,24]}, {static:[19,22,23]}],
+  139: ['Games and sporting milestones', 'Pair the edition and host with the event and athlete. Check which record the question asks for.', {0:[28]}, {static:[21]}],
+  140: ['Awards and honours', 'Connect the award, field, recipient and year. Separate civilian and sporting honours.', {0:[27,36],17:[7]}, {static:[12]}],
+  141: ['Books, authors and firsts', 'Match titles with authors, languages and translators. Check the category behind each first.', {0:[29,30,35,64],17:[8]}, {static:[11,13,14]}],
+  143: ['Organisations and headquarters', 'Give the location, purpose and membership of each organisation.', {0:[34],17:[5]}, {static:[17,25]}],
+  144: ['Important days', 'Distinguish a recurring date from the theme chosen for a particular year.', {0:[31]}, {static:[15,16]}],
+  145: ['Space, research and defence', 'Match missions to launch vehicles, discoveries to researchers and exercises to participating countries.', {0:[63,66,67,68,69],17:[9]}, {static:[27,28,29]}],
+  147: ['Schemes and beneficiaries', 'For each scheme recall the launch year, ministry, target group and benefit.', {0:[65],17:[10,11]}, {static:[18]}],
+  157: ['Dated data and public policy', 'Build a dated list of economic and census updates. Distinguish a reference year from a release date.', {5:[29],6:[6]}, {static:[26,30]}],
+  162: ['Recent events and final review', 'Date each event and record its source. Recheck changing facts before your exam.', {0:[28,36,45,68]}, {static:[32]}]
 };
 
 function prepareUnits(){
@@ -152,6 +152,7 @@ function unitResources(unit){
     for(const n of numbers){
       if(slug==='geography'||slug==='history')addSheet(slug,n);
       else if(slug==='ancient')addNote('ancient-history',deepNotes['ancient-history'].chapters[n-1]);
+      else if(slug==='static')addNote('static-gk',deepNotes['static-gk'].chapters[n-1]);
       else if(slug==='biology'||slug==='physics'||slug==='chemistry')addNote(slug,deepNotes[slug].chapters[n-1]);
       else{
         const ch=theoryBooks[slug].chapters[n-1],key=slug+':'+ch.id;
