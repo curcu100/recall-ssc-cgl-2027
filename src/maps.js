@@ -81,9 +81,19 @@ const mindMaps = (() => {
     }
     if (entry.lesson) return {...entry, sheets: [lessonSheet(entry.lessonId, entry.refs)]};
     const sheets = [{facts: entry.refs.map(branch), intro: entry.intro, groups: entry.groups}];
-    for (const {title, refs} of entry.topics) {
+    for (const {title, refs, history, grid} of entry.topics) {
+      if (grid !== undefined) {
+        // Derive both the clues and the answers from the same table the
+        // student reads. The first cell in two comparison headers is blank.
+        const block = sheetBooks.history.pages[history - 1].blocks[grid];
+        const [headers, ...rows] = block.rows.map(row => row.map(cell =>
+          cell.map(i => block.lines[i][3]).join(' ').replace(/([–-]) /g, '$1').replace(/ +/g, ' ')));
+        if (!headers[0]) headers[0] = 'Aspect';
+        sheets.push({...comparison({caption:title, headers, rows}, history), history});
+        continue;
+      }
       if (title) {
-        sheets.push({title, facts: refs.map(branch)});
+        sheets.push({title, facts: refs.map(branch), history, page:history});
         continue;
       }
       const id = all[refs[0]].i;
@@ -143,7 +153,7 @@ const mindMaps = (() => {
         detail = hit.facts.find(matches)?.term || hit.groups?.find(g => g[0].toLowerCase().includes(q))?.[0]
           || hit.title || 'Study notes';
       } else if (e.topics?.length) {
-        const total = e.refs.length + e.topics.reduce((n, topic) => n + topic.refs.length, 0);
+        const total = e.refs.length + e.topics.reduce((n, topic) => n + (topic.count ?? topic.refs.length), 0);
         detail = 'Overview + ' + e.topics.length + (e.topics.length === 1 ? ' topic' : ' topics') +
           ' · ' + total + ' facts';
       }
@@ -235,7 +245,7 @@ const mindMaps = (() => {
 
   function relatedTopics() {
     if (mode === 'recall') return '';
-    const links = current.kind === 'chapter' ? revisionSheets.related(current.path.slice(8)) : '';
+    const links = current.kind === 'chapter' ? revisionSheets.related(current.path.slice(8), current.sheets[sheetIndex].history) : '';
     if (current.sheets.length < 2) return links;
     return links + '<h3 class="subhead">Explore this map</h3><div class="box flat-list mm-list">' +
       current.sheets.map((s,i) => i === sheetIndex ? '' :
@@ -311,7 +321,9 @@ const mindMaps = (() => {
     }
     const f = current.sheets[sheetIndex].facts[i];
     const lesson = L[f.lessonId];
-    const from = lesson ? row(esc(lesson.t), 'Source lesson', 'go:lesson/' + f.lessonId, 'book') :
+    const source = current.sheets[sheetIndex].history;
+    const from = source ? row('History · Sheet ' + source, esc(sheetBooks.history.pages[source-1].title),
+      'go:map/sheet/history/' + source, 'layers') : lesson ? row(esc(lesson.t), 'Source lesson', 'go:lesson/' + f.lessonId, 'book') :
       current.ch ? row(esc(current.title), 'Master Notes · ' + esc(current.sheets[sheetIndex].page ?
         'p. ' + current.sheets[sheetIndex].page : current.ch.pdfRange), 'go:' + current.source, 'layers') :
       '<p class="muted fine">Supplementary fact · ' + esc(current.title) + '</p>';

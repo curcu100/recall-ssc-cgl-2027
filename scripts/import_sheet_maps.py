@@ -1,6 +1,7 @@
-"""Optional source import for the three English Mind Maps editions.
+"""Optional source import for the English Mind Maps editions.
 
 Run python3 scripts/import_sheet_maps.py pdfs with PyMuPDF and Pillow.
+To refresh just History, add --book history.
 Only structured study text, layout and the geography illustrations are saved.
 The regular offline build uses the checked-in output and the standard library.
 """
@@ -14,7 +15,7 @@ import fitz
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'sheet_maps'
 BOOKS = {'polity': ('Polity', 40), 'economics': ('Economics', 28),
-         'geography': ('Indian Geography', 30)}
+         'geography': ('Indian Geography', 30), 'history': ('History', 49)}
 
 
 def colour(rgb):
@@ -42,7 +43,20 @@ def geometry(page):
     return lines, paths
 
 
-def emphasis(page, item):
+def text_layout(page):
+    # The same line can contain the last word of one cell and all of the
+    # next cell. Remember individual glyph coordinates before joining spans.
+    lines = {}
+    for block in page.get_text('rawdict', flags=0)['blocks']:
+        for line in block['lines']:
+            if line['dir'] == (1, 0):
+                x, y = line['spans'][0]['origin']
+                if 65 < y < 560:
+                    lines[round(x, 2), round(y, 2)] = line['spans']
+    return lines
+
+
+def emphasis(layout, item):
     """Recover bold phrases. Type 3 spans in this edition have no bold flag,
     but their Latin glyph widths distinguish the bold and regular faces."""
     letters = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz'
@@ -51,28 +65,21 @@ def emphasis(page, item):
         579,756,650,967,667,624,579,604,633,514,633,591,387,565,657,305,305,620,305,
         982,657,619,633,633,454,497,434,657,569,856,578,569,488]))
     ranges = {}
-    for group in page.get_text('rawdict', flags=0)['blocks']:
-        for line in group['lines']:
-            spans = line['spans']
-            if line['dir'] != (1, 0):
-                continue
-            x, y = spans[0]['origin']
-            if y < 70 or y > 555:
-                continue
-            runs = []
-            pos = 0
-            for sp in spans:
-                chars = sp['chars']
-                widths = [(c['c'], (c['bbox'][2]-c['bbox'][0])*1000/sp['size'])
-                          for c in chars if c['c'] in bold]
-                if widths and any(abs(w-bold[ch])<1.6 for ch,w in widths):
-                    if runs and pos-runs[-1][1] <= 1:
-                        runs[-1][1] = pos+len(chars)
-                    else:
-                        runs.append([pos,pos+len(chars)])
-                pos += len(chars)
-            if runs:
-                ranges[round(x,2),round(y,2)] = runs
+    for key, spans in layout.items():
+        runs = []
+        pos = 0
+        for sp in spans:
+            chars = sp['chars']
+            widths = [(c['c'], (c['bbox'][2]-c['bbox'][0])*1000/sp['size'])
+                      for c in chars if c['c'] in bold]
+            if widths and any(abs(w-bold[ch])<1.6 for ch,w in widths):
+                if runs and pos-runs[-1][1] <= 1:
+                    runs[-1][1] = pos+len(chars)
+                else:
+                    runs.append([pos,pos+len(chars)])
+            pos += len(chars)
+        if runs:
+            ranges[key] = runs
     for b in item['blocks']:
         if b['kind'] not in ('facts','panel','note','grid'):
             continue
@@ -126,7 +133,7 @@ def inside(line, box):
     return box[0] <= (x+right)/2 <= box[2] and box[1] <= y - size*.32 <= box[3]
 
 
-def prepare(block):
+def prepare(block, layout):
     """Share line indices between the overview, reflowed tables and search."""
     if block['kind'] in ('diagram','branch','heading'):
         return
@@ -143,23 +150,34 @@ def prepare(block):
     else:
         cols = [block['box'][0]]
     if grid:
-        # A few adjacent cells have such a narrow gutter that the PDF decoder
-        # joins both into one span. Split only at a known column crossing.
-        prefixes = ('Phase', 'Mid-60s – mid-70s', 'Mid-70s – mid-80s', 'Entrepreneur',
-                    'Measured', 'Public sector', 'Measure', 'Rangarajan 2014',
-                    'Special + States', 'Identity card of Constitution',
-                    'Kesavananda Bharati 1973', 'No ex-post-facto law',
-                    'No self-incrimination', 'Quo Warranto',
-                    'Banking Service Commission (Repeal) Bill',
-                    'National Commission for Minorities', 'NITI Aayog',
-                    'Kihoto Hollohan 1992', 'Dfc (cold humid winter)', 'Market gardening')
+        # Split at an actual glyph aligned with the next column. A hardcoded
+        # list of cell texts would miss new headings and similar names.
         fixed = []
         for x, y, size, text, right in lines:
-            boundary = next((c for c in cols if x+6 < c < right-1), None)
-            if boundary:
-                prefix = next(v for v in prefixes if text.startswith(v + ' '))
-                fixed.append([x,y,size,prefix,round(boundary-2,2)])
-                x, text = boundary, text[len(prefix):].strip()
+            for boundary in cols:
+                if not x+6 < boundary < right-1:
+                    continue
+                spans = layout[x,y]
+                chars = [c for span in spans for c in span['chars']]
+                k = next((i for i, ch in enumerate(chars)
+                          if i and chars[i-1]['c'].isspace() and not ch['c'].isspace()
+                          and abs(ch['origin'][0] - boundary) < 3), None)
+                if not k:
+                    raise ValueError(f'No column break at {boundary} in {text}')
+                left = ''.join(c['c'] for c in chars[:k]).strip()
+                tail = ''.join(c['c'] for c in chars[k:]).strip()
+                if left + ' ' + tail != text:
+                    raise ValueError(f'Check split between {left} and {tail}')
+                end = next(c['bbox'][2] for c in reversed(chars[:k]) if not c['c'].isspace())
+                fixed.append([x, y, size, left, round(end, 2)])
+                x, text = round(chars[k]['origin'][0], 2), tail
+                # Preserve bold spans on both sides of a split.
+                layout[x,y] = []
+                for span in spans:
+                    part = span['chars'][max(k,0):]
+                    k -= len(span['chars'])
+                    if part:
+                        layout[x,y].append({**span, 'chars': part})
             fixed.append([x,y,size,text,right])
         lines = block['lines'] = fixed
     rules = block.get('rules',[])
@@ -175,7 +193,7 @@ def prepare(block):
         raise ValueError(f"Bad rows in {block}")
 
 
-def sheet(slug, n, lines, paths):
+def sheet(slug, n, lines, paths, layout):
     econ = slug == 'economics'
     title = next(s[3] for s in lines if (s[0] > 528 and s[1] < 35 if econ
                                         else 200 < s[0] < 570 and 34 < s[1] < 56))
@@ -186,6 +204,11 @@ def sheet(slug, n, lines, paths):
         assert len(meta) == 6
         body = [s for s in body if s[1] >= 98]
     result = dict(title=title, meta=meta[1:2] + meta[3:], blocks=[])
+    if slug == 'history':
+        era = next(s[3] for s in lines if 200 < s[0] < 570 and s[1] < 34)
+        result['era'] = era.replace(' ', '').removesuffix('HISTORY').title()
+        assert result['era'] == ('Ancient' if n <= 17 else 'Medieval' if n <= 30 else 'Modern')
+        assert str(n) in [s[3] for s in lines if s[1] > 560]
     blocks = result['blocks']
     def add(kind, box, ink):
         group = [s for s in body if inside(s, box)]
@@ -240,23 +263,77 @@ def sheet(slug, n, lines, paths):
     if not frames and len(heads)!=3:
         raise ValueError(f'{slug} {n}: expected three columns')
     for block in blocks:
-        prepare(block)
+        prepare(block, layout)
     return result
+
+
+# Keep the source's column, box and row. These substitutions clarify dates,
+# disputed attributions and common exam traps before generating either view.
+# Each entry is original line, corrected line, optional width in PDF points.
+HISTORY_EDITS = {
+    2: [('2500–1750 BC', '2600–1900 BC'),
+        ('Burnt bricks in ratio 4 : 2 : 1  · no stone buildings',
+         'Burnt bricks in ratio 4 : 2 : 1  · stone at Dholavira'),
+        ('No temple, no palace, no iron, no war weapons',
+         'No clear temple or palace · copper weapons known')],
+    11: [('78 AD · Kanishka', '78 AD · founder disputed', 105)],
+    12: [('Started Shaka era (78 AD)  · capital Purushapura',
+          'Shaka era link debated  · capital Purushapura'),
+         ('Amaravati school → white marble · Satavahanas',
+          'Amaravati school → pale limestone · Satavahanas')],
+    14: [('rotating earth · zero', 'rotating Earth', 62)],
+    17: [('grammar Nannul', 'Pavanandi → Nannul (grammar)', 142)],
+    20: [('Alai Darwaza  (Qutub complex) → first true',
+          'Alai Darwaza  (Qutub complex) → true', 177)],
+    29: [('Founder', 'Key ruler', 46)],
+    31: [('of Catherine, 1668)', 'of Catherine, 1661 treaty)', 114)],
+    34: [('first GG of India · Canning → last GG & first Viceroy',
+          'first GG of India · Canning → first Viceroy (1858)')],
+    36: [('Thomas Munro & Reed · direct', 'Thomas Munro & Read · direct')],
+    37: [('Barrackpore (19th NI, Berhampore) earlier refused',
+          'Berhampore (19th NI) → earlier refusal of', 181)],
+    38: [('York 1875) · HQ Adyar (1886) · Annie Besant',
+          'York 1875) · HQ Adyar (1882) · Annie Besant')],
+    47: [('RIN mutiny (Feb 1946)  → Bombay · ship HMIS',
+          'RIN mutiny (Feb 1946)  → Bombay · HMIS', 183),
+         ('Talwar', 'Talwar (shore establishment)', 125),
+         ('Dickie Bird Plan', 'Dickie Bird Plan was an earlier proposal', 175)],
+    49: [('Durand Line (1893) → India–Afghanistan ·',
+          'Durand Line (1893) → British India–Afghanistan ·', 213)],
+}
+
+
+def edit_history(n, page):
+    for old, new, *width in HISTORY_EDITS.get(n, ()):
+        line, = (line for b in page['blocks'] for line in b['lines'] if line[3] == old)
+        line[3] = new
+        if width:
+            line[4] = round(line[0] + width[0], 2)
+        if len(line) > 5:
+            # Only keep emphasis ranges that still cover the original text.
+            runs = [[a,b] for a,b in line[5] if old[a:b] == new[a:b]]
+            line[5:] = [runs] if runs else []
 
 
 def run():
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument('folder',type=Path)
+    cli.add_argument('--book', choices=BOOKS)
     opts = cli.parse_args()
     OUT.mkdir(exist_ok=True)
     for slug, (title, count) in BOOKS.items():
+        if opts.book and opts.book != slug:
+            continue
         data = []
         with fitz.open(opts.folder / f'{title} Mind Maps (English).pdf') as doc:
             assert len(doc) == count, title
             for n, page in enumerate(doc, 1):
                 lines, paths = geometry(page)
-                item = sheet(slug, n, lines, paths)
-                emphasis(page, item)
+                layout = text_layout(page)
+                item = sheet(slug, n, lines, paths, layout)
+                emphasis(layout, item)
+                if slug == 'history':
+                    edit_history(n, item)
                 item['images'] = diagrams(page, slug, n, figures(paths,slug,n))
                 data.append(json.dumps(item, ensure_ascii=False, separators=(',',':')))
         (OUT / (slug + '.json')).write_text('[\n'+',\n'.join(data)+'\n]\n', encoding='utf-8')

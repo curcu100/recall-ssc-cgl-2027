@@ -608,7 +608,7 @@ function settings(){
     (deferredInstall?row('Install app','Add Recall to your Android home screen','installpwa','download','current'):'')+
     '<details class="fold"><summary>Progress backup</summary><p class="fine muted">Progress stays offline on this device. Export a JSON backup before clearing site data or moving phones.</p><div class="row">'+btn('Export','export','export','primary wide')+btn('Import','import','','secondary wide')+'</div><input id="importfile" type="file" accept=".json,application/json" style="display:none"></details>'+
     row('Reset progress','Start over and keep your notes','resetprogress','again','reset-entry')+
-    row('About & sources','Recall · SSC CGL 2027 · v7.5.0','about','info')+'</div>');
+    row('About & sources','Recall · SSC CGL 2027 · v7.6.0','about','info')+'</div>');
 }
 function sizeDialog(){modal('Reading size','<div class="tip lead">The Assembly adopted the Constitution on 26 November 1949.</div><div class="tabs">'+[15,16,17,19,21,23].map(n=>btn(n+' px','text:'+n,'',st.size===n?'on':'')).join('')+'</div>'+btn('Done','dismiss','tick','primary wide'))}
 function goalDialog(){modal('Daily goals','<form id="goalsform" class="stack"><p class="fine muted">2 lessons for a light day, 4 standard, 6 intensive. Keep room for flashcard revision.</p>'+['Lessons','Questions','Flashcards'].map((t,j)=>'<label>'+t+'<input type="number" inputmode="numeric" value="'+st.goals[j]+'" min="1" max="'+[L.length,500,500][j]+'" required></label>').join('')+'<button class="primary wide">Save goals</button></form>')}

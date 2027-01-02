@@ -331,10 +331,51 @@ def add_map_guides(maps):
     print(f'Verified {count} named branches in {sum(len(p["items"]) for p in maps)} chapter maps')
 
 
-def revision_sheets(guide):
+def history_topics(pages, index, maps):
+    """Append guided topics without changing existing chapter or topic URLs.
+
+    Each index entry names the source sheet, related chapters, then one
+    [chapter, title] per table in reading order. The two prose-only sheets
+    supply their own recall pairs in the third field instead.
+    """
+    tables = facts = 0
+    for n, (page, (source, _, *topics)) in enumerate(zip(pages, index), 1):
+        assert page['title'] == source and topics, source
+        assert sum(b['kind'] == 'heading' for b in page['blocks']) == 3, source
+        grids = [(i, b) for i, b in enumerate(page['blocks']) if b['kind'] == 'grid']
+        assert len(grids) == (0 if n in (43, 46) else len(topics)), source
+        page['practice'] = []
+        for j, (chapter, title, *pairs) in enumerate(topics):
+            assert chapter in page['chapters'] and title.strip(), source
+            part, ch = map(int, chapter.split('-'))
+            target = maps[part]['items'][ch]['topics']
+            link = f'map/chapter/{chapter}/{len(target)+1}'
+            topic = dict(title=title, history=n)
+            if grids:
+                i, block = grids[j]
+                assert not pairs and len(block['rows']) > 1
+                assert all(all(row) for row in block['rows'][1:]), source
+                block['topic'] = link
+                topic.update(grid=i, count=len(block['rows']) - 1)
+                tables += 1
+                facts += topic['count']
+            else:
+                refs, = pairs
+                assert len(refs) > 1 and all(term and clue for term, clue in refs)
+                topic['refs'] = refs
+                page['topic'] = link
+                facts += len(refs)
+            page['practice'].append([title, link])
+            target.append(topic)
+    assert len(pages) == 49 and tables == 105
+    print(f'History: {tables} interactive tables and 2 timelines, {facts} recall facts')
+
+
+def revision_sheets(guide, maps):
     """Stable PDF page order. A sheet can be associated with several chapters."""
     books = {}
     images = []
+    history_index = json.loads(read(ROOT / 'sheet_maps' / 'history_topics.json'))
     for slug, name, subject, links in [
         ('polity', 'Polity', 0, [
             '4-0', '4-0', '4-0', '4-1 14-0', '4-1 14-0', '4-3 14-14', '4-29 4-31',
@@ -344,6 +385,7 @@ def revision_sheets(guide):
             '4-17 14-16', '4-17 14-16', '4-18 14-17', '4-11 14-9', '4-13 14-9',
             '14-9', '4-20 14-10', '4-20 14-10', '4-22', '4-25 4-28 14-11', '4-24 4-26',
             '4-16 14-12', '4-30 14-13', '4-30 14-13', '4-30 14-13', '14-2 4-0']),
+        ('history', 'History', 1, [entry[1] for entry in history_index]),
         ('economics', 'Economics', 3, [
             '6-0 16-0', '6-0', '6-3', '6-5 16-3', '6-14', '6-14 16-7', '6-14 16-9',
             '6-18 16-7', '6-18 16-7', '16-1', '6-2', '6-2', '6-2', '6-4 16-2',
@@ -360,9 +402,10 @@ def revision_sheets(guide):
         assert len(pages) == len(links), slug
         for page, ids in zip(pages, links):
             page['chapters'] = ids.split()
+            assert page['chapters'] and len(page['chapters']) == len(set(page['chapters']))
             for link in page['chapters']:
                 p, j = map(int, link.split('-'))
-                assert guide[p][2][j][0]
+                assert guide[p][2][j][0] and maps[p]['subject'] == subject, link
             assert page['title'] and page['blocks']
             assert len(page['images']) == sum(b['kind'] == 'diagram' for b in page['blocks'])
             for block in page['blocks']:
@@ -376,6 +419,7 @@ def revision_sheets(guide):
                 assert re.fullmatch(r'geography-\d+-\d+\.webp', filename)
                 images.append(filename)
         books[slug] = dict(name=name, subject=subject, pages=pages)
+    history_topics(books['history']['pages'], history_index, maps)
     print('Revision sheets:', sum(len(b['pages']) for b in books.values()), '| Figures:', len(images))
     return books, images
 
@@ -405,7 +449,7 @@ def build_pwa():
     article_cards = article_deck(theory_books)
     maps = chapter_maps(guide, lessons, subjects)
     add_map_guides(maps)
-    sheets, figures = revision_sheets(guide)
+    sheets, figures = revision_sheets(guide, maps)
     additions = lesson_concepts(lessons)
     for pack_data in deep_notes.values():
         for chapter in pack_data['chapters']:

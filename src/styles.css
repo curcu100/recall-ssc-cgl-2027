@@ -1617,7 +1617,7 @@ dialog:has(.mm-detail){padding:20px}
 /* PDF-style revision sheets. Keep the overview on paper in both themes. */
 .rs-shelf{margin-top:18px}
 .rs-shelf h3{font-size:1.05rem;margin:0 0 10px}
-.rs-shelf>div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+.rs-shelf>div{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px}
 .rs-shelf button{
   display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;
   text-align:left;padding:13px;gap:5px;border:1px solid var(--line);border-radius:17px;
@@ -1632,8 +1632,16 @@ dialog:has(.mm-detail){padding:20px}
 .rs-mini i{flex:1;border-top:4px solid #d08c20;background:repeating-linear-gradient(0deg,#95aaaf,#95aaaf 1px,transparent 1px,transparent 4px)}
 .rs-mini i:nth-child(2){border-color:#1e9990}
 .rs-mini i:last-child{border-color:#9f4550}
-.rs-shelf button:last-child .rs-mini i:nth-child(2){flex:1.7;background:#c9e7fa;clip-path:polygon(20% 0,100% 20%,44% 100%,0 18%)}
-.rs-num{font-weight:750;font-variant-numeric:tabular-nums;color:var(--green)}
+.rs-shelf [data-do="go:maps/1/sheets"] .rs-mini{border-color:#754124}
+.rs-shelf [data-do="go:maps/3/sheets"] .rs-mini{border-color:#245445}
+.rs-shelf [data-do="go:maps/2/sheets"] .rs-mini i:nth-child(2){flex:1.7;background:#c9e7fa;clip-path:polygon(20% 0,100% 20%,44% 100%,0 18%)}
+.rs-eras{display:flex;gap:8px;margin:14px 0 20px}
+.rs-eras .secondary{min-width:0;flex:1;padding:9px 3px;font-size:.87rem}
+.rs-era{scroll-margin-top:calc(var(--head-h) + 16px)}
+.rs-period{margin:6px 0 8px;color:var(--green)}
+.rs-practise{margin:-5px 0 15px auto}
+.stack.mm-list .action{padding-inline:12px}
+.rs-num{min-width:1.4em;text-align:center;font-weight:750;font-variant-numeric:tabular-nums;color:var(--green)}
 nav.mm-tabs{max-width:100%;flex-wrap:wrap}
 nav.mm-tabs button{padding-inline:clamp(6px,2vw,13px)}
 .rs-reader{max-width:1148px;margin:auto}
@@ -1687,9 +1695,18 @@ nav.mm-tabs button{padding-inline:clamp(6px,2vw,13px)}
 .rs-diagram button{width:100%;justify-content:center}
 @media(max-width:560px){
   .rs-frame{margin-inline:-12px}
-  .rs-shelf button{padding:11px}
+  .rs-shelf>div{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .rs-shelf button{padding:12px;display:grid;grid-template-columns:auto 1fr;gap:3px 10px;align-items:center;line-height:1.3}
+  .rs-shelf .rs-mini{grid-row:span 2;width:41px;height:34px;gap:2px;margin:0}
+  .rs-shelf small{margin-top:0}
   .rs-actions,.rs-jumps{font-size:.87rem}
   nav.mm-tabs button{font-size:.8rem}
+}
+
+@media(max-width:370px){
+  .rs-shelf button{padding:9px;gap:4px 7px;font-size:.82rem}
+  .rs-shelf .rs-mini{width:32px;height:30px}
+  nav.mm-tabs button{font-size:.74rem;padding-inline:5px}
 }
 
 /* ---------- Ultimate Theory Textbook ---------- */

@@ -8,7 +8,7 @@ const unitGuide = {
   79: ['Markets and GDP', 'Follow a loaf of bread from farm to shop. Explain what each producer adds to GDP.', {6:[0,3,4]}, {economics:[1,2,4]}],
   94: ['Measurement and motion', 'Calculate the speed of a short journey. Give the unit and explain what changes if you turn back.', {7:[0,1]}],
   112: ['Cells and nutrition', 'Draw a cell from memory. Match three vitamins with a food source and a deficiency.', {9:[0,5]}],
-  21: ['Early settlements', 'Compare the evidence for a stone tool site and a planned Harappan city.', {1:[0,1]}, {ancient:[1,2]}],
+  21: ['Early settlements', 'Compare the evidence for a stone tool site and a planned Harappan city.', {1:[0,1]}, {ancient:[1,2],history:[1,2,3]}],
   125: ['Dance and festivals', 'Place three dances and three festivals on a map. Recall their states in reverse.', {0:[0,3]}],
 
   // Polity
@@ -53,25 +53,25 @@ const unitGuide = {
   93: ['Agriculture and rural livelihoods', 'Relate farm inputs, prices and credit to food security. Match a rural scheme to its beneficiaries.', {6:[21],16:[12]}, {economics:[17]}],
 
   // History
-  166: ['Stone Age and Harappa', 'Compare tools, settlements and food production. Mark key Harappan sites on their rivers.', {1:[0,1],11:[0,1]}, {ancient:[1,2]}],
-  24: ['Vedic society', 'Compare early and later Vedic political life using evidence from the texts.', {1:[2],11:[2]}, {ancient:[3]}],
-  26: ['Mahajanapadas and Magadha', 'Place the kingdoms and capitals on a map. Explain two advantages of Magadha.', {1:[3,4,26],11:[4]}, {ancient:[5]}],
-  27: ['Buddhism and Jainism', 'Compare founders, teachings, councils and sacred places without mixing the two traditions.', {1:[5,6],11:[3]}, {ancient:[4]}],
-  29: ['The Mauryas', 'Use an edict to identify its ruler, location and message. Reconstruct the chain of administration.', {1:[7],11:[5]}, {ancient:[6]}],
-  30: ['Post-Mauryan kingdoms', 'Use coins, inscriptions and art styles to distinguish the successor dynasties.', {1:[8,9,10,11,12],11:[6]}, {ancient:[7]}],
-  31: ['The Guptas and Harsha', 'Pair rulers with scholars, travellers and centres of learning. Distinguish contemporary accounts from later ones.', {1:[13,14,15,23],11:[7]}, {ancient:[9,10]}],
-  32: ['Sangam life, texts and ideas', 'Match an ancient text to its language, author or school of thought. Locate its region.', {1:[16,24,27,28,29,30],11:[8,9]}, {ancient:[8]}],
-  687: ['Temples and regional powers', 'Compare temple plans and match each style with a dynasty and a surviving example.', {1:[17,18,19,20,21,22,25]}, {ancient:[11,12]}],
-  34: ['Regional kingdoms and the Cholas', 'Explain why Kannauj mattered and compare northern political control with Chola village government.', {2:[1,2,27,28,29],12:[0,1]}],
-  35: ['Delhi Sultanate', 'Order the dynasties and match each ruler to one policy, city or expedition.', {2:[0,3,4,5,6,7,8],12:[2]}],
-  37: ['Deccan kingdoms', 'Locate the rival capitals and use the major battles to explain changes in power.', {2:[11,12],12:[3]}],
-  39: ['Mughals and regional states', 'Build a ruler and policy timeline. Connect each succession crisis to a regional power.', {2:[13,14,15,16,17,18,19,20,23,24,25,26,30,31,32,33,34,35],12:[4,5]}],
-  41: ['Devotion, Sikh history and texts', 'Pair teachers with traditions, texts and languages. Put the Sikh Gurus in order.', {2:[9,10,21,22,36,37,38,39],12:[6]}],
-  43: ['Trade and Company rule', 'Plot the trading posts and explain how the Company gained political control.', {3:[0,10],13:[0,1,2]}],
-  45: ['Colonial administration', 'Pair each Act with its period and effect on revenue, administration, education or the press.', {3:[12,13,15,16,18],13:[3,4,5,6]}],
-  48: ['Revolt, reform and resistance', 'For each movement, recall its cause, place, leader and outcome.', {3:[1,2,11,14],13:[7,8,9]}],
-  51: ['Congress and revolutionary politics', 'Pair a session with a resolution, a newspaper with its editor and a movement with its slogan.', {3:[3,4,5,8,17,19,20],13:[10,11,12,16]}],
-  53: ['Mass movements and independence', 'Order the major campaigns, negotiations and events leading to independence and integration.', {3:[6,7,9,21],13:[13,14,15,17]}],
+  166: ['Stone Age and Harappa', 'Compare tools, settlements and food production. Mark key Harappan sites on their rivers.', {1:[0,1],11:[0,1]}, {ancient:[1,2],history:[1,2,3]}],
+  24: ['Vedic society', 'Compare early and later Vedic political life using evidence from the texts.', {1:[2],11:[2]}, {ancient:[3],history:[4,5]}],
+  26: ['Mahajanapadas and Magadha', 'Place the kingdoms and capitals on a map. Explain two advantages of Magadha.', {1:[3,4,26],11:[4]}, {ancient:[5],history:[6,7]}],
+  27: ['Buddhism and Jainism', 'Compare founders, teachings, councils and sacred places without mixing the two traditions.', {1:[5,6],11:[3]}, {ancient:[4],history:[7,8]}],
+  29: ['The Mauryas', 'Use an edict to identify its ruler, location and message. Reconstruct the chain of administration.', {1:[7],11:[5]}, {ancient:[6],history:[9,10]}],
+  30: ['Post-Mauryan kingdoms', 'Use coins, inscriptions and art styles to distinguish the successor dynasties.', {1:[8,9,10,11,12],11:[6]}, {ancient:[7],history:[11,12]}],
+  31: ['The Guptas and Harsha', 'Pair rulers with scholars, travellers and centres of learning. Distinguish contemporary accounts from later ones.', {1:[13,14,15,23],11:[7]}, {ancient:[9,10],history:[13,14]}],
+  32: ['Sangam life, texts and ideas', 'Match an ancient text to its language, author or school of thought. Locate its region.', {1:[16,24,27,28,29,30],11:[8,9]}, {ancient:[8],history:[15]}],
+  687: ['Temples and regional powers', 'Compare temple plans and match each style with a dynasty and a surviving example.', {1:[17,18,19,20,21,22,25]}, {ancient:[11,12],history:[15,16,17]}],
+  34: ['Regional kingdoms and the Cholas', 'Explain why Kannauj mattered and compare northern political control with Chola village government.', {2:[1,2,27,28,29],12:[0,1]}, {history:[15,16,17,18]}],
+  35: ['Delhi Sultanate', 'Order the dynasties and match each ruler to one policy, city or expedition.', {2:[0,3,4,5,6,7,8],12:[2]}, {history:[18,19,20,21,22]}],
+  37: ['Deccan kingdoms', 'Locate the rival capitals and use the major battles to explain changes in power.', {2:[11,12],12:[3]}, {history:[23]}],
+  39: ['Mughals and regional states', 'Build a ruler and policy timeline. Connect each succession crisis to a regional power.', {2:[13,14,15,16,17,18,19,20,23,24,25,26,30,31,32,33,34,35],12:[4,5]}, {history:[25,26,27,28,29,30]}],
+  41: ['Devotion, Sikh history and texts', 'Pair teachers with traditions, texts and languages. Put the Sikh Gurus in order.', {2:[9,10,21,22,36,37,38,39],12:[6]}, {history:[24,25]}],
+  43: ['Trade and Company rule', 'Plot the trading posts and explain how the Company gained political control.', {3:[0,10],13:[0,1,2]}, {history:[31,32,33]}],
+  45: ['Colonial administration', 'Pair each Act with its period and effect on revenue, administration, education or the press.', {3:[12,13,15,16,18],13:[3,4,5,6]}, {history:[34,35,36]}],
+  48: ['Revolt, reform and resistance', 'For each movement, recall its cause, place, leader and outcome.', {3:[1,2,11,14],13:[7,8,9]}, {history:[37,38,39]}],
+  51: ['Congress and revolutionary politics', 'Pair a session with a resolution, a newspaper with its editor and a movement with its slogan.', {3:[3,4,5,8,17,19,20],13:[10,11,12,16]}, {history:[40,41,42,45,48,49]}],
+  53: ['Mass movements and independence', 'Order the major campaigns, negotiations and events leading to independence and integration.', {3:[6,7,9,21],13:[13,14,15,17]}, {history:[42,43,44,46,47,49]}],
 
   // Science and environment
   269: ['Measurement and mechanics', 'Choose a unit and instrument, then solve a force or motion problem and check its dimensions.', {7:[0,1,2,5,9]}],
@@ -150,7 +150,7 @@ function unitResources(unit){
   }
   for(const [slug,numbers] of Object.entries(unit.reading)){
     for(const n of numbers){
-      if(slug==='geography')addSheet(slug,n);
+      if(slug==='geography'||slug==='history')addSheet(slug,n);
       else if(slug==='ancient')addNote('ancient-history',deepNotes['ancient-history'].chapters[n-1]);
       else{
         const ch=theoryBooks[slug].chapters[n-1],key=slug+':'+ch.id;

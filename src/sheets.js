@@ -3,7 +3,7 @@ const revisionSheets = (() => {
   const pages = Object.entries(sheetBooks).flatMap(([slug, book]) =>
     book.pages.map((page, i) => ({
       page, book, slug, number: i + 1, path: 'map/sheet/' + slug + '/' + (i+1),
-      text: [page.title, ...page.meta, ...page.blocks.flatMap(b =>
+      text: [page.title, ...(page.era ? [page.era+' History'] : []), ...page.meta, ...page.blocks.flatMap(b =>
         b.labels || b.lines.map(line => line[3]))].join(' ').toLowerCase()
     })));
 
@@ -23,22 +23,33 @@ const revisionSheets = (() => {
   function list(subject, q) {
     const entries = pages.filter(s => (subject < 0 || s.book.subject === subject) && s.text.includes(q));
     if (!entries.length) return '';
-    return '<h3 class="subhead">Revision sheets · ' + entries.length + '</h3><div class="stack mm-list">' +
-      entries.map(s => {
-        const match = q && s.page.blocks.find(b => b.lines?.some(line => line[3].toLowerCase().includes(q)));
-        const detail = match ? match.lines.find(line => line[3].toLowerCase().includes(q))[3] :
-          (s.page.meta[0] || s.page.blocks.filter(b => ['heading','panel'].includes(b.kind))
-            .slice(0,3).map(b => b.lines[0][3]).join(' · '));
-        return row((q ? esc(s.book.name) + ' · ' : '') + highlight(s.page.title, q),
-          highlight(detail, q), 'go:' + s.path, '<span class="rs-num">' + s.number + '</span>');
-      }).join('') + '</div>';
+    const rows = group => '<div class="stack mm-list">' + group.map(s => {
+      const match = q && s.page.blocks.find(b => b.lines?.some(line => line[3].toLowerCase().includes(q)));
+      const detail = match ? match.lines.find(line => line[3].toLowerCase().includes(q))[3] :
+        (s.page.meta[0] || s.page.blocks.filter(b => ['heading','panel'].includes(b.kind))
+          .slice(0,3).map(b => b.lines[0][3]).join(' · '));
+      return row((q ? esc(s.book.name) + ' · ' : '') + highlight(s.page.title, q),
+        highlight(detail, q), 'go:' + s.path, '<span class="rs-num">' + s.number + '</span>');
+    }).join('') + '</div>';
+    if (!q && entries[0].page.era) {
+      const eras = [...new Set(entries.map(s => s.page.era))];
+      return '<nav class="rs-eras" aria-label="Jump to a period">' +
+        eras.map(era => btn(era, 'rs-era:'+era, '', 'secondary')).join('') + '</nav>' +
+        eras.map(era => {
+          const group = entries.filter(s => s.page.era === era);
+          return '<h3 class="subhead rs-era" id="rs-era-' + era + '" tabindex="-1">' +
+            era + ' History · ' + group.length + ' sheets</h3>' + rows(group);
+        }).join('');
+    }
+    return '<h3 class="subhead">Revision sheets · ' + entries.length + '</h3>' + rows(entries);
   }
 
-  function related(chapter) {
+  function related(chapter, source) {
     const items = pages.filter(s => s.page.chapters.includes(chapter));
+    if (source) items.sort((a,b) => Number(b.number===source) - Number(a.number===source));
     if (!items.length) return '';
     return '<h3 class="subhead">Revision sheets</h3><div class="stack mm-list">' +
-      items.map(s => row(esc(s.page.title), esc(s.book.name) + ' · Sheet ' + s.number, 'go:' + s.path, 'layers')).join('') + '</div>';
+      items.map(s => row(esc(s.page.title), (s.number===source ? 'Source · ' : '') + esc(s.book.name) + ' · Sheet ' + s.number, 'go:' + s.path, 'layers')).join('') + '</div>';
   }
 
   function figure(page, b) {
@@ -79,7 +90,7 @@ const revisionSheets = (() => {
       (str.length*size*.69 > w ? ' textLength="'+w+'" lengthAdjust="spacingAndGlyphs"' : '')+'>'+esc(str)+'</text>';
     let out = rectangle([0,0,843,573],'#f3f1ec',0) + rectangle([0,0,843,61],'#0d1b24',0) +
       rectangle([0,59,843,61],'#3cd3e8',0) +
-      centred(70,35,17,'Recall',115,'#f1d98e') + centred(421,22,15,book.name.toUpperCase(),395,'white') +
+      centred(70,35,17,'Recall',115,'#f1d98e') + centred(421,22,15,((page.era ? page.era+' ' : '')+book.name).toUpperCase(),395,'white') +
       rectangle([200,28,643,54],'#1b2e3a',13,'#41bbce') +
       centred(421,45,12,page.title,412,'white') +
       centred(766,34,12,'SHEET  '+number+' / '+book.pages.length,124,'#5dd5e1');
@@ -153,7 +164,8 @@ const revisionSheets = (() => {
       const [headers,...body] = b.rows;
       return '<div'+tag+'><table><thead><tr>'+headers.map(col => '<th scope="col">'+cell(col)+'</th>').join('')+
         '</tr></thead><tbody>'+body.map(row => '<tr>'+row.map((col,j) =>
-          j ? '<td>'+cell(col)+'</td>' : '<th scope="row">'+cell(col)+'</th>').join('')+'</tr>').join('')+'</tbody></table></div>';
+          j ? '<td>'+cell(col)+'</td>' : '<th scope="row">'+cell(col)+'</th>').join('')+'</tr>').join('')+'</tbody></table></div>'+
+          (b.topic ? btn('Practise this table', 'go:'+b.topic, 'mind', 'link rs-practise') : '');
     }
     return '<section'+tag+' style="--rs-ink:'+b.ink+'">'+
       (b.kind==='panel' ? '<h3>'+title+'</h3>' : '') +
@@ -170,6 +182,7 @@ const revisionSheets = (() => {
       before(book.name+' sheets','go:maps/'+book.subject+'/sheets') +
       '<div class="row">'+step(number-1,'back','Previous sheet')+'<small>'+number+' / '+book.pages.length+
       '</small>'+step(number+1,'arrow','Next sheet')+'</div></div>'+
+      (page.era ? '<p class="eyebrow rs-period">'+esc(page.era)+' History</p>' : '')+
       '<h1>'+esc(page.title)+'</h1><div class="between wrap rs-actions">'+
       '<button class="link" data-do="rs-jump:0">Reading view '+I('book',17)+'</button>'+
       '<div class="row"><button data-do="rs-zoom:-1" aria-label="Zoom out">−</button>'+
@@ -177,7 +190,7 @@ const revisionSheets = (() => {
       '<button data-do="rs-zoom:1" aria-label="Zoom in">+</button></div></div>'+
       '<div class="rs-frame" tabindex="0" aria-label="Zoomable sheet. Full text follows.">'+overview(entry)+'</div>'+
       '<p class="fine muted rs-help">Tap any box for larger text. Use + to zoom and drag to pan.</p>'+
-      btn('Explore the ideas', 'rs-guide:'+page.chapters.join(','), 'mind', 'secondary wide')+
+      btn('Explore the ideas', 'rs-guide:'+entry.path, 'mind', 'secondary wide')+
       '<div class="rs-reading"><div class="between rs-jumps"><select id="rs-select" aria-label="Jump to section">'+
       '<option value="">Jump to section</option>'+page.blocks.map((b,i) =>
         ['heading','branch','diagram','panel'].includes(b.kind) ?
@@ -185,11 +198,14 @@ const revisionSheets = (() => {
       '<button class="link" data-do="rs-top">↑ Sheet</button></div>'+
       (page.meta.length ? '<p class="rs-theme">'+esc(page.meta[0])+'<br>PYQ themes · '+esc(page.meta.slice(1).join(' · '))+'</p>' : '')+
       page.blocks.map((b,i) => readingBlock(page,b,i,q)).join('') +
+      (page.topic ? btn('Practise the timeline', 'go:'+page.topic, 'mind', 'secondary wide') : '') +
       '<h3 class="subhead">Related chapter maps</h3><div class="stack">' + page.chapters.map(link => {
         const [p,j] = link.split('-');
         return row(esc(guide[p][2][j][0]),esc(guide[p][1]),'go:map/chapter/'+link,'mind');
       }).join('')+'</div><p class="fine muted space">Adapted from The Repeaters · '+esc(book.name)+
-      ' Mind Maps (English) · Anil Yadav · p. '+number+'. Figures and exam references reflect the source edition.</p></div></article>';
+      ' Mind Maps (English) · Anil Yadav · p. '+number+'. '+
+      (page.era ? 'The layout follows the supplied edition. Selected dates, names and attributions have been clarified.' :
+        'Figures and exam references reflect the source edition.')+'</p></div></article>';
   }
 
   function jump(index) {
@@ -201,13 +217,19 @@ const revisionSheets = (() => {
 
   function action(el, command, value) {
     if (command === 'rs-guide') {
-      modal('Related ideas', '<div class="stack">' + value.split(',').map(link => {
-        const [p,j] = link.split('-');
-        return '<section><h3>' + esc(guide[p][2][j][0]) + '</h3><p class="space">' +
-          esc(chapterMaps[p].items[j].intro) + '</p>' +
-          btn('Open guided map', 'go:map/chapter/' + link, 'arrow', 'link') + '</section>';
-      }).join('') + '</div>');
+      const {page} = pages.find(s => s.path === value);
+      const practice = page.practice ? '<div class="box flat-list">' +
+        page.practice.map(([title, route]) => row(esc(title), '', 'go:'+route, 'mind')).join('') +
+        '</div><h3 class="subhead">Related chapter maps</h3>' : '';
+      modal(practice ? 'Practise this sheet' : 'Related ideas', practice + '<div class="stack">' +
+        page.chapters.map(link => {
+          const [p,j] = link.split('-');
+          return '<section><h3>' + esc(guide[p][2][j][0]) + '</h3><p class="space">' +
+            esc(chapterMaps[p].items[j].intro) + '</p>' +
+            btn('Open guided map', 'go:map/chapter/' + link, 'arrow', 'link') + '</section>';
+        }).join('') + '</div>');
     }
+    if (command === 'rs-era') jump('era-'+value);
     if (command === 'rs-jump') jump(value);
     if (command === 'rs-top') {
       $('rs-select').value = '';
