@@ -43,8 +43,14 @@ function suggestedLesson(c){
 function pathAction(c=courseStatus()){
  const i=suggestedLesson(c),{todo,stage,checkpoint}=c,q=st.sessions.quiz,f=st.sessions.cards;
  if(q)return ['Resume quiz',q.title,(q.items.length-Object.keys(q.answers).length)+' left · '+q.items.length+' questions','go:quiz','Practice'];
- if(f)return ['Resume review',f.title,(f.keys.length-f.at)+' cards left','go:cards','Revision'];
+ if(f)return ['Resume review',f.title,flashcards.remaining(f),'go:cards','Revision'];
+ if(st.sessions.articles){
+  const a=st.sessions.articles;
+  return ['Resume articles','Constitution articles',flashcards.remaining(a),'go:cards/articles','Indian Polity']
+ }
  if(todo[2]&&due().length)return ['Review cards','Review due cards',Math.min(30,todo[2],due().length)+' due · Flip, then rate','pathcards','Revision'];
+ const dueArticles=todo[2]&&flashcards.articleDue().length;
+ if(dueArticles)return ['Review articles','Constitution articles',dueArticles+' due today','go:articles','Indian Polity'];
  if(checkpoint)return ['Take checkpoint',checkpoint.name,'15 questions · Stage '+(checkpoint.p+1),'checkpoint:'+checkpoint.p,'Stage review'];
  if(i!=null&&todo[0])return [st.marks[i]?'Continue lesson':'Start lesson',L[i].t,minutes(i)+' min · '+L[i].f.length+' key facts','go:lesson/'+i,subjects[L[i].s]];
  if(i==null&&!st.logs.some(z=>z.tier&&z.date===day())){
@@ -63,6 +69,8 @@ function studySelection(keys,n){
 }
 function pathCards(){
  if(st.sessions.cards){go('cards');return}
+ if(st.sessions.articles){go('cards/articles');return}
+ if(!due().length&&flashcards.articleDue().length){go('articles');return}
  let n=Math.min(30,courseStatus().todo[2]||st.goals[2]),d=due();
  let keys=d.length?d.sort((a,b)=>Number(!!st.errors[b])-Number(!!st.errors[a])).slice(0,n):studySelection(studiedKeys(),n);
  if(!keys.length){go('today');return}
@@ -121,7 +129,7 @@ function dayChecklist(c){
  const goals=[
   ['Lessons','book',c.next==null?'go:roadmap':'go:lesson/'+suggestedLesson(c)],
   ['Questions','practice',c.count||st.sessions.quiz?'pathquiz':'go:practice'],
-  ['Flashcards','rev',ds||c.count||st.sessions.cards?'pathcards':'go:revision']
+  ['Flashcards','rev',ds||c.count||st.sessions.cards||st.sessions.articles||flashcards.articleDue().length?'pathcards':'go:revision']
  ];
  return '<section class="goals"><div class="between"><h2>Daily goals</h2>'+icon('edit','goals','Edit daily goals')+'</div>'+
    '<div class="goal-list">'+goals.map(([label,ic,act],j)=>{

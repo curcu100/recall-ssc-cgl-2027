@@ -380,9 +380,29 @@ def revision_sheets(guide):
     return books, images
 
 
+def article_deck(theory_books):
+    """Keep constitutional article numbers stable across reviews and backups."""
+    chapters = theory_books['polity']['chapters']
+    deck, clues, seen = [], set(), set()
+    for path in sorted((ROOT / 'flashcards').glob('*.json')):
+        for number, topic, tip, chapter in json.loads(read(path)):
+            if (not re.fullmatch(r'[1-9]\d{0,2}[A-Z]{0,2}', number) or number in seen
+                    or not topic.strip() or topic.casefold() in clues or not tip.strip()
+                    or not 1 <= chapter <= len(chapters)):
+                raise ValueError(f'Check Article {number} in {path.name}')
+            seen.add(number)
+            clues.add(topic.casefold())
+            deck.append([number, topic, tip, chapters[chapter - 1]['id']])
+    if not {'1', '14', '21A', '32', '51A', '110', '226', '243G', '280', '324', '368', '395'} <= seen:
+        raise ValueError('Incomplete Polity article deck')
+    print(f'Validated {len(deck)} unique Polity article flashcards')
+    return deck
+
+
 def build_pwa():
     subjects, lessons, links, guide, glossary, corrected, checks, examples, books, deep_notes, theory_books = build_course_data()
 
+    article_cards = article_deck(theory_books)
     maps = chapter_maps(guide, lessons, subjects)
     add_map_guides(maps)
     sheets, figures = revision_sheets(guide)
@@ -406,7 +426,7 @@ def build_pwa():
 
     shutil.copytree(SRC / 'fonts', DIST / 'fonts')
     # Copy PWA shell & scripts
-    for name in ['index.html', 'styles.css', 'vault.css', 'vault-art.js', 'vault-graph.js', 'vault-data.js', 'vault.js', 'art.js', 'diagrams.js', 'guide.js', 'path.js', 'roadmap.js', 'papers.js', 'notes.js', 'theory.js', 'vmind.js', 'sheets.js', 'map-labs.js', 'maps.js', 'app.js', 'manifest.webmanifest', 'sw.js']:
+    for name in ['index.html', 'styles.css', 'vault.css', 'vault-art.js', 'vault-graph.js', 'vault-data.js', 'vault.js', 'flashcards.js', 'art.js', 'diagrams.js', 'guide.js', 'path.js', 'roadmap.js', 'papers.js', 'notes.js', 'theory.js', 'vmind.js', 'sheets.js', 'map-labs.js', 'maps.js', 'app.js', 'manifest.webmanifest', 'sw.js']:
         shutil.copy2(SRC / name, DIST / name)
     for ic in (SRC / 'icons').iterdir():
         if ic.is_file():
@@ -426,6 +446,7 @@ def build_pwa():
     # The vault indexes reference pages without loading the full texts until needed.
     book_index = [dict(name=b['name'], idx=b['idx'], pages=list(map(int, b['pages']))) for b in books]
     core_js = (
+        f'const articleCards={pack(article_cards)};\n'
         f'const bookIndex={pack(book_index)};\n'
         f'const sheetBooks={pack(sheets)},subjects={pack(subjects)},lessons={pack(lessons)},links={pack(links)},'
         f'guide={pack(guide)},chapterMaps={pack(maps)},lessonConcepts={pack(additions)},glossary={pack(glossary)},corrected={pack(corrected)},'
@@ -474,6 +495,7 @@ def build_pwa():
         + read(SRC / 'vault-graph.js') + '\n'
         + read(SRC / 'vault-data.js') + '\n'
         + read(SRC / 'vault.js') + '\n'
+        + read(SRC / 'flashcards.js') + '\n'
         + read(SRC / 'app.js') + '\n</script>'
     )
     script_block_re = re.compile(r'<script src="\./data/core\.js"></script>.*?<script src="\./app\.js"></script>', re.S)

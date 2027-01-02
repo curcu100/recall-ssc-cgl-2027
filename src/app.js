@@ -5,7 +5,7 @@ const day=(d=new Date())=>[d.getFullYear(),pad(d.getMonth()+1),pad(d.getDate())]
 const dayIndex=()=>Math.round(Date.parse(day())/86400000);
 const shuffle=a=>{let r=a.slice();for(let i=r.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[r[i],r[j]]=[r[j],r[i]]}return r};
 const key='Recall.CGL.27.v1';
-const initial=()=>({version:1,one:false,goals:[4,15,10],theme:'dark',haptics:true,size:17,last:0,finished:{},activity:{},marks:{},saved:{},ratings:{},errors:{},logs:[],personal:[],daily:{},notes:{},noteRead:{},theoryRead:{},sessions:{},sourceMarks:{},position:{},checkpoints:{},subStats:{},correct:0,tries:0});
+const initial=()=>({version:1,one:false,goals:[4,15,10],theme:'dark',haptics:true,size:17,last:0,finished:{},activity:{},marks:{},saved:{},articleSaved:{},articleRatings:{},ratings:{},errors:{},logs:[],personal:[],daily:{},notes:{},noteRead:{},theoryRead:{},sessions:{},sourceMarks:{},position:{},checkpoints:{},subStats:{},correct:0,tries:0});
 let st=initial(),toastid,view,arg,subarg,slugArg='',chapterSlug='',active,visibleDay=day(),lastQuery='',showSource=false,searchLimit=30;
 let books=window.RECALL_BOOKS||null,booksLoading=null,booksLower=null,deferredInstall=null,installDismissed=false;
 const L=lessons,ids=L.map((_,i)=>i).sort((a,b)=>L[a].after-L[b].after||a-b),subjectIds=subjects.map((_,s)=>ids.filter(i=>L[i].s===s));
@@ -166,7 +166,7 @@ function updateReadProgress(){
 
 function frame(){
   document.body.classList.toggle('in-vault',view==='vault');
-  let cur=({vault:'subjects',theory:'subjects',daily:'today',maps:'subjects',map:'subjects',subject:'subjects',lesson:'subjects',reader:'subjects',chapters:'subjects',library:'subjects',notes:'subjects',note:'subjects',quiz:'practice',cards:'revision',report:'practice',papers:'practice',paper:'practice',review72:'practice',notebook:'revision',roadmap:'today'})[view]||view;
+  let cur=({vault:'subjects',theory:'subjects',daily:'today',maps:'subjects',map:'subjects',subject:'subjects',lesson:'subjects',reader:'subjects',chapters:'subjects',library:'subjects',notes:'subjects',note:'subjects',quiz:'practice',cards:'revision',articles:'revision',report:'practice',papers:'practice',paper:'practice',review72:'practice',notebook:'revision',roadmap:'today'})[view]||view;
   let tabs=[['today','Today','home'],['subjects','Subjects','subjects'],['practice','Practice','practice'],['revision','Revise','rev'],['progress','Progress','progress']];
   let nav=tabs.map(([id,lbl,ic])=>'<button type="button" data-do="go:'+id+'" '+(cur===id?'aria-current="page" class="on"':'')+'>'+I(ic,20)+lbl+'</button>').join('');
   if($('desktopNav'))$('desktopNav').innerHTML=nav+
@@ -193,12 +193,12 @@ function render(keep=false){
   if(view==='lesson'&&!L[arg]||view==='subject'&&!subjects[arg])view='today';
   if(view==='reader'&&books&&!books[arg]?.pages[subarg])view='library';
   if(view==='quiz'&&!st.sessions.quiz)view='practice';
-  if(view==='cards'&&!st.sessions.cards)view='revision';
+  if(view==='cards'&&!flashcards.available())view=slugArg==='articles'?'articles':'revision';
   if(view==='report'&&!st.logs[arg])view='practice';
 
   const routes={
     today,daily:()=>before('Today','go:today')+'<article id="qd" class="box quizbox">'+dailyBox()+'</article>',roadmap,chapters,subjects:directory,subject,lesson,library,reader,search,
-    practice,papers,paper,review72,revision,progress:progressView,quiz,cards,report,notebook,
+    practice,papers,paper,review72,revision,progress:progressView,quiz,cards:flashcards.reader,articles:flashcards.library,report,notebook,
     maps:mindMaps.library,
     vault:()=>theoryVault.page(rawParts.slice(1).join('/')),
     map:()=>mindMaps.reader(rawParts.slice(1).join('/')),
@@ -233,7 +233,7 @@ function render(keep=false){
   if(view==='lesson'&&!keep&&!main.querySelector('.reason details[open]')&&st.position[arg]&&!st.finished[arg]&&!st.one){
     let e=$('f'+st.position[arg]);if(e)e.scrollIntoView({block:'center'});
   }
-  if(view==='cards')bindCardSwipe();
+  if(view==='cards')flashcards.connect();
   updateReadProgress();
 }
 
@@ -291,7 +291,7 @@ function subject(){
     bar(n,a.length)+collectionSwitch(arg,'subject/'+arg+(library?'/library':''))+
     (arg===7?row('Current affairs notebook','Course through Dec 2026 · Add newer events','go:notebook','note'):'')+
     (library?shelf(arg):
-      subjectActions(arg)+subjectList(arg));
+      subjectActions(arg)+(arg===0?flashcards.entry():'')+subjectList(arg));
 }
 function subjectActions(s){
   return '<div class="row subject-actions">'+btn('Practice','drill:'+s,'practice','secondary wide')+btn('Flashcards','startcards:sub:'+s,'rev','secondary wide')+'</div>';
@@ -433,18 +433,18 @@ function revision(){
   const fold=(id,name,body)=>body?'<details class="fold space" id="'+id+'"><summary>'+name+'</summary><div class="box flat-list">'+body+'</div></details>':'';
   return title('Revise')+
     '<section class="box activity review"><div class="between"><div><h2>'+(c?esc(c.title):d.length?d.length+' due today':'Flashcards')+'</h2>'+
-    '<p>'+(c?c.keys.length-c.at+' cards left':d.length?'Recall each answer before you flip.':'Nothing due. Try a mixed set.')+'</p></div>'+studyArt('rev')+'</div>'+
-    btn(label,action,'arrow','primary wide')+'</section>'+
+    '<p>'+(c?flashcards.remaining(c):d.length?'Recall each answer before you flip.':'Try a mixed set across subjects.')+'</p></div>'+studyArt('rev')+'</div>'+
+    btn(label,action,'arrow','primary wide')+'</section>'+flashcards.entry()+
     '<section class="section">'+heading('Your collection')+'<div class="box flat-list">'+
       (c?row(d.length?'Review due cards':'New mixed set',d.length?d.length+' due':'10 flashcards',d.length?'startcards:due':'startcards:random','rev'):'')+
       row('Mistake practice',e.length?e.length+' missed questions':'Missed questions will appear here','mistakes','again')+
       row('Saved facts',s.length?s.length+' cards to review':'Bookmark a fact in any lesson','startcards:saved','save')+
       row('Current affairs notebook',st.personal.length?st.personal.length+' personal cards':'Save events and sources','go:notebook','note')+
-      row('By subject','Choose a subject for flashcards','go:subjects','subjects')+'</div></section>'+
+      row('By subject','Choose a subject for flashcards','fc-subjects','subjects')+'</div></section>'+
     fold('savedFacts','Browse saved facts',saved)+
     fold('lessonNotes','Lesson notes',notes.map(i=>row(esc(L[i].t),esc(st.notes[i]),'go:lesson/'+i,'note','clip')).join(''))+
     fold('savedPages','Saved pages',refs.map(k=>{let [b,p]=k.split('/');return row(books?esc(books[b].name):'Book '+(+b+1),'PDF page '+p,'go:reader/'+k)}).join(''))+
-    '<details class="fold space"><summary>How flashcards work</summary><p>Say the answer, then flip the card. Swipe left for “Again” or right for “I knew it”. Correct answers return after 1, 3, 7, 14 and 30 days.</p></details>';
+    '<details class="fold space"><summary>How flashcards work</summary><p>Recall the answer and tap to reveal it. Again keeps a card due today. Good moves it along the 1, 3, 7, 14 and 30 day schedule. Easy skips one step. Swipe left for Again or right for Good. Use Undo to correct your last rating.</p></details>';
 }
 function startCards(type,n,force=false){
   const unit=type==='unit'&&course.byLesson.get(n);
@@ -452,53 +452,6 @@ function startCards(type,n,force=false){
   if(!keys.length){toast('No cards here yet');return}
   if(st.sessions.cards&&!force){confirmBox('Start a fresh set?','Your previous ratings are saved. The open flashcard set will close.',()=>startCards(type,n,true));return}
   st.sessions.cards={keys:shuffle(keys),at:0,title:t,open:false,again:0};save();go('cards');
-}
-function nextIntervalDays(k){
-  const stage=Math.min(5,(st.ratings[k]?.[0]||0)+1);
-  return [0,1,3,7,14,30][stage];
-}
-function cards(){
-  let c=st.sessions.cards,k=c.keys[c.at],f=all[k];
-  if(!f)return title('All cards reviewed')+btn('Revision','endcards');
-  let i=c.at,n=c.keys.length,nxt=nextIntervalDays(k);
-  return before('Revision','go:revision')+
-    '<div class="box"><div class="between"><h3>'+esc(c.title)+'</h3><small class="tnum">'+(i+1)+' / '+n+'</small></div>'+bar(i,n)+
-    '<div class="between space"><div class="eyebrow">'+subjects[f.s]+'</div>'+bookmark(k)+'</div>'+
-    '<div class="cardq clip" id="swipeCard">'+questionContext(k)+'<div class="muted fine">'+esc(f.q)+'</div><h3 class="question" style="margin:0">'+esc(f.c)+'</h3>'+
-    (c.open?'<div class="tip wide"><h2>'+esc(f.a)+'</h2>'+(f.e?'<p class="space" style="color:var(--ink)">'+esc(f.e)+'</p>':'')+'</div><p class="muted fine">'+(f.i>=0?esc(L[f.i].hint||L[f.i].intro):esc(f.date))+'</p>':'')+'</div>'+
-    (c.open?'<div class="row"><button type="button" class="secondary wide rate-btn" data-do="rate:0"><span>Again</span><small>Today</small></button><button type="button" class="primary wide rate-btn" data-do="rate:1"><span>I knew it</span><small>In '+nxt+' day'+(nxt===1?'':'s')+'</small></button></div><p class="swipe-hint">Swipe left for Again · Swipe right for I knew it</p>':btn('Show answer','flip','rev','primary wide'))+'</div>';
-}
-function bindCardSwipe(){
-  const card=$('swipeCard');
-  if(!card||!st.sessions.cards?.open)return;
-  let sx=0,sy=0,dx=0,dragging=false;
-  card.addEventListener('pointerdown',e=>{
-    if(e.pointerType==='mouse'&&e.button!==0)return;
-    sx=e.clientX;sy=e.clientY;dx=0;dragging=true;card.classList.add('swiping');
-  });
-  card.addEventListener('pointermove',e=>{
-    if(!dragging)return;
-    dx=e.clientX-sx;const dy=e.clientY-sy;
-    if(Math.abs(dy)>Math.abs(dx)&&Math.abs(dx)<12){dragging=false;card.classList.remove('swiping');card.style.transform='';return}
-    card.style.transform='translateX('+dx+'px) rotate('+(dx*0.04)+'deg)';
-    card.style.opacity=String(Math.max(0.55,1-Math.abs(dx)/320));
-  });
-  const end=()=>{
-    if(!dragging)return;
-    dragging=false;card.classList.remove('swiping');
-    if(dx>85){haptic(14);rate(1)}
-    else if(dx<-85){haptic(18);rate(0)}
-    else{card.style.transform='';card.style.opacity='1'}
-  };
-  card.addEventListener('pointerup',end);
-  card.addEventListener('pointercancel',end);
-}
-function rate(ok){
-  let c=st.sessions.cards;if(!c?.open)return;
-  let k=c.keys[c.at],stage=Math.min(5,(st.ratings[k]?.[0]||0)+1);
-  st.ratings[k]=ok?[stage,dayIndex()+[0,1,3,7,14,30][stage]]:[0,dayIndex()];
-  track(2);if(!ok)c.again++;c.open=false;c.at++;
-  if(c.at===c.keys.length){delete st.sessions.cards;save();go(c.path?'today':'revision');toast(c.at+' reviewed · '+c.again+' to retry today')}else{save();render()}
 }
 function notebook(){
   return before('Current affairs','go:subject/7')+title('Current affairs notebook','Write a question in your own words with its source and date.')+
@@ -655,7 +608,7 @@ function settings(){
     (deferredInstall?row('Install app','Add Recall to your Android home screen','installpwa','download','current'):'')+
     '<details class="fold"><summary>Progress backup</summary><p class="fine muted">Progress stays offline on this device. Export a JSON backup before clearing site data or moving phones.</p><div class="row">'+btn('Export','export','export','primary wide')+btn('Import','import','','secondary wide')+'</div><input id="importfile" type="file" accept=".json,application/json" style="display:none"></details>'+
     row('Reset progress','Start over and keep your notes','resetprogress','again','reset-entry')+
-    row('About & sources','Recall · SSC CGL 2027 · v7.4.1','about','info')+'</div>');
+    row('About & sources','Recall · SSC CGL 2027 · v7.5.0','about','info')+'</div>');
 }
 function sizeDialog(){modal('Reading size','<div class="tip lead">The Assembly adopted the Constitution on 26 November 1949.</div><div class="tabs">'+[15,16,17,19,21,23].map(n=>btn(n+' px','text:'+n,'',st.size===n?'on':'')).join('')+'</div>'+btn('Done','dismiss','tick','primary wide'))}
 function goalDialog(){modal('Daily goals','<form id="goalsform" class="stack"><p class="fine muted">2 lessons for a light day, 4 standard, 6 intensive. Keep room for flashcard revision.</p>'+['Lessons','Questions','Flashcards'].map((t,j)=>'<label>'+t+'<input type="number" inputmode="numeric" value="'+st.goals[j]+'" min="1" max="'+[L.length,500,500][j]+'" required></label>').join('')+'<button class="primary wide">Save goals</button></form>')}
@@ -682,7 +635,7 @@ function latestStudyState(){
 }
 function resetProgress(){
   const source=latestStudyState(),fresh=initial();
-  for(const name of ['theme','size','one','haptics','goals','saved','sourceMarks','personal','notes']){
+  for(const name of ['theme','size','one','haptics','goals','saved','sourceMarks','personal','notes','articleSaved']){
     if(source[name]!==undefined)fresh[name]=source[name];
   }
   if(source.vault)fresh.vault={...source.vault,recent:[],positions:{}};
@@ -729,7 +682,7 @@ async function restore(file){
     let valid=new Set([...pool,...d.personal.map(p=>p.k)]);
     for(let x of ['saved','ratings','errors'])check(d[x]&&Object.keys(d[x]).every(k=>valid.has(k)));
     check(Object.values(d.ratings).every(r=>Array.isArray(r)&&r.length===2&&r.every(Number.isSafeInteger)));
-    if(d.sessions?.cards){let c=d.sessions.cards;check(c.keys.every(k=>valid.has(k))&&Number.isInteger(c.at)&&c.keys[c.at]&&Number.isInteger(c.again))}
+    flashcards.checkBackup(d,valid,check);
     if(d.checkpoints!=null)check(typeof d.checkpoints==='object'&&!Array.isArray(d.checkpoints)&&Object.entries(d.checkpoints).every(([p,r])=>/^\d+$/.test(p)&&stages[p]&&Array.isArray(r)&&r.length===2&&Number.isInteger(r[0])&&r[0]>=0&&r[0]<=15&&r[1]===15));
     check(Array.isArray(d.logs)&&d.logs.length<=30);
     for(let z of [...d.logs,d.sessions?.quiz].filter(Boolean)){
@@ -757,6 +710,7 @@ function about(){
 
 document.addEventListener('submit',ev=>{
   ev.preventDefault();let f=ev.target,i=+f.dataset.i;
+  if(f.id==='fc-guess')return flashcards.guess(f);
   if(f.id==='pageform'){go('reader/'+arg+'/'+f.querySelector('input').value);return}
   if(f.id==='goalsform'){
     const vals=Array.from(f.querySelectorAll('input'),el=>Math.max(1,Math.round(Number(el.value)||1)));
@@ -783,6 +737,7 @@ document.addEventListener('click',ev=>{
   if(z?.tier&&z.end<=Date.now()){tick();return}
   if(a.startsWith('vt-'))return theoryVault.action(el,a,x);
   if(a.startsWith('rs-'))return revisionSheets.action(el,a,x);
+  if(a.startsWith('fc-'))return flashcards.action(el,a,x);
   if(a.startsWith('mm-'))return mindMaps.action(el,a,x);
   if(a.startsWith('th-')||a==='cleartheoryfilter')return theoryAction(el,a,parts);
   switch(a){
@@ -901,9 +856,8 @@ document.addEventListener('click',ev=>{
     case 'pathquiz':pathQuiz();return;
     case 'pathcards':pathCards();return;
     case 'startcards':startCards(x,Number(v));return;
-    case 'flip':if(st.sessions.cards){st.sessions.cards.open=true;haptic(8);save();render(true)}return;
-    case 'rate':rate(n);return;
-    case 'endcards':delete st.sessions.cards;save();go('revision');return;
+    case 'flip':flashcards.flip();return;
+    case 'rate':flashcards.rate(n);return;
   }
 });
 

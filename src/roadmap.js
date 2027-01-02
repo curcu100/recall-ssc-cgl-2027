@@ -280,10 +280,10 @@ function nextTask(c){
 }
 
 function dailyRoutine(c){
-  const dueNow=due().length,unit=course.byLesson.get(suggestedLesson(c));
-  const canTest=c.count||st.sessions.quiz,canRecall=c.count||dueNow||st.sessions.cards;
+  const dueNow=due().length+flashcards.articleDue().length,unit=course.byLesson.get(suggestedLesson(c));
+  const canTest=c.count||st.sessions.quiz,canRecall=c.count||dueNow||st.sessions.cards||st.sessions.articles;
   return '<section class="section"><h2>Daily routine</h2><div class="box flat-list space routine">'+
-    (dueNow||st.sessions.cards?row('Review first',st.sessions.cards?'Finish your open flashcards.':dueNow+' due. Try to recall each answer before flipping.','pathcards','again'):'')+
+    (dueNow||st.sessions.cards||st.sessions.articles?row('Review first',st.sessions.cards||st.sessions.articles?'Finish your open flashcards.':dueNow+' due. Try to recall each answer before flipping.','pathcards','again'):'')+
     (unit?row('Learn · '+c.now[0]+' / '+st.goals[0]+' lessons','Open the guide for '+esc(unit.name)+'. Take the quiz after each lesson.','go:roadmap/unit/'+unit.id,'book'):'')+
     row('Practise · '+c.now[1]+' / '+st.goals[1]+' questions',canTest?'Read the solutions and retry missed questions.':'Finish a lesson to practise its questions here, or try a mixed set now.',canTest?'pathquiz':'go:practice','practice')+
     row('Recall · '+c.now[2]+' / '+st.goals[2]+' cards',canRecall?'Say the answer first. Rate the card to schedule its next review.':'Start with cards from your first lesson, or try a mixed set now.',canRecall?'pathcards':'go:revision','rev')+
