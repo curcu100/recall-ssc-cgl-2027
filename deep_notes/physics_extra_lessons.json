@@ -1,0 +1,172 @@
+[
+  {
+    "s": 4,
+    "g": "Physics · PDF Mastery",
+    "after": 270,
+    "t": "SI Base Units, Astronomical Scales & Prefixes (PDF Mastery)",
+    "intro": "Since the 2019 SI redefinition, all 7 base units are anchored to exact physical constants (c, h, e, k, NA, ΔνCs, Kcd).",
+    "r": "0:522-526",
+    "hint": "Light year, AU and parsec measure DISTANCE — never time! 1 parsec = 3.26 light years.",
+    "q": "Which exact SI constants, astronomical units and small-scale prefixes are exam staples?",
+    "f": [
+      ["7 SI base units", "m, kg, s, A, K, mol, cd — all defined via exact constants since 2019", "Radian (plane angle) & steradian (solid angle) are dimensionless."],
+      ["Light year & Parsec", "1 ly = 9.46 × 10¹⁵ m; 1 AU = 1.496 × 10¹¹ m; 1 parsec = 3.08 × 10¹⁶ m", "Parsec (3.26 ly) is the largest of the three."],
+      ["Planck’s constant (h)", "Exact SI value: 6.62607015 × 10⁻³⁴ J·s (J Hz⁻¹)", "G has units N m² kg⁻² (m³ kg⁻¹ s⁻²)."],
+      ["Tiny units", "1 Å = 10⁻¹⁰ m; 1 nm = 10⁻⁹ m; 1 fm = 10⁻¹⁵ m; 1 barn = 10⁻²⁸ m²", "Fermi measures nuclear size; barn measures nuclear cross-section."],
+      ["Least count", "Metre scale 1 mm; Vernier callipers 0.1 mm; Screw gauge 0.01 mm", "Smaller least count means higher precision."]
+    ]
+  },
+  {
+    "s": 4,
+    "g": "Physics · PDF Mastery",
+    "after": 95,
+    "t": "Kinematics Graphs & Projectile Motion (PDF Mastery)",
+    "intro": "Slope of a position–time graph gives velocity; slope of a velocity–time graph gives acceleration, and its area gives displacement.",
+    "r": "0:526-530",
+    "hint": "For a projectile launched at angle θ, maximum range occurs at 45° and equal ranges occur at θ and (90° − θ).",
+    "q": "How do motion graphs and projectile formulas behave?",
+    "f": [
+      ["Equations of motion", "v = u + at; s = ut + ½at²; v² = u² + 2as (constant a)", "Distance ≥ |displacement| always."],
+      ["v–t graph area", "Area under velocity–time graph equals displacement", "Slope equals instantaneous acceleration."],
+      ["Projectile range & height", "Max range at θ = 45° (u²/g); max height at θ = 90° (u²/2g)", "Horizontal velocity u·cosθ stays constant (ignoring drag)."],
+      ["Uniform circular motion", "Speed is constant but velocity changes → centripetal acceleration v²/r", "Centripetal force is directed toward the centre."],
+      ["Free fall", "All bodies fall with same g ≈ 9.8 m/s² in vacuum", "Independent of mass (Galileo)."]
+    ]
+  },
+  {
+    "s": 4,
+    "g": "Physics · PDF Mastery",
+    "after": 97,
+    "t": "Simple Machines, Pulleys & Rotational Motion (PDF Mastery)",
+    "intro": "A machine saves effort but never work. Mechanical advantage (MA = Load/Effort) equals velocity ratio (VR) only in a frictionless ideal machine.",
+    "r": "0:530-535",
+    "hint": "Efficiency η = (MA ÷ VR) × 100%; in real machines friction keeps MA < VR and η < 100%.",
+    "q": "What are the MA formulas for pulleys, levers and inclined planes?",
+    "f": [
+      ["MA, VR & Efficiency", "MA = Load ÷ Effort; VR = dE ÷ dL; Efficiency = (MA ÷ VR) × 100%", "Work output can never exceed work input."],
+      ["Pulley systems (ideal)", "Single fixed MA = 1; single movable MA = 2; block & tackle MA = n ropes", "Single fixed only reverses effort direction."],
+      ["Inclined plane, wedge & screw", "Slope MA = l/h; wedge MA = length/thickness; screw MA = 2πr/pitch", "Smaller pitch or longer slope reduces required effort."],
+      ["Three lever classes", "Class 1: fulcrum middle (scissors); Class 2: load middle (wheelbarrow)", "Class 3: effort middle (tongs, human forearm; MA < 1)."],
+      ["Torque & Angular momentum", "τ = r × F; L = Iω conserved when external torque is zero", "Ice skater spins faster by pulling arms inward (↓I → ↑ω)."]
+    ]
+  },
+  {
+    "s": 4,
+    "g": "Physics · PDF Mastery",
+    "after": 272,
+    "t": "Gravitation, Kepler’s Laws & Fluid Pressure (PDF Mastery)",
+    "intro": "Earth’s escape velocity is 11.2 km/s and g decreases with both altitude and depth. Fluid pressure transmits equally in all directions (Pascal’s law).",
+    "r": "0:535-540",
+    "hint": "Bernoulli links higher fluid speed to lower pressure — explaining aeroplane lift and Magnus swing.",
+    "q": "How do g, escape velocity, buoyancy and Bernoulli’s principle apply?",
+    "f": [
+      ["Variation of g", "Maximum at poles, minimum at equator; zero at Earth’s centre", "Moon’s g is about 1/6th of Earth’s g."],
+      ["Kepler’s 3 laws", "Elliptical orbits; equal areas in equal times; T² ∝ r³", "Geostationary orbit sits ~35,786 km above equator (T = 24 h)."],
+      ["Escape vs Orbital speed", "ve = √2 · vo = 11.2 km/s on Earth (vo ≈ 7.9 km/s)", "Escape velocity is independent of the projectile’s mass."],
+      ["Pascal & Archimedes", "Hydraulic lifts use F1/A1 = F2/A2; buoyant force = weight of displaced fluid", "Lactometer and hydrometer work on Archimedes’ principle."],
+      ["Surface tension & Capillary", "Raindrops are spherical due to minimum surface area (surface tension)", "Water rises in glass tube; mercury is depressed."]
+    ]
+  },
+  {
+    "s": 4,
+    "g": "Physics · PDF Mastery",
+    "after": 274,
+    "t": "Thermodynamics, Gas Laws & Heat Transfer (PDF Mastery)",
+    "intro": "Heat flows via conduction, convection and radiation (only radiation works in vacuum). The First Law is energy conservation: ΔQ = ΔU + ΔW.",
+    "r": "0:540-544",
+    "hint": "Water has maximum density at 4°C — anomalous expansion keeps lakes alive below ice.",
+    "q": "Which temperature scales, thermodynamic laws and heat facts are tested?",
+    "f": [
+      ["Temperature conversions", "K = °C + 273.15; °F = (9/5)°C + 32; −40°C = −40°F", "Absolute zero is 0 K (−273.15°C)."],
+      ["Latent heat & energy", "Steam at 100°C burns worse than water at 100°C (latent heat)", "Water boils above 100°C in a pressure cooker."],
+      ["First & Second Laws", "First: ΔQ = ΔU + ΔW; Second: heat flows spontaneously hot → cold", "No heat engine can achieve 100% efficiency (Carnot limit: 1 − Tc/Th)."],
+      ["Isothermal vs Adiabatic", "Isothermal: constant T (ΔU = 0); Adiabatic: no heat exchange (ΔQ = 0)", "Sound travels through air nearly adiabatically (Laplace correction)."],
+      ["Stefan–Boltzmann & Wien", "Radiated power E ∝ T⁴; peak wavelength λm·T = constant", "Dewar/thermos flask minimizes conduction, convection and radiation."]
+    ]
+  },
+  {
+    "s": 4,
+    "g": "Physics · PDF Mastery",
+    "after": 462,
+    "t": "Oscillations, Sound Waves & Doppler Effect (PDF Mastery)",
+    "intro": "Sound is a mechanical longitudinal wave requiring a medium (fastest in solids, zero in vacuum). Simple pendulum period T = 2π√(L/g).",
+    "r": "0:544-547",
+    "hint": "Pitch depends on frequency; loudness depends on amplitude (intensity in dB); quality/timbre on waveform.",
+    "q": "How do pendulum period, sound speed and echo rules work?",
+    "f": [
+      ["Simple pendulum", "T = 2π√(L/g), independent of bob mass and small amplitude", "On the Moon (lower g), a pendulum runs slower (larger T)."],
+      ["Audible range", "Human hearing: 20 Hz to 20,000 Hz; >20 kHz = ultrasound", "Bats, dolphins & SONAR use ultrasound."],
+      ["Speed of sound", "Solids > Liquids > Gases (~343 m/s in dry air at 20°C)", "Increases with temperature (~0.61 m/s per °C) and humidity."],
+      ["Echo & Reverberation", "Minimum distance for clear echo at 20°C ≈ 17.2 m (0.1 s persistence)", "Reverberation is reduced using porous sound-absorbing walls."],
+      ["Transverse vs Longitudinal", "Light waves are transverse (can polarize); sound in air is longitudinal", "Sound waves cannot be polarized."]
+    ]
+  },
+  {
+    "s": 4,
+    "g": "Physics · PDF Mastery",
+    "after": 463,
+    "t": "Mirrors, Lenses, TIR & Eye Defects (PDF Mastery)",
+    "intro": "Mirror formula 1/f = 1/v + 1/u; Lens formula 1/f = 1/v − 1/u. Lens power P = 1/f (in metres) has SI unit dioptre (D).",
+    "r": "0:547-550",
+    "hint": "Myopia (near-sighted) = concave lens (−D); Hypermetropia (far-sighted) = convex lens (+D).",
+    "q": "Which mirrors, lenses, TIR examples and wave-optics rules appear most?",
+    "f": [
+      ["Concave vs Convex mirror", "Concave: shaving, dentist, headlights, solar furnace; Convex: rear-view", "Convex mirror always forms virtual, erect, diminished image."],
+      ["Total Internal Reflection", "Needs light going denser → rarer medium at angle i > critical angle", "Drives optical fibres, diamond sparkle and desert mirages."],
+      ["Dispersion & Scattering", "Violet bends most in a prism (shortest λ); red bends least", "Rayleigh scattering (∝ 1/λ⁴) makes the sky blue and sunsets red."],
+      ["Eye defects", "Myopia: concave (−); Hypermetropia: convex (+); Presbyopia: bifocal", "Astigmatism is corrected with cylindrical lenses."],
+      ["Interference & Polarization", "Soap-film/oil colours = thin-film interference; Polaroids prove transverse nature", "Diffraction bends waves around small sharp edges."]
+    ]
+  },
+  {
+    "s": 4,
+    "g": "Physics · PDF Mastery",
+    "after": 464,
+    "t": "Electrostatics, Circuits & Home Wiring (PDF Mastery)",
+    "intro": "Ohm’s law gives V = IR. Series resistors add directly (R = R1 + R2), while parallel resistors drop equivalent resistance (1/R = 1/R1 + 1/R2).",
+    "r": "0:550-553",
+    "hint": "Indian domestic supply is 220 V AC at 50 Hz; fuses sit in the live wire with high resistance and low melting point.",
+    "q": "How do Coulomb’s law, circuits, kWh and safety wiring work?",
+    "f": [
+      ["Series vs Parallel", "Series keeps same current I; parallel keeps same voltage V", "Home appliances are wired in parallel."],
+      ["Power & Commercial unit", "P = VI = I²R = V²/R; 1 kWh = 3.6 × 10⁶ J (1 unit of electricity)", "Heating coils (nichrome) have high resistivity & high melting point."],
+      ["Ammeter & Voltmeter", "Ammeter (low R) connects in series; voltmeter (high R) in parallel", "Ideal ammeter has 0 Ω; ideal voltmeter has ∞ Ω."],
+      ["Fuse & Earthing", "Fuse (Sn–Pb alloy) has low melting point; melts on overload/short circuit", "Live = red/brown, neutral = black/blue, earth = green/yellow."],
+      ["Coulomb’s law & Capacitors", "F = kq1q2/r²; capacitance C = Q/V in farad (F)", "Inside a hollow conductor at electrostatic equilibrium, E = 0."]
+    ]
+  },
+  {
+    "s": 4,
+    "g": "Physics · PDF Mastery",
+    "after": 279,
+    "t": "Magnetism, EMI & Electromagnetic Spectrum (PDF Mastery)",
+    "intro": "Faraday’s law links changing magnetic flux to induced EMF; Lenz’s law ensures energy conservation. All EM waves travel at c = 3 × 10⁸ m/s in vacuum.",
+    "r": "0:553-555",
+    "hint": "EM wave order (increasing frequency / decreasing λ): Radio → Micro → IR → Visible → UV → X-ray → Gamma.",
+    "q": "How do generators, transformers and EM wave bands work?",
+    "f": [
+      ["Fleming’s Left vs Right hand", "Left-hand rule = motor (force); Right-hand rule = generator (induced current)", "Motor: electric → mechanical; Generator: mechanical → electric."],
+      ["Transformers", "Work on AC only (mutual induction); Vs/Vp = Ns/Np", "Step-up raises voltage & lowers current to curb I²R transmission loss."],
+      ["Dia, Para & Ferromagnetic", "Diamagnetic repelled (Bi, Cu); Para weakly attracted (Al, O2); Ferro strong (Fe, Ni, Co)", "Above Curie temperature, ferromagnets become paramagnetic."],
+      ["Lenz’s law", "Induced current opposes the change in flux that produced it", "Direct consequence of conservation of energy."],
+      ["EM spectrum uses", "IR = night vision/remotes; UV = sterilization; X-ray = bone imaging; Gamma = cancer therapy", "EM waves carry energy and momentum without needing a medium."]
+    ]
+  },
+  {
+    "s": 4,
+    "g": "Physics · PDF Mastery",
+    "after": 102,
+    "t": "Photoelectric Effect, Nuclear Physics & Semiconductors (PDF Mastery)",
+    "intro": "Einstein explained the photoelectric effect using light quanta (photons, E = hν). Modern electronics relies on doped p-type and n-type semiconductors.",
+    "r": "0:555-556",
+    "hint": "Forward bias narrows the p–n depletion layer and conducts; reverse bias widens it.",
+    "q": "Which quantum, nuclear and semiconductor facts dominate SSC exams?",
+    "f": [
+      ["Photoelectric effect", "Threshold frequency controls emission; intensity controls current, ν controls KE", "Proves particle nature of light (Nobel 1921, Einstein)."],
+      ["de Broglie wavelength", "λ = h/p = h/(mv) links wave nature to moving matter", "Basis of electron microscopes."],
+      ["Fission vs Fusion", "Fission splits U-235/Pu-239 (reactors); fusion joins H into He (Sun/stars)", "Control rods = cadmium/boron; moderator = heavy water/graphite."],
+      ["p-type vs n-type doping", "Trivalent (B, Al, Ga) → p-type (holes); Pentavalent (P, As, Sb) → n-type (e⁻)", "Pure Si and Ge are intrinsic semiconductors."],
+      ["Diodes & Logic gates", "Diode rectifies AC→DC; Zener regulates voltage; LED emits light", "Universal logic gates: NAND and NOR."]
+    ]
+  }
+]

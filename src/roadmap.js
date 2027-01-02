@@ -74,23 +74,23 @@ const unitGuide = {
   53: ['Mass movements and independence', 'Order the major campaigns, negotiations and events leading to independence and integration.', {3:[6,7,9,21],13:[13,14,15,17]}, {history:[42,43,44,46,47,49]}],
 
   // Science and environment
-  269: ['Measurement and mechanics', 'Choose a unit and instrument, then solve a force or motion problem and check its dimensions.', {7:[0,1,2,5,9]}],
-  97: ['Energy, heat and waves', 'Trace energy conversions, predict heat flow and distinguish frequency from amplitude.', {7:[3,4,8,10]}],
-  99: ['Light and optics', 'Draw a ray diagram. Predict the position and nature of the image before checking.', {7:[11]}],
-  101: ['Electricity and magnetism', 'Sketch a circuit and explain how the current changes when a second bulb is added.', {7:[6,7]}],
-  102: ['The atom and the periodic table', 'Use atomic notation to find particles. Predict an element’s position and bonding.', {7:[12,13],8:[0,9,16]}],
-  105: ['Acids, bases and compounds', 'Connect a household name to its formula, properties and indicator colour.', {8:[1,3,4,20]}],
-  107: ['Reactions and solutions', 'Balance an equation, predict the visible change and distinguish a solution from a colloid.', {8:[2,5,6,7,8,13,15]}],
-  109: ['Metals, carbon and materials', 'Connect an ore to a metal and an organic compound to its structure and use.', {8:[10,11,12,14,17,18,19]}],
-  292: ['Cells and inheritance', 'Draw the steps from DNA to protein. Work out a simple inheritance example.', {9:[0,1,25]}],
-  114: ['Plant structure and nutrition', 'Trace how water reaches a leaf and sugars travel to the rest of the plant.', {9:[2,9]}],
-  296: ['Nutrition, infection and immunity', 'Distinguish a deficiency from an infection. Pair a disease with its cause and prevention.', {9:[3,4,5,6,11,23]}],
-  117: ['Classification and digestion', 'Classify an animal from its features and trace the digestion of a meal.', {9:[8,10,12]}],
-  119: ['Breathing, circulation and excretion', 'Trace oxygen through the body and explain how the kidney filters blood.', {9:[13,15,17]}],
-  121: ['Nerves, senses and hormones', 'Trace a reflex and compare it with a hormonal feedback loop.', {9:[14,16,19,20]}],
-  123: ['Reproduction and the skeleton', 'Compare reproduction in flowering plants and animals. Identify a joint from its movement.', {9:[7,18,21,22,24,26,27]}],
-  148: ['Ecology and energy flow', 'Draw a food web and explain the effect of removing a predator.', {10:[0,2]}],
-  151: ['Forests and conservation', 'Match each protected area to a state, habitat and characteristic species.', {0:[44,46,50,51,52]}, {geography:[19,20]}],
+  269: ['Measurement and mechanics', 'Choose a unit and instrument, then solve a force or motion problem and check its dimensions.', {7:[0,1,2,5,9]}, {physics:[1,2,3,4,6,7,8,9]}],
+  97: ['Energy, heat and waves', 'Trace energy conversions, predict heat flow and distinguish frequency from amplitude.', {7:[3,4,8,10]}, {physics:[5,10,11,12,13,14]}],
+  99: ['Light and optics', 'Draw a ray diagram. Predict the position and nature of the image before checking.', {7:[11]}, {physics:[15,16,17,18,19]}],
+  101: ['Electricity and magnetism', 'Sketch a circuit and explain how the current changes when a second bulb is added.', {7:[6,7]}, {physics:[20,21,22,23,24]}],
+  102: ['The atom and the periodic table', 'Use atomic notation to find particles. Predict an element’s position and bonding.', {7:[12,13],8:[0,9,16]}, {physics:[25,26,27,28],chemistry:[3,4,5,6]}],
+  105: ['Acids, bases and compounds', 'Connect a household name to its formula, properties and indicator colour.', {8:[1,3,4,20]}, {chemistry:[8,13,14]}],
+  107: ['Reactions and solutions', 'Balance an equation, predict the visible change and distinguish a solution from a colloid.', {8:[2,5,6,7,8,13,15]}, {chemistry:[1,2,7,9,15]}],
+  109: ['Metals, carbon and materials', 'Connect an ore to a metal and an organic compound to its structure and use.', {8:[10,11,12,14,17,18,19]}, {chemistry:[10,11,12]}],
+  292: ['Cells and inheritance', 'Draw the steps from DNA to protein. Work out a simple inheritance example.', {9:[0,1,25]}, {biology:[4,5,6,30,31,32,37,38]}],
+  114: ['Plant structure and nutrition', 'Trace how water reaches a leaf and sugars travel to the rest of the plant.', {9:[2,9]}, {biology:[18,19,20,22,23,24,25,27]}],
+  296: ['Nutrition, infection and immunity', 'Distinguish a deficiency from an infection. Pair a disease with its cause and prevention.', {9:[3,4,5,6,11,23]}, {biology:[7,15,16,17,35,36]}],
+  117: ['Classification and digestion', 'Classify an animal from its features and trace the digestion of a meal.', {9:[8,10,12]}, {biology:[1,2,3,8,21]}],
+  119: ['Breathing, circulation and excretion', 'Trace oxygen through the body and explain how the kidney filters blood.', {9:[13,15,17]}, {biology:[9,10,11]}],
+  121: ['Nerves, senses and hormones', 'Trace a reflex and compare it with a hormonal feedback loop.', {9:[14,16,19,20]}, {biology:[13,14]}],
+  123: ['Reproduction and the skeleton', 'Compare reproduction in flowering plants and animals. Identify a joint from its movement.', {9:[7,18,21,22,24,26,27]}, {biology:[12,26,28,29]}],
+  148: ['Ecology and energy flow', 'Draw a food web and explain the effect of removing a predator.', {10:[0,2]}, {biology:[33]}],
+  151: ['Forests and conservation', 'Match each protected area to a state, habitat and characteristic species.', {0:[44,46,50,51,52]}, {biology:[34],geography:[19,20]}],
   154: ['Pollution, energy and treaties', 'Match a pollutant to its source and a treaty to the issue it addresses.', {10:[1,3,4]}],
 
   // Static GK and current affairs
@@ -152,6 +152,7 @@ function unitResources(unit){
     for(const n of numbers){
       if(slug==='geography'||slug==='history')addSheet(slug,n);
       else if(slug==='ancient')addNote('ancient-history',deepNotes['ancient-history'].chapters[n-1]);
+      else if(slug==='biology'||slug==='physics'||slug==='chemistry')addNote(slug,deepNotes[slug].chapters[n-1]);
       else{
         const ch=theoryBooks[slug].chapters[n-1],key=slug+':'+ch.id;
         theory.push({ch,key,path:'theory/'+slug+'/'+ch.id,read:!!st.theoryRead[key]});

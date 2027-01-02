@@ -1,0 +1,206 @@
+[
+  {
+    "s": 4,
+    "g": "Biology · PDF Mastery",
+    "after": 299,
+    "t": "Binomial Nomenclature & Taxonomy Rules (PDF Mastery)",
+    "intro": "Carolus Linnaeus introduced Binomial Nomenclature in Systema Naturae (1735). Scientific names follow ICBN (plants) and ICZN (animals).",
+    "r": "0:599-605",
+    "hint": "Remember the hierarchy: Kingdom → Phylum/Division → Class → Order → Family → Genus → Species.",
+    "q": "Which rules govern scientific names and taxonomic hierarchy?",
+    "f": [
+      ["ICBN & ICZN", "International codes for naming plants and animals", "Ensure one universal Latinized name per species worldwide."],
+      ["Genus + Specific epithet", "First word capitalized (genus); second word lowercase (species)", "Italicized in print, underlined separately when handwritten."],
+      ["Systema Naturae (1735)", "Linnaeus’s work presenting three kingdoms and sexual plant classification", "He also coined the term Homo sapiens."],
+      ["Division vs Phylum", "Plants use Division where animals use Phylum", "Common characters increase moving down from Kingdom to Species."],
+      ["Chemotaxonomy", "Classification based on chemical composition of organisms", "Numerical taxonomy uses all observable characters equally."]
+    ]
+  },
+  {
+    "s": 4,
+    "g": "Biology · PDF Mastery",
+    "after": 112,
+    "t": "Five-Kingdom Classification & Animal Phyla (PDF Mastery)",
+    "intro": "R. H. Whittaker (1969) proposed five kingdoms: Monera, Protista, Fungi, Plantae and Animalia based on cell type, body organisation, nutrition and reproduction.",
+    "r": "0:600-612",
+    "hint": "Distinguish cell walls: Fungi = chitin, Plants = cellulose, Bacteria = peptidoglycan.",
+    "q": "How do the five kingdoms and key animal phyla differ?",
+    "f": [
+      ["Monera", "Prokaryotic, unicellular organisms with peptidoglycan cell wall", "Includes bacteria and cyanobacteria (blue-green algae)."],
+      ["Fungi", "Eukaryotic heterotrophs with chitin cell wall", "Reserve food is glycogen; yeast is unicellular."],
+      ["Arthropoda", "Largest animal phylum with jointed legs and chitin exoskeleton", "Open circulatory system; includes insects, spiders and prawns."],
+      ["Mollusca", "Second-largest phylum with soft unsegmented body and mantle", "Often covered by a calcium carbonate shell; radula for feeding."],
+      ["Chordata hallmarks", "Notochord, dorsal hollow nerve cord, pharyngeal gill slits, post-anal tail", "Vertebrata have a vertebral column replacing the notochord."]
+    ]
+  },
+  {
+    "s": 4,
+    "g": "Biology · PDF Mastery",
+    "after": 471,
+    "t": "Cell Cycle, Mitosis & Meiosis Checkpoints (PDF Mastery)",
+    "intro": "Interphase (G1, S, G2) prepares a cell for division. DNA replicates in the S phase; meiosis halves chromosome number from 2n to n.",
+    "r": "0:612-618",
+    "hint": "Crossing over happens in Pachytene of Prophase I — remember 'Pachytene = Pairing/Exchange'.",
+    "q": "What happens in each phase of mitosis and meiosis?",
+    "f": [
+      ["S phase (Synthesis)", "DNA content doubles (2C → 4C), chromosome number stays 2n", "Centriole duplicates in animal cells during S phase."],
+      ["G0 (Quiescent stage)", "Metabolically active cells that exit division cycle", "Adult heart muscle cells and neurons commonly stay in G0."],
+      ["Metaphase", "Chromosomes align at the equatorial plate; best stage to study morphology", "Spindle fibres attach to kinetochores."],
+      ["Pachytene (Prophase I)", "Crossing over between non-sister chromatids via recombinase enzyme", "Source of genetic variation in sexual reproduction."],
+      ["Mitosis vs Meiosis", "Mitosis yields 2 identical 2n cells; Meiosis yields 4 distinct n cells", "Meiosis II resembles an equational mitotic division."]
+    ]
+  },
+  {
+    "s": 4,
+    "g": "Biology · PDF Mastery",
+    "after": 473,
+    "t": "Biomolecules & Enzyme Action (PDF Mastery)",
+    "intro": "Living tissues contain carbohydrates, proteins, lipids and nucleic acids. Nearly all enzymes are proteins except ribozymes (catalytic RNA).",
+    "r": "0:618-624",
+    "hint": "Know the bond types: peptide (proteins), glycosidic (sugars), ester (lipids), phosphodiester (DNA/RNA).",
+    "q": "Which bonds, sugars and enzyme rules are tested most often?",
+    "f": [
+      ["RuBisCO", "Most abundant protein in the entire biosphere", "Collagen is the most abundant protein in the animal world."],
+      ["Cellulose vs Starch", "Both are glucose polymers; humans digest starch but not cellulose", "Cellulose gives no blue-black colour with iodine."],
+      ["Glycogen", "Branched glucose storage polymer in animal liver and muscles", "Often called animal starch."],
+      ["Peptide & Glycosidic bonds", "Peptide links amino acids; glycosidic links monosaccharides", "Phosphodiester bonds form the DNA/RNA sugar-phosphate backbone."],
+      ["Competitive inhibition", "Inhibitor resembles substrate and binds the active site", "Example: malonate inhibits succinate dehydrogenase."]
+    ]
+  },
+  {
+    "s": 4,
+    "g": "Biology · PDF Mastery",
+    "after": 118,
+    "t": "Alimentary Canal, Bile & Absorption (PDF Mastery)",
+    "intro": "Human digestion moves from mouth (salivary amylase) to stomach (HCl, pepsin) to small intestine (duodenum, jejunum, ileum) where most nutrients are absorbed.",
+    "r": "0:624-632",
+    "hint": "Bile has NO digestive enzymes — it emulsifies fats and neutralizes acidic chyme.",
+    "q": "Where do major digestive steps and nutrient absorption occur?",
+    "f": [
+      ["Salivary amylase", "Breaks starch into maltose at pH ~6.8 in the mouth", "Begins carbohydrate digestion before swallowing."],
+      ["Bile juice (Liver)", "Contains bile salts & pigments (bilirubin/biliverdin), zero enzymes", "Stored in gall bladder; emulsifies fats into micelles."],
+      ["Stomach parietal cells", "Secrete HCl (pH ~1.8) and intrinsic factor for Vitamin B12 absorption", "Chief cells secrete pepsinogen; mucus protects the wall."],
+      ["Pancreatic juice", "Contains trypsinogen, chymotrypsinogen, lipase, amylase & nucleases", "Activated in duodenum by enterokinase."],
+      ["Villi & Lacteals", "Small-intestine projections absorb sugars/amino acids to blood", "Chylomicrons (fats) enter lymph vessels called lacteals."]
+    ]
+  },
+  {
+    "s": 4,
+    "g": "Biology · PDF Mastery",
+    "after": 120,
+    "t": "Cardiac Cycle, ECG & Nephron Filtration (PDF Mastery)",
+    "intro": "A human cardiac cycle lasts 0.8 s (72 beats/min). Each kidney holds ~1 million nephrons performing ultrafiltration, reabsorption and tubular secretion.",
+    "r": "0:632-642",
+    "hint": "P wave = atrial depolarization; QRS = ventricular depolarization; T wave = ventricular repolarization.",
+    "q": "How do heart valves, ECG waves and nephron segments work?",
+    "f": [
+      ["SA Node", "Natural pacemaker in the right atrium generating ~70–75 impulses/min", "Controls rhythm of heart contraction."],
+      ["Lub & Dub sounds", "Lub = closure of AV valves (tricuspid & bicuspid); Dub = semilunar valves", "Each cardiac cycle lasts about 0.8 seconds."],
+      ["Universal donor / recipient", "O− lacks A, B and Rh antigens; AB+ accepts all ABO/Rh types", "Anti-A/Anti-B antibodies occur in plasma."],
+      ["Bowman’s capsule & PCT", "Glomerular ultrafiltration (GFR ~125 mL/min); PCT reabsorbs 70–80%", "Almost all glucose and amino acids return in PCT."],
+      ["ADH & Loop of Henle", "ADH (vasopressin) increases water reabsorption in collecting duct", "Loop of Henle maintains medullary osmotic gradient."]
+    ]
+  },
+  {
+    "s": 4,
+    "g": "Biology · PDF Mastery",
+    "after": 476,
+    "t": "Axial Skeleton, Brain Parts & Endocrine Glands (PDF Mastery)",
+    "intro": "Adult human skeleton has 206 bones (80 axial + 126 appendicular). The brain coordinates via forebrain, midbrain and hindbrain alongside endocrine hormones.",
+    "r": "0:642-652",
+    "hint": "Insulin lowers blood glucose (β-cells); Glucagon raises it (α-cells); Somatostatin inhibits both.",
+    "q": "Which bones, brain centres and hormones appear most in SSC exams?",
+    "f": [
+      ["Human skull & ribs", "22 skull bones (8 cranial + 14 facial) + 12 pairs of ribs", "Floating ribs are pairs 11 and 12 (no sternal attachment)."],
+      ["Smallest & longest bones", "Stapes (middle ear) is smallest; femur (thigh) is longest/strongest", "Synovial joints allow free movement via synovial fluid."],
+      ["Cerebellum vs Medulla", "Cerebellum maintains posture & balance; medulla controls breathing/heart rate", "Hypothalamus regulates temperature, hunger and thirst."],
+      ["Pituitary hormones", "Anterior: GH, TSH, ACTH, FSH, LH, Prolactin; Posterior stores ADH & Oxytocin", "ADH and oxytocin are synthesized in the hypothalamus."],
+      ["Thyroid & Adrenal", "Thyroxine (T4) needs iodine; adrenaline triggers fight-or-flight", "Parathyroid hormone (PTH) raises blood Ca2+; calcitonin lowers it."]
+    ]
+  },
+  {
+    "s": 4,
+    "g": "Biology · PDF Mastery",
+    "after": 294,
+    "t": "Plant Kingdom, Algae & Vascular Progression (PDF Mastery)",
+    "intro": "Plant divisions progress from thalloid algae to amphibious bryophytes, vascular pteridophytes, naked-seeded gymnosperms and flowering angiosperms.",
+    "r": "0:652-657",
+    "hint": "Algae = chlorophyll a (all 3 classes) + b (green) / c+fucoxanthin (brown) / d+phycoerythrin (red).",
+    "q": "How do the five major plant groups differ?",
+    "f": [
+      ["Algal pigments & agar", "Agar comes from red algae Gelidium & Gracilaria; Chlorella is protein-rich", "Brown algae yield algin; red algae yield carrageen."],
+      ["Bryophytes", "Called amphibians of the plant kingdom; lack xylem and phloem", "Need water for fertilization; dominant phase is gametophyte."],
+      ["Pteridophytes", "First terrestrial plants with vascular tissues (xylem & phloem)", "Dominant phase is sporophyte; includes ferns and Selaginella."],
+      ["Gymnosperms", "Bear naked seeds (ovules not enclosed in an ovary)", "Examples: Pinus, Cycas, Cedrus; giant redwood Sequoia."],
+      ["Angiosperm embryo sac", "7-celled, 8-nucleate mature embryo sac; double fertilization forms 3n endosperm", "Synergids’ filiform apparatus guides the pollen tube."]
+    ]
+  },
+  {
+    "s": 4,
+    "g": "Biology · PDF Mastery",
+    "after": 566,
+    "t": "Pollination, Double Fertilization & Seed Types (PDF Mastery)",
+    "intro": "Flowering plants transfer pollen via autogamy (same flower), geitonogamy (same plant) or xenogamy (different plant). Angiosperms uniquely perform double fertilization.",
+    "r": "0:657-661",
+    "hint": "Dioecious plants (papaya) prevent both autogamy and geitonogamy.",
+    "q": "How do pollination mechanisms and plant hormones work?",
+    "f": [
+      ["Autogamy vs Xenogamy", "Autogamy is self-pollination; xenogamy brings genetic variation from another plant", "Geitonogamy is functionally cross, genetically self-pollination."],
+      ["Cleistogamous flowers", "Never open, assuring seed set (seen in Viola, Oxalis, Commelina)", "Monoecious plants (maize) stop autogamy but not geitonogamy."],
+      ["Anemophily & Entomophily", "Wind-pollinated flowers have feathery stigmas; insect-pollinated have scent & nectar", "Hydrophily occurs in Vallisneria, Hydrilla and Zostera."],
+      ["Auxin & Gibberellin", "Auxin drives phototropism and apical dominance; gibberellin bolts internodes", "Cytokinin promotes cell division and delays leaf senescence."],
+      ["Abscisic acid & Ethylene", "ABA is the stress hormone closing stomata; ethylene ripens fruits", "Ethylene is the only gaseous plant hormone."]
+    ]
+  },
+  {
+    "s": 4,
+    "g": "Biology · PDF Mastery",
+    "after": 298,
+    "t": "Mendelian Genetics, DNA Replication & Genetic Code (PDF Mastery)",
+    "intro": "Mendel’s laws explain monohybrid (3:1) and dihybrid (9:3:3:1) ratios. DNA replicates semi-conservatively (5′ → 3′) using DNA polymerase.",
+    "r": "0:661-665",
+    "hint": "Start codon = AUG (methionine); Stop codons = UAA, UAG, UGA.",
+    "q": "Which ratios, DNA enzymes and codons are essential for CGL?",
+    "f": [
+      ["Mendel’s ratios", "Monohybrid F2 phenotype 3:1 (genotype 1:2:1); dihybrid 9:3:3:1", "Test cross (F1 × recessive parent) gives 1:1 or 1:1:1:1."],
+      ["ABO blood inheritance", "Shows both multiple allelism (IA, IB, i) and codominance (IAIB = AB)", "Turner = 45 (XO); Klinefelter = 47 (XXY); Down = Trisomy 21."],
+      ["Chargaff’s rule", "In double-stranded DNA, A = T and G = C (purines = pyrimidines)", "A–T has 2 H-bonds; G–C has 3 H-bonds."],
+      ["DNA replication enzymes", "Helicase unwinds; primase adds RNA primer; DNA pol III builds 5′→3′", "DNA ligase joins Okazaki fragments on the lagging strand."],
+      ["Start & Stop codons", "AUG starts translation (codes methionine); UAA, UAG, UGA terminate it", "Genetic code is triplet, universal, degenerate and non-overlapping."]
+    ]
+  },
+  {
+    "s": 4,
+    "g": "Biology · PDF Mastery",
+    "after": 555,
+    "t": "Biotechnology, PCR & Microbes in Welfare (PDF Mastery)",
+    "intro": "Recombinant DNA technology cuts DNA using restriction endonucleases, amplifies copies via PCR, and inserts genes via vectors such as plasmids.",
+    "r": "0:665-668",
+    "hint": "Remember PCR steps: Denaturation (~94°C) → Annealing (~55°C) → Extension (~72°C with Taq polymerase).",
+    "q": "How do PCR, genetic engineering and beneficial microbes work?",
+    "f": [
+      ["Restriction enzymes", "Molecular scissors cutting DNA at specific palindromic sites", "DNA ligase acts as molecular glue joining fragments."],
+      ["PCR & Taq polymerase", "Amplifies DNA in cycles; Taq from Thermus aquaticus resists heat", "Kary Mullis developed PCR."],
+      ["Bt cotton & Golden rice", "Bt cotton uses Bacillus thuringiensis cry gene against bollworms", "Golden rice is biofortified with beta-carotene (Vitamin A precursor)."],
+      ["Humulin (1983)", "First recombinant human insulin made in E. coli by Eli Lilly", "First gene therapy (1990) treated ADA deficiency."],
+      ["Useful microbes", "Lactobacillus turns milk to curd; Saccharomyces ferments bread/ethanol", "Statins (blood cholesterol) come from Monascus purpureus."]
+    ]
+  },
+  {
+    "s": 4,
+    "g": "Biology · PDF Mastery",
+    "after": 600,
+    "t": "Ecology, Biodiversity & Human Diseases (PDF Mastery)",
+    "intro": "Population interactions shape ecosystems while biodiversity hotspots hold high endemism. Human diseases split into bacterial, viral, protozoan and fungal groups.",
+    "r": "0:664-668",
+    "hint": "Distinguish in-situ (inside habitat: national parks, biosphere reserves) vs ex-situ (zoo, seed bank, cryo).",
+    "q": "How are population interactions, conservation and major diseases classified?",
+    "f": [
+      ["Population interactions", "Mutualism (+,+), Commensalism (+,0), Parasitism (+,−), Amensalism (−,0)", "Competition is (−,−); predation is (+,−)."],
+      ["In-situ vs Ex-situ", "In-situ preserves species in natural habitats; ex-situ outside them", "Pollen/gametes are cryopreserved in liquid nitrogen at −196°C."],
+      ["Bacterial diseases", "TB, typhoid, cholera, tetanus, leprosy, diphtheria, plague", "Widal test detects typhoid (Salmonella typhi)."],
+      ["Viral & Protozoan", "Viral: polio, measles, dengue, rabies, HIV; Protozoan: malaria, kala-azar", "Malaria is caused by Plasmodium via female Anopheles."],
+      ["Active vs Passive immunity", "Active makes own antibodies (infection/vaccine); passive receives ready antibodies", "IgA in colostrum protects newborns; IgE drives allergies."]
+    ]
+  }
+]

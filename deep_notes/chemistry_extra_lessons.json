@@ -1,0 +1,138 @@
+[
+  {
+    "s": 4,
+    "g": "Chemistry · PDF Mastery",
+    "after": 290,
+    "t": "States of Matter, Gas Laws & Colloids (PDF Mastery)",
+    "intro": "Gas laws relate pressure, volume and temperature (PV = nRT). Mixtures divide into true solutions, colloids (Tyndall effect) and suspensions.",
+    "r": "0:557-564",
+    "hint": "Sublimation skips the liquid phase: camphor, naphthalene, ammonium chloride, iodine and dry ice (solid CO2).",
+    "q": "How do gas laws, phase changes and colloids differ?",
+    "f": [
+      ["Boyle, Charles & Avogadro", "Boyle: P ∝ 1/V (T const); Charles: V ∝ T (P const); Avogadro: V ∝ n", "Ideal gas law combines all three: PV = nRT."],
+      ["Sublimation & Deposition", "Solid → Gas directly is sublimation; Gas → Solid is deposition", "Dry ice (solid CO2) sublimes at 1 atm."],
+      ["Tyndall effect", "Scattering of light beam by colloidal particles (1–1000 nm)", "Not shown by true solutions."],
+      ["Colligative properties", "Emulsion = liquid in liquid (milk); Gel = liquid in solid (cheese); Aerosol = fog/smoke", "Brownian motion is zig-zag motion stabilizing colloids."],
+      ["Mole concept", "1 mole = 6.022 × 10²³ particles (Avogadro’s constant NA)", "At STP (0°C, 1 atm), 1 mole of ideal gas occupies 22.4 L."]
+    ]
+  },
+  {
+    "s": 4,
+    "g": "Chemistry · PDF Mastery",
+    "after": 103,
+    "t": "Atomic Models, Quantum Numbers & Radioactivity (PDF Mastery)",
+    "intro": "Atomic number Z equals protons (defines element); mass number A = Z + N. Radioactivity emits alpha (⁴₂He), beta (e⁻) or gamma (EM rays).",
+    "r": "0:564-570",
+    "hint": "Isotopes = same Z (1H, 2H, 3H); Isobars = same A (40Ar, 40Ca); Isotones = same N.",
+    "q": "How do subatomic discoveries, quantum rules and decay emissions compare?",
+    "f": [
+      ["e⁻, p⁺ and n⁰ discoverers", "Electron: J. J. Thomson (1897); Proton: Goldstein/Rutherford; Neutron: Chadwick (1932)", "Gold-foil experiment proved the tiny dense nucleus."],
+      ["Aufbau, Pauli & Hund", "Aufbau fills lowest energy first; Pauli max 2 e⁻ (opposite spins); Hund pairs singly first", "Electronic shell capacity follows 2n² (K=2, L=8, M=18, N=32)."],
+      ["Isotopes, Isobars, Isotones", "Isotopes same Z (C-12, C-14); Isobars same A (Ar-40, Ca-40); Isotones same N", "Co-60 treats cancer; I-131 treats thyroid; C-14 dates fossils."],
+      ["Alpha, Beta & Gamma", "α: Z−2, A−4 (lowest penetration); β: Z+1, A same; γ: no Z/A change (highest penetration)", "Radioactivity SI unit is becquerel (Bq); older unit curie (Ci)."],
+      ["Heavy water (D2O)", "Deuterium oxide acts as moderator in nuclear reactors", "Discovered via heavy isotope deuterium (1H-2)."]
+    ]
+  },
+  {
+    "s": 4,
+    "g": "Chemistry · PDF Mastery",
+    "after": 282,
+    "t": "Periodic Table Trends & Block Elements (PDF Mastery)",
+    "intro": "Modern Periodic Law (Moseley, 1913) orders 118 elements into 7 periods and 18 groups by atomic number Z across s, p, d and f blocks.",
+    "r": "0:570-578",
+    "hint": "Across a period (left → right): atomic radius ↓, ionization energy ↑, electronegativity ↑.",
+    "q": "How do periodic trends and notable elements behave?",
+    "f": [
+      ["Historical triads & octaves", "Döbereiner’s triads → Newlands’ octaves → Mendeleev (mass) → Moseley (atomic number)", "Modern table has 7 periods and 18 vertical groups."],
+      ["Periodic trends", "Down a group: radius ↑, metallic character ↑, electronegativity ↓", "Opposite holds across a period (left → right)."],
+      ["Superlatives", "Most electronegative: F; highest electron affinity: Cl; liquid metal: Hg; liquid non-metal: Br", "Osmium is densest; lithium is lightest metal; helium is noble."],
+      ["Named groups", "G1 alkali metals, G2 alkaline earths, G15 pnictogens, G16 chalcogens, G17 halogens, G18 noble", "Transition elements sit in d-block (G3–12)."],
+      ["Noble gases", "Monoatomic, inert (He, Ne, Ar, Kr, Xe, Rn, Og); Argon fills bulbs", "Radon is radioactive; Xenon forms compounds like XeF4."]
+    ]
+  },
+  {
+    "s": 4,
+    "g": "Chemistry · PDF Mastery",
+    "after": 281,
+    "t": "Chemical Bonding, Shapes & Redox Reactions (PDF Mastery)",
+    "intro": "Atoms bond via ionic transfer, covalent sharing or metallic sea-of-electrons. Redox pairs oxidation (loss of e⁻) with reduction (gain of e⁻).",
+    "r": "0:578-583",
+    "hint": "OIL RIG: Oxidation Is Loss of electrons; Reduction Is Gain of electrons.",
+    "q": "Which bonding shapes, polarities and redox rules are exam favourites?",
+    "f": [
+      ["Ionic vs Covalent", "Ionic (NaCl): high m.p., conducts when molten/aq; Covalent (CH4): low m.p., directional", "Triple bond (N2) is shorter and stronger than double/single."],
+      ["Hydrogen bonding", "Occurs when H binds to highly electronegative F, O or N", "Explains water’s high boiling point and ice floating on water."],
+      ["VSEPR shapes", "CO2 linear (180°), BF3 trigonal planar (120°), CH4 tetrahedral (109.5°)", "NH3 pyramidal (~107°); H2O bent (~104.5°)."],
+      ["Oxidation & Reduction", "Oxidation = loss of e⁻ / +O / −H; Reduction = gain of e⁻ / −O / +H", "Oxidizing agent itself gets reduced."],
+      ["Rancidity & Corrosion", "Antioxidants & N2 flushing prevent fat rancidity (chips)", "Iron rust is hydrated Fe2O3·xH2O; green patina on Cu is basic copper carbonate."]
+    ]
+  },
+  {
+    "s": 4,
+    "g": "Chemistry · PDF Mastery",
+    "after": 467,
+    "t": "Acids, Bases, pH Scale & Industrial Salts (PDF Mastery)",
+    "intro": "The pH scale runs 0–14 (neutral 7 at 25°C; pH < 7 acidic, pH > 7 basic). Indicators change colour sharply across acid/base zones.",
+    "r": "0:583-587",
+    "hint": "Never confuse baking soda (NaHCO3) with washing soda (Na2CO3·10H2O) or Plaster of Paris (CaSO4·½H2O).",
+    "q": "Which pH values, natural acids and common salts are tested every year?",
+    "f": [
+      ["Natural acids", "Vinegar = acetic; citrus = citric; curd = lactic; tamarind = tartaric; ant/nettle = methanoic", "Tomato contains oxalic acid; gastric juice contains HCl."],
+      ["pH benchmarks", "Gastric juice ~1.2; lemon ~2.2; acid rain <5.6; blood 7.35–7.45; milk of magnesia ~10", "Tooth decay begins when mouth pH falls below 5.5."],
+      ["Indicators", "Litmus: acid red, base blue; Phenolphthalein: colourless → pink in base", "Methyl orange: red in acid, yellow in base; turmeric turns red in base."],
+      ["Aqua regia", "Fresh 3:1 mixture of concentrated HCl : HNO3", "Dissolves noble metals gold and platinum."],
+      ["Key salts", "Bleaching powder CaOCl2; Baking soda NaHCO3; Washing soda Na2CO3·10H2O", "Gypsum CaSO4·2H2O → heated at 373 K → POP CaSO4·½H2O."]
+    ]
+  },
+  {
+    "s": 4,
+    "g": "Chemistry · PDF Mastery",
+    "after": 287,
+    "t": "Metallurgy, Reactivity Series & Alloys (PDF Mastery)",
+    "intro": "Metals are extracted based on reactivity: electrolysis for K–Al, carbon reduction for Zn–Pb, heating/native for Hg–Au. Alloys tailor hardness and corrosion resistance.",
+    "r": "0:587-592",
+    "hint": "Solder = Pb + Sn; Brass = Cu + Zn; Bronze = Cu + Sn; German silver has NO silver (Cu + Zn + Ni)!",
+    "q": "Which ores, extraction methods and alloys are classic SSC traps?",
+    "f": [
+      ["Major ores", "Al = bauxite; Fe = haematite/magnetite; Cu = chalcopyrite; Hg = cinnabar; Pb = galena", "Zinc = calamine/zinc blende; Uranium = pitchblende."],
+      ["Roasting vs Calcination", "Roasting heats sulphide ores in excess O2; calcination heats carbonate ores in limited air", "Thermite reaction (Fe2O3 + Al) welds railway tracks."],
+      ["Brass, Bronze & German silver", "Brass = Cu + Zn; Bronze = Cu + Sn; German silver = Cu + Zn + Ni (0% Ag)", "Stainless steel = Fe + Cr + Ni + C."],
+      ["Galvanization & Amalgam", "Galvanization coats iron with zinc; amalgam is any alloy with mercury", "Iron does NOT form an amalgam with mercury."],
+      ["Electroplating & Batteries", "Anode = oxidation; Cathode = reduction; lead-acid battery uses H2SO4", "Anodizing thickens protective Al2O3 layer on aluminium."]
+    ]
+  },
+  {
+    "s": 4,
+    "g": "Chemistry · PDF Mastery",
+    "after": 111,
+    "t": "Carbon Allotropes, Hydrocarbons & Polymers (PDF Mastery)",
+    "intro": "Carbon’s tetravalency and catenation create millions of organic compounds. Allotropes include diamond (hardest, sp³), graphite (conductor, sp²) and fullerenes (C60).",
+    "r": "0:592-596",
+    "hint": "Alkanes CnH2n+2 (single), Alkenes CnH2n (double), Alkynes CnH2n−2 (triple).",
+    "q": "How do carbon allotropes, functional groups and polymers differ?",
+    "f": [
+      ["Diamond vs Graphite", "Diamond: sp³ 3D tetrahedral (insulator); Graphite: sp² layered sheets (conducts e⁻)", "Buckminsterfullerene (C60) has soccer-ball cage structure."],
+      ["Functional groups", "−OH alcohol, −CHO aldehyde, >C=O ketone, −COOH carboxylic acid, −COO− ester", "Esterification (acid + alcohol) makes sweet-smelling esters."],
+      ["Natural & synthetic polymers", "Natural rubber = isoprene polymer (vulcanized with S); Nylon 6,6 = synthetic polyamide", "Bakelite (phenol + formaldehyde) is a thermosetting plastic."],
+      ["Teflon, PVC & PET", "Teflon = PTFE (non-stick); PVC = polyvinyl chloride; Kevlar = bullet-proof vests", "Rayon is semi-synthetic regenerated cellulose (artificial silk)."],
+      ["Soaps vs Detergents", "Soaps form insoluble scum in hard water (Ca²⁺/Mg²⁺); detergents work in hard water", "Cleansing works through spherical micelle formation."]
+    ]
+  },
+  {
+    "s": 4,
+    "g": "Chemistry · PDF Mastery",
+    "after": 554,
+    "t": "Fuels, Water Hardness & Everyday Chemicals (PDF Mastery)",
+    "intro": "Gaseous fuels like LPG, CNG and biogas differ sharply in composition and calorific value. Water hardness comes from dissolved Ca²⁺ and Mg²⁺ salts.",
+    "r": "0:596-598",
+    "hint": "Temporary hardness = bicarbonates (removed by boiling); permanent = chlorides/sulphates (washing soda/ion exchange).",
+    "q": "Which fuels, water treatments and everyday chemicals are asked directly?",
+    "f": [
+      ["Common fuels", "CNG & Biogas = mainly CH4; LPG = butane + propane (+ ethyl mercaptan smell)", "Water gas = CO + H2; Producer gas = CO + N2."],
+      ["Octane & Cetane numbers", "Octane rates petrol anti-knock; cetane rates diesel ignition quality", "Calorific value is highest for hydrogen (~150,000 kJ/kg)."],
+      ["Hard water types", "Temporary: Ca/Mg bicarbonates (boil / Clark’s); Permanent: chlorides/sulphates", "Permutit (zeolite) and RO remove permanent hardness."],
+      ["Glass & Cement", "Ordinary soda-lime glass = silica + Na2CO3 + CaCO3; Pyrex = borosilicate", "Gypsum is added to Portland cement to slow its setting time."],
+      ["High-yield everyday names", "Laughing gas N2O; Marsh gas CH4; Oil of vitriol H2SO4; Quicklime CaO; Slaked lime Ca(OH)2", "Blue vitriol = CuSO4·5H2O; Green vitriol = FeSO4·7H2O; Epsom = MgSO4·7H2O."]
+    ]
+  }
+]

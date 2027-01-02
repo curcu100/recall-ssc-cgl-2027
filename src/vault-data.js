@@ -31,13 +31,16 @@ function compileVault(){
     b.links.add(a.path);
   }
   for(const [kind,packs,name] of [['theory',theoryBooks,'Ultimate Theory'],['note',deepNotes,'Master Notes']]){
+    const bySub={};
+    for(const pack of Object.values(packs))bySub[pack.subjectIndex]=(bySub[pack.subjectIndex]||0)+1;
     for(const pack of Object.values(packs)){
       const s=pack.subjectIndex,list=[];
-      folders[s].groups.push({name,list,kind});
+      const groupName=(kind==='note'&&bySub[s]>1)?noteName(pack):name;
+      folders[s].groups.push({name:groupName,list,kind});
       for(const ch of pack.chapters){
         const path=kind+'/'+pack.id+'/'+ch.id;
         const short=kind==='theory'?labels[pack.id]?.[list.length]:null;
-        register({path,kind,s,ch,slug:pack.id,title:ch.title,short,group:name,num:ch.num,key:pack.id+':'+ch.id},list);
+        register({path,kind,s,ch,slug:pack.id,title:ch.title,short,group:groupName,num:ch.num,key:pack.id+':'+ch.id},list);
       }
     }
   }

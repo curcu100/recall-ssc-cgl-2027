@@ -163,7 +163,7 @@ def build_course_data():
     print('Verified all 6 unseen shift scores: OK')
 
     # Append subject-PDF active-recall lessons cleanly in stable ID order (661+)
-    pack_order = ['polity', 'economics', 'ancient_history']
+    pack_order = ['polity', 'economics', 'ancient_history', 'biology', 'physics', 'chemistry']
     order_key = lambda p: (
         pack_order.index(p.name.replace('_extra_lessons.json', '').replace('.json', ''))
         if p.name.replace('_extra_lessons.json', '').replace('.json', '') in pack_order
@@ -482,6 +482,17 @@ def build_pwa():
         image = ROOT / 'sheet_maps' / filename
         shutil.copy2(image, DIST / 'data' / filename)
         inline_figures[filename] = 'data:image/webp;base64,' + base64.b64encode(image.read_bytes()).decode()
+    sci_fig_dir = DEEP / 'science_figs'
+    sci_figs = sorted(p.name for p in sci_fig_dir.glob('*.webp')) if sci_fig_dir.exists() else []
+    sci_figs_map = {}
+    for filename in sci_figs:
+        image = sci_fig_dir / filename
+        uri = 'data:image/webp;base64,' + base64.b64encode(image.read_bytes()).decode()
+        sci_figs_map[filename] = uri
+        inline_figures[filename] = uri
+    (DIST / 'data' / 'sci-figs.js').write_text(f'window.RECALL_SCI_FIGS={pack(sci_figs_map)};\n', encoding='utf-8')
+    if sci_figs:
+        print(f'Bundled Science figures: {len(sci_figs)} -> data/sci-figs.js ({(DIST/"data"/"sci-figs.js").stat().st_size/1024:.1f} KB)')
     sw = read(SRC / 'sw.js').replace('/* sheet figures */',
                                      ','.join(pack('./data/' + f) for f in figures))
     (DIST / 'sw.js').write_text(sw, encoding='utf-8')

@@ -36,11 +36,14 @@ function notesView(slug) {
   const totalPages = pack.chapters.reduce((n, ch) => n + (ch.fullPages?.length || 0), 0);
   const totalTables = pack.chapters.reduce((n, ch) => n + (ch.tables?.length || 0) + (ch.fullPages || []).reduce((m, pg) => m + (pg.tables?.length || 0), 0), 0);
   const totalDiagrams = new Set(pack.chapters.flatMap(ch => [...(ch.diagrams || []), ...(ch.fullPages || []).flatMap(pg => pg.diagrams || [])])).size;
+  const totalFigs = pack.chapters.reduce((n, ch) => n + (ch.fullPages || []).reduce((m, pg) => m + (pg.figures?.length || 0), 0), 0);
+  if (totalFigs > 0) ensureSciFigs();
+  const visCount = totalDiagrams + totalFigs;
   return before('Study library', 'go:subject/' + sIdx + '/library') +
     '<div class="eyebrow">Master Notes</div>' + title(esc(noteName(pack)), doneCount + ' of ' + pack.chapters.length + ' lectures read') +
     bar(doneCount, pack.chapters.length) +
     '<details class="fold space"><summary>About these notes</summary><p>' + esc(pack.subtitle) + '</p><p>' + esc(pack.note) + '</p>' +
-    '<p class="muted">' + totalPages + ' pages · ' + totalTables + ' tables · ' + totalDiagrams + ' diagrams</p></details>' +
+    '<p class="muted">' + totalPages + ' pages · ' + totalTables + ' tables · ' + visCount + ' diagrams</p></details>' +
     '<div class="box flat-list section">' +
     pack.chapters.map((ch, idx) => {
       const read = !!st.noteRead?.[pack.id + ':' + ch.id];
@@ -147,6 +150,33 @@ function formatPdfLinesStructured(lines, q) {
   return out.join('');
 }
 
+let sciFigsPromise = null;
+function ensureSciFigs() {
+  if (typeof inlineFigures !== 'undefined' && Object.keys(inlineFigures).some(k => k.startsWith('sci-'))) return Promise.resolve();
+  if (window.RECALL_SCI_FIGS) return Promise.resolve();
+  if (sciFigsPromise) return sciFigsPromise;
+  sciFigsPromise = new Promise(resolve => {
+    const sc = document.createElement('script');
+    sc.src = './data/sci-figs.js';
+    sc.onload = () => {
+      document.querySelectorAll('img[data-scifig]').forEach(img => {
+        const uri = window.RECALL_SCI_FIGS?.[img.dataset.scifig];
+        if (uri) { img.src = uri; img.removeAttribute('data-scifig'); }
+      });
+      resolve();
+    };
+    sc.onerror = () => { sciFigsPromise = null; resolve(); };
+    document.head.appendChild(sc);
+  });
+  return sciFigsPromise;
+}
+
+function noteFigSrc(name) {
+  if (typeof inlineFigures !== 'undefined' && inlineFigures[name]) return inlineFigures[name];
+  if (window.RECALL_SCI_FIGS && window.RECALL_SCI_FIGS[name]) return window.RECALL_SCI_FIGS[name];
+  return '';
+}
+
 function filterPageItems(pages, q) {
   const ql = q.toLowerCase();
   if (!ql) return pages;
@@ -157,31 +187,42 @@ function filterPageItems(pages, q) {
       (t.headers || []).some(h => String(h).toLowerCase().includes(ql)) ||
       (t.rows || []).some(r => r.some(c => String(c).toLowerCase().includes(ql)))
     );
-    return (lines.length || tables.length || (pg.diagrams && pg.diagrams.length && !ql)) ? { p: pg.p, lines, tables, diagrams: ql ? [] : (pg.diagrams || []) } : null;
+    const figures = (pg.figures || []).filter(f =>
+      (f.caption || '').toLowerCase().includes(ql) ||
+      (f.alt || '').toLowerCase().includes(ql)
+    );
+    return (lines.length || tables.length || figures.length) ? { p: pg.p, lines, tables, diagrams: [], figures } : null;
   }).filter(Boolean);
 }
 
 function renderPageCardsHtml(filtered, q) {
-  if (!filtered.length) return '<div class="box"><p class="muted fine">No lines or tables match “' + esc(q) + '” in this lecture.</p></div>';
+  if (!filtered.length) return '<div class="box"><p class="muted fine">No lines, tables or diagrams match “' + esc(q) + '” in this lecture.</p></div>';
+  if (filtered.some(pg => pg.figures?.length)) ensureSciFigs();
   return filtered.map((pg, idx) => {
     const tCount = pg.tables?.length || 0;
-    const dCount = pg.diagrams?.length || 0;
+    const dCount = (pg.diagrams?.length || 0) + (pg.figures?.length || 0);
     const isOpen = noteExpandAll || !!q || idx === 0 || tCount > 0 || dCount > 0;
     const autoKv = !tCount && (pg.lines || []).filter(l => !!parseKvLine(l)).length >= 2;
     const tblBadge = tCount
       ? ' · <span class="pg-tbl-pill">' + tCount + ' table' + (tCount > 1 ? 's' : '') + '</span>'
       : (autoKv ? ' · <span class="pg-tbl-pill subtle">table</span>' : '');
-    const dgBadge = dCount ? ' · <span class="pg-tbl-pill">diagram</span>' : '';
+    const dgBadge = dCount ? ' · <span class="pg-tbl-pill">' + (dCount > 1 ? dCount + ' diagrams' : 'diagram') + '</span>' : '';
     const dgsHtml = (pg.diagrams || []).length && typeof renderDiagram === 'function'
       ? pg.diagrams.map(renderDiagram).join('')
       : '';
+    const figsHtml = (pg.figures || []).map(f => {
+      const src = noteFigSrc(f.file);
+      const srcAttr = src ? 'src="' + src + '"' : 'data-scifig="' + esc(f.file) + '" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"';
+      const capHtml = f.caption ? '<figcaption>' + (q ? highlight(f.caption, q) : esc(f.caption)) + '</figcaption>' : '';
+      return '<figure class="sci-fig"><button type="button" class="sci-fig-btn" data-do="scifig:' + esc(f.file) + '" aria-label="Enlarge diagram' + (f.caption ? ': ' + esc(f.caption) : '') + '"><img ' + srcAttr + ' alt="' + esc(f.alt || f.caption || 'Science diagram') + '" loading="lazy"></button>' + capHtml + '</figure>';
+    }).join('');
     const tablesHtml = (pg.tables || []).map(t => renderNoteTable(t, q)).join('');
     const linesHtml = (pg.lines || []).length ? formatPdfLinesStructured(pg.lines, q) : '';
     const lnLen = pg.lines?.length || 0;
     const lnLabel = lnLen ? ' <small>· ' + lnLen + ' line' + (lnLen === 1 ? '' : 's') + '</small>' : '';
     return '<details class="pdf-page-card" ' + (isOpen ? 'open' : '') + '>' +
       '<summary><span>PDF Page ' + pg.p + lnLabel + tblBadge + dgBadge + '</span>' + I('right', 15) + '</summary>' +
-      '<div class="pdf-body">' + dgsHtml + tablesHtml + linesHtml + '</div></details>';
+      '<div class="pdf-body">' + dgsHtml + figsHtml + tablesHtml + linesHtml + '</div></details>';
   }).join('');
 }
 
@@ -196,7 +237,7 @@ function renderPdfPages(ch) {
     btn(noteExpandAll ? 'Collapse all' : 'Expand all', 'toggleexpandpdf', '', 'link') + '</div>' +
     '<p class="muted fine" style="margin:4px 0 10px">Watermark-free PDF pages with reconstructed tables &amp; structured Key–Value grids on every page.</p>' +
     '<div class="searchbar" style="margin-bottom:12px">' + I('search', 18) +
-      '<input id="pdfFilter" type="search" maxlength="60" placeholder="Search lines or tables inside this lecture…" value="' + esc(noteFilterText) + '" aria-label="Filter lines in lecture">' +
+      '<input id="pdfFilter" type="search" maxlength="60" placeholder="Search inside this lecture…" value="' + esc(noteFilterText) + '" aria-label="Filter lines in lecture">' +
       (q ? icon('close', 'clearpdffilter', 'Clear filter') : '') + '</div>' +
     '<div class="stack" id="pdfPagesList">' + renderPageCardsHtml(filtered, q) + '</div></section>';
 }
