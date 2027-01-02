@@ -157,7 +157,7 @@ function progressView(){
      const [right,attempts]=st.subStats?.[i]||[0,0],a=subjectIds[i],done=a.filter(j=>st.finished[j]).length;
      return '<button type="button" class="part" data-do="go:subject/'+i+'"><div class="between"><b>'+esc(t)+'</b><small class="tnum">'+done+' / '+a.length+(attempts?' · '+Math.round(right*100/attempts)+'% correct':'')+'</small>'+I('right',14)+'</div>'+bar(done,a.length)+'</button>';
     }).join('')+
-  '</section></div>';
+  '</section></div>'+btn('Reset progress','resetprogress','again','link reset-entry section');
 }
 function today(){
  const c=courseStatus(),streakDays=streak();

@@ -134,6 +134,70 @@ def check(page, base):
     assert page.locator('.hero button').get_attribute('data-do') == 'go:cards'
     print('Study flow, resume, bookmarks, settings, offline restart and fonts passed', flush=True)
 
+    # Reset the offline course after a real study session, with a second tab open.
+    visit('progress')
+    click('resetprogress')
+    assert page.evaluate('document.activeElement.textContent === "Cancel"')
+    page.get_by_role('button', name='Cancel', exact=True).click()
+    assert page.evaluate('localStorage.getItem(key)') == stored
+
+    click('resetprogress')
+    page.evaluate("() => {Storage.prototype.setItem = () => {throw new Error('Storage unavailable')}}")
+    click('confirmreset')
+    assert 'unchanged' in page.locator('dialog').inner_text()
+    assert page.evaluate('localStorage.getItem(key) === JSON.stringify(st)')
+    page.reload()
+    page.wait_for_selector('.prog-grid')
+
+    page.evaluate("""() => {
+        st.notes[0]='My note';
+        st.sourceMarks['0/522']=1;
+        st.personal=[{k:'u123456789',a:'Answer',c:'Question',date:day(),e:'Source'}];
+        st.ratings.u123456789=[3,dayIndex()];
+        st.vault={tabs:['lesson/0'],recent:['lesson/0'],positions:{'lesson/0':0.5},
+                  stars:['lesson/0'],memos:{'reader/0/522':'My annotation'}};
+        st.checkpoints[0]=[10,15];
+        st.sessions.quiz=st.logs[0];
+        noteCheckState.example=1;
+        theoryCheckState.example=1;
+        save();
+    }""")
+    visit('lesson/0')
+    other = page.context.new_page()
+    other.goto(base + '#vault/lesson/0')
+    other.wait_for_selector('.vt-article')
+    other.evaluate("st.notes[1]='Another tab';save()")
+    click('settings')
+    click('resetprogress')
+    with page.expect_download() as before_reset:
+        click('export')
+    click('confirmreset')
+    page.wait_for_selector('.hero')
+    other.wait_for_selector('.hero')
+    assert other.evaluate('!st.tries && !courseStatus().count')
+    other.close()
+    assert page.evaluate('!Object.keys(noteCheckState).length && !Object.keys(theoryCheckState).length')
+    page.reload()
+    page.wait_for_selector('.hero')
+    assert page.evaluate("""() => {
+        const blank=initial();
+        const progress=['finished','activity','marks','position','last','ratings','errors','logs','daily',
+            'noteRead','theoryRead','sessions','checkpoints','subStats','correct','tries'];
+        return progress.every(k=>JSON.stringify(st[k])===JSON.stringify(blank[k])) &&
+            pathAction()[0]==='Start lesson' && !streak() && !due().length &&
+            st.goals[0]===3 && st.theme==='light' && st.notes[0]==='My note' && st.notes[1]==='Another tab' &&
+            st.sourceMarks['0/522'] && Object.keys(st.saved).length===1 && all.u123456789.a==='Answer' &&
+            !st.vault.recent.length && !Object.keys(st.vault.positions).length &&
+            st.vault.stars[0]==='lesson/0' && st.vault.memos['reader/0/522']==='My annotation';
+    }""")
+    click('settings')
+    page.locator('dialog .fold summary').click()
+    page.locator('#importfile').set_input_files(before_reset.value.path())
+    click('confirm')
+    page.wait_for_selector('dialog', state='hidden')
+    assert page.evaluate("st.notes[1]==='Another tab' && st.tries>0 && st.checkpoints[0][0]===10 && st.logs.length===1 && st.sessions.cards.at===1")
+    print('Offline reset, cancellation, other tabs, preserved materials and backup restore passed', flush=True)
+
     for width in [320, 424, 861, 1280]:
         page.set_viewport_size({'width': width, 'height': 933})
         click('fliptheme')
@@ -154,8 +218,8 @@ if __name__ == '__main__':
         Thread(target=server.serve_forever, daemon=True).start()
         browser = pw.chromium.launch(executable_path=shutil.which('chromium'))
         try:
-            tab = browser.new_page(viewport={'width': 424, 'height': 933},
-                                   device_scale_factor=2, color_scheme='dark')
+            context = browser.new_context(viewport={'width': 424, 'height': 933}, device_scale_factor=2, color_scheme='dark')
+            tab = context.new_page()
             check(tab, f'http://127.0.0.1:{server.server_port}/')
         finally:
             browser.close()

@@ -33,7 +33,15 @@ try{
 }catch{$('storage').hidden=false}
 hydrate();preparePath();
 
-function save(){try{localStorage.setItem(key,JSON.stringify(st))}catch{$('storage').hidden=false}}
+function save(next=st){
+  try{
+    // A suspended tab can wake up and save an old quiz before its storage event.
+    const disk=JSON.parse(localStorage.getItem(key));
+    if(disk && disk.replacedAt!==st.replacedAt)return false;
+    localStorage.setItem(key,JSON.stringify(next));
+    return true;
+  }catch{$('storage').hidden=false;return false}
+}
 function haptic(ms=10){if(st.haptics&&typeof navigator.vibrate==='function'){try{navigator.vibrate(ms)}catch{}}}
 function toast(t){clearTimeout(toastid);$('toast').textContent=t;toastid=setTimeout(()=>$('toast').textContent='',2400)}
 
@@ -90,7 +98,12 @@ function applyPrefs(){
 window.matchMedia?.('(prefers-color-scheme: dark)').addEventListener?.('change',()=>{if(st.theme==='system')frame()});
 window.addEventListener('storage',ev=>{
   if(ev.key===key&&ev.newValue){
-    try{const d=JSON.parse(ev.newValue);if(d?.theme){st.theme=d.theme==='amoled'?'dark':d.theme;frame()}}catch{}
+    try{
+      const d=JSON.parse(localStorage.getItem(key));
+      if(d?.version===1&&d.replacedAt!==st.replacedAt){
+        loadStudyState(d,'Progress updated in another tab');
+      }else if(d?.theme){st.theme=d.theme==='amoled'?'dark':d.theme;frame()}
+    }catch{}
   }
 });
 
@@ -641,7 +654,8 @@ function settings(){
     row('Touch haptics',st.haptics?'On · Subtle vibration feedback':'Off','togglehaptics','bolt',st.haptics?'current':'')+
     (deferredInstall?row('Install app','Add Recall to your Android home screen','installpwa','download','current'):'')+
     '<details class="fold"><summary>Progress backup</summary><p class="fine muted">Progress stays offline on this device. Export a JSON backup before clearing site data or moving phones.</p><div class="row">'+btn('Export','export','export','primary wide')+btn('Import','import','','secondary wide')+'</div><input id="importfile" type="file" accept=".json,application/json" style="display:none"></details>'+
-    row('About & sources','Recall · SSC CGL 2027 · v7.4.0','about','info')+'</div>');
+    row('Reset progress','Start over and keep your notes','resetprogress','again','reset-entry')+
+    row('About & sources','Recall · SSC CGL 2027 · v7.4.1','about','info')+'</div>');
 }
 function sizeDialog(){modal('Reading size','<div class="tip lead">The Assembly adopted the Constitution on 26 November 1949.</div><div class="tabs">'+[15,16,17,19,21,23].map(n=>btn(n+' px','text:'+n,'',st.size===n?'on':'')).join('')+'</div>'+btn('Done','dismiss','tick','primary wide'))}
 function goalDialog(){modal('Daily goals','<form id="goalsform" class="stack"><p class="fine muted">2 lessons for a light day, 4 standard, 6 intensive. Keep room for flashcard revision.</p>'+['Lessons','Questions','Flashcards'].map((t,j)=>'<label>'+t+'<input type="number" inputmode="numeric" value="'+st.goals[j]+'" min="1" max="'+[L.length,500,500][j]+'" required></label>').join('')+'<button class="primary wide">Save goals</button></form>')}
@@ -649,8 +663,53 @@ function editNote(i){modal('Lesson note','<form id="noteform" data-i="'+i+'" cla
 function personalForm(i=-1){
   let p=st.personal[i]||{};modal('Current affairs card','<form class="stack" id="userform" data-i="'+i+'"><label>Event date<input required type="date" value="'+esc(p.date||day())+'"></label><label>Question<textarea rows="2" maxlength="400" required>'+esc(p.c)+'</textarea></label><label>Answer<textarea rows="2" maxlength="450" required>'+esc(p.a)+'</textarea></label><label>Source or link<input maxlength="700" required value="'+esc(p.e)+'"></label><button class="primary wide">Save card</button></form>');
 }
+function resetDialog(){
+  modal('Reset progress?', '<div class="stack reset-panel">'+
+    '<p>This clears your study history on this device, including lesson and reading progress, quiz scores, streaks, review schedules and active sessions.</p>'+
+    '<p><b>You keep</b> your notes, bookmarks, personal cards, daily goals and settings.</p>'+
+    '<div class="reset-backup"><p>To undo a reset, you’ll need a backup.</p>'+
+      btn('Export backup','export','export','link')+'</div>'+
+    '<div class="row">'+btn('Cancel','dismiss','','secondary')+
+      btn('Reset progress','confirmreset','','primary')+'</div></div>');
+  dlg.querySelector('[data-do="dismiss"].secondary').focus({preventScroll:true});
+}
+// Use the same saved data for the backup and the reset, including notes from
+// other tabs. A temporary viewer can have changes only in memory.
+function latestStudyState(){
+  if(!$('storage').hidden)return st;
+  try{return JSON.parse(localStorage.getItem(key))||st}
+  catch{return st}
+}
+function resetProgress(){
+  const source=latestStudyState(),fresh=initial();
+  for(const name of ['theme','size','one','haptics','goals','saved','sourceMarks','personal','notes']){
+    if(source[name]!==undefined)fresh[name]=source[name];
+  }
+  if(source.vault)fresh.vault={...source.vault,recent:[],positions:{}};
+  replaceStudyState(fresh,'Progress reset');
+}
+function replaceStudyState(next,message){
+  next.replacedAt=Date.now();
+  if(!save(next)){
+    modal('Couldn’t save changes','<p>Your progress was left unchanged. Check browser storage and try again.</p>');
+    return;
+  }
+  loadStudyState(next,message);
+}
+function loadStudyState(next,message){
+  clearTimeout(scrollId);
+  active=null;
+  noteCheckState={};
+  theoryCheckState={};
+  st=next;
+  hydrate();
+  // Rendering the previous lesson again would immediately mark it as started.
+  history.replaceState(null,'','#today');
+  render();
+  toast(message);
+}
 function backup(){
-  let url=URL.createObjectURL(new Blob([JSON.stringify(st)],{type:'application/json'})),link=document.createElement('a');
+  let url=URL.createObjectURL(new Blob([JSON.stringify(latestStudyState())],{type:'application/json'})),link=document.createElement('a');
   link.href=url;link.download='Recall-backup-'+day()+'.json';document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),10000);
 }
 async function restore(file){
@@ -684,7 +743,7 @@ async function restore(file){
     check(d.daily&&Object.values(d.daily).every(k=>pool.includes(k)));
     if(d.theme==='amoled')d.theme='dark';
     const merged={...initial(),...d};
-    confirmBox('Restore backup?','This replaces progress, cards and notes on this device with the selected backup.',()=>{st=merged;hydrate();save();go('today');toast('Progress restored')},'Restore');
+    confirmBox('Restore backup?','This replaces progress, cards and notes on this device with the selected backup.',()=>replaceStudyState(merged,'Progress restored'),'Restore');
   }catch{modal('Import failed','<p>Choose a valid Recall JSON backup. Your existing progress is unchanged.</p>')}
 }
 function about(){
@@ -762,6 +821,8 @@ document.addEventListener('click',ev=>{
     case 'dismiss':dlg.close();return;
     case 'confirm':dlg.close();confirmFn?.();return;
     case 'settings':settings();return;
+    case 'resetprogress':resetDialog();return;
+    case 'confirmreset':resetProgress();return;
     case 'about':about();return;
     case 'goals':goalDialog();return;
     case 'aids':modal('Study aids','<p class="muted">Stage '+pad(stageOf(n).p+1)+' · '+esc(L[n].g)+'</p>'+memoryCue(n)+lessonHelp(n));return;
