@@ -46,7 +46,7 @@ const flashcards = (() => {
     const c = st.sessions.articles, due = articleDue().length;
     const note = c ? 'Resume · '+remaining(c) :
       numbers.length+' cards · '+(due ? due+' due today' : 'Learn both ways');
-    return `<button class="fc-entry" data-do="go:articles">${vaultArt(0)}
+    return `<button class="fc-entry" data-do="go:articles">${polityVisuals.image(15)}
       <span><small>Indian Polity</small><b>Constitution articles</b><em>${note} ${I('arrow',17)}</em></span></button>`;
   }
 
@@ -92,7 +92,7 @@ const flashcards = (() => {
     if (!c && articleDue().length) topic='due';
     return `<article class="fc-library">
       ${before('Revise','go:revision')}
-      <header class="fc-cover">${vaultArt(0)}<small>Indian Polity</small><h1>Constitution articles</h1></header>
+      <header class="fc-cover">${polityVisuals.image(15)}<small>Indian Polity</small><h1>Constitution articles</h1></header>
       <div class="fc-numbers">${counts()}</div>
       ${c?`<section class="box fc-resume"><div class="between"><b>${esc(c.title)}</b><small>${c.at} / ${c.keys.length}</small></div>
         ${bar(c.at,c.keys.length)}${btn('Resume articles','go:cards/articles','arrow','primary wide')}</section>`:''}

@@ -69,7 +69,8 @@ function theoryChapterListHtml(book, qRaw) {
   return list.map((ch, idx) => {
     const read = !!st.theoryRead?.[book.id + ':' + ch.id];
     return row(esc(ch.title), (ch.readMin || 10) + ' min' + (read ? ' · Read' : ''),
-      'go:theory/' + book.id + '/' + ch.id, '<span class="badge ' + (read ? 'done' : '') + '">' +
+      'go:theory/' + book.id + '/' + ch.id, book.id === 'polity' ?
+        polityVisuals.thumbnail(+ch.num, read ? I('tick', 14) : esc(ch.num)) : '<span class="badge ' + (read ? 'done' : '') + '">' +
       (read ? I('tick', 17) : esc(ch.num)) + '</span>', 'theory-ch-row');
   }).join('');
 }
@@ -192,6 +193,7 @@ function theoryChapterView(slug, chId) {
     '<div class="eyebrow" style="color:var(--pack-fg,var(--green))">Chapter ' + esc(ch.num) + ' · ' + esc(ch.weightage || 'SSC CGL Core') + ' · ' + (ch.readMin || 10) + ' min read</div>' +
     '<h1>' + esc(ch.title) + '</h1>' +
     '<p class="muted" style="margin-top:4px;line-height:1.5">' + esc(ch.tagline) + '</p>' +
+    (book.id === 'polity' ? polityVisuals.card(Math.max(idx, 0) + 1) : '') +
     '<p class="lead space">' + theoryInline(ch.bigIdea) + '</p>' +
     '<details class="fold space"><summary>Key terms and sources</summary>' +
       (ch.anchors?.length ? '<div class="th-anchors">' + ch.anchors.map(a => '<span class="pill">' + esc(a) + '</span>').join('') + '</div>' : '') +

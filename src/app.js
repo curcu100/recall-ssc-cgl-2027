@@ -166,7 +166,7 @@ function updateReadProgress(){
 
 function frame(){
   document.body.classList.toggle('in-vault',view==='vault');
-  let cur=({vault:'subjects',theory:'subjects',daily:'today',maps:'subjects',map:'subjects',subject:'subjects',lesson:'subjects',reader:'subjects',chapters:'subjects',library:'subjects',notes:'subjects',note:'subjects',quiz:'practice',cards:'revision',articles:'revision',report:'practice',papers:'practice',paper:'practice',review72:'practice',notebook:'revision',roadmap:'today'})[view]||view;
+  let cur=({vault:'subjects',polity:'subjects',theory:'subjects',daily:'today',maps:'subjects',map:'subjects',subject:'subjects',lesson:'subjects',reader:'subjects',chapters:'subjects',library:'subjects',notes:'subjects',note:'subjects',quiz:'practice',cards:'revision',articles:'revision',report:'practice',papers:'practice',paper:'practice',review72:'practice',notebook:'revision',roadmap:'today'})[view]||view;
   let tabs=[['today','Today','home'],['subjects','Subjects','subjects'],['practice','Practice','practice'],['revision','Revise','rev'],['progress','Progress','progress']];
   let nav=tabs.map(([id,lbl,ic])=>'<button type="button" data-do="go:'+id+'" '+(cur===id?'aria-current="page" class="on"':'')+'>'+I(ic,20)+lbl+'</button>').join('');
   if($('desktopNav'))$('desktopNav').innerHTML=nav+
@@ -199,6 +199,7 @@ function render(keep=false){
   const routes={
     today,daily:()=>before('Today','go:today')+'<article id="qd" class="box quizbox">'+dailyBox()+'</article>',roadmap,chapters,subjects:directory,subject,lesson,library,reader,search,
     practice,papers,paper,review72,revision,progress:progressView,quiz,cards:flashcards.reader,articles:flashcards.library,report,notebook,
+    polity:polityVisuals.gallery,
     maps:mindMaps.library,
     vault:()=>theoryVault.page(rawParts.slice(1).join('/')),
     map:()=>mindMaps.reader(rawParts.slice(1).join('/')),
@@ -290,6 +291,7 @@ function subject(){
     '<div class="row subject-heading">'+pic(arg)+'<div class="grow"><h1>'+subjects[arg]+'</h1><p class="muted">'+n+' of '+a.length+' lessons complete</p></div></div>'+
     bar(n,a.length)+collectionSwitch(arg,'subject/'+arg+(library?'/library':''))+
     (arg===7?row('Current affairs notebook','Course through Dec 2026 · Add newer events','go:notebook','note'):'')+
+    (arg===0?polityVisuals.entry():'')+
     (library?shelf(arg):
       subjectActions(arg)+(arg===0?flashcards.entry():'')+subjectList(arg));
 }
@@ -309,6 +311,7 @@ function lesson(){
   st.last=i;st.marks[i]=1;save();
   return '<article class="lesson"><div class="between">'+before(subjects[l.s],'go:subject/'+l.s)+'<div class="row" style="margin-top:-10px">'+icon('note','note:'+i,'Lesson notes',!!st.notes[i])+btn('Aa','size','','link')+'</div></div>'+
     '<div class="eyebrow">'+esc(l.g)+' · '+minutes(i)+' min</div><h1>'+esc(l.t)+'</h1>'+
+    (l.s===0?polityVisuals.lessonCard(i):'')+
     '<p class="lead">'+esc(l.intro)+'</p>'+
     '<div class="lesson-tools row">'+btn('Mind map','go:map/lesson/'+i,'mind','link')+btn('Study aids','aids:'+i,'bulb','link')+btn('Study unit','go:roadmap/unit/'+course.byLesson.get(i).id,'layers','link')+'</div>'+
     '<div class="between subhead"><h3>'+l.f.length+' key facts</h3>'+btn('Test recall','startcards:lesson:'+i,'rev','link')+'</div>'+
@@ -608,7 +611,7 @@ function settings(){
     (deferredInstall?row('Install app','Add Recall to your Android home screen','installpwa','download','current'):'')+
     '<details class="fold"><summary>Progress backup</summary><p class="fine muted">Progress stays offline on this device. Export a JSON backup before clearing site data or moving phones.</p><div class="row">'+btn('Export','export','export','primary wide')+btn('Import','import','','secondary wide')+'</div><input id="importfile" type="file" accept=".json,application/json" style="display:none"></details>'+
     row('Reset progress','Start over and keep your notes','resetprogress','again','reset-entry')+
-    row('About & sources','Recall · SSC CGL 2027 · v7.8.0','about','info')+'</div>');
+    row('About & sources','Recall · SSC CGL 2027 · v7.9.0','about','info')+'</div>');
 }
 function sizeDialog(){modal('Reading size','<div class="tip lead">The Assembly adopted the Constitution on 26 November 1949.</div><div class="tabs">'+[15,16,17,19,21,23].map(n=>btn(n+' px','text:'+n,'',st.size===n?'on':'')).join('')+'</div>'+btn('Done','dismiss','tick','primary wide'))}
 function goalDialog(){modal('Daily goals','<form id="goalsform" class="stack"><p class="fine muted">2 lessons for a light day, 4 standard, 6 intensive. Keep room for flashcard revision.</p>'+['Lessons','Questions','Flashcards'].map((t,j)=>'<label>'+t+'<input type="number" inputmode="numeric" value="'+st.goals[j]+'" min="1" max="'+[L.length,500,500][j]+'" required></label>').join('')+'<button class="primary wide">Save goals</button></form>')}
@@ -737,6 +740,7 @@ document.addEventListener('click',ev=>{
   if(z?.tier&&z.end<=Date.now()){tick();return}
   if(a.startsWith('vt-'))return theoryVault.action(el,a,x);
   if(a.startsWith('rs-'))return revisionSheets.action(el,a,x);
+  if(a==='pv-open')return polityVisuals.open(n,v);
   if(a.startsWith('fc-'))return flashcards.action(el,a,x);
   if(a.startsWith('mm-'))return mindMaps.action(el,a,x);
   if(a.startsWith('th-')||a==='cleartheoryfilter')return theoryAction(el,a,parts);

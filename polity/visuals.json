@@ -1,0 +1,552 @@
+[
+  {
+    "chapter": "t01-historical-background",
+    "alt": "A river port with sailing ships and a colonial administration building.",
+    "title": "From dyarchy to autonomy",
+    "lead": "In British India, who ran a province? Look for three shifts in representation and executive power.",
+    "points": [
+      [
+        "1909 · Elections",
+        "The Indian Councils Act introduced separate electorates for Muslims."
+      ],
+      [
+        "1919 · Dyarchy",
+        "Governors and their executive councils handled reserved subjects. Ministers handled transferred subjects."
+      ],
+      [
+        "1935 · Autonomy",
+        "The Government of India Act abolished provincial dyarchy and introduced provincial autonomy."
+      ]
+    ],
+    "question": "Which reform divided provincial subjects into reserved and transferred groups?",
+    "answer": "The Government of India Act, 1919."
+  },
+  {
+    "chapter": "t02-making-constitution",
+    "alt": "Delegates in an assembly hall listen to the chair.",
+    "title": "From Assembly to Republic",
+    "lead": "The Constituent Assembly adopted the Constitution two months before most of it took effect.",
+    "points": [
+      [
+        "9 Dec 1946",
+        "The Assembly met for the first time, with Sachchidananda Sinha as temporary chairman."
+      ],
+      [
+        "26 Nov 1949",
+        "The Assembly adopted the Constitution. Some provisions took effect that day."
+      ],
+      [
+        "26 Jan 1950",
+        "Most provisions came into force and India became a republic."
+      ]
+    ],
+    "question": "Why do we mark Constitution Day in November and Republic Day in January?",
+    "answer": "November marks adoption. January marks the start of the Republic."
+  },
+  {
+    "chapter": "t03-salient-features-sources-schedules",
+    "alt": "Three law books marked with different ribbons.",
+    "title": "Three Schedules to remember",
+    "lead": "Think of the Schedules as reference pages. Which one would you open to look up a lawmaking power, a language or defection?",
+    "points": [
+      [
+        "Seventh Schedule",
+        "The Union, State and Concurrent Lists divide lawmaking subjects."
+      ],
+      [
+        "Eighth Schedule",
+        "This Schedule lists the languages recognised in the Constitution."
+      ],
+      [
+        "Tenth Schedule",
+        "It sets out when legislators can lose their seats for defection."
+      ]
+    ],
+    "question": "An MLA switches parties. Which Schedule should you check for disqualification?",
+    "answer": "The Tenth Schedule."
+  },
+  {
+    "chapter": "t04-preamble-parts",
+    "alt": "An open, illuminated manuscript and a fountain pen.",
+    "title": "Read the Preamble in order",
+    "lead": "Read the Preamble as three answers. Who gives the Constitution its authority? What kind of state is India? What does it promise?",
+    "points": [
+      [
+        "Source of power",
+        "The opening words, “We, the People of India”, place authority with the people."
+      ],
+      [
+        "Type of state",
+        "India is a sovereign, socialist, secular, democratic republic."
+      ],
+      [
+        "Goals",
+        "The Preamble promises justice, liberty and equality, and calls for fraternity."
+      ]
+    ],
+    "question": "Which ideal links individual dignity with national unity and integrity?",
+    "answer": "Fraternity."
+  },
+  {
+    "chapter": "t05-union-territory-states",
+    "alt": "A bridge joins two towns on opposite banks of a river.",
+    "title": "Changing a state boundary",
+    "lead": "Imagine a river marks a state boundary. Under Article 3, who can change that boundary?",
+    "points": [
+      [
+        "State views",
+        "The President refers the proposal to the affected state legislature and sets a time for its views."
+      ],
+      [
+        "Recommendation",
+        "The Bill can be introduced only on the President’s recommendation and after the time for state views has expired."
+      ],
+      [
+        "Parliament",
+        "Parliament can pass the Bill even if the state legislature objects."
+      ]
+    ],
+    "question": "Can an affected state legislature veto a boundary change under Article 3?",
+    "answer": "No. Parliament may proceed after the period for views expires."
+  },
+  {
+    "chapter": "t06-citizenship",
+    "alt": "A traveller holds a passport at an airport.",
+    "title": "How citizenship can end",
+    "lead": "Moving abroad alone does not end Indian citizenship. The Citizenship Act, 1955 provides three ways it can end.",
+    "points": [
+      [
+        "Renunciation",
+        "An adult citizen of full capacity makes a declaration. Citizenship ends when the declaration is registered."
+      ],
+      [
+        "Termination",
+        "Voluntarily acquiring another country’s citizenship generally ends Indian citizenship."
+      ],
+      [
+        "Deprivation",
+        "The Union government can withdraw citizenship in specified cases, such as naturalisation obtained by fraud."
+      ]
+    ],
+    "question": "Which route generally applies when an Indian citizen voluntarily becomes a citizen of another country?",
+    "answer": "Termination under Section 9 of the Citizenship Act."
+  },
+  {
+    "chapter": "t07-fr-equality",
+    "alt": "An even balance above people of different faiths and backgrounds.",
+    "title": "Who can claim equality?",
+    "lead": "Who stands equally before the law? Watch how the wording shifts from “person” to “citizen”.",
+    "points": [
+      [
+        "Article 14",
+        "Every person has equality before the law and equal protection of the laws in India."
+      ],
+      [
+        "Article 15",
+        "The State cannot discriminate against citizens solely on religion, race, caste, sex or place of birth."
+      ],
+      [
+        "Article 16",
+        "Citizens have equal opportunity in employment or appointment to offices under the State."
+      ]
+    ],
+    "question": "Which of these guarantees can a foreign visitor invoke in India?",
+    "answer": "Article 14 protects every person in India."
+  },
+  {
+    "chapter": "t08-fr-freedom",
+    "alt": "A woman addresses a public gathering at a microphone.",
+    "title": "Speech, punishment and liberty",
+    "lead": "Speaking at a rally, facing a criminal charge and being deprived of liberty raise different constitutional questions.",
+    "points": [
+      [
+        "Article 19",
+        "Citizens enjoy six freedoms, including speech and peaceful, unarmed assembly, subject to reasonable restrictions."
+      ],
+      [
+        "Article 20",
+        "No retrospective criminal penalties, prosecution and punishment twice for the same offence, or compelled self-incrimination."
+      ],
+      [
+        "Article 21",
+        "The State needs a fair, just and reasonable legal procedure to take away life or personal liberty."
+      ]
+    ],
+    "question": "A law increases a criminal penalty after the offence. Which article bars applying the higher penalty retrospectively?",
+    "answer": "Article 20(1)."
+  },
+  {
+    "chapter": "t09-fr-remedies-writs",
+    "alt": "A lawyer presents a petition to a judge.",
+    "title": "Match the writ to the problem",
+    "lead": "A lawyer asks the court to intervene. Match the problem to one of these three constitutional writs.",
+    "points": [
+      [
+        "Habeas corpus",
+        "A court examines the legality of detention and can order release if it is unlawful."
+      ],
+      [
+        "Mandamus",
+        "A court directs an authority to perform a public duty that the law requires."
+      ],
+      [
+        "Quo warranto",
+        "A court asks what legal authority a person has to hold a public office."
+      ]
+    ],
+    "question": "An official lacks a qualification required by law for the post. Which writ challenges the appointment?",
+    "answer": "Quo warranto."
+  },
+  {
+    "chapter": "t10-dpsp-basic-structure",
+    "alt": "A health worker advises a parent and child at a rural clinic.",
+    "title": "Directive Principles in daily life",
+    "lead": "Why would the State support a village clinic? Directive Principles guide public policy, even though courts cannot enforce them directly.",
+    "points": [
+      [
+        "Article 40",
+        "The State should organise village panchayats and give them powers of self-government."
+      ],
+      [
+        "Article 45",
+        "The State should provide early childhood care and education for children below six."
+      ],
+      [
+        "Article 47",
+        "The State must treat better nutrition, living standards and public health as primary duties."
+      ]
+    ],
+    "question": "Which provision covers early childhood care before the school-age guarantee in Article 21A begins?",
+    "answer": "Article 45, a Directive Principle."
+  },
+  {
+    "chapter": "t11-fundamental-duties",
+    "alt": "A schoolgirl and an older man plant a sapling together.",
+    "title": "Three duties of citizens",
+    "lead": "Planting a tree is one way to fulfil a Fundamental Duty. Find its clause among these three neighbours in Article 51A.",
+    "points": [
+      [
+        "Article 51A(f)",
+        "Value and preserve the heritage of India’s composite culture."
+      ],
+      [
+        "Article 51A(g)",
+        "Protect and improve the natural environment and show compassion for living creatures."
+      ],
+      [
+        "Article 51A(h)",
+        "Develop scientific temper, humanism and a spirit of inquiry and reform."
+      ]
+    ],
+    "question": "Which clause covers a citizen’s duty towards forests and rivers?",
+    "answer": "Article 51A(g). Article 48A gives the State a related directive."
+  },
+  {
+    "chapter": "t12-amendments",
+    "alt": "A pen rests beside proposed revisions to a bound text.",
+    "title": "The amendment vote",
+    "lead": "To amend the Constitution under Article 368, each House must meet both voting thresholds separately.",
+    "points": [
+      [
+        "Total membership",
+        "More than half of the House’s total membership must vote in favour."
+      ],
+      [
+        "Present and voting",
+        "At least two-thirds of members present and voting must support the amendment."
+      ],
+      [
+        "State ratification",
+        "For specified federal matters, at least half the state legislatures must also ratify the amendment."
+      ]
+    ],
+    "question": "A House has 100 members. Of 60 voting, 40 support the amendment. Does it pass?",
+    "answer": "No. It reaches two-thirds of votes cast, but needs at least 51 votes to clear the total membership test."
+  },
+  {
+    "chapter": "t13-president-vp",
+    "alt": "The dome and gardens of Rashtrapati Bhavan in New Delhi.",
+    "title": "Who elects the President?",
+    "lead": "Compare the two electoral colleges for President and Vice-President. Which members have a vote in each?",
+    "points": [
+      [
+        "Elected MPs",
+        "Elected members of both Houses of Parliament vote in both elections."
+      ],
+      [
+        "Nominated MPs",
+        "They vote only in the Vice-President’s election."
+      ],
+      [
+        "Elected MLAs",
+        "An elected member of a state Legislative Assembly votes for President, but has no vote in the Vice-President’s election."
+      ]
+    ],
+    "question": "Which of the two elections includes nominated members of the Rajya Sabha?",
+    "answer": "Only the Vice-President’s election."
+  },
+  {
+    "chapter": "t14-pm-com-ag",
+    "alt": "Ministers discussing papers around a table.",
+    "title": "Who advises whom?",
+    "lead": "At the Union level, distinguish the head of the ministry, the ministers as a group and the government’s legal adviser.",
+    "points": [
+      [
+        "Prime Minister",
+        "The President appoints the Prime Minister, who recommends the other ministers."
+      ],
+      [
+        "Ministers",
+        "The Council advises the President and answers collectively to the Lok Sabha."
+      ],
+      [
+        "Attorney General",
+        "The President appoints the Union’s chief law officer under Article 76."
+      ]
+    ],
+    "question": "Which House can remove the Union ministry through a no-confidence motion?",
+    "answer": "The Lok Sabha, under the principle of collective responsibility."
+  },
+  {
+    "chapter": "t15-parliament-structure",
+    "alt": "The circular former Parliament House, now known as Samvidhan Sadan.",
+    "title": "Who makes up Parliament?",
+    "lead": "Parliament once met in this circular building. Under Article 79, Parliament has three parts, even though only two are Houses.",
+    "points": [
+      [
+        "Lok Sabha",
+        "Voters choose their representatives directly. The House normally lasts five years unless dissolved earlier."
+      ],
+      [
+        "Rajya Sabha",
+        "The Council of States continues permanently. About one-third of its members retire every two years."
+      ],
+      [
+        "President",
+        "The President summons the Houses and considers Bills presented for assent."
+      ]
+    ],
+    "question": "Which House continues when the Lok Sabha is dissolved?",
+    "answer": "The Rajya Sabha."
+  },
+  {
+    "chapter": "t16-parliament-officers",
+    "alt": "A presiding officer calls on members in a legislative chamber.",
+    "title": "Questioning ministers",
+    "lead": "A member wants to question a minister. The form of the question determines the kind of reply.",
+    "points": [
+      [
+        "Starred",
+        "The minister answers orally. Members can ask supplementary questions."
+      ],
+      [
+        "Unstarred",
+        "The minister gives a written answer. Members cannot ask supplementaries on it."
+      ],
+      [
+        "Short notice",
+        "An urgent matter of public importance can receive an oral answer with shorter notice."
+      ]
+    ],
+    "question": "A member wants a written reply without supplementary questions. Which form fits?",
+    "answer": "An unstarred question."
+  },
+  {
+    "chapter": "t17-legislative-budget-committees",
+    "alt": "A bundle of legislative papers in front of the former Parliament House.",
+    "title": "A Money Bill’s route",
+    "lead": "Follow a Money Bill from introduction to assent. The Lok Sabha has the final say on changes recommended by the Rajya Sabha.",
+    "points": [
+      [
+        "Lok Sabha",
+        "A Money Bill starts here on the President’s recommendation. The Speaker certifies it."
+      ],
+      [
+        "Rajya Sabha",
+        "The Council has 14 days to return the Bill with recommendations."
+      ],
+      [
+        "Final text",
+        "The Lok Sabha may accept or reject each recommendation. The Bill then goes to the President for assent."
+      ]
+    ],
+    "question": "What if the Rajya Sabha keeps the Bill beyond 14 days?",
+    "answer": "Both Houses are deemed to have passed the text approved by the Lok Sabha."
+  },
+  {
+    "chapter": "t18-state-executive-legislature",
+    "alt": "Vidhana Soudha in Bengaluru, home of the Karnataka Legislature.",
+    "title": "State government and confidence",
+    "lead": "In a state such as Karnataka, who appoints the ministry and whose confidence must it keep?",
+    "points": [
+      [
+        "Governor",
+        "The Governor appoints the Chief Minister and, on the Chief Minister’s advice, the other ministers."
+      ],
+      [
+        "Chief Minister",
+        "The Chief Minister heads the Council that aids and advises the Governor."
+      ],
+      [
+        "Ministers",
+        "The state Council of Ministers answers collectively to the Legislative Assembly."
+      ]
+    ],
+    "question": "In a state with two Houses, can the Legislative Council remove the ministry by a no-confidence vote?",
+    "answer": "No. The ministry is collectively responsible to the Legislative Assembly."
+  },
+  {
+    "chapter": "t19-supreme-court",
+    "alt": "The central dome and entrance of the Supreme Court of India.",
+    "title": "Supreme Court powers",
+    "lead": "The Supreme Court can hear original disputes, decide appeals and advise the President.",
+    "points": [
+      [
+        "Original",
+        "Article 131 covers certain disputes over legal rights between governments, such as a dispute between two states."
+      ],
+      [
+        "Appellate",
+        "The Court can hear appeals from High Courts in qualifying constitutional, civil and criminal cases."
+      ],
+      [
+        "Advisory",
+        "Article 143 allows the President to refer questions of public importance for the Court’s opinion."
+      ]
+    ],
+    "question": "The President seeks the Court’s opinion on a legal question. Which jurisdiction applies?",
+    "answer": "Advisory jurisdiction under Article 143."
+  },
+  {
+    "chapter": "t20-high-courts-subordinate",
+    "alt": "Lawyers outside the red and white façade of Calcutta High Court.",
+    "title": "High Court powers",
+    "lead": "A High Court can protect rights, supervise courts and tribunals, and oversee the district judiciary.",
+    "points": [
+      [
+        "Article 226",
+        "The High Court can issue writs to enforce Fundamental Rights and other legal rights."
+      ],
+      [
+        "Article 227",
+        "It supervises courts and tribunals within its territory, except those established under armed forces laws."
+      ],
+      [
+        "Article 235",
+        "It exercises administrative control over district courts and courts subordinate to them."
+      ]
+    ],
+    "question": "Which article gives High Courts a wider writ jurisdiction than the Supreme Court has under Article 32?",
+    "answer": "Article 226."
+  },
+  {
+    "chapter": "t21-local-government",
+    "alt": "Villagers gather under a banyan tree to discuss local affairs.",
+    "title": "From village to city",
+    "lead": "Article 243Q distinguishes three municipal bodies according to the nature and scale of an urban area.",
+    "points": [
+      [
+        "Nagar Panchayat",
+        "A transitional area is moving from rural to urban."
+      ],
+      [
+        "Municipal Council",
+        "This body serves a smaller urban area."
+      ],
+      [
+        "Corporation",
+        "A Municipal Corporation serves a larger urban area."
+      ]
+    ],
+    "question": "Which body normally serves a settlement in transition from rural to urban?",
+    "answer": "A Nagar Panchayat."
+  },
+  {
+    "chapter": "t22-centre-state-relations",
+    "alt": "A passenger train crosses a river on a railway bridge.",
+    "title": "Who can make the law?",
+    "lead": "Who makes laws about the train crossing this bridge? Article 246 and the Seventh Schedule divide lawmaking powers.",
+    "points": [
+      [
+        "Union List",
+        "Parliament legislates on national matters such as defence and railways."
+      ],
+      [
+        "State List",
+        "State legislatures normally handle subjects such as police and agriculture."
+      ],
+      [
+        "Concurrent List",
+        "Parliament and state legislatures can both make laws on subjects such as forests and marriage."
+      ]
+    ],
+    "question": "Which list allows both Parliament and state legislatures to make laws on forests?",
+    "answer": "The Concurrent List."
+  },
+  {
+    "chapter": "t23-constitutional-statutory-bodies",
+    "alt": "A voter shows her inked finger outside a polling station.",
+    "title": "Three kinds of public bodies",
+    "lead": "What gives the Election Commission its authority? Classify each public body by the legal source of its powers.",
+    "points": [
+      [
+        "Constitutional",
+        "The Constitution itself provides for the Election Commission of India under Article 324."
+      ],
+      [
+        "Statutory",
+        "An Act of Parliament created the Lokpal."
+      ],
+      [
+        "Executive",
+        "The Union government established NITI Aayog through a Cabinet resolution."
+      ]
+    ],
+    "question": "The Finance Commission derives its authority from Article 280. What kind of body is it?",
+    "answer": "A constitutional body."
+  },
+  {
+    "chapter": "t24-emergency-languages-areas",
+    "alt": "The former Parliament House lit up on a rainy evening.",
+    "title": "Three emergency provisions",
+    "lead": "A crisis alone does not justify an emergency proclamation. First identify the specific constitutional ground.",
+    "points": [
+      [
+        "Article 352",
+        "A National Emergency can arise from war, external aggression or armed rebellion."
+      ],
+      [
+        "Article 356",
+        "President’s Rule can follow when a state government cannot function in accordance with the Constitution."
+      ],
+      [
+        "Article 360",
+        "A Financial Emergency requires a threat to the financial stability or credit of India or any part of it."
+      ]
+    ],
+    "question": "Which provision concerns the failure of constitutional machinery in a state?",
+    "answer": "Article 356."
+  },
+  {
+    "chapter": "t25-acts-judgements-bns-articles",
+    "alt": "Law reports and scales of justice overlooking the Supreme Court.",
+    "title": "Three landmark judgments",
+    "lead": "Match each Supreme Court ruling to the constitutional principle it established or clarified.",
+    "points": [
+      [
+        "Kesavananda Bharati",
+        "In 1973, the Court held that Parliament cannot destroy the Constitution’s basic structure through amendment."
+      ],
+      [
+        "Maneka Gandhi",
+        "In 1978, the Court required a fair, just and reasonable procedure for depriving someone of personal liberty."
+      ],
+      [
+        "Puttaswamy",
+        "In 2017, the Court recognised privacy as a Fundamental Right."
+      ]
+    ],
+    "question": "Which judgment limits Parliament’s power to amend the Constitution?",
+    "answer": "Kesavananda Bharati v. State of Kerala, 1973."
+  }
+]

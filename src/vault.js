@@ -279,7 +279,7 @@ const theoryVault=(()=>{
     const meta=minutesRead?I('clock',14)+minutesRead+' min':kind==='source'?list.length+' pages':ch?.pdfRange;
     const pager=(d,label)=>d?'<button data-do="'+open(d)+'"><small>'+label+'</small><span>'+esc(d.short||d.title)+'</span></button>':'<span></span>';
     return '<article class="vt-article" id="vt-start" data-sub="'+doc.s+'">'+
-      '<div class="vt-cover">'+vaultArt(doc.s)+'</div>'+
+      polityVisuals.cover(doc)+
       '<div class="vt-meta"><span>'+types[kind]+' '+num+'</span>'+(meta?'<small>'+meta+'</small>':'')+readAction()+'</div>'+
       '<h1>'+esc(title)+'</h1>'+
       (kind==='theory'?'<p class="vt-sub">'+esc(ch.tagline)+'</p>':'')+

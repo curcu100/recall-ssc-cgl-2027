@@ -291,7 +291,7 @@ const mindMaps = (() => {
       '" aria-label="Mind map" style="--groups:' + (groups?.length || 0) +
       ';--rows:' + Math.ceil(sheet.facts.length / 2) + '">' +
         '<svg class="mm-edges" aria-hidden="true"></svg>' +
-        '<div class="mm-root"><div class="mm-title">' + (study ? vaultArt(current.subject) : '') +
+        '<div class="mm-root"><div class="mm-title">' + (study ? polityVisuals.mapArt(current) : '') +
         '<span>' + I('mind', 17) + esc(label) + '</span><h1>' + esc(current.title) + '</h1></div>' +
         (topic ? '<p class="mm-topic">' + esc(topic) + '</p>' : '') +
         (study && sheet.intro ? '<p class="mm-intro">' + esc(sheet.intro) + '</p>' : '') +

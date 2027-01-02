@@ -1,0 +1,602 @@
+{
+  "1": {
+    "title": "Who drafted the Constitution?",
+    "lead": "The Assembly had a president, a constitutional adviser and a separate committee to prepare the draft.",
+    "points": [
+      [
+        "Rajendra Prasad",
+        "As elected president, he presided over the Constituent Assembly."
+      ],
+      [
+        "B. N. Rau",
+        "As constitutional adviser, he prepared an initial draft for the Drafting Committee."
+      ],
+      [
+        "B. R. Ambedkar",
+        "He chaired the Drafting Committee and presented its draft to the Assembly."
+      ]
+    ],
+    "question": "Who prepared the initial draft that the committee examined?",
+    "answer": "B. N. Rau, the constitutional adviser."
+  },
+  "3": {
+    "title": "Where did these ideas come from?",
+    "lead": "India’s framers adapted features of several constitutions to Indian conditions.",
+    "points": [
+      [
+        "United Kingdom",
+        "The parliamentary Cabinet model links ministers to the legislature through collective responsibility."
+      ],
+      [
+        "United States",
+        "Fundamental Rights and judicial review draw on the American constitutional model."
+      ],
+      [
+        "Ireland",
+        "The Directive Principles of State Policy draw on the Irish Constitution."
+      ]
+    ],
+    "question": "Which country inspired the principles that guide state policy in Part IV?",
+    "answer": "Ireland."
+  },
+  "5": {
+    "title": "The first six Schedules",
+    "lead": "Read the first six Schedules in pairs. Two list territories and pay, two cover oaths and seats, and two deal with tribal administration.",
+    "points": [
+      [
+        "I and II",
+        "The First lists states and Union territories. The Second covers pay and allowances for specified offices."
+      ],
+      [
+        "III and IV",
+        "The Third gives forms of oaths and affirmations. The Fourth allocates Rajya Sabha seats."
+      ],
+      [
+        "V and VI",
+        "The Fifth covers Scheduled Areas and Scheduled Tribes outside Assam, Meghalaya, Tripura and Mizoram. The Sixth covers tribal areas in those four states."
+      ]
+    ],
+    "question": "Which Schedule tells you how many Rajya Sabha seats a state has?",
+    "answer": "The Fourth Schedule."
+  },
+  "20": {
+    "title": "Offence, procedure or evidence?",
+    "lead": "A criminal case raises three questions. What is the offence? How does the case proceed? What evidence can the court consider?",
+    "points": [
+      [
+        "BNS · Offences",
+        "The Bharatiya Nyaya Sanhita defines offences and punishments. It replaced the Indian Penal Code."
+      ],
+      [
+        "BNSS · Procedure",
+        "The Bharatiya Nagarik Suraksha Sanhita governs criminal procedure. It replaced the Code of Criminal Procedure."
+      ],
+      [
+        "BSA · Evidence",
+        "The Bharatiya Sakshya Adhiniyam sets rules of evidence. It replaced the Indian Evidence Act."
+      ]
+    ],
+    "question": "Which law would you consult for the procedure in a criminal trial?",
+    "answer": "The Bharatiya Nagarik Suraksha Sanhita (BNSS)."
+  },
+  "210": {
+    "title": "Three Assembly counts",
+    "lead": "Partition changed the territory the Assembly represented. The number of signatories was smaller than the Assembly’s final strength.",
+    "points": [
+      [
+        "389 seats",
+        "The original plan allotted 292 seats to governors’ provinces, four to Chief Commissioners’ provinces and 93 to princely states."
+      ],
+      [
+        "299 members",
+        "After Partition, the Assembly’s strength fell to 299."
+      ],
+      [
+        "284 signatures",
+        "On 24 January 1950, 284 members signed the Constitution."
+      ]
+    ],
+    "question": "How many seats did the Assembly have after Partition?",
+    "answer": "299. The figure 284 counts the signatories."
+  },
+  "213": {
+    "title": "Who holds each right?",
+    "lead": "Religious groups, sections of citizens and minorities have distinct constitutional protections.",
+    "points": [
+      [
+        "Article 26",
+        "A religious denomination can manage its own religious affairs, subject to public order, morality and health."
+      ],
+      [
+        "Article 29(1)",
+        "Any section of citizens in India with a distinct language, script or culture can conserve it."
+      ],
+      [
+        "Article 30(1)",
+        "Religious and linguistic minorities can establish and administer educational institutions of their choice."
+      ]
+    ],
+    "question": "Can a group of citizens conserve its distinct script even if it is in the majority?",
+    "answer": "Yes. Article 29(1) protects any section of citizens in India with a distinct script."
+  },
+  "219": {
+    "title": "Where does public money go?",
+    "lead": "Follow three kinds of Union money. A tax receipt, a provident fund deposit and an urgent advance take different routes.",
+    "points": [
+      [
+        "Article 266(1)",
+        "Union revenues, borrowings and loan recoveries enter the Consolidated Fund of India."
+      ],
+      [
+        "Article 266(2)",
+        "Other public money, including provident fund deposits, goes to the Public Account of India."
+      ],
+      [
+        "Article 267(1)",
+        "The Contingency Fund of India provides advances for unforeseen expenditure pending parliamentary authorisation."
+      ]
+    ],
+    "question": "Where would the Union record a provident fund deposit?",
+    "answer": "In the Public Account of India under Article 266(2)."
+  },
+  "222": {
+    "title": "Three proposals for Panchayati Raj",
+    "lead": "Which committee proposed three tiers, which proposed two, and which wanted constitutional recognition?",
+    "points": [
+      [
+        "Balwant Rai Mehta",
+        "In 1957, the committee recommended three tiers of local government at village, block and district levels."
+      ],
+      [
+        "Ashok Mehta",
+        "In 1978, the committee proposed two tiers, the district and the mandal."
+      ],
+      [
+        "L. M. Singhvi",
+        "In 1986, the committee recommended constitutional recognition for Panchayati Raj institutions."
+      ]
+    ],
+    "question": "Which committee proposed the district and mandal model?",
+    "answer": "The Ashok Mehta Committee."
+  },
+  "225": {
+    "title": "Which Act can help?",
+    "lead": "A request for public records, a consumer complaint and a need for legal aid each point to a different Act.",
+    "points": [
+      [
+        "Right to Information Act, 2005",
+        "Citizens can request information held by public authorities, subject to exemptions."
+      ],
+      [
+        "Consumer Protection Act, 2019",
+        "Consumers can seek redress for disputes. This Act also created the Central Consumer Protection Authority."
+      ],
+      [
+        "Legal Services Authorities Act, 1987",
+        "This Act provides for free legal services for eligible people and the organisation of Lok Adalats."
+      ]
+    ],
+    "question": "Which Act provides the legal framework for Lok Adalats?",
+    "answer": "The Legal Services Authorities Act, 1987."
+  },
+  "228": {
+    "title": "Murder under the IPC and BNS",
+    "lead": "Check the name of the code first. Then ask whether the question concerns the definition of murder or the punishment.",
+    "points": [
+      [
+        "IPC Section 302",
+        "The former Indian Penal Code prescribed punishment for murder here."
+      ],
+      [
+        "BNS Section 101",
+        "The Bharatiya Nyaya Sanhita defines when culpable homicide amounts to murder."
+      ],
+      [
+        "BNS Section 103",
+        "This section prescribes the punishment for murder under the BNS."
+      ]
+    ],
+    "question": "Which BNS section corresponds to IPC Section 302 on punishment for murder?",
+    "answer": "BNS Section 103. Section 101 defines murder."
+  },
+  "229": {
+    "title": "From a report to evidence",
+    "lead": "The BNSS governs criminal procedure. The BSA sets rules for evidence in court.",
+    "points": [
+      [
+        "BNSS 173",
+        "Police can record information about a cognizable offence even if it occurred outside their area."
+      ],
+      [
+        "BNSS 193",
+        "After completing the investigation, the police send their report to the Magistrate."
+      ],
+      [
+        "BSA 63",
+        "This section sets conditions for admitting computer outputs as evidence."
+      ]
+    ],
+    "question": "Which section allows a police station to record a Zero FIR?",
+    "answer": "Section 173 of the BNSS. The place of the offence need not fall within that station’s area."
+  },
+  "374": {
+    "title": "One High Court, several locations",
+    "lead": "A principal seat is the main location of a High Court. A bench can hear cases in another city.",
+    "points": [
+      [
+        "Rajasthan",
+        "Jodhpur is the principal seat. Jaipur has a bench."
+      ],
+      [
+        "Madhya Pradesh",
+        "Jabalpur is the principal seat. Indore and Gwalior have benches."
+      ],
+      [
+        "Karnataka",
+        "Bengaluru is the principal seat. Dharwad and Kalaburagi have benches."
+      ]
+    ],
+    "question": "Which High Court has benches at Indore and Gwalior, and where is its principal seat?",
+    "answer": "The Madhya Pradesh High Court, with its principal seat at Jabalpur."
+  },
+  "377": {
+    "title": "Which commission handles the complaint?",
+    "lead": "Three national commissions examine complaints about safeguards. Start with 338 and check the suffix.",
+    "points": [
+      [
+        "Article 338",
+        "National Commission for Scheduled Castes."
+      ],
+      [
+        "Article 338A",
+        "National Commission for Scheduled Tribes."
+      ],
+      [
+        "Article 338B",
+        "National Commission for Backward Classes."
+      ]
+    ],
+    "question": "Which article provides for the National Commission for Scheduled Tribes?",
+    "answer": "Article 338A. The B suffix belongs to the National Commission for Backward Classes."
+  },
+  "388": {
+    "title": "The National Flag in numbers",
+    "lead": "Picture the tricolour. Remember when its design was adopted, the proportions of the cloth and the wheel in the centre.",
+    "points": [
+      [
+        "22 July 1947",
+        "The Constituent Assembly adopted the design of India’s National Flag."
+      ],
+      [
+        "3 to 2",
+        "The flag is three units long for every two units of height."
+      ],
+      [
+        "24 spokes",
+        "The navy blue Ashoka Chakra sits in the middle of the white band."
+      ]
+    ],
+    "question": "If a flag is 90 cm long, how tall should it be?",
+    "answer": "60 cm. Divide the length by three and multiply by two."
+  },
+  "389": {
+    "title": "How Parliament approves spending",
+    "lead": "Follow the money through a grant, a withdrawal and the separate question of taxation.",
+    "points": [
+      [
+        "Demand for grant",
+        "Both Houses may discuss the Budget. Only the Lok Sabha votes on demands for grants."
+      ],
+      [
+        "Appropriation Act",
+        "This law permits withdrawals from the Consolidated Fund of India for approved expenditure."
+      ],
+      [
+        "Finance Bill",
+        "The government uses this Bill to give effect to its annual tax proposals."
+      ]
+    ],
+    "question": "Which law authorises withdrawals from the Consolidated Fund after grants are voted?",
+    "answer": "The Appropriation Act. It also covers expenditure charged on the Fund."
+  },
+  "400": {
+    "title": "Three ways to describe India",
+    "lead": "Each description answers a different question about how government works.",
+    "points": [
+      [
+        "Federal",
+        "Who shares power? The Constitution distributes authority between the Union and the states."
+      ],
+      [
+        "Parliamentary",
+        "Who can withdraw confidence from the Union ministry? The Lok Sabha."
+      ],
+      [
+        "Republic",
+        "How is the head of state chosen? India elects a President. The office is non-hereditary."
+      ]
+    ],
+    "question": "Which term explains why the Union ministry must retain the confidence of the Lok Sabha?",
+    "answer": "Parliamentary. The term describes the relationship between the ministry and the legislature."
+  },
+  "401": {
+    "title": "How courts interpret laws",
+    "lead": "Identify the problem in a law to find the doctrine a court may apply.",
+    "points": [
+      [
+        "Severability",
+        "A court may remove an invalid part if the rest of the law can work independently."
+      ],
+      [
+        "Pith and substance",
+        "When legislative lists overlap, the court identifies the true subject of the law."
+      ],
+      [
+        "Harmonious construction",
+        "The court reads apparently conflicting provisions together so both can work as far as possible."
+      ]
+    ],
+    "question": "One clause is invalid. Which doctrine may allow the rest of the law to stand?",
+    "answer": "Severability, if the remaining provisions can operate independently as intended."
+  },
+  "426": {
+    "title": "Three Assembly committee chairs",
+    "lead": "The Constituent Assembly divided its work among committees. Match the Union, the provinces and the draft to their chairs.",
+    "points": [
+      [
+        "Jawaharlal Nehru",
+        "He chaired the Union Powers Committee and the Union Constitution Committee."
+      ],
+      [
+        "Vallabhbhai Patel",
+        "He chaired the Provincial Constitution Committee."
+      ],
+      [
+        "B. R. Ambedkar",
+        "He chaired the Drafting Committee, which put the Assembly’s decisions into legal language."
+      ]
+    ],
+    "question": "Who chaired the Provincial Constitution Committee, and who chaired the Union Constitution Committee?",
+    "answer": "Vallabhbhai Patel chaired the provincial committee. Jawaharlal Nehru chaired the Union committee."
+  },
+  "430": {
+    "title": "Parliament and state legislatures",
+    "lead": "Match the parliamentary Houses with their state counterparts. Only some states have an upper House.",
+    "points": [
+      [
+        "Lower Houses",
+        "Voters directly elect members of the Lok Sabha and state Legislative Assemblies."
+      ],
+      [
+        "Upper Houses",
+        "The Rajya Sabha and state Legislative Councils continue when their lower Houses dissolve."
+      ],
+      [
+        "Staggered retirement",
+        "About one-third of members in each upper House retire every two years."
+      ]
+    ],
+    "question": "What happens to a state Legislative Council when the Legislative Assembly dissolves?",
+    "answer": "The Council continues. Its members retire in batches."
+  },
+  "431": {
+    "title": "When changing parties costs a seat",
+    "lead": "Under the Tenth Schedule, the rule depends on how a member entered the House.",
+    "points": [
+      [
+        "Party member",
+        "Voluntarily giving up party membership can lead to disqualification, even without a formal resignation."
+      ],
+      [
+        "Independent member",
+        "An elected independent is liable to disqualification for joining a party after election."
+      ],
+      [
+        "Nominated member",
+        "A nominated member without a party may join one within six months of taking the seat."
+      ]
+    ],
+    "question": "Can an elected independent use the six-month window to join a party?",
+    "answer": "No. That window applies to nominated members."
+  },
+  "518": {
+    "title": "Two Houses, three deadlines",
+    "lead": "Suppose a state Assembly passes a Bill and the Legislative Council takes no action. Which clock is running?",
+    "points": [
+      [
+        "Three months",
+        "If more than three months pass after an ordinary Bill is laid before the Council, the Assembly can pass it again."
+      ],
+      [
+        "One month",
+        "If the Council again does nothing for more than a month, the Bill is deemed passed in the form approved by the Assembly."
+      ],
+      [
+        "Fourteen days",
+        "The Council has 14 days to return a Money Bill with recommendations. The Assembly decides whether to accept them."
+      ]
+    ],
+    "question": "Which deadline applies the second time the Council receives an ordinary Bill?",
+    "answer": "One month. The three-month period applies on the first passage."
+  },
+  "520": {
+    "title": "Bail, bonds and sureties",
+    "lead": "A court agrees to release an accused person on bail. Who must give an undertaking?",
+    "points": [
+      [
+        "Bail",
+        "The accused is released from custody subject to conditions."
+      ],
+      [
+        "Bond",
+        "The accused gives a personal undertaking without a surety."
+      ],
+      [
+        "Bail bond",
+        "A surety also gives a guarantee for the accused."
+      ]
+    ],
+    "question": "Under the BNSS, which undertaking requires a surety?",
+    "answer": "A bail bond. A bond alone is the accused person’s own undertaking."
+  },
+  "535": {
+    "title": "Follow the hospital budget",
+    "lead": "A ministry plans to build hospitals. Follow the money from the estimates to Parliament’s review of the accounts.",
+    "points": [
+      [
+        "Estimates Committee",
+        "Members examine proposed spending and suggest ways to save money."
+      ],
+      [
+        "Comptroller and Auditor General",
+        "The CAG audits government accounts and reports on how public money was spent."
+      ],
+      [
+        "Public Accounts Committee",
+        "Members use audit reports to examine the accounts and question the ministry."
+      ]
+    ],
+    "question": "Which committee would use the CAG’s findings to question the ministry?",
+    "answer": "The Public Accounts Committee."
+  },
+  "546": {
+    "title": "Three ministries in sequence",
+    "lead": "Follow the change of Prime Minister from May 1996 to March 1998. Compare these particular terms.",
+    "points": [
+      [
+        "Atal Bihari Vajpayee",
+        "His brief first term began in May 1996."
+      ],
+      [
+        "H. D. Deve Gowda",
+        "The first United Front Prime Minister served from June 1996 to April 1997."
+      ],
+      [
+        "I. K. Gujral",
+        "The second United Front Prime Minister served from April 1997 to March 1998."
+      ]
+    ],
+    "question": "Who succeeded Deve Gowda as Prime Minister in April 1997?",
+    "answer": "I. K. Gujral. Vajpayee returned to office in March 1998."
+  },
+  "576": {
+    "title": "Who gets the tax revenue?",
+    "lead": "The government that imposes a tax may share the proceeds or leave them to another government.",
+    "points": [
+      [
+        "Article 268",
+        "The Union levies specified stamp duties. States collect and keep the proceeds arising in their territories."
+      ],
+      [
+        "Article 269A",
+        "The Union levies and collects GST on interstate supplies. The proceeds are apportioned between the Union and the states."
+      ],
+      [
+        "Article 270",
+        "Specified Union tax proceeds are shared with the states. A cess for a specific purpose falls outside this pool."
+      ]
+    ],
+    "question": "Which article covers GST on a supply from one state to another?",
+    "answer": "Article 269A."
+  },
+  "577": {
+    "title": "Parliament and the State List",
+    "lead": "States normally legislate on State List subjects. Here are three ways Parliament can step in.",
+    "points": [
+      [
+        "Article 249",
+        "In the national interest, Rajya Sabha can authorise Parliament by a resolution backed by at least two-thirds of members present and voting."
+      ],
+      [
+        "Article 250",
+        "Parliament can legislate on State List matters during a National Emergency."
+      ],
+      [
+        "Article 252",
+        "The legislatures of two or more states can pass resolutions asking Parliament to legislate for them."
+      ]
+    ],
+    "question": "Two states want the same law and both legislatures request it. Which article applies?",
+    "answer": "Article 252. Other states can later adopt the law by resolution."
+  },
+  "578": {
+    "title": "Three clocks for police custody",
+    "lead": "Under the ordinary BNSS section 187 procedure, distinguish the total police custody allowed from the window for using it.",
+    "points": [
+      [
+        "15 days in total",
+        "A magistrate may authorise police custody in parts. Each period counts towards the same limit."
+      ],
+      [
+        "First 40 days",
+        "This is the window for using those days when the statutory detention period is 60 days."
+      ],
+      [
+        "First 60 days",
+        "This is the corresponding window when the statutory detention period is 90 days."
+      ]
+    ],
+    "question": "Police custody has already lasted six days. How many more could a magistrate authorise within the applicable window?",
+    "answer": "At most nine more days. A fresh order does not restart the 15-day limit."
+  },
+  "610": {
+    "title": "Seats, ceilings and boundaries",
+    "lead": "Suppose a legislature has 100 elected seats and the constitutional ceiling rises to 120. How many new seats does that change create by itself?",
+    "points": [
+      [
+        "Ceiling",
+        "A ceiling sets the largest permitted size. Article 81 deals with the composition of the Lok Sabha."
+      ],
+      [
+        "Allocation",
+        "A law determines the number of seats allocated within the constitutional limit."
+      ],
+      [
+        "Delimitation",
+        "Constituency boundaries are drawn or revised to reflect how seats are distributed."
+      ]
+    ],
+    "question": "Does the new ceiling mean that 120 seats will be contested at the next election?",
+    "answer": "No. Raising the ceiling alone creates no new seats. The example uses hypothetical numbers."
+  },
+  "641": {
+    "title": "Read the legal verb",
+    "lead": "When reading a statute, check what the law authorises, what it forbids and when each provision begins to apply.",
+    "points": [
+      [
+        "Power to order",
+        "A law may empower the government to prohibit an activity by order. Check whether the order was issued."
+      ],
+      [
+        "Prohibition",
+        "A law may itself prohibit an activity. For example, the Indian Antarctic Act prohibits nuclear explosions in Antarctica."
+      ],
+      [
+        "Commencement",
+        "An Act may leave the start date to a notification. Different sections can come into force on different dates."
+      ]
+    ],
+    "question": "Does seeing a section in an enacted law prove that it was in force on a particular date?",
+    "answer": "No. Check the commencement provision and any relevant notifications for that section."
+  },
+  "664": {
+    "title": "Three financial committees",
+    "lead": "Identify each parliamentary committee by the records it examines and the Houses its members come from.",
+    "points": [
+      [
+        "Estimates Committee",
+        "Its 30 Lok Sabha members examine budget estimates and suggest economies."
+      ],
+      [
+        "Public Accounts Committee",
+        "Up to 15 Lok Sabha and seven Rajya Sabha members examine government accounts using CAG reports."
+      ],
+      [
+        "Committee on Public Undertakings",
+        "Up to 15 Lok Sabha and seven Rajya Sabha members examine selected public undertakings."
+      ]
+    ],
+    "question": "Which of these committees draws its members entirely from the Lok Sabha?",
+    "answer": "The Estimates Committee."
+  }
+}
