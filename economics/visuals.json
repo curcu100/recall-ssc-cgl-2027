@@ -1,0 +1,398 @@
+[
+  {
+    "chapter": "e01-basics-systems-sectors",
+    "title": "From cotton to a shirt",
+    "lead": "Follow one shirt from the field to the shop. Classify each activity by the work people do.",
+    "points": [
+      [
+        "Primary · Grow",
+        "A farmer grows and harvests cotton. Agriculture supplies the raw material."
+      ],
+      [
+        "Secondary · Make",
+        "A mill spins yarn and weaves cloth. A garment factory turns the cloth into shirts."
+      ],
+      [
+        "Tertiary · Deliver and sell",
+        "A driver carries the shirts to a shop. Transport and retail are services."
+      ]
+    ],
+    "question": "Which sector includes the driver who takes cotton to the mill?",
+    "answer": "Tertiary. The driver provides a transport service, even when the cargo is an agricultural product.",
+    "alt": "A weaver at a handloom with raw cotton and patterned cloth."
+  },
+  {
+    "chapter": "e02-micro-demand-supply-elasticity",
+    "title": "What if mango prices rise?",
+    "lead": "Imagine a mango market where only the price of mangoes changes. Keep income, tastes and other prices fixed.",
+    "points": [
+      [
+        "₹40 a basket",
+        "Buyers are willing and able to buy 60 baskets a day."
+      ],
+      [
+        "₹60 a basket",
+        "At the higher price, buyers want 40 baskets a day. Quantity demanded falls by 20 baskets."
+      ],
+      [
+        "Along the curve",
+        "A change in the good’s own price moves us along the same demand curve."
+      ]
+    ],
+    "question": "If more shoppers want mangoes at every price, what happens to the curve?",
+    "answer": "Demand increases. The curve shifts to the right because buyers now want more at each price.",
+    "alt": "A fruit vendor shows a mango to a customer beside baskets of ripe fruit."
+  },
+  {
+    "chapter": "e03-production-costs-markets",
+    "title": "What does another cup cost?",
+    "lead": "A tea stall pays ₹300 in daily rent. Milk, tea and fuel cost ₹5 per cup. Assume these are its only costs.",
+    "points": [
+      [
+        "Fixed cost",
+        "The stall owes ₹300 in rent even if it sells no tea."
+      ],
+      [
+        "Variable cost",
+        "Making 100 cups uses ₹500 of ingredients and fuel. Each extra cup adds ₹5."
+      ],
+      [
+        "Average cost",
+        "At 100 cups, total cost is ₹800. Dividing by 100 gives ₹8 per cup."
+      ]
+    ],
+    "question": "How much does the 101st cup add to total cost?",
+    "answer": "₹5. The extra cup uses more supplies, but the daily rent stays the same.",
+    "alt": "A tea seller pours chai from a kettle into a glass."
+  },
+  {
+    "chapter": "e04-national-income-aggregates",
+    "title": "Domestic, national, gross or net?",
+    "lead": "Imagine a small economy with ₹1,000 crore of GDP. Follow two adjustments to find its net national product.",
+    "points": [
+      [
+        "Domestic · GDP",
+        "GDP measures final production within the economy’s territory during a period."
+      ],
+      [
+        "National · GNP",
+        "Residents earn ₹50 crore abroad and non-residents earn ₹30 crore here in factor income. GNP is ₹1,020 crore."
+      ],
+      [
+        "Net · NNP",
+        "Subtract ₹80 crore of depreciation from GNP to get net national product of ₹940 crore."
+      ]
+    ],
+    "question": "What is net domestic product in this example?",
+    "answer": "₹920 crore. Subtract ₹80 crore of depreciation directly from GDP of ₹1,000 crore.",
+    "alt": "Fields, factories and a passing train beside a river."
+  },
+  {
+    "chapter": "e05-national-income-methods-macro",
+    "title": "Count each rupee once",
+    "lead": "A farmer, a mill and a bakery make one loaf. Assume no other intermediate inputs or product taxes and subsidies.",
+    "points": [
+      [
+        "Wheat · ₹20",
+        "The farmer sells wheat to the mill for ₹20. The farm adds ₹20 of value."
+      ],
+      [
+        "Flour · ₹35",
+        "The mill sells flour for ₹35 after buying wheat for ₹20. It adds ₹15."
+      ],
+      [
+        "Bread · ₹50",
+        "The bakery sells the loaf for ₹50 after buying flour for ₹35. It adds another ₹15."
+      ]
+    ],
+    "question": "Why does the loaf contribute ₹50 to GDP instead of ₹105?",
+    "answer": "₹20 + ₹15 + ₹15 = ₹50. Adding all three selling prices counts the wheat and flour more than once.",
+    "alt": "Wheat, flour and fresh bread on a bakery workbench."
+  },
+  {
+    "chapter": "e06-inflation-indices-cycles",
+    "title": "The same basket costs more",
+    "lead": "An unchanged basket of groceries costs ₹1,000 one year and ₹1,100 the next. Use it as a simple price index.",
+    "points": [
+      [
+        "Basket cost",
+        "The extra cost is ₹100 for exactly the same quantities of goods."
+      ],
+      [
+        "Price index",
+        "Set the first year to 100. The new index is ₹1,100 ÷ ₹1,000 × 100 = 110."
+      ],
+      [
+        "Inflation rate",
+        "The rise relative to the original cost is ₹100 ÷ ₹1,000 × 100 = 10%."
+      ]
+    ],
+    "question": "If the basket stays at ₹1,100 for another year, what is the next annual inflation rate?",
+    "answer": "0%. The price level is still higher than in the first year, but it has stopped rising.",
+    "alt": "A basket of rice and vegetables next to coins and a weighing scale."
+  },
+  {
+    "chapter": "e07-union-budget-deficits-frbm",
+    "title": "One budget, three deficits",
+    "lead": "Suppose a government collects ₹80 crore in revenue and ₹5 crore in non-debt capital receipts. It spends ₹120 crore in all.",
+    "points": [
+      [
+        "Revenue deficit",
+        "Revenue expenditure is ₹95 crore. Subtract revenue receipts of ₹80 crore to get ₹15 crore."
+      ],
+      [
+        "Fiscal deficit",
+        "Subtract both kinds of non-debt receipts from total spending. ₹120 − ₹80 − ₹5 = ₹35 crore."
+      ],
+      [
+        "Primary deficit",
+        "Interest payments account for ₹10 crore of spending. Subtract them from the fiscal deficit to get ₹25 crore."
+      ]
+    ],
+    "question": "Which deficit shows the borrowing requirement before subtracting interest payments?",
+    "answer": "The fiscal deficit of ₹35 crore. The primary deficit excludes interest payments.",
+    "alt": "A budget ledger and coins overlooking government buildings."
+  },
+  {
+    "chapter": "e08-taxation-gst2-finance-commission",
+    "title": "How GST credit works",
+    "lead": "A registered shop buys cloth from a factory and resells it. Assume full input tax credit and a hypothetical GST rate of 10%.",
+    "points": [
+      [
+        "Purchase",
+        "The factory invoice shows ₹100 for the goods plus ₹10 GST. The shop can claim ₹10 of input tax credit."
+      ],
+      [
+        "Sale",
+        "The shop bills its customer ₹150 plus ₹15 GST. Its output tax is ₹15."
+      ],
+      [
+        "Credit",
+        "The shop applies ₹10 of credit against ₹15 of output tax and pays the remaining ₹5 in cash."
+      ]
+    ],
+    "question": "How much GST does the customer pay on the shop’s invoice?",
+    "answer": "₹15. The ₹5 is what the shop remits after applying its credit. These are illustrative figures.",
+    "alt": "A cloth merchant hands a customer an invoice."
+  },
+  {
+    "chapter": "e09-money-supply-liquidity-trap",
+    "title": "Why use money?",
+    "lead": "A potter wants vegetables, but the grower has no use for pots. Money removes the need for each person to want what the other offers.",
+    "points": [
+      [
+        "Medium of exchange",
+        "The potter sells a pot for money and uses the money to buy vegetables from the grower."
+      ],
+      [
+        "Unit of account",
+        "Rupee prices make it easy to compare the value of a pot with the cost of a basket of vegetables."
+      ],
+      [
+        "Store of value",
+        "The potter can save the money for later, though rising prices can reduce what it buys."
+      ]
+    ],
+    "question": "Which function solves the problem of a double coincidence of wants?",
+    "answer": "Money acts as a medium of exchange. The two trades can involve different people.",
+    "alt": "A vegetable grower and a potter at a village market."
+  },
+  {
+    "chapter": "e10-rbi-banking-structure-npas",
+    "title": "Whose asset is a deposit?",
+    "lead": "A customer deposits ₹1,000 in cash at a bank. Look at the same transaction from both sides of the counter.",
+    "points": [
+      [
+        "Customer’s asset",
+        "The customer now has a claim on the bank for ₹1,000."
+      ],
+      [
+        "Bank’s liability",
+        "The bank owes the depositor ₹1,000. The cash it receives is an asset of the bank."
+      ],
+      [
+        "Bank’s loans",
+        "When the bank lends to a borrower, it gains a claim to repayment. That loan is an asset for the bank."
+      ]
+    ],
+    "question": "Why does a bank record a customer’s deposit as a liability?",
+    "answer": "The bank must repay the customer under the terms of the deposit.",
+    "alt": "A bank employee assists a customer at the counter."
+  },
+  {
+    "chapter": "e11-monetary-policy-mpc-rates",
+    "title": "From policy rate to EMI",
+    "lead": "A borrower has a floating-rate home loan linked to the RBI’s policy repo rate. What can happen after a rate rise?",
+    "points": [
+      [
+        "Policy decision",
+        "A higher repo rate raises the rate at which banks borrow from the RBI under repo transactions."
+      ],
+      [
+        "Loan reset",
+        "At the next reset, a repo-linked loan rate rises if the lender’s spread stays unchanged."
+      ],
+      [
+        "Household spending",
+        "The monthly instalment may rise or the loan may run longer. Higher borrowing costs can dampen spending."
+      ]
+    ],
+    "question": "Must an existing fixed-rate loan become more expensive immediately?",
+    "answer": "No. A loan fixed for its entire term keeps its agreed rate. Transmission depends on the loan contract.",
+    "alt": "A stone guardian in front of a central bank building."
+  },
+  {
+    "chapter": "e12-financial-institutions-sebi-basel",
+    "title": "Where does the share money go?",
+    "lead": "A company issues a new share. Later, an investor sells that share on a stock exchange. Follow the cash.",
+    "points": [
+      [
+        "Primary market",
+        "A buyer pays for a newly issued share. The company raises fresh capital."
+      ],
+      [
+        "Secondary market",
+        "The first investor sells the existing share to another buyer. The selling investor receives the proceeds."
+      ],
+      [
+        "SEBI",
+        "The Securities and Exchange Board of India regulates the securities market and protects investors’ interests."
+      ]
+    ],
+    "question": "Does a company raise fresh capital each time its shares trade on an exchange?",
+    "answer": "No. A resale transfers ownership between investors. A fresh issue raises capital for the company.",
+    "alt": "A bronze bull outside a stock exchange tower."
+  },
+  {
+    "chapter": "e13-planning-fyps-niti-aayog",
+    "title": "Fields, dams and factories",
+    "lead": "A dam can irrigate fields and power factories. To distinguish India’s first two Five-Year Plans, look at the main investment priority.",
+    "points": [
+      [
+        "First Plan",
+        "Agriculture and irrigation were central priorities, with an emphasis on raising food production."
+      ],
+      [
+        "Second Plan",
+        "Heavy industry and capital goods took centre stage under the Mahalanobis strategy."
+      ],
+      [
+        "Capital goods",
+        "A machine tool helps a factory make other products. Investing in it builds future production capacity."
+      ]
+    ],
+    "question": "Which plan is most closely associated with the Mahalanobis model and heavy industry?",
+    "answer": "The Second Five-Year Plan. Agriculture and irrigation are stronger clues for the First Plan.",
+    "alt": "A dam supplies an irrigation channel running through fields."
+  },
+  {
+    "chapter": "e14-industry-cpses-msmes-lpg1991",
+    "title": "Three parts of the 1991 reforms",
+    "lead": "Imagine a manufacturer expanding production, changing ownership or selling overseas. Each change illustrates a different part of LPG.",
+    "points": [
+      [
+        "Liberalisation",
+        "Removing an industrial licensing requirement gives firms more freedom to enter or expand production."
+      ],
+      [
+        "Privatisation",
+        "Transferring control of a government enterprise to private owners changes who runs it."
+      ],
+      [
+        "Globalisation",
+        "Lower trade barriers can connect domestic firms to foreign suppliers and customers."
+      ]
+    ],
+    "question": "A private factory can expand without obtaining an old industrial licence. Which reform does this illustrate?",
+    "answer": "Liberalisation. The rule changed while ownership stayed the same.",
+    "alt": "An engineer inspects an automated car assembly line."
+  },
+  {
+    "chapter": "e15-external-sector-bop-wto-brics",
+    "title": "A dollar invoice at the port",
+    "lead": "An importer owes $100 for a shipment. The dollar price stays fixed. Ignore freight, duties and fees in this example.",
+    "points": [
+      [
+        "₹80 per dollar",
+        "The importer needs 100 × ₹80 = ₹8,000 to pay the invoice."
+      ],
+      [
+        "₹85 per dollar",
+        "The importer now needs 100 × ₹85 = ₹8,500. Each dollar costs more rupees."
+      ],
+      [
+        "Rupee depreciation",
+        "The rupee has weakened against the dollar. The same shipment costs ₹500 more in rupees."
+      ]
+    ],
+    "question": "If the exchange rate falls from ₹85 to ₹80 per dollar, what happens to the rupee bill?",
+    "answer": "It falls by ₹500. The rupee has appreciated against the dollar.",
+    "alt": "A container ship and cargo cranes at a port."
+  },
+  {
+    "chapter": "e16-poverty-unemployment-hdr-indices",
+    "title": "What goes into the HDI?",
+    "lead": "A clinic, a school and a household income each point to a different dimension of the Human Development Index.",
+    "points": [
+      [
+        "Health",
+        "Life expectancy at birth represents a long and healthy life."
+      ],
+      [
+        "Education",
+        "Mean years of schooling for adults and expected years of schooling for children capture knowledge."
+      ],
+      [
+        "Living standards",
+        "Gross national income per person, adjusted for purchasing power, represents living standards."
+      ]
+    ],
+    "question": "Which HDI dimension uses two schooling indicators?",
+    "answer": "Education. One measures schooling already completed by adults. The other estimates schooling a child can expect.",
+    "alt": "Schoolchildren with a teacher near a school and a clinic."
+  },
+  {
+    "chapter": "e17-agriculture-revolutions-schemes",
+    "title": "Why seeds alone are not enough",
+    "lead": "A farmer tries a high-yielding grain variety. The harvest depends on how well several inputs work together.",
+    "points": [
+      [
+        "Seeds",
+        "A high-yielding variety raises the potential output from a given area of land."
+      ],
+      [
+        "Water",
+        "Reliable irrigation supplies moisture at critical growth stages and reduces dependence on rainfall."
+      ],
+      [
+        "Nutrients",
+        "Appropriate fertiliser use helps the crop reach its yield potential when water is available."
+      ]
+    ],
+    "question": "Two farmers use the same seed. Why might the irrigated field yield more?",
+    "answer": "Water and nutrients complement the seed. A shortage of either can limit the harvest.",
+    "alt": "A farmer examines grain beside an irrigation pump."
+  },
+  {
+    "chapter": "e18-curves-terms-acts-fullforms",
+    "title": "Reading a Lorenz curve",
+    "lead": "Imagine five equally sized groups of households ranked from lowest to highest income. How much of total income reaches the poorest two groups?",
+    "points": [
+      [
+        "Horizontal axis",
+        "Read the cumulative share of households, starting with the poorest. Two of five groups make up 40%."
+      ],
+      [
+        "Vertical axis",
+        "Read the cumulative share of income earned by those households. A point at 40% across and 15% up means they receive 15%."
+      ],
+      [
+        "Equality line",
+        "With equal incomes, the bottom 40% receive 40% of income. The diagonal shows every such equal share."
+      ]
+    ],
+    "question": "If the poorest 40% receive 15% of income, how far below equality is that point?",
+    "answer": "25 percentage points. Subtract the actual share of 15% from the equal share of 40%.",
+    "alt": "Low-rise homes and high-rise buildings along a bay at dusk."
+  }
+]

@@ -48,8 +48,8 @@ function notesView(slug) {
     pack.chapters.map((ch, idx) => {
       const read = !!st.noteRead?.[pack.id + ':' + ch.id];
       return row(esc(ch.title), esc(ch.pdfRange || ch.tag) + (read ? ' · Read' : ''),
-        'go:note/' + pack.id + '/' + ch.id, pack.id === 'polity' ?
-          polityVisuals.thumbnail(polityData.links.lectures[ch.id], read ? I('tick', 14) : esc(ch.num)) : '<span class="badge ' + (read ? 'done' : '') + '">' +
+        'go:note/' + pack.id + '/' + ch.id, pictureGuides[pack.subjectIndex] ?
+          pictureGuides[pack.subjectIndex].thumbnail(ch.id, read ? I('tick', 14) : esc(ch.num)) : '<span class="badge ' + (read ? 'done' : '') + '">' +
         (read ? I('tick', 17) : esc(ch.num || pad(idx + 1))) + '</span>');
     }).join('') +
     '</div>' +
@@ -312,7 +312,7 @@ function noteChapterView(slug, chId, inVault = false) {
     '<div class="between">' + before(noteName(pack), 'go:notes/' + esc(pack.id)) + '<div class="row">' + icon('vault','go:vault/note/'+pack.id+'/'+ch.id,'Open in Theory vault') + btn('Aa', 'size', '', 'link') + '</div></div>' +
     '<div class="eyebrow">Lecture ' + esc(ch.num || pad(idx + 1)) + (ch.pdfRange ? ' · ' + esc(ch.pdfRange) : '') + '</div>' +
     '<h1>' + esc(ch.title) + '</h1>' +
-    (pack.id === 'polity' ? polityVisuals.card(polityData.links.lectures[ch.id]) : '') +
+    (pictureGuides[pack.subjectIndex]?.lectureCard(ch.id) || '') +
     '<p class="lead">' + esc(ch.summary) + '</p>' +
     btn('Mind map', 'go:map/note/' + esc(pack.id) + '/' + esc(ch.id), 'mind', 'link') +
     jumpBar +

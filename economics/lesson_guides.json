@@ -1,0 +1,942 @@
+{
+  "79": {
+    "title": "What does an hour cost?",
+    "lead": "You have one free hour. You can study or earn ₹150 at a shop. Your exam guide cost ₹300 and cannot be returned or resold.",
+    "points": [
+      [
+        "Scarcity",
+        "Both activities compete for the same hour."
+      ],
+      [
+        "Opportunity cost",
+        "If you study, you give up ₹150 in earnings from the next best use of your time."
+      ],
+      [
+        "Sunk cost",
+        "You already spent the ₹300. Neither choice can recover it."
+      ]
+    ],
+    "question": "What is the opportunity cost of using this hour to study?",
+    "answer": "₹150 in forgone earnings. The ₹300 spent on the guide is a sunk cost."
+  },
+  "82": {
+    "title": "Who has market power?",
+    "lead": "Imagine a market for tea. Count the sellers, then count the buyers.",
+    "points": [
+      [
+        "Monopoly",
+        "A single seller supplies a product with no close substitute."
+      ],
+      [
+        "Oligopoly",
+        "A few major sellers watch one another’s prices before setting their own."
+      ],
+      [
+        "Monopsony",
+        "A single buyer purchases the product, possibly from many sellers."
+      ]
+    ],
+    "question": "Many growers sell tea leaves to the only buyer in their market. What is this market structure?",
+    "answer": "Monopsony. The single participant is on the buying side."
+  },
+  "87": {
+    "title": "Cash moving through the RBI",
+    "lead": "A bank can borrow, park surplus funds or meet a reserve requirement. Look for the purpose of the transaction.",
+    "points": [
+      [
+        "Repo",
+        "The bank obtains funds from the RBI against eligible securities under a repurchase agreement."
+      ],
+      [
+        "Standing Deposit Facility",
+        "The bank places surplus funds with the RBI. The RBI absorbs liquidity without providing collateral."
+      ],
+      [
+        "Cash Reserve Ratio",
+        "The bank must hold a prescribed share of its net demand and time liabilities as cash with the RBI."
+      ]
+    ],
+    "question": "Which facility absorbs a bank’s surplus funds without the RBI giving collateral?",
+    "answer": "The Standing Deposit Facility, or SDF."
+  },
+  "88": {
+    "title": "Match the financial regulator",
+    "lead": "An investor buys shares, takes out insurance and joins the National Pension System. Who oversees each activity?",
+    "points": [
+      [
+        "SEBI",
+        "The Securities and Exchange Board of India regulates the securities market."
+      ],
+      [
+        "IRDAI",
+        "The Insurance Regulatory and Development Authority of India regulates insurance."
+      ],
+      [
+        "PFRDA",
+        "The Pension Fund Regulatory and Development Authority oversees the National Pension System."
+      ]
+    ],
+    "question": "Which regulator oversees the stock exchange where the investor buys shares?",
+    "answer": "SEBI. Shares are securities."
+  },
+  "249": {
+    "title": "Three economists, one workshop",
+    "lead": "A garment workshop divides up tasks, allocates scarce cloth and worries about a fall in spending across the economy.",
+    "points": [
+      [
+        "Adam Smith",
+        "Division of labour lets workers specialise in cutting, stitching or finishing."
+      ],
+      [
+        "Lionel Robbins",
+        "A limited stock of cloth has alternative uses. Making more shirts can leave less cloth for trousers."
+      ],
+      [
+        "John Maynard Keynes",
+        "A fall in aggregate demand can reduce output and employment across the economy."
+      ]
+    ],
+    "question": "Whose definition of economics emphasised scarce means with alternative uses?",
+    "answer": "Lionel Robbins. The cloth can serve competing ends."
+  },
+  "252": {
+    "title": "What does one more add?",
+    "lead": "A customer orders tea while a shopkeeper hires helpers. The word marginal asks what changes with one extra unit.",
+    "points": [
+      [
+        "Marginal utility",
+        "The second cup adds less satisfaction than the first. This illustrates diminishing marginal utility."
+      ],
+      [
+        "Total utility",
+        "If the second cup still adds some satisfaction, total satisfaction rises."
+      ],
+      [
+        "Marginal product",
+        "With the same stove, a new helper adds six cups per hour. The next adds only four. The extra output per helper has fallen."
+      ]
+    ],
+    "question": "Can total satisfaction rise while marginal utility falls?",
+    "answer": "Yes. Each additional cup can add a smaller but still positive amount of satisfaction."
+  },
+  "253": {
+    "title": "How elastic is demand?",
+    "lead": "Suppose mango prices rise by 10%. Divide the percentage fall in quantity demanded by 10% to find the magnitude of price elasticity.",
+    "points": [
+      [
+        "Relatively inelastic",
+        "A 4% fall gives 4 ÷ 10 = 0.4. Quantity responds less than proportionately."
+      ],
+      [
+        "Unit elastic",
+        "A 10% fall gives 10 ÷ 10 = 1. The percentage changes match in size."
+      ],
+      [
+        "Relatively elastic",
+        "A 20% fall gives 20 ÷ 10 = 2. Quantity responds more than proportionately."
+      ]
+    ],
+    "question": "If quantity demanded falls by 15% after this price rise, how would you classify demand?",
+    "answer": "Relatively elastic. The magnitude is 15 ÷ 10 = 1.5, which exceeds one."
+  },
+  "254": {
+    "title": "From GDP to net national income",
+    "lead": "Suppose GDP is ₹1,000 crore. Residents receive ₹80 crore in primary income from abroad and pay ₹50 crore to non-residents.",
+    "points": [
+      [
+        "Net income from abroad",
+        "Subtract outward from inward primary income. ₹80 crore − ₹50 crore = ₹30 crore."
+      ],
+      [
+        "Gross national income",
+        "Add that net amount to GDP. GNI is ₹1,030 crore."
+      ],
+      [
+        "Net national income",
+        "If fixed capital loses ₹100 crore in value through use and ageing, NNI is ₹1,030 crore − ₹100 crore = ₹930 crore."
+      ]
+    ],
+    "question": "Which adjustment converts gross national income to net national income?",
+    "answer": "Deduct consumption of fixed capital, also called depreciation. Here it is ₹100 crore."
+  },
+  "255": {
+    "title": "Points or per cent?",
+    "lead": "A fixed basket costs ₹200 in the base period, ₹230 in the next period and ₹240 in the third.",
+    "points": [
+      [
+        "Base period",
+        "Set the price index to 100 when the basket costs ₹200."
+      ],
+      [
+        "Second period",
+        "₹230 ÷ ₹200 × 100 = 115. Prices are 15% above the base."
+      ],
+      [
+        "Third period",
+        "The index reaches 120. Its five-point rise from 115 means inflation of 5 ÷ 115 × 100 ≈ 4.35%."
+      ]
+    ],
+    "question": "Which index value is the denominator for inflation between the second and third periods?",
+    "answer": "115. Measure the change against the starting value of the interval."
+  },
+  "256": {
+    "title": "How tax revenue is shared",
+    "lead": "Imagine a divisible tax pool of ₹100 crore. Suppose the states together receive ₹40 crore, with ₹6 crore going to State A.",
+    "points": [
+      [
+        "Finance Commission",
+        "Under Article 280, the Commission recommends how to share the divisible pool."
+      ],
+      [
+        "Vertical devolution",
+        "The split between levels of government gives ₹60 crore to the Union and ₹40 crore to all states together."
+      ],
+      [
+        "Horizontal devolution",
+        "The split among the states gives State A ₹6 crore out of the states’ ₹40 crore."
+      ]
+    ],
+    "question": "What percentage of the states’ combined share does State A receive?",
+    "answer": "15%. Divide ₹6 crore by ₹40 crore and multiply by 100. This is the horizontal split."
+  },
+  "258": {
+    "title": "Follow a bank transfer",
+    "lead": "A shopkeeper pays a supplier using a bank account number and branch code. Which abbreviations describe the code and the transfer systems?",
+    "points": [
+      [
+        "IFSC",
+        "The Indian Financial System Code identifies a bank branch using eleven characters."
+      ],
+      [
+        "NEFT",
+        "National Electronic Funds Transfer settles transactions in batches."
+      ],
+      [
+        "RTGS",
+        "Real Time Gross Settlement settles each transfer individually in real time."
+      ]
+    ],
+    "question": "A question mentions settlement in batches. Which of these abbreviations fits?",
+    "answer": "NEFT. RTGS settles each transfer separately, while the IFSC identifies the branch."
+  },
+  "259": {
+    "title": "Who proposed the banking reform?",
+    "lead": "One inquiry asked whether India needed a central bank. Two later committees asked how to improve the banking system.",
+    "points": [
+      [
+        "Hilton Young Commission",
+        "It recommended setting up an Indian central bank."
+      ],
+      [
+        "Narasimham I",
+        "The first committee proposed more banking competition and lower reserve requirements."
+      ],
+      [
+        "Narasimham II",
+        "The second focused on stronger bank capital and the quality of loans on bank balance sheets."
+      ]
+    ],
+    "question": "Which committee would you associate with stronger capital buffers and healthier loan portfolios?",
+    "answer": "The second Narasimham Committee on banking sector reforms."
+  },
+  "261": {
+    "title": "Who should lead development?",
+    "lead": "Before independence, three proposals offered different answers to the question of where India should invest.",
+    "points": [
+      [
+        "Bombay Plan",
+        "Industrialists including J. R. D. Tata and G. D. Birla backed large investments and an active role for the state."
+      ],
+      [
+        "Gandhian Plan",
+        "Shriman Narayan Agarwal emphasised village industries and local self-sufficiency."
+      ],
+      [
+        "People’s Plan",
+        "M. N. Roy gave priority to agriculture and meeting basic needs."
+      ]
+    ],
+    "question": "A proposal puts village production and self-sufficiency at its centre. Which plan fits?",
+    "answer": "The Gandhian Plan."
+  },
+  "262": {
+    "title": "Breaks between Five-Year Plans",
+    "lead": "To place a year on the planning timeline, check whether India was following a five-year plan, an annual plan or a rolling plan.",
+    "points": [
+      [
+        "1966–69",
+        "Three annual plans followed the Third Plan. The Fourth Plan began in 1969."
+      ],
+      [
+        "1978–80",
+        "The Fifth Plan ended early. A rolling plan allowed targets to be revised before the Sixth Plan began."
+      ],
+      [
+        "1990–92",
+        "Two annual plans followed the Seventh Plan. The Eighth Plan began in 1992."
+      ]
+    ],
+    "question": "Which Five-Year Plan followed the two annual plans of 1990–92?",
+    "answer": "The Eighth Plan. The earlier three-year break came before the Fourth Plan."
+  },
+  "263": {
+    "title": "What does Ratna status change?",
+    "lead": "A government-owned company wants to expand a factory. Its Ratna grade affects which investments its board can approve independently.",
+    "points": [
+      [
+        "Miniratna",
+        "Qualifying profitable central public enterprises gain decision-making powers under one of two categories."
+      ],
+      [
+        "Navratna",
+        "Selected enterprises gain greater freedom to make investment and management decisions."
+      ],
+      [
+        "Maharatna",
+        "This grade gives qualifying large enterprises the greatest autonomy of the three, within prescribed limits."
+      ]
+    ],
+    "question": "Does a central public enterprise become privately owned when it gains Maharatna status?",
+    "answer": "No. The board gains more authority to make decisions. Ownership does not change."
+  },
+  "265": {
+    "title": "Match the report to its publisher",
+    "lead": "Look for the topic in the title. Human development, economic forecasts and innovation point to three different publishers.",
+    "points": [
+      [
+        "UNDP",
+        "The United Nations Development Programme publishes the Human Development Report, which includes the HDI."
+      ],
+      [
+        "IMF",
+        "The International Monetary Fund publishes the World Economic Outlook, with economic analysis and forecasts."
+      ],
+      [
+        "WIPO",
+        "The World Intellectual Property Organization publishes the Global Innovation Index."
+      ]
+    ],
+    "question": "Which organisation publishes the World Economic Outlook?",
+    "answer": "The IMF. The World Bank publishes the similarly named World Development Report."
+  },
+  "266": {
+    "title": "Read the axes first",
+    "lead": "A curve can look familiar and still answer a different question. Match the variables before you name it.",
+    "points": [
+      [
+        "Engel curve",
+        "How much of a good does a household buy as its income changes, with prices held constant?"
+      ],
+      [
+        "Laffer curve",
+        "How might tax revenue change as the tax rate rises?"
+      ],
+      [
+        "Phillips curve",
+        "How might inflation and unemployment move in relation to each other in the short run?"
+      ]
+    ],
+    "question": "A graph compares household income with spending on milk at fixed prices. Which curve is it?",
+    "answer": "An Engel curve. It links income to purchases of a particular good."
+  },
+  "267": {
+    "title": "Three routes to a rural livelihood",
+    "lead": "One household needs work, another wants a tool to earn a living, and a third wants to save with neighbours.",
+    "points": [
+      [
+        "Wage employment",
+        "The Rural Landless Employment Guarantee Programme aimed to provide paid work to rural landless households."
+      ],
+      [
+        "Self-employment",
+        "The Integrated Rural Development Programme helped families acquire income-earning assets such as dairy cattle."
+      ],
+      [
+        "Group savings",
+        "The National Rural Livelihoods Mission brings people, especially women, into self-help groups that can save and borrow together."
+      ]
+    ],
+    "question": "A household receives help buying a milch cow to sell milk. What kind of support is this?",
+    "answer": "Asset-based self-employment. The household earns income by using the animal to produce milk."
+  },
+  "268": {
+    "title": "Count the person-days",
+    "lead": "In a hypothetical example, a project guarantees 100 person-days per household for one year. Two adults in a household take part.",
+    "points": [
+      [
+        "Person-day",
+        "One person working for one day counts as one person-day. Two people working on the same day use two."
+      ],
+      [
+        "Household total",
+        "One adult works 35 days and the other works 40. Together they account for 75 person-days."
+      ],
+      [
+        "Remaining work",
+        "The household has 100 − 75 = 25 person-days left under this example’s guarantee."
+      ]
+    ],
+    "question": "If both adults then work five more days each, how many person-days remain?",
+    "answer": "15. Together they use another 10 person-days from the household’s remaining 25."
+  },
+  "384": {
+    "title": "BEL or BHEL?",
+    "lead": "Two public enterprises have names just one letter apart. Use their products to tell them apart.",
+    "points": [
+      [
+        "BEL",
+        "Bharat Electronics Limited makes electronic systems, such as radar equipment."
+      ],
+      [
+        "BHEL",
+        "Bharat Heavy Electricals Limited makes heavy electrical equipment, such as power plant generators."
+      ],
+      [
+        "Ratna grades",
+        "A Ratna grade concerns the board’s freedom to make certain investment decisions. A company’s products tell you its industry."
+      ]
+    ],
+    "question": "Which company fits a question about manufacturing turbines for power stations?",
+    "answer": "BHEL. The H stands for Heavy."
+  },
+  "403": {
+    "title": "How much can the bank lend?",
+    "lead": "A shopkeeper offers a property worth ₹10 lakh as security for a loan. The bank sets an illustrative loan-to-value limit of 70%.",
+    "points": [
+      [
+        "Collateral",
+        "The property is an asset pledged to secure the loan."
+      ],
+      [
+        "Loan-to-value ratio",
+        "Divide the loan amount by the value of the property and multiply by 100."
+      ],
+      [
+        "Maximum loan",
+        "70% of ₹10 lakh is ₹7 lakh. The bank may approve less after assessing repayment capacity."
+      ]
+    ],
+    "question": "What is the loan-to-value ratio if the bank approves ₹6 lakh?",
+    "answer": "60%. Divide ₹6 lakh by ₹10 lakh and multiply by 100."
+  },
+  "435": {
+    "title": "Why might sales rise with price?",
+    "lead": "A household buying a staple and a collector choosing a luxury watch may respond to higher prices for very different reasons.",
+    "points": [
+      [
+        "Substitution effect",
+        "As a good becomes relatively dearer, buyers tend to switch towards cheaper alternatives."
+      ],
+      [
+        "Giffen good",
+        "A price rise cuts real purchasing power so sharply that a poor household buys more of an inferior staple. This income effect outweighs substitution."
+      ],
+      [
+        "Veblen effect",
+        "A high price can make a prestige item more desirable because it signals status."
+      ]
+    ],
+    "question": "A watch appeals to buyers precisely because its price signals wealth. Which effect is at work?",
+    "answer": "The Veblen effect. A Giffen case depends on the loss of real purchasing power."
+  },
+  "437": {
+    "title": "Budgeting for a school",
+    "lead": "A district reviews a school transport programme. The method it uses determines which question comes first.",
+    "points": [
+      [
+        "Incremental",
+        "Last year the district spent ₹10 lakh. A 10% increase would take the allocation to ₹11 lakh."
+      ],
+      [
+        "Zero-based",
+        "The department must justify each proposed bus route and expense afresh."
+      ],
+      [
+        "Outcome",
+        "The district asks how the spending changed attendance among pupils living far from school."
+      ]
+    ],
+    "question": "A department must defend every rupee of its existing allocation. Which method is this?",
+    "answer": "Zero-based budgeting. Last year’s allocation carries no automatic entitlement."
+  },
+  "438": {
+    "title": "Three milestones for the RBI",
+    "lead": "A law, the opening of a bank and a change in its ownership each have their own date.",
+    "points": [
+      [
+        "1934",
+        "The Reserve Bank of India Act provided the legal basis for the central bank."
+      ],
+      [
+        "1935",
+        "The RBI began operations on 1 April, initially with private shareholders."
+      ],
+      [
+        "1949",
+        "On 1 January the RBI came under government ownership."
+      ]
+    ],
+    "question": "An exam asks when the RBI began functioning. Which year should you choose?",
+    "answer": "1935. The Act dates to 1934 and nationalisation took place in 1949."
+  },
+  "439": {
+    "title": "Which committee studied the issue?",
+    "lead": "When you see a committee name, recall the policy question it was asked to examine.",
+    "points": [
+      [
+        "S. S. Tarapore",
+        "Capital account convertibility concerns the freedom to exchange currencies for transactions involving assets and liabilities."
+      ],
+      [
+        "Raja Chelliah",
+        "The Tax Reforms Committee examined how to improve India’s tax system."
+      ],
+      [
+        "Suresh Tendulkar",
+        "The poverty estimation group gave greater attention to household spending on health and education."
+      ]
+    ],
+    "question": "A question asks about easing restrictions on converting rupees to acquire assets abroad. Which committee fits?",
+    "answer": "The Tarapore Committee on capital account convertibility."
+  },
+  "440": {
+    "title": "Three ways to get shares",
+    "lead": "A company wants to list on a stock exchange. Later it may offer more shares to its existing shareholders.",
+    "points": [
+      [
+        "Initial public offering",
+        "An IPO offers shares to the public for the first time. It may include newly issued shares or shares offered by existing owners."
+      ],
+      [
+        "Rights issue",
+        "Existing shareholders get the right to subscribe to new shares, normally in proportion to their holdings."
+      ],
+      [
+        "Bonus issue",
+        "A company uses eligible reserves to issue additional fully paid shares to existing shareholders without charging them."
+      ]
+    ],
+    "question": "A shareholder receives one extra share for every two held, without paying. Which issue fits?",
+    "answer": "A bonus issue. Someone who held 20 shares now holds 30. The larger share count alone does not increase wealth."
+  },
+  "441": {
+    "title": "Gaps between Five-Year Plans",
+    "lead": "When reading a planning timeline, look for the shorter arrangements between numbered plans.",
+    "points": [
+      [
+        "After the Third Plan",
+        "Wars and drought disrupted growth. Three Annual Plans followed before the Fourth Plan began."
+      ],
+      [
+        "After the Fifth Plan",
+        "The Fifth Plan ended early. A Rolling Plan allowed planners to revise the programme each year."
+      ],
+      [
+        "After the Seventh Plan",
+        "Two Annual Plans bridged the gap before the Eighth Plan began."
+      ]
+    ],
+    "question": "Which plans came immediately before and after the three-year Plan Holiday?",
+    "answer": "The Third and Fourth Five-Year Plans. The government used Annual Plans during the gap."
+  },
+  "442": {
+    "title": "Three colours of farm production",
+    "lead": "Picture a wheat field, a dairy cooperative and a fish pond. Each points to a different production drive.",
+    "points": [
+      [
+        "Green Revolution",
+        "High-yield seeds, irrigation and fertilisers raised foodgrain output, especially wheat in the early years."
+      ],
+      [
+        "White Revolution",
+        "Operation Flood linked milk producers to consumers through dairy cooperatives. Verghese Kurien played a leading role."
+      ],
+      [
+        "Blue Revolution",
+        "Growth in fisheries and aquaculture expanded fish production."
+      ]
+    ],
+    "question": "Which revolution connected village milk cooperatives with urban consumers?",
+    "answer": "The White Revolution, through Operation Flood."
+  },
+  "524": {
+    "title": "Factory orders and the business cycle",
+    "lead": "Suppose factories across the economy receive more orders, then face a slowdown. Follow output through the turning points.",
+    "points": [
+      [
+        "Expansion and peak",
+        "Production rises across the economy. The peak marks the upper turning point before activity falls."
+      ],
+      [
+        "Contraction",
+        "Output falls and firms may cut hiring. A broad, significant decline lasting more than a few months can be a recession."
+      ],
+      [
+        "Trough and recovery",
+        "Activity reaches a low point at the trough. The first rebound marks the recovery."
+      ]
+    ],
+    "question": "Output has just stopped falling and begun to rise. Which turning point has the economy passed?",
+    "answer": "The trough. The peak marks the turn from expansion to contraction."
+  },
+  "525": {
+    "title": "From trade to the current account",
+    "lead": "Suppose a country exports goods worth ₹80 crore and imports goods worth ₹100 crore. Can services and transfers close the gap?",
+    "points": [
+      [
+        "Goods balance",
+        "Exports minus imports gives ₹80 crore − ₹100 crore = −₹20 crore."
+      ],
+      [
+        "Services and income",
+        "Net service earnings add ₹12 crore. With zero net primary income, the running balance is −₹8 crore."
+      ],
+      [
+        "Transfers",
+        "Net current transfers of ₹5 crore bring the current account balance to −₹3 crore."
+      ]
+    ],
+    "question": "If net current transfers rose from ₹5 crore to ₹8 crore, what would happen to the current account?",
+    "answer": "It would balance. The extra ₹3 crore closes the deficit, while the goods deficit stays at ₹20 crore."
+  },
+  "533": {
+    "title": "From M1 to M3",
+    "lead": "Imagine paying a shopkeeper with notes, a bank transfer or money locked in a term deposit. The traditional Indian money measures distinguish these balances.",
+    "points": [
+      [
+        "Cash",
+        "Currency held by the public counts towards M1."
+      ],
+      [
+        "Demand deposits",
+        "M1 also includes demand deposits with banks and other deposits with the RBI. A current account is a demand deposit."
+      ],
+      [
+        "Time deposits",
+        "M3 adds time deposits with the banking system to M1. A bank fixed deposit normally runs for an agreed term."
+      ]
+    ],
+    "question": "Which of M1 and M3 includes a household’s bank fixed deposit?",
+    "answer": "M3. The deposit is a time deposit."
+  },
+  "534": {
+    "title": "Why poverty estimates differ",
+    "lead": "Suppose two researchers use the same survey of 100 people but choose different minimum consumption levels.",
+    "points": [
+      [
+        "Choose a threshold",
+        "The cost of the selected basket of basic needs helps determine the poverty line."
+      ],
+      [
+        "Count people",
+        "If 18 people are below the first line, the poverty headcount ratio is 18 out of 100, or 18%."
+      ],
+      [
+        "Change the line",
+        "A higher line includes six more people in this example. The ratio rises to 24% even though spending has not changed."
+      ]
+    ],
+    "question": "How many percentage points separate the two estimates?",
+    "answer": "Six percentage points. The difference comes from the choice of poverty line."
+  },
+  "563": {
+    "title": "Savings group, lender or regulator?",
+    "lead": "Ten neighbours save ₹100 each. Their ₹1,000 pool can fund a small loan, or the group can seek outside credit.",
+    "points": [
+      [
+        "Self-help group",
+        "Members pool savings and decide how to lend from their common fund."
+      ],
+      [
+        "Microfinance institution",
+        "An MFI provides small-scale financial services, including loans, to low-income clients."
+      ],
+      [
+        "Reserve Bank of India",
+        "The RBI regulates banks and registered non-banking financial companies that provide microfinance."
+      ]
+    ],
+    "question": "If a neighbour borrows ₹500 directly from the group’s pooled savings, who is the lender?",
+    "answer": "The self-help group. Its members are using their own savings to fund the loan."
+  },
+  "573": {
+    "title": "Can the stall expand today?",
+    "lead": "A tea stall gets an order for 50 extra cups. It can buy more milk today, but fitting a bigger stove would take a week.",
+    "points": [
+      [
+        "Fixed input",
+        "Stove capacity cannot change by tonight. It is fixed over this short period."
+      ],
+      [
+        "Variable input",
+        "The seller can buy more milk as the number of cups changes."
+      ],
+      [
+        "Long run",
+        "Given enough time, the seller can change every input, including the number of stoves."
+      ]
+    ],
+    "question": "Is a stove always a fixed input?",
+    "answer": "No. It depends on the time available to adjust capacity."
+  },
+  "582": {
+    "title": "Two measures of schooling",
+    "lead": "A child starts school while her parents have already completed their education. Both generations matter for the education part of the HDI.",
+    "points": [
+      [
+        "Mean years",
+        "This indicator averages the years of schooling already completed by adults aged 25 and above."
+      ],
+      [
+        "Expected years",
+        "This estimates how long a child entering school can expect to study if enrolment patterns continue."
+      ],
+      [
+        "Education dimension",
+        "The Human Development Index combines both indicators to reflect past attainment and prospects for children."
+      ]
+    ],
+    "question": "Which indicator could rise quickly if many more children enrolled in secondary school?",
+    "answer": "Expected years of schooling. The completed schooling of adults would change more slowly."
+  },
+  "599": {
+    "title": "Who benefits from a bus route?",
+    "lead": "Suppose a private operator takes over a public bus service. Check both operating costs and access to the service.",
+    "points": [
+      [
+        "Efficiency",
+        "Better scheduling can cut fuel costs without reducing the number of journeys."
+      ],
+      [
+        "Access",
+        "Dropping a lightly used village route could reduce costs while leaving families without transport."
+      ],
+      [
+        "Safeguard",
+        "A service contract could require a minimum number of trips to remote villages."
+      ]
+    ],
+    "question": "Is a lower cost per passenger enough to show that every household gained?",
+    "answer": "No. Check fares and which communities can still reach the service."
+  },
+  "602": {
+    "title": "Which way does the scale run?",
+    "lead": "Before interpreting a high score, ask what the scale measures and what a rise means.",
+    "points": [
+      [
+        "Life evaluation",
+        "On the Cantril ladder, 0 means the worst possible life and 10 the best possible life for the respondent."
+      ],
+      [
+        "Human development",
+        "A higher HDI reflects a higher combined score for health, education and living standards."
+      ],
+      [
+        "Air quality",
+        "A higher Air Quality Index signals greater pollution and health concern."
+      ]
+    ],
+    "question": "If both the HDI and the Air Quality Index rise, do both changes signal improvement?",
+    "answer": "No. The development score has improved, but air quality has worsened."
+  },
+  "613": {
+    "title": "The fund and its earnings",
+    "lead": "Under the original National Investment Fund arrangement, the government placed proceeds from selling stakes in public enterprises into a fund.",
+    "points": [
+      [
+        "Principal",
+        "Suppose a stake sale brings in ₹100 crore. That amount goes into the fund."
+      ],
+      [
+        "Annual income",
+        "If the fund earns ₹8 crore in a year, the original allocation rule applies to those ₹8 crore."
+      ],
+      [
+        "Original split",
+        "75% of ₹8 crore gives ₹6 crore for social schemes. The other ₹2 crore goes towards specified public enterprise capital needs."
+      ]
+    ],
+    "question": "Would the original 75% rule send ₹75 crore from this sale directly to social schemes?",
+    "answer": "No. It applied to annual income. In this example the social allocation is ₹6 crore."
+  },
+  "620": {
+    "title": "A balance or a flow?",
+    "lead": "A bank statement shows ₹2,000 at the start of the month. You earn ₹5,000 and spend ₹4,000, with no other transactions.",
+    "points": [
+      [
+        "Opening stock",
+        "₹2,000 is the balance measured at one point in time. Money supply is also a stock."
+      ],
+      [
+        "Flows during the month",
+        "Income of ₹5,000 and spending of ₹4,000 each refer to a period. National income is a flow too."
+      ],
+      [
+        "Closing stock",
+        "The net inflow is ₹1,000. Adding it to the opening balance gives ₹3,000 at month-end."
+      ]
+    ],
+    "question": "Which figure is the net flow, and which is the closing stock?",
+    "answer": "₹1,000 is the net flow during the month. ₹3,000 is the closing stock."
+  },
+  "655": {
+    "title": "Why did the buyer want it?",
+    "lead": "Three shoppers choose a premium variety of mango. What makes each buyer willing to pay for it?",
+    "points": [
+      [
+        "Bandwagon effect",
+        "A shopper wants it because many friends have bought one. Popularity attracts the buyer."
+      ],
+      [
+        "Snob effect",
+        "Another shopper loses interest as more people own it. Exclusivity matters to this buyer."
+      ],
+      [
+        "Veblen effect",
+        "A high price itself can make the bag more desirable as a signal of status."
+      ]
+    ],
+    "question": "The price stays fixed, but demand from one buyer falls when the bag becomes common. Which effect fits?",
+    "answer": "The snob effect. The buyer values rarity."
+  },
+  "656": {
+    "title": "Equal subsidy, unequal benefit",
+    "lead": "Suppose fertiliser costs farmers ₹50 less per bag because of a subsidy. Compare two farms that buy different quantities.",
+    "points": [
+      [
+        "Small purchase",
+        "A farmer who buys two bags saves 2 × ₹50 = ₹100."
+      ],
+      [
+        "Large purchase",
+        "A farmer who buys twenty bags saves 20 × ₹50 = ₹1,000."
+      ],
+      [
+        "Distribution",
+        "Both receive the same reduction per bag. Buying ten times as many bags gives ten times the total saving."
+      ]
+    ],
+    "question": "How much more does the second farmer save?",
+    "answer": "₹900 more. Subtract the first farmer’s ₹100 saving from the second farmer’s ₹1,000."
+  },
+  "673": {
+    "title": "Prices or production?",
+    "lead": "A factory produces more soap while households pay more for it. Identify what each index tracks before comparing changes.",
+    "points": [
+      [
+        "CPI",
+        "The Consumer Price Index tracks prices paid by households for a basket of goods and services."
+      ],
+      [
+        "WPI",
+        "India’s Wholesale Price Index tracks wholesale prices of goods."
+      ],
+      [
+        "IIP",
+        "The Index of Industrial Production tracks changes in the volume of industrial output."
+      ]
+    ],
+    "question": "A factory doubles its output while all prices stay unchanged. Which index directly tracks the kind of change described?",
+    "answer": "IIP. It measures production volume. CPI and WPI measure prices."
+  },
+  "674": {
+    "title": "Who needs a capital buffer?",
+    "lead": "A bank makes loans. A company issues shares. A household holds a fixed deposit. Each example points to a different exam topic.",
+    "points": [
+      [
+        "Basel standards",
+        "Bank capital helps absorb losses when loans go bad. Capital adequacy compares qualifying capital with risk-weighted assets."
+      ],
+      [
+        "SEBI",
+        "India’s securities market regulator oversees activities such as public issues and stock exchange trading."
+      ],
+      [
+        "Broad money",
+        "A household’s time deposit at a commercial bank is included in M3. M3 adds bank time deposits to M1."
+      ]
+    ],
+    "question": "A bank faces losses on a portfolio of loans. Which framework concerns its capital cushion?",
+    "answer": "The Basel framework. A bank’s own capital can absorb losses."
+  },
+  "675": {
+    "title": "Who finances what?",
+    "lead": "A farmer needs crop credit, a rural bank needs refinancing and an exporter needs trade finance. Follow each request.",
+    "points": [
+      [
+        "Regional Rural Bank",
+        "An RRB can lend to a farmer for seeds and other seasonal expenses."
+      ],
+      [
+        "NABARD",
+        "The National Bank for Agriculture and Rural Development can refinance eligible lending by rural banks."
+      ],
+      [
+        "EXIM Bank",
+        "The Export-Import Bank of India supports international trade through export and import finance."
+      ]
+    ],
+    "question": "An RRB wants to refinance eligible agricultural loans. Which institution fits?",
+    "answer": "NABARD. The farmer borrows from the RRB, which can obtain refinance from NABARD."
+  },
+  "676": {
+    "title": "Can a seller set the price?",
+    "lead": "Compare a seller in a competitive market with one offering a distinctive product and one facing only a few rivals.",
+    "points": [
+      [
+        "Perfect competition",
+        "Many sellers offer identical goods. Each seller takes the market price as given."
+      ],
+      [
+        "Monopolistic competition",
+        "Many sellers offer differentiated goods. A distinctive product gives each seller some pricing power."
+      ],
+      [
+        "Oligopoly",
+        "A few large sellers account for much of the market. Each considers how its rivals may respond."
+      ]
+    ],
+    "question": "A town has many cafés, each with its own menu and loyal customers. Which model fits best?",
+    "answer": "Monopolistic competition. The cafés compete, but their products differ."
+  },
+  "677": {
+    "title": "Planning before the Five-Year Plans",
+    "lead": "India had development proposals before the First Five-Year Plan. Match each proposal to its author or central aim.",
+    "points": [
+      [
+        "M. Visvesvaraya",
+        "His book Planned Economy for India advocated industrialisation and a shift of workers towards industry."
+      ],
+      [
+        "Bombay Plan",
+        "A group of industrialists proposed large investment with a strong role for the state."
+      ],
+      [
+        "Gandhian Plan",
+        "Shriman Narayan Agarwal emphasised village industries and decentralised production."
+      ]
+    ],
+    "question": "Which plan came from a group of industrialists?",
+    "answer": "The Bombay Plan. Its authors included J. R. D. Tata and G. D. Birla."
+  },
+  "678": {
+    "title": "Depreciation or devaluation?",
+    "lead": "A currency loses value against the dollar. Check how the exchange rate is determined before choosing the term.",
+    "points": [
+      [
+        "Depreciation",
+        "In a floating system, market forces can cause a currency to lose value."
+      ],
+      [
+        "Devaluation",
+        "In a fixed or pegged system, the authorities lower the official value of the currency."
+      ],
+      [
+        "Import cost",
+        "In either case, an importer needs more domestic currency to settle the same dollar invoice."
+      ]
+    ],
+    "question": "A floating currency falls in value as demand for it weakens. What is this called?",
+    "answer": "Depreciation. Devaluation refers to an official downward adjustment of a currency’s fixed value."
+  }
+}

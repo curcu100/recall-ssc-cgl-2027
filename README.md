@@ -7,7 +7,7 @@ https://curcu100.github.io/recall-ssc-cgl-2027/
 
 ## Install on OnePlus Nord 5 (Android)
 1. Open the live URL above in **Google Chrome** while online.
-2. Allow the service worker (`recall-cgl27-v7.9.0`) to precache offline assets.
+2. Allow the service worker (`recall-cgl27-v7.10.0`) to precache offline assets.
 3. Tap **⋮ → Install app** (or the in-app **Install Recall** banner). After that, it runs fullscreen with **zero internet required**.
 
 ## Getting around
@@ -20,6 +20,16 @@ https://curcu100.github.io/recall-ssc-cgl-2027/
 - **Progress** tracks lesson completion, accuracy and weekly activity. The seven-day accuracy view uses submitted quizzes from the last 30 saved reports. All-time accuracy includes daily questions and practice answers.
 - **Settings → Progress backup** lets you export and import a backup. Progress stays in the current browser on this device.
 - **Reset progress** is available at the bottom of **Progress** and in **Settings**. It clears study history, reading positions, checkpoints, streaks, quiz results, review schedules and open sessions. Your notes, bookmarks, personal cards, daily goals and settings stay saved. Select **Export backup** before confirming if you want to restore your progress later.
+
+## Economics in pictures
+
+Open [Economics in pictures](https://curcu100.github.io/recall-ssc-cgl-2027/#economics) from Subjects → Economics. Tap an illustration to read three key ideas, reveal a recall answer or open the full theory chapter. The **Try it** labels mark interactive examples.
+
+- Change the price of mangoes to move along a demand curve. Adjust a tea stall’s output to see how fixed costs affect the cost per cup.
+- Change the price of flour to see why the value added along a supply chain still totals the price of the loaf.
+- Explore inflation, budget deficits, the rupee cost of an import and income distribution on a Lorenz curve.
+
+These examples use illustrative numbers. All pictures and activities work offline once the app has cached its files. The gallery and sliders leave study progress unchanged. The browser checks in `scripts/check_polity_visuals.py` cover both illustrated subjects.
 
 ## Polity in pictures
 
@@ -102,7 +112,8 @@ Chapter selections live in `map_topics.txt` in Chapter finder order. A bare less
 
 After building, run `python3 scripts/check_mind_maps.py` for optional browser checks with Python Playwright and Chromium. The standard build still needs only Python.
 
-## Current Content & Design (v7.9.0)
+## Current Content & Design (v7.10.0)
+- **Economics in pictures (v7.10.0)** adds 18 chapter illustrations, 47 lesson-specific guides and seven interactive examples to Economics. Its 72 lessons, 14 Master Notes lectures, 18 theory chapters, Vault entries and 126 study maps use the new artwork.
 - **Polity in pictures (v7.9.0)** adds illustrations to 25 theory chapters, 23 Master Notes lectures, 90 lessons and their Vault entries, with 55 guided explanations and 167 illustrated study maps.
 - **Static GK Complete Master Notes (v7.8.0):** Integrated the 116-page Jan 2027 *PYQ-Based Static GK (Theory) — English* edition into `deep_notes/static_gk.json` (**`32` chapters, `111` pure content pages, `321` exact vector-grid reconstructed tables, `51` SSC PYQ callouts, `128` quick-recall MCQs, `33,650+` words**) plus `deep_notes/static_gk_extra_lessons.json` (**`12` extra lessons, IDs `719–730`, `s=5`**), linked across all 19 Static GK roadmap units and Theory Vault, watermark-free and offline searchable. Verified 2025–2026 updates applied cleanly: **BRICS 2026** (`11` full members incl. Saudi Arabia & Indonesia + `10` partner countries, India Chair / 18th Summit New Delhi), **20th Asian Games Aichi-Nagoya 2026** (India 4th, `85` medals: `21G / 27S / 37B`), **Glasgow CWG 2026** (India 4th, `39` medals: `13G / 17S / 9B`), **2026 Men’s T20 WC** (India beat NZ by `96` runs, back-to-back titles `2024 & 2026`), **2025 Women’s ODI WC** (India maiden title vs SA), **NVS-02** (`29 Jan 2025`, GSLV-F15) & **NISAR** (`30 Jul 2025`, GSLV-F16), **New START** expired `5 Feb 2026`, **VB–G RAM G Act 2025** (`125` days from `1 Jul 2026`), **2026 Nobel Laureates**, and **26th RBI Governor Sanjay Malhotra** (`11 Dec 2024`).
 - **General Science Complete Master Notes (v7.7.0):** Integrated the 397-page *Science (Final Destination) — English* NCERT Class 6–12 edition into three modular offline packs under **General Science → Library** (`deep_notes/{biology,physics,chemistry}.json`, `deep_notes/science_figs/`, bundled as one lazy-loaded `data/sci-figs.js` precached in `sw.js` and inlined in the standalone HTML): **Biology** (`38` ch, `169` pp., `215` tbl, `85` fig, `10` MCQs, `12` extra lessons IDs `689–700`), **Physics** (`28` ch, `115` pp., `136` tbl, `256` fig, `89` MCQs, `10` extra lessons IDs `701–710`), and **Chemistry** (`15` ch, `104` pp., `110` tbl, `142` fig, `34` MCQs, `8` extra lessons IDs `711–718`) — **`81` chapters, `388` pure content pages, `461` tables, `483` watermark-free vector diagrams (`3.75 MB` WebP, tap-to-enlarge), `133` parsed practice MCQs, `30` extra lessons**, linked into Science roadmap units and Theory Vault (verified `IUPAC 118` elements ending at Oganesson, 2026 Science Nobels: Physics Francis Halzen [IceCube], Chemistry Henri B. Kagan & Kenso Soai, Medicine Karl Deisseroth, Peter Hegemann & Georg Nagel [optogenetics]).

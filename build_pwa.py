@@ -443,45 +443,46 @@ def article_deck(theory_books):
     return deck
 
 
-def polity_visuals(lessons, deep_notes, theory_books, maps):
+def picture_guides(slug, lessons, deep_notes, theory_books, maps):
     """Bind the illustrations to the existing course without changing progress IDs."""
-    folder = ROOT / 'polity'
+    folder = ROOT / slug
+    subject = theory_books[slug]['subjectIndex']
     visuals = json.loads(read(folder / 'visuals.json'))
     links = json.loads(read(folder / 'links.json'))
-    chapters = theory_books['polity']['chapters']
+    chapters = theory_books[slug]['chapters']
     if [v['chapter'] for v in visuals] != [ch['id'] for ch in chapters]:
-        raise ValueError('Polity visuals must follow Ultimate Theory chapter order')
+        raise ValueError(f'{slug} visuals must follow Ultimate Theory chapter order')
     expected = {
-        'lessons': {str(i) for i, lesson in enumerate(lessons) if lesson['s'] == 0},
-        'lectures': {ch['id'] for ch in deep_notes['polity']['chapters']},
-        'maps': {f'{p}-{i}' for p, part in enumerate(maps) if part['subject'] == 0
+        'lessons': {str(i) for i, lesson in enumerate(lessons) if lesson['s'] == subject},
+        'lectures': {ch['id'] for ch in deep_notes[slug]['chapters']},
+        'maps': {f'{p}-{i}' for p, part in enumerate(maps) if part['subject'] == subject
                  for i in range(len(part['items']))},
     }
     for group, keys in expected.items():
         if keys != links[group].keys() or any(type(n) is not int or not 1 <= n <= len(visuals)
                                              for n in links[group].values()):
-            raise ValueError(f'Check Polity illustration links for {group}')
+            raise ValueError(f'Check {slug} illustration links for {group}')
     supplements = json.loads(read(folder / 'lesson_guides.json'))
     if not supplements.keys() <= expected['lessons']:
-        raise ValueError('Each supplemental visual guide needs a Polity lesson')
+        raise ValueError(f'Each supplemental visual guide needs a {slug} lesson')
     for key, v in [*enumerate(visuals, 1), *supplements.items()]:
         if (len(v['points']) != 3 or not all(len(point) == 2 and all(s.strip() for s in point)
                                             for point in v['points'])
                 or not all(v[k].strip() for k in ['title', 'lead', 'question', 'answer'])
                 or not v['question'].endswith('?')):
-            raise ValueError(f'Incomplete Polity guide {key}')
+            raise ValueError(f'Incomplete {slug} guide {key}')
     files, seen = [], set()
     for n, v in enumerate(visuals, 1):
         if not v['alt'].strip():
-            raise ValueError(f'Missing Polity image description {n}')
-        name = f'polity-{n:02}.webp'
+            raise ValueError(f'Missing {slug} image description {n}')
+        name = f'{slug}-{n:02}.webp'
         data = (folder / name).read_bytes()
         if data[:4] != b'RIFF' or data[8:12] != b'WEBP' or data in seen:
             raise ValueError(f'Invalid or duplicate illustration {name}')
         seen.add(data)
-        files.append(name)
+        files.append(folder / name)
         v['file'] = name
-    print(f'Validated {len(visuals)} Polity illustrations, {len(supplements)} lesson guides '
+    print(f'Validated {len(visuals)} {slug} illustrations, {len(supplements)} lesson guides '
           f'and {sum(map(len, expected.values()))} links')
     return dict(visuals=visuals, links=links, supplements=supplements), files
 
@@ -493,7 +494,11 @@ def build_pwa():
     maps = chapter_maps(guide, lessons, subjects)
     add_map_guides(maps)
     sheets, figures = revision_sheets(guide, maps)
-    polity_data, polity_files = polity_visuals(lessons, deep_notes, theory_books, maps)
+    assets = [ROOT / 'sheet_maps' / f for f in figures]
+    guides = {}
+    for slug in ('polity', 'economics'):
+        guides[slug], files = picture_guides(slug, lessons, deep_notes, theory_books, maps)
+        assets.extend(files)
     additions = lesson_concepts(lessons)
     for pack_data in deep_notes.values():
         for chapter in pack_data['chapters']:
@@ -514,7 +519,7 @@ def build_pwa():
 
     shutil.copytree(SRC / 'fonts', DIST / 'fonts')
     # Copy PWA shell & scripts
-    for name in ['index.html', 'styles.css', 'vault.css', 'vault-art.js', 'vault-graph.js', 'vault-data.js', 'vault.js', 'polity.js', 'flashcards.js', 'art.js', 'diagrams.js', 'guide.js', 'path.js', 'roadmap.js', 'papers.js', 'notes.js', 'theory.js', 'vmind.js', 'sheets.js', 'map-labs.js', 'maps.js', 'app.js', 'manifest.webmanifest', 'sw.js']:
+    for name in ['index.html', 'styles.css', 'vault.css', 'vault-art.js', 'vault-graph.js', 'vault-data.js', 'vault.js', 'pictures.js', 'polity.js', 'economics.js', 'flashcards.js', 'art.js', 'diagrams.js', 'guide.js', 'path.js', 'roadmap.js', 'papers.js', 'notes.js', 'theory.js', 'vmind.js', 'sheets.js', 'map-labs.js', 'maps.js', 'app.js', 'manifest.webmanifest', 'sw.js']:
         shutil.copy2(SRC / name, DIST / name)
     for ic in (SRC / 'icons').iterdir():
         if ic.is_file():
@@ -522,8 +527,8 @@ def build_pwa():
     (DIST / '.nojekyll').write_text('', encoding='utf-8')
 
     inline_figures = {}
-    for filename in figures + polity_files:
-        image = ROOT / ('polity' if filename in polity_files else 'sheet_maps') / filename
+    for image in assets:
+        filename = image.name
         shutil.copy2(image, DIST / 'data' / filename)
         inline_figures[filename] = 'data:image/webp;base64,' + base64.b64encode(image.read_bytes()).decode()
     sci_fig_dir = DEEP / 'science_figs'
@@ -538,14 +543,14 @@ def build_pwa():
     if sci_figs:
         print(f'Bundled Science figures: {len(sci_figs)} -> data/sci-figs.js ({(DIST/"data"/"sci-figs.js").stat().st_size/1024:.1f} KB)')
     sw = read(SRC / 'sw.js').replace('/* sheet figures */',
-                                     ','.join(pack('./data/' + f) for f in figures + polity_files))
+                                     ','.join(pack('./data/' + image.name) for image in assets))
     (DIST / 'sw.js').write_text(sw, encoding='utf-8')
 
     # Write split JS data bundles
     # The vault indexes reference pages without loading the full texts until needed.
     book_index = [dict(name=b['name'], idx=b['idx'], pages=list(map(int, b['pages']))) for b in books]
     core_js = (
-        f'const polityData={pack(polity_data)};\n'
+        f'const polityData={pack(guides["polity"])},economicsData={pack(guides["economics"])};\n'
         f'const articleCards={pack(article_cards)};\n'
         f'const bookIndex={pack(book_index)};\n'
         f'const sheetBooks={pack(sheets)},subjects={pack(subjects)},lessons={pack(lessons)},links={pack(links)},'
@@ -595,7 +600,9 @@ def build_pwa():
         + read(SRC / 'vault-graph.js') + '\n'
         + read(SRC / 'vault-data.js') + '\n'
         + read(SRC / 'vault.js') + '\n'
+        + read(SRC / 'pictures.js') + '\n'
         + read(SRC / 'polity.js') + '\n'
+        + read(SRC / 'economics.js') + '\n'
         + read(SRC / 'flashcards.js') + '\n'
         + read(SRC / 'app.js') + '\n</script>'
     )

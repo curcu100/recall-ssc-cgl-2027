@@ -128,7 +128,7 @@ const mindMaps = (() => {
     const entries = catalogue().filter(e => scope < 0 || e.subject === scope);
     if (!q && scope < 0) {
       const start = '<button type="button" class="mm-start" data-do="go:map/chapter/6-5">' +
-        vaultArt(3) + '<span><small>' + I('mind', 17) + ' Guided map · Economics</small>' +
+        economicsVisuals.image(6) + '<span><small>' + I('mind', 17) + ' Guided map · Economics</small>' +
         '<b>Can inflation slow while prices rise?</b><em>Explore inflation ' + I('arrow', 17) + '</em></span></button>';
       return start + revisionSheets.shelf() + '<h3 class="subhead">By subject</h3><div class="box flat-list mm-subjects">' + subjects.map((name, s) => {
         const items = entries.filter(e => e.subject === s);
@@ -291,7 +291,7 @@ const mindMaps = (() => {
       '" aria-label="Mind map" style="--groups:' + (groups?.length || 0) +
       ';--rows:' + Math.ceil(sheet.facts.length / 2) + '">' +
         '<svg class="mm-edges" aria-hidden="true"></svg>' +
-        '<div class="mm-root"><div class="mm-title">' + (study ? polityVisuals.mapArt(current) : '') +
+        '<div class="mm-root"><div class="mm-title">' + (study ? (pictureGuides[current.subject]?.mapArt(current) || vaultArt(current.subject)) : '') +
         '<span>' + I('mind', 17) + esc(label) + '</span><h1>' + esc(current.title) + '</h1></div>' +
         (topic ? '<p class="mm-topic">' + esc(topic) + '</p>' : '') +
         (study && sheet.intro ? '<p class="mm-intro">' + esc(sheet.intro) + '</p>' : '') +

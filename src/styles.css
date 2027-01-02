@@ -1795,7 +1795,7 @@ nav.mm-tabs button{padding-inline:clamp(6px,2vw,13px)}
   .th-next{text-align:left!important}
 }
 
-/* Polity in pictures */
+/* Subject picture guides */
 .pv-img{display:block;width:100%;object-fit:cover}
 .pv-thumb{display:block;position:relative;flex:none;width:clamp(50px,15vw,76px)}
 .pv-thumb img{aspect-ratio:1.26;border-radius:11px}
@@ -1803,7 +1803,7 @@ nav.mm-tabs button{padding-inline:clamp(6px,2vw,13px)}
   display:grid;place-items:center;position:absolute;left:-2px;bottom:-2px;
   background:#170e27e8;color:white;border-radius:6px;min-width:24px;height:21px;font-size:.68rem;font-weight:720
 }
-.fc-entry>.pv-img,.fc-cover>.pv-img,.mm-title>.pv-img,.pv-card>.pv-img{
+.fc-entry>.pv-img,.fc-cover>.pv-img,.mm-title>.pv-img,.mm-start>.pv-img,.pv-card>.pv-img{
   position:absolute;inset:0;z-index:-2;height:100%
 }
 .fc-entry::before{background:linear-gradient(95deg,#100c24fa,#1e122bd9 46%,#1a0a1833 92%)}
@@ -1874,7 +1874,7 @@ dialog:has(.pv-detail) h2{font:650 1.26rem/1.22 var(--serif);letter-spacing:-.02
 .pv-detail details{background:var(--soft);border:0;border-radius:14px}
 .pv-detail small{color:var(--green-strong)}
 .pv-detail summary{color:var(--ink)}
-.pv-detail details[open] svg{transform:rotate(90deg)}
+.pv-detail details[open] summary svg{transform:rotate(90deg)}
 .pv-detail footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px;margin-top:7px}
 .pv-detail footer button{font-size:.83rem}
 .pv-flag{width:100%;background:var(--surface-2);border-radius:14px;margin:0 0 13px}
@@ -1885,3 +1885,26 @@ dialog:has(.pv-detail) h2{font:650 1.26rem/1.22 var(--serif);letter-spacing:-.02
 .pv-count small{color:var(--ink-2);text-transform:none;font-size:.8rem;font-weight:500;letter-spacing:0}
 .pv-meter{position:relative;flex:0 0 100%;height:9px;border-radius:5px;background:linear-gradient(to right,var(--green) var(--votes),var(--line-strong) var(--votes))}
 .pv-meter::after{content:"";position:absolute;inset:-3px auto -3px var(--need);width:2px;background:var(--ink)}
+
+/* Economics examples */
+.pv-try{
+  position:absolute;top:8px;right:8px;border-radius:7px;font:800 .7rem/1.32 var(--sans);
+  background:#ffdfa0;color:#372219;padding:4px 7px
+}
+.ev-demo{
+  margin:16px 0 18px;padding:14px;background:var(--surface-2);border-radius:15px;
+  border:1px solid var(--line);font-variant-numeric:tabular-nums
+}
+.ev-demo label,.ev-row{display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;gap:4px 9px}
+.ev-demo label{color:var(--ink);font-size:.9rem}
+.ev-demo b{margin:0;color:var(--gold-ink)}
+.ev-demo input{margin:0 0 6px;width:100%;padding:0;display:block;height:40px;accent-color:var(--green)}
+.ev-graph{width:100%;max-height:216px;fill:currentColor;font:600 13px var(--sans)}
+.ev-row{font-size:.83rem;margin:0 0 10px}
+.ev-row i{border-radius:6px;height:9px;display:block}
+.ev-row>i{flex-basis:100%;background:var(--line)}
+.ev-row i i{background:var(--green)}
+.ev-row:nth-child(2) i i{background:var(--gold-ink)}
+.ev-row:nth-child(3) i i{background:var(--t6-fg)}
+.ev-demo p{font-size:.87rem;color:var(--ink);padding-top:10px;margin-top:10px;border-top:1px solid var(--line-strong)}
+.ev-original{font-size:.98rem;color:var(--ink)}
